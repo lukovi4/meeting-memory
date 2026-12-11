@@ -1,0 +1,31 @@
+{
+  "driveFileId": "1IP73yYbCF7erIlDyP73y9t91Z6nhX00w",
+  "documentTitle": "Tidemark Freight: contract renewal - 2025/12/03 15:00 CET - Transcript",
+  "meetingCode": "rrj-mbuj-czr",
+  "organizer": {
+    "displayName": "Paul Meyer",
+    "email": "paul.meyer@lumen.example"
+  },
+  "title": "Tidemark Freight: contract renewal",
+  "startTime": "2025-12-03T14:00:00Z",
+  "endTime": "2025-12-03T14:35:08Z",
+  "languageCode": "en-US",
+  "attendees": [
+    {
+      "First name": "Paul",
+      "Last name": "Meyer",
+      "Email": "paul.meyer@lumen.example",
+      "Duration": "35 min",
+      "Time joined": "3:00 PM",
+      "Time exited": "3:34 PM"
+    },
+    {
+      "First name": "Ingrid",
+      "Last name": "Solberg",
+      "Email": "ingrid.solberg@tidemark-freight.example",
+      "Duration": "34 min",
+      "Time joined": "3:00 PM",
+      "Time exited": "3:34 PM"
+    }
+  ]
+}

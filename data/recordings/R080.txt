@@ -1,0 +1,385 @@
+Engineering all-hands - 2025/12/10 16:00 CET - Transcript
+Attendees
+David Kim, Olga Petrova, Ivan Sokolov, Sergei Volkov, Elena Popova, Nora Schmidt, Felix Wagner, Priya Raman, Lukas Braun
+Transcript
+This editable transcript was computer generated and might contain errors.
+David Kim: Okay, let me just check that everyone can hear me. Can you hear me alright? Give me a thumbs up or just say something in the chat if you do.
+Nora Schmidt: Yep, loud and clear.
+Felix Wagner: All good here, David.
+David Kim: Great. Thanks, Nora, thanks, Felix.
+Sergei Volkov: I hear you, but there's a bit of an echo on my side. Is anyone else getting that, or is it just my headset?
+David Kim: Sergei, try muting for a second and unmuting. Sometimes the room picks up the other speakers when everyone dials in separately.
+Sergei Volkov: Okay, that helped. It's gone now.
+David Kim: Perfect.
+Priya Raman: Afternoon, everybody. Sorry, I'm still finding the button for the camera.
+Lukas Braun: Hi all. Is it just me or is it already dark outside? It feels like the day ended around lunch.
+Elena Popova: It's the time of year. I came to the desk this morning in the dark and I'm leaving in the dark.
+David Kim: Yeah, that's December for you. Okay, I think we're nearly all here. Olga, are you on?
+Olga Petrova: I'm here, David. Just waiting for the last person to join, I see Ivan is still connecting.
+Ivan Sokolov: Sorry, sorry, I'm here. My laptop decided to install something right at the start of the call.
+David Kim: No problem at all, Ivan. Welcome. So, thanks everybody for making the time. I know the end of the year is busy and nobody loves another meeting, so I'll try to make this one worth it.
+David Kim: This is our engineering all-hands, and the idea is simple. We start with a piece of news from me, then Olga tells you what it means for how we'll work, and after that every part of the team shows what the year looked like from their side.
+David Kim: Felix will talk about stability, because that was a big topic for all of us this year. And at the end we leave plenty of room for your questions. Ask anything, I mean it.
+Felix Wagner: Do we keep the chat open for questions, or should we just unmute?
+David Kim: Either way works. If you're in the middle of something and don't want to interrupt, write it in the chat, and I'll pick it up. But honestly, just unmute, it's a small enough group that we can talk like normal people.
+Ivan Sokolov: Good, I hate typing questions in chat. They always come out sounding rude.
+Lukas Braun: They really do.
+David Kim: Okay. Before the news, one practical thing. I'm recording this, so anybody who couldn't make it, or wants to listen to a part again, can go back to it later.
+Nora Schmidt: Does that include the questions part?
+David Kim: Yes, the whole meeting. So speak freely, but you know, keep in mind it's a recording.
+Nora Schmidt: Got it.
+David Kim: All right. Now, the news. I'll be straight with you, because I think that's the best way. Some of you may have heard rumours in the hallway or in the chat about changes in how engineering is organised, and I'd rather you hear the real thing from me than guess.
+David Kim: I've been thinking about how to say this, and in the end there's no clever way. So here it is. From January the platform and integrations teams merge into one group led by Olga.
+Sergei Volkov: Okay.
+Elena Popova: Oh. Okay, wow.
+Ivan Sokolov: Wait, really? Merge, as in fully?
+David Kim: Yes, Ivan, fully. One group, one lead, and Olga will be that lead. I know that's a lot to take in on a Wednesday afternoon.
+Sergei Volkov: Hold on. So that means the two teams stop being separate teams?
+David Kim: As teams, yes, they become one group. But let me explain the thinking, because I don't want this to sound like a reorganisation for its own sake.
+David Kim: Over this year we've seen again and again that the line between platform work and integrations work is thinner than our org chart pretends. Something changes on the platform side, and integrations finds out later than they should. Or integrations needs something from the platform, and it waits in somebody's queue.
+Lukas Braun: Mm.
+David Kim: We spend a surprising amount of our energy just passing things across that line, explaining context twice, and sometimes arguing about whose problem it is. That is not a criticism of anyone. People did the sensible thing inside the structure we gave them. I think the structure is what needs to change.
+Priya Raman: Can I ask a quick one right away, or do you want to finish first?
+David Kim: Go ahead, Priya.
+Priya Raman: Is this about the product direction changing, or is it more about how we organise inside engineering?
+David Kim: It's about how we organise. The product plans and priorities are not what this announcement is about. This is about making the way we build things simpler.
+Priya Raman: Okay, thanks. That's what I wanted to know.
+David Kim: And I want to say why Olga. She has worked closely with both sides for a long time, she knows the platform and she knows what integrations struggle with, and in the conversations I had, that was clear to me.
+Olga Petrova: Thank you, David. I'd like to add a word, if I may, but go on and finish your part first.
+David Kim: Sure. Just one more thing from me. I know a change like this raises a lot of personal questions, like where do I sit, who do I report to, what happens to my work. Those are fair questions. Today we'll give you the overall picture, and the details will come in their own time. I'd rather not improvise answers I'm not sure of.
+Lukas Braun: That's fair. Better to hear that than a guess.
+David Kim: Exactly. Okay, Olga, over to you for what this means in practice.
+Olga Petrova: Thanks, David. Hi everyone. I'll start with how I feel about it, since that's what I'd want to know if I were sitting where you are. I'm excited, and also a little nervous, honestly, because I care about how this lands for each of you.
+Olga Petrova: I've worked next to both teams for a long time. I've sat in your planning sessions, I've been pulled into the late-evening conversations when something broke, and what I've learned is that people on both sides are strong. The goal is not to change what you're good at. The goal is to take away the friction between you.
+Ivan Sokolov: Can I ask what the friction looks like from your side? From where I sit it's mostly small things.
+Olga Petrova: It's mostly small things, you're right, Ivan. A question that sits in a queue for too long. Two people each assuming the other one will handle it. A release plan that looks fine for one team and surprises the other.
+Olga Petrova: None of those is a disaster, but they add up. If a team spends even a small part of every week on coordinating across a boundary, then over a year that is a lot of time that could have gone into the product.
+Sergei Volkov: So the plan is to simply remove the boundary?
+Olga Petrova: Not remove, Sergei. Make it lighter. Nobody is going to pretend that platform work and integrations work are the same thing. They're different, and you each have habits and knowledge that took years to build. We want to keep that.
+Olga Petrova: What changes is that you will plan together, review together, and when something goes wrong you'll look at it as one group instead of asking whose side it fell on.
+Elena Popova: Will we still work on the same things we work on now?
+Olga Petrova: For the most part, yes. Your day-to-day work doesn't flip over. What I expect is that over time we shape the work so that fewer things need hand-offs, and the people who know a topic best can pick it up directly.
+Nora Schmidt: That sounds sensible. As frontend, I feel the pain of waiting for answers from both sides, so one place to ask would be a relief.
+Olga Petrova: That's exactly the kind of thing I hope for, Nora.
+Olga Petrova: Let me say a few things about how I'd like to run the group. First, I want one shared way of planning, so everybody sees the same list of what's coming, and nobody finds out about a change from a message in the middle of the day.
+Olga Petrova: Second, I want us to look at on-call and incident handling together. Right now it's different on each side, and during an incident that difference costs time. A common way of working means anyone can step in and help.
+Ivan Sokolov: Makes sense.
+Felix Wagner: I'd really like that. As the person who gets the pings at awkward hours, a shared approach would be a big help.
+Olga Petrova: I know, Felix. We'll talk about it properly in your section too.
+Olga Petrova: Third, I want us to be honest about how we review and test things. Priya, your work especially matters here, because the more we act as one group, the more important it is that quality checks are not scattered around in different corners.
+Lukas Braun: Right, okay.
+Priya Raman: I'm glad you said that. At the moment I sometimes learn about changes from two different directions, and they don't always match.
+Olga Petrova: Yes. That's a good example of what I mean.
+Olga Petrova: And fourth, and this matters to me the most, I want to hear from you. I'm going to ask lots of questions in the first weeks. What slows you down, what you'd keep exactly as it is, what you would stop doing tomorrow if you could. I don't want to arrive with a finished design and say, here's how we do it.
+Lukas Braun: That's refreshing. A lot of the time these changes come with a diagram already drawn.
+Olga Petrova: I understand the worry, Lukas. I'm not saying we won't have ideas. I'm saying the ideas should be tested against the people who actually do the work.
+Ivan Sokolov: And what about the stuff we're proud of? I mean, we have our own ways of doing things.
+Olga Petrova: Keep them, Ivan. If your way works better, it can become the way for everybody. The merge is not a takeover of one side by the other, and I don't want anyone to hear it like that.
+Sergei Volkov: Good to hear that said out loud.
+Olga Petrova: It matters to me. And look, I'm not going to pretend I have all the answers today. There will be things we figure out as we go, and I'd rather say that now than act confident and then change my mind later.
+David Kim: And I'd add, Olga, that we'll keep the details coming in a steady way, so nobody is left wondering. Questions are welcome at any time, not only in this meeting.
+Olga Petrova: Absolutely. Okay, that was a lot of me talking. I think the best way to continue is to hear what the teams actually did this year, because that's the foundation we're standing on.
+Elena Popova: Can I just say something quick before we move on?
+David Kim: Of course, Elena.
+Elena Popova: It's a surprise, sure. But what you described sounds like what we've actually been dealing with. So, I'm cautiously okay with it.
+David Kim: Thanks. That's honest and I appreciate it.
+Ivan Sokolov: Same from me, more or less.
+Sergei Volkov: Yeah.
+Lukas Braun: I'd like to hear more later, but the direction makes sense.
+Olga Petrova: Of course. Plenty of time for that in the questions part.
+Nora Schmidt: Right.
+Priya Raman: Okay, so we move to the year now?
+David Kim: Yes. Let me say how I'd like this part to go. Every one of you has something from this year that you'd want people to remember, and since the merge brings us closer together, it's useful that everybody hears what the others have been busy with.
+David Kim: So I'll call on people one by one. Keep it relaxed. Tell it like you'd tell a colleague at lunch, what went well, what was hard, what you learned. No slides needed, though if somebody wants to share a screen, go ahead.
+Ivan Sokolov: No slides from me, I promise.
+David Kim: Ha, good. Then let us start the year in review.
+David Kim: Ivan, why don't you start us off? Harbor is probably the biggest thing from the summer, so tell us how that went.
+Ivan Sokolov: Sure. Sure, let me gather my thoughts.
+Olga Petrova: Take your time.
+Ivan Sokolov: Okay.
+Ivan Sokolov: So, Harbor. For anyone who doesn't live in that corner, Harbor is the service that handles exports, the thing that builds the big downloads our customers ask for and hands them back when they're ready. We shipped it in the summer.
+David Kim: And before Harbor, how did exports work?
+Ivan Sokolov: Honestly, they ran inside the main application, in the same process as everything else. That worked while the exports were small, but as people asked for bigger and bigger ones, an export could slow down the whole platform for everyone, and nobody wanted that.
+Ivan Sokolov: So the idea was to pull it out and give it its own home, so that a heavy export only hurts itself.
+Nora Schmidt: From the frontend side I noticed that right away. The export button stopped feeling like a gamble.
+Ivan Sokolov: Ha, that's nice to hear, Nora.
+Priya Raman: I remember the testing of it being quite long. A lot of cases around what happens when a user cancels halfway.
+Ivan Sokolov: Yes, cancellation was the part that surprised us. It sounds trivial. User clicks cancel, we stop. But in reality the work might be half done, files half written, and you have to clean up without leaving garbage behind.
+Ivan Sokolov: We went back and forth on that a few times. At first we tried to make it stop instantly, and that created odd leftovers. In the end we made it stop at safe points and tidy up after itself, and that turned out far more reliable.
+Lukas Braun: Was it hard to move customers over to it?
+Ivan Sokolov: Less than I feared. We moved things over gradually, one kind of export at a time, so if something looked wrong we could step back without a drama. I'd recommend that approach to anybody who changes a system that people use every day.
+Sergei Volkov: Did you do it in the open, or quietly?
+Ivan Sokolov: Quietly at first, Sergei. Customers didn't need to know anything changed, as long as things kept working, so we watched the quality closely and only then did we start to talk about it.
+Elena Popova: And did it change what we can offer on the data side?
+Ivan Sokolov: A bit, yes. Now that exports are their own service, adding new kinds of output is easier, because you're not touching the heart of the platform. Elena, I think you felt that with the reports.
+Elena Popova: I did, I'll get to it.
+David Kim: Ivan, what are you proudest of in this?
+Ivan Sokolov: Hmm. Probably that the launch was boring. Nobody called me at night, nobody wrote an angry message, the thing just did its job. For an infrastructure piece, boring is the best compliment.
+David Kim: I like that.
+Felix Wagner: From my side, I'll say it was one of the cleaner launches we've had. Though I'll have things to say later about a certain night.
+Ivan Sokolov: Yes, I know which night.
+Olga Petrova: And what was the hardest thing for you personally, Ivan?
+Ivan Sokolov: The hardest was probably deciding what not to put in. There were lots of nice ideas, and every one of them would have made the first version bigger and later. We had to keep reminding ourselves that the first goal was to get it out and see how people use it.
+Olga Petrova: That's a lesson I'd like us to carry into the merged group.
+Ivan Sokolov: Agreed. That's about it from me on Harbor. Oh, one more thing. Thank you, Felix and Priya, you both helped more than your job descriptions say.
+Priya Raman: Happy to.
+Felix Wagner: Anytime.
+David Kim: Thanks, Ivan. That was a great start. Sergei, you have a story about the autumn release, I think.
+Sergei Volkov: I do. And not the most cheerful one, but I think it's worth telling.
+David Kim: Go ahead.
+Sergei Volkov: So, the autumn release was supposed to go out on the plan we had agreed, and it slipped. The reason was a migration. We had to change how a large piece of data is stored, and the change touched much more than we first believed.
+Sergei Volkov: When we started, it looked like a contained job. A few tables, a script, done. And then we found that more parts of the system depended on the old shape of the data than anyone had written down.
+Lukas Braun: That sounds familiar. Half of those dependencies were in people's heads.
+Sergei Volkov: Exactly, Lukas. The knowledge was real but it wasn't documented, so we kept discovering new things as we went.
+Priya Raman: From QA's side, that was the hard part for me too. Every time you thought you'd covered it, something new turned up.
+Sergei Volkov: Right. And we had a choice. We could rush it and push the release out on time with a risky migration, or we could take the time and do it properly. We talked about it with David and Olga, and we decided to wait.
+David Kim: I remember that conversation. It wasn't an easy call.
+Sergei Volkov: It wasn't. But I think it was the right one, because the migration went through cleanly in the end, and we didn't have to fix anything afterwards.
+Elena Popova: Did anything break for the customers during that time?
+Sergei Volkov: No, Elena. The delay was visible inside, but the customers just saw the release come a bit later than expected. That's what we cared about.
+Nora Schmidt: I'll add, from the frontend, the delay actually gave us breathing room to polish a few things that were rough.
+Sergei Volkov: Ha, a silver lining.
+Ivan Sokolov: Sergei, what would you do differently?
+Sergei Volkov: A couple of things. First, I'd spend more time at the very beginning on understanding what depends on what, before promising anything. Also, I would tell people earlier when a plan starts to look shaky. We waited a bit too long to say out loud that the date was at risk.
+David Kim: Mm, go on.
+Sergei Volkov: And that, by the way, is a good argument for the merge. If platform and integrations plan together, there's a better chance someone says, hey, that touches my area, before we're deep in it.
+Olga Petrova: I was hoping somebody would make that connection. Thanks, Sergei.
+Sergei Volkov: It's true, though.
+David Kim: Thanks. A hard story but a useful one. Elena, your turn. Reports.
+Elena Popova: Great. Okay, let me think how to say it simply. In the autumn we launched the reports, and for me this was the biggest project of the year on the data side.
+Elena Popova: Before the reports existed, customers who wanted to understand how their teams used the platform had to ask us, or pull things out themselves, which was slow and, frankly, error-prone. So the idea was to give them a place where they can see it themselves, in a way that makes sense.
+Priya Raman: I remember the first versions being a bit overwhelming.
+Elena Popova: They were. We started with too much. Every measure we could compute, we showed. And then we watched how people reacted, and what they really wanted was a few clear views rather than everything at once.
+Nora Schmidt: Yes, definitely.
+Elena Popova: So we cut it back and organised it around the questions people actually ask, like who is using the platform, what is being used, what has changed lately.
+Lukas Braun: Did you get a lot of feedback?
+Elena Popova: Quite a lot, yes, and mostly constructive. People told us in plain words what confused them. Honestly that was more valuable than any amount of guessing.
+Nora Schmidt: And I can attest to the amount of back and forth with design.
+Elena Popova: Oh, absolutely. Nora and I had many conversations about how to present a thing so that a person who isn't a data person gets it in a glance.
+David Kim: Elena, what was the technical hard part?
+Elena Popova: The data itself. It comes from several places, and each one has its own habits. Names don't match, things get recorded late, sometimes something is simply missing. The unglamorous work was making all of that consistent so the numbers in a report can be trusted.
+Elena Popova: If a customer sees a figure and doubts it, then the entire report loses its value. So we spent a lot of time on checking, and comparing, and checking again.
+Ivan Sokolov: And Harbor played a part, right? The reports can be exported.
+Elena Popova: Yes. People wanted to take their reports out and use them elsewhere, and having the separate export service made that possible without much pain. So thank you for that, Ivan.
+Ivan Sokolov: Glad it helped.
+Felix Wagner: Elena, how was the load? I remember some worry about the heavy queries.
+Elena Popova: There was a moment when we saw the heavy queries pressing on things, and Felix and I worked on it together. We changed how some of the data is prepared in advance so that the report doesn't compute everything on the spot.
+Felix Wagner: That was a good collaboration.
+Olga Petrova: What would you want for the next year, Elena?
+Elena Popova: More closeness to the people who use the output. I'd love to know what customers do with the reports after they download them. That's where I think the next ideas are.
+David Kim: Good. Thanks, Elena.
+David Kim: Nora, you're up. The frontend.
+Nora Schmidt: Okay. Can everyone see my screen? No wait, I haven't shared anything yet. Sorry.
+Lukas Braun: Not yet.
+Nora Schmidt: Right, never mind, I'll just talk. I don't really need slides.
+Nora Schmidt: My year was mostly about the reports, from the visible side. Elena covered the data, so I'll talk about what the customer actually sees and clicks.
+Elena Popova: You did the hard part, honestly. Nobody sees my data, everybody sees your screens.
+Nora Schmidt: Ha, thanks. Well, the first thing was making the reports feel like part of the platform and not like a separate tool bolted on the side. Same look, same behaviour, same way of filtering. If a person already knows the platform, they should know the reports.
+David Kim: Was that difficult?
+Nora Schmidt: Mostly tedious. The platform grew over time, and parts of the interface were built in slightly different ways. So before building something new I had to tidy several of those older pieces, otherwise the new thing would look off next to them.
+Felix Wagner: Sounds painful.
+Sergei Volkov: I remember you refactoring half the filter code.
+Nora Schmidt: Yes, and I'm still not completely done with it, to be honest.
+Olga Petrova: That's fine. Keep going.
+Nora Schmidt: The second thing I'd mention is speed. Reports can show a lot of information, and nobody likes staring at a spinner. We worked on showing something useful quickly and filling in the rest as it arrives, so the page feels alive.
+Ivan Sokolov: Is that why the loading looks smoother now?
+Nora Schmidt: Yes, exactly, Ivan.
+Priya Raman: From QA, those loading states were a joy to test. A joy and a nightmare.
+Nora Schmidt: Sorry, Priya.
+Priya Raman: No, it's fine. It's better to test it than to meet it in front of a customer.
+Nora Schmidt: Third, accessibility. We spent time making sure the screens work with a keyboard and for people who use assistive tools. It's not the most visible work, but it matters, and a few customers had asked about it.
+Lukas Braun: Did anyone complain after?
+Nora Schmidt: Not complain, no. A couple of people said thanks, which is rare enough that I remember it.
+Elena Popova: That's rare.
+Nora Schmidt: It really is.
+Nora Schmidt: What I learned this year is to talk with the data side much earlier. At the beginning Elena and I discussed the reports almost in different languages. I thought in screens, she thought in tables. Once we sat together and drew things on paper, everything got faster.
+Olga Petrova: That's a good example of working across a boundary, and I hope we do more of it.
+Nora Schmidt: Me too. And that's all from me, unless someone has a question.
+Felix Wagner: One question. Does the frontend have anything it needs from the rest of us?
+Nora Schmidt: Good question. Mostly clearer answers on what the interfaces will look like when they change. If I hear early, I can prepare. If I hear late, I scramble.
+Felix Wagner: Noted.
+David Kim: Thanks, Nora. Lukas, tell us about the integration side. I think the stand is your baby.
+Lukas Braun: It is, in a way. Okay, so my year was about integrations and, mainly, about getting a separate environment for integration tests.
+Lukas Braun: Let me explain why that mattered. Integrations are the part of Lumen that talks to other systems. Whenever we change something, we need to check that the connections still work. Before, we tested them against a shared environment that other people were using for other things.
+Lukas Braun: That meant tests failed for reasons that had nothing to do with us. Somebody changed a setting, somebody restarted a service, and suddenly our check was red. Then you waste half a day finding out that nothing was actually wrong.
+Priya Raman: Oh, yes.
+Sergei Volkov: Been there.
+Lukas Braun: Everybody has. So we built a dedicated stand, an environment that only the integration tests use. It behaves predictably, it looks like the real thing, and when a test fails you can trust that something actually changed.
+Felix Wagner: And I helped set it up. I'd say it was one of the smoother pieces of work we did together.
+Lukas Braun: It was, Felix. Thank you, really.
+Priya Raman: Can I add that from the QA side it changed my life? I used to have to guess whether a failure was real.
+Lukas Braun: That's what I was hoping for, Priya.
+Elena Popova: Did the stand change how often integrations break?
+Lukas Braun: It didn't stop breakage, but it changed when we find out. We now see problems before they reach customers rather than after. And finding a problem early is much cheaper than finding it late.
+Ivan Sokolov: Has it helped with Harbor?
+Lukas Braun: It has, yes. Anything that touches how exports flow into other systems can be checked there without disturbing anyone.
+David Kim: What was hard about building it?
+Lukas Braun: Making it close enough to the real thing without making it expensive to keep running. If it differs too much, the tests tell you nothing. If it copies everything, it's a burden. We had to find the middle, and we're still tuning it.
+Sergei Volkov: And who looks after it day to day?
+Lukas Braun: Mostly me and Felix at the moment. And I think that's an area where the merge could help, because maintenance of a shared tool shouldn't depend on two people remembering it exists.
+Olga Petrova: That's a fair point, Lukas. I'm writing it down.
+Lukas Braun: Thank you.
+David Kim: Anything else on integrations?
+Lukas Braun: Just that I'd love for the platform folks to use the stand too. A lot of their changes affect integrations, and it'd be great to catch it together.
+Sergei Volkov: We should. I'll admit I forgot it was available.
+Lukas Braun: No judgement, Sergei.
+David Kim: Thanks, Lukas. Priya, over to you. You touch everybody's work, so I'm curious what you saw.
+Priya Raman: Yeah, that's the funny part of my job. I see all of it, and mostly when it's not working.
+Priya Raman: So my year, in a nutshell. At the start, our testing was a lot of manual checking. Somebody changes something, I go and click through the important flows and see what happens. It works, but it doesn't scale, and it depends on me remembering everything.
+Priya Raman: So during the year I tried to move the repetitive checks into automatic ones. Not everything. There are things that a human eye still catches better. But the boring, repeated parts, those should run by themselves, every time.
+Lukas Braun: And the stand helped with that.
+Priya Raman: Very much. Automatic checks are only useful if you can trust them, and the stand made them trustworthy.
+Sergei Volkov: Makes sense.
+Felix Wagner: Did that change how releases feel?
+Priya Raman: It did, Felix. Before a release there used to be a stressful stretch where everyone waited for me to say it's fine. Now a lot of that confidence comes earlier and in smaller pieces.
+Sergei Volkov: Though, to be fair, the autumn release was a good test of the process.
+Priya Raman: It was. The migration found cases none of us had thought about. We added checks for them afterwards, so the next time something like that comes along, we don't depend on luck.
+David Kim: That's the kind of learning I want us to keep.
+Priya Raman: One thing I want to mention is the relationship with developers. At the start of the year, I sometimes felt like the person who brings bad news at the end. I tried to change that by joining earlier, in the discussions, so the questions come before the code instead of after.
+Ivan Sokolov: And it worked. You ask the awkward questions at the right time now.
+Priya Raman: Ha, thanks, Ivan. I try.
+Nora Schmidt: Yes, it's much better to hear it at the design stage.
+Priya Raman: Looking ahead, the merge will matter for me. If there's a single group, I hope there'll be a single shared view of what quality means, so I'm not translating between two styles.
+Olga Petrova: That's a priority of mine, Priya. Remind me if I forget.
+Priya Raman: I will.
+David Kim: Okay. That's the team part. Thank you all, really. It was good to hear it side by side. I think each of you gave us a piece that connects with the others, and that's the best argument for what Olga described earlier.
+Olga Petrova: It was lovely to listen to. Honestly, I learned a few things I didn't know.
+David Kim: Same here. Right, now Felix, you're next, and I know it's a topic close to everyone's heart. Stability.
+Felix Wagner: Yes, okay. Let me find my notes. Just a second.
+Felix Wagner: Got them.
+Felix Wagner: Okay. So, stability. I'll try to keep it honest and not too technical, because I know not everybody wants a lecture on servers.
+Felix Wagner: The short version is that the platform has become steadier over the year, and the places where it hurt taught us where to look. I'll tell you about the one incident everybody remembers, then about what we changed around it.
+David Kim: The night of the export.
+Felix Wagner: Yes, David. That one.
+Felix Wagner: So, one night the nightly export job failed. Nothing dramatic from the outside at first, it just didn't finish. When I looked into it, the cause was almost embarrassingly simple. The disk on the machine that handles the exports had filled up.
+David Kim: Right.
+Ivan Sokolov: And Harbor was the one writing to it.
+Felix Wagner: Right, Ivan. Harbor was writing its temporary files there, and some of those weren't being cleaned up. Over time they piled up, and one night there was simply no room left.
+Sergei Volkov: I remember the alert coming in. I thought it was a mistake.
+Felix Wagner: It wasn't, sadly. The painful part is that the warning signs had been there for a while. We just weren't looking at that particular thing.
+Priya Raman: How did it show up for customers?
+Felix Wagner: The nightly exports that people expected in the morning were late or missing. We fixed it quickly once we understood it, and the data itself was safe, but the people waiting for their morning files were not happy, and I don't blame them.
+David Kim: Did anyone lose anything?
+Felix Wagner: No. Nothing was lost. It was a delay, not a loss. But a delay on something people rely on every morning still counts.
+Elena Popova: And what did you change afterwards?
+Felix Wagner: A few things. First, we clean up temporary files properly and automatically, so they don't depend on someone remembering. Second, we watch how full the disks are and we're warned long before it gets dangerous, not when it's already too late.
+Ivan Sokolov: Okay.
+Felix Wagner: And third, which is less about tools and more about habits, we now ask a simple question whenever something new is built: where does it put its leftovers, and who notices if that place fills up?
+Ivan Sokolov: That's a good question. I should have asked it during the Harbor design.
+Felix Wagner: Don't beat yourself up, Ivan. Everybody who builds anything has missed that question at least once, myself included.
+Olga Petrova: I like that it ended up as a habit and not just a fix.
+Felix Wagner: That's what I'm aiming for, Olga. Fixing the one disk is easy. Changing what we ask ourselves is the real improvement.
+Lukas Braun: Did the stand help with catching things like this?
+Felix Wagner: Indirectly. It's good for checking connections, but it wouldn't have caught a disk filling up slowly in production. That needs watching, not testing.
+Priya Raman: I'd add that we also made a check on the cleanup, so if that breaks it will show up before it reaches production.
+Felix Wagner: Yes, thanks, Priya. That's a good addition.
+Felix Wagner: Beyond that incident, the broader picture is what I'd call fewer surprises. A year ago, a lot of our trouble came from things nobody was watching. Now there's more attention on the basics, like how much room is left, how long jobs take, and whether something that used to finish quickly is slowly getting slower.
+Felix Wagner: Those slow changes are the dangerous ones, because nobody notices them from one day to the next. But if you look at a longer stretch, you see the line moving, and you can act before it becomes an incident.
+Nora Schmidt: From the frontend I can say we feel it. There are fewer mysterious complaints from customers than before.
+Felix Wagner: Good, that's what I hoped for.
+Sergei Volkov: And the release delay we talked about, was that part of stability too?
+Felix Wagner: In a way. The migration was a planned risk, and we handled it by slowing down. That's a kind of stability as well. A calm delay is better than a rushed release that breaks.
+David Kim: Felix, what worries you going into next year?
+Felix Wagner: Honestly? That we have some things which work only because certain people know the secret. If one of us is away, who handles it? That's why I like the idea of a shared approach in the merged group. The more of that knowledge sits in the open, the less we depend on heroes.
+Olga Petrova: I couldn't agree more.
+Felix Wagner: And I'd like to say thank you to everyone who picked up the phone at awkward hours this year. It wasn't always pleasant, and you did it without complaining much.
+Lukas Braun: We complained a bit.
+Felix Wagner: A bit, yes. Fair.
+David Kim: Thanks, Felix. That was clear, and I appreciate that you were open about what went wrong. That openness is what makes us better.
+Felix Wagner: Thanks. That's all from me.
+David Kim: Okay. So that brings us to the questions. We've covered a lot of ground, and I'm sure some of you have been holding something back. Who wants to start?
+Ivan Sokolov: I'll go. David, maybe Olga, when the groups merge, will I still be working on the same things, or will my work area change?
+Olga Petrova: Good question, Ivan. I'd expect most of what you do to carry on as it is. The details of how the group is arranged will be shared later, and I don't want to promise things before they're settled.
+Ivan Sokolov: Understood. I just wanted to know whether to be worried.
+Olga Petrova: I wouldn't be, but I understand why you asked.
+Lukas Braun: Related to that. Who will we be reporting to in the new group?
+David Kim: Lukas, that's one of the things we'll go through in detail later. For today I can tell you that Olga leads the group, and the specifics of how it's organised underneath come after.
+Lukas Braun: Okay. Fair enough.
+Nora Schmidt: Will the way we plan work change? Like, will frontend be part of the same planning as everybody else?
+Olga Petrova: That's the idea, Nora. One planning rhythm for the group, with everyone's work visible to everyone. How exactly it will look, we'll work out together over the first weeks.
+Nora Schmidt: Good. I like that.
+Sergei Volkov: What about the tools we use? Will we be forced to use one set for everything?
+Olga Petrova: Not forced, Sergei. If two tools do the same job, we'll talk about which one makes sense, and you'll be part of that conversation. I wouldn't change anything just for the sake of it.
+Felix Wagner: Good to know.
+Sergei Volkov: Fine. That's reassuring.
+Elena Popova: Is the data engineering part affected, or is it just platform and integrations?
+David Kim: Elena, the announcement is about platform and integrations. The details of how other roles connect to the new group will come later, and I'll make sure we answer you properly rather than guess today.
+Elena Popova: Understood. Thanks.
+Priya Raman: And QA? Will I sit with a team or with the whole group?
+Olga Petrova: I'd like you close to the whole group, Priya, as we said. But how that's arranged is something we'll talk through together. I don't want to decide that without you.
+Priya Raman: That works for me.
+Felix Wagner: What about on-call? Will it get merged too?
+Olga Petrova: That's something I want to look at together with you, Felix, since you know it best. My hope is a shared way, but the how comes later.
+Felix Wagner: Okay, I'll hold you to that conversation.
+Olga Petrova: Please do.
+Ivan Sokolov: Does the merge change the work in the customer-facing parts? Like, will customers notice anything?
+David Kim: The goal is no, Ivan. The idea is that the change is internal, and what customers see should only get better over time because we work with fewer hand-offs.
+Ivan Sokolov: Good.
+Lukas Braun: Will there be any changes in how we do releases?
+Olga Petrova: Probably over time, yes, but not on the first day. I'd want us to look at what works on each side and take the best of it. Nothing will be switched overnight.
+Lukas Braun: Good, because I've seen overnight switches. They rarely go well.
+Olga Petrova: Nor have I enjoyed them.
+Sergei Volkov: Another one from me. Will our separate team chats and channels just disappear?
+David Kim: I'd expect that to settle naturally, Sergei. People will talk where it makes sense. We won't force anything on the first day.
+Nora Schmidt: Yeah.
+Sergei Volkov: Good.
+Elena Popova: Can I ask something a bit more personal?
+David Kim: Of course.
+Elena Popova: How should I explain this to people outside of engineering who ask me? Is it something we talk about openly already?
+David Kim: Fair question, Elena. For now, treat what we said today as the picture you can share if people ask. If someone wants more than that, send them to me or to Olga rather than filling the gaps yourself.
+Elena Popova: Okay, that's clear. Thanks.
+Ivan Sokolov: And is the whole group going to meet like this regularly?
+Olga Petrova: I'd like that, Ivan. Not necessarily as long as today, but a regular place where the whole group talks is something I want, because that's how people get to know each other's work.
+Ivan Sokolov: Nice.
+Priya Raman: Will there be a chance to say what we'd change about the process? Not just ask, but actually feed back?
+Olga Petrova: Yes, Priya, and that's the part I care most about. In the first stretch I'll be asking everybody what to keep and what to drop, and I expect real answers, even uncomfortable ones.
+Elena Popova: Good.
+Priya Raman: Then I'll prepare some.
+Olga Petrova: Please do.
+Nora Schmidt: What if I disagree with a decision later?
+Olga Petrova: Then tell me, Nora. Directly, early, and without worrying how it sounds. A group that never disagrees is usually a group that stopped talking. I'd rather hear it from you than learn it from silence.
+Nora Schmidt: Thanks. That helps.
+Lukas Braun: Is there anything we should start doing now to prepare?
+David Kim: Honestly, Lukas, not much. Keep doing what you're doing, and talk to the people on the other side more than you used to. The more you know about each other's work before the change, the smoother it will be.
+Lukas Braun: Fine.
+Olga Petrova: Right.
+Lukas Braun: Easy enough.
+Sergei Volkov: I'd like to sit down with Lukas anyway. We could compare how we each test.
+Lukas Braun: Sure, I'd like that.
+Felix Wagner: Maybe I join. I know both ends of that story.
+Sergei Volkov: Of course.
+Olga Petrova: I love that. This is exactly what I hoped would start happening.
+Ivan Sokolov: David, a slightly different question. Looking back at the year, what are you proudest of in how the team worked?
+David Kim: Oh, that's a nice one. I'd say it's that when things went wrong, nobody hid it. The disk incident, the delay with the migration, people spoke up, and we dealt with it together. That kind of honesty is rare, and it's what I want to protect as we change the structure.
+David Kim: It's easy to be open when everything's fine. The test is what happens when it isn't, and this team passed it more than once.
+Ivan Sokolov: Thank you. That's kind.
+Olga Petrova: I would say the same. I'd add that the quality of the output improved a lot, and it wasn't one person's doing.
+Felix Wagner: It never is.
+Elena Popova: Any chance we get a bit of a celebration for the year? Even something small.
+David Kim: Ha. Elena, I hear you. I can't promise anything specific now, but I agree the year deserves some recognition, and I'll think about how.
+Elena Popova: That's all I ask.
+Priya Raman: Last question from me. If we, as a team, were to give you one piece of advice for the new group, what would you want it to be?
+Olga Petrova: Oh, that's a good one, Priya. I'd ask you all to be patient with me, and with each other. A merger always has a bumpy stretch, and it feels better when people assume good intentions.
+Olga Petrova: And in return I promise to listen. If something isn't working for you, I'd rather know early. I'd like the group to be something you actually enjoy being part of, and that only happens if I hear what you think.
+Nora Schmidt: That's a fair deal.
+Lukas Braun: Agreed.
+David Kim: Anyone else? Any last questions? Speak now.
+Sergei Volkov: Nothing from me.
+Felix Wagner: I'm good.
+Ivan Sokolov: Same.
+David Kim: Okay. Then let me wrap up.
+David Kim: First of all, thank you. Thank you for the work this year, for the honesty in this meeting, and for the questions, which were thoughtful. I know today brought a big piece of news, and I'm glad we could talk it through together instead of leaving it as an email.
+David Kim: To recap in a few words. The platform and integrations teams become one group under Olga. Your daily work doesn't flip over on the first day. The details come later, and I'll make sure you hear them from us directly. And you can always come to me or Olga with questions.
+Olga Petrova: And from my side, thanks, everybody. I'm looking forward to this, I really am. It's a strong team, and I think the merged group has a lot of potential.
+Ivan Sokolov: Thanks, Olga. Thanks, David.
+Elena Popova: Good session. Thank you for being open with us.
+David Kim: You're welcome, Elena. And look, if anything occurs to you after the call, just message me. Don't sit on it.
+Lukas Braun: Will do.
+Priya Raman: Thanks everyone. See you around.
+Nora Schmidt: Bye, everybody. Enjoy the rest of the day.
+Felix Wagner: Take care. Try to get home before it's pitch dark, Elena.
+Elena Popova: Ha, I will try.
+Sergei Volkov: Goodbye, all.
+Ivan Sokolov: Bye.
+David Kim: Have a good evening, all. Bye for now.
+Meeting ended after 01:30:38

@@ -1,0 +1,467 @@
+Maria Lopez
+Hi Rahul, good afternoon! Can you hear me okay?
+
+Rahul Mehta
+Yes, I can hear you. Maria.
+
+Maria Lopez
+Great. And the video works on your side. Sometimes the link opens in some strange browser tab and people up sitting there with no camera at all.
+
+Rahul Mehta
+No, it's all working. I tested it this morning, just to be on the safe side.
+
+Maria Lopez
+Smart. Olga should be joining any second, she just messaged me that her previous call is wrapping up.
+
+Rahul Mehta
+No problem at all.
+
+Maria Lopez
+How's your week so far. Wednesday is always the busiest day for me, I don't know why.
+
+Rahul Mehta
+Pretty full, yeah. Wednesdays our usually when everything lands at once, so blocking an hour and a afternoon felt almost a break.
+
+Maria Lopez
+I'll take that as a compliment. Oh, hear she is. Hi Olga!
+
+Olga Petrova
+Hi, sorry, sorry. The call before ran over. Hello Rahul.
+
+Rahul Mehta
+Olga, nice to meat you.
+
+Olga Petrova
+Nice to meet you too. Give me one second, I'm just closing all my tabs from the last call. Okay. Ready.
+
+Maria Lopez
+So, quick introductions before we dive in. Rahul, this is Olga Petrova, she's our Lead, and today she'll be leading most of the questions on the engineering side,
+
+Maria Lopez
+so how you work with people, how you run a team, that kind of I'm Maria as you know from all my emails,
+
+Maria Lopez
+and I'll keep an eye on the time and walk you through the next steps at the end.
+
+Rahul Mehta
+Perfect.
+
+Olga Petrova
+And just so you know, I like these to be a conversation rather than an exam, so if a question doesn't make sense,
+
+Olga Petrova
+just stop me and say so.
+
+Rahul Mehta
+Sounds good, thank you.
+
+Olga Petrova
+Maybe we starts with you. Give us the short version of were you are now and what you actually do day to day.
+
+Rahul Mehta
+Sure. So, I should probably say this front, because I'm sure you've seen it in your system anyway. I've actually interviewed with Lumen before.
+
+Rahul Mehta
+Last year I was turned down for the backend role, and since then I've been leading a team of five.
+
+Rahul Mehta
+So it's been quite a different year for me, a lot less heads-down coding and a lot more of everything around that.
+
+Maria Lopez
+Yes, we did see that, and thank you for bringing it up yourself.
+
+Olga Petrova
+And it's not something we need to go back over today. I'm much more interested in the second part the team. How did that happen?
+
+Rahul Mehta
+That happened faster than I expected honestly. For a while I'd been the person the others cames to withs questions, doing a lot of the code reviews, helping people unstuck.
+
+Rahul Mehta
+When the leads roll open up, I was asked if a wanted to try it, and I set yes before I'd really thought it through.
+
+Rahul Mehta
+The first months were basically learning on the job and making most of the classic mistakes.
+
+Olga Petrova
+Which ones?
+
+Rahul Mehta
+Trying to do everything myself, mainly. Answering every question, reviewing every pull request staying on all the hard tasks.
+
+Olga Petrova
+Classic yes.
+
+Rahul Mehta
+Painfully classic.
+
+Olga Petrova
+And now. Are you still hands-on or mostly managing?
+
+Rahul Mehta
+A mix. I still review most of the code and pick up smaller tasks, that I try not to sit on the critical paths anymore,
+
+Rahul Mehta
+because when I did, I became the bottleneck for
+
+Olga Petrova
+everyone. Mm, that's a
+
+Rahul Mehta
+common won. Yeah. I learned it the hard way.
+
+Olga Petrova
+Sorry, if you hear typing, that's just me taking notes, I am not answering emails, I promise.
+
+Rahul Mehta
+No worries.
+
+Olga Petrova
+Okay, let me moves to something more specific. Conflicts inside a team. When two people on your team disagree, an I mean really disagree, how do you handle it?
+
+Olga Petrova
+What does that look like in practice for you?
+
+Rahul Mehta
+Good question. Can I think out loud for a second.
+
+Olga Petrova
+Please.
+
+Rahul Mehta
+So, my general view is that most conflicts on an engineering team aren't really personal. They're abouts different prioritie that nobody has said out loud.
+
+Rahul Mehta
+One person cares about speed another one cares about quality and usually both of them are right.
+
+Rahul Mehta
+So the first thing I do is talk to each of them separately, just to understand whats they're actually worri about,
+
+Rahul Mehta
+before I put them in a room together.
+
+Olga Petrova
+Separately first. Why not just get everyone together straight away and sort it
+
+Rahul Mehta
+Because in a group, people defend their position. One on one, theys tell you what they're actually afraid of, and that's usually the useful part.
+
+Olga Petrova
+Do you have a concrete example? Something that really happened not the textbook version.
+
+Rahul Mehta
+Yes, there's one I think about quite a lot. It is around a release.
+
+Olga Petrova
+Go ahead.
+
+Rahul Mehta
+So we were close to a release, a fairly big one for us, and two engineers on my team ended up on opposite sides.
+
+Rahul Mehta
+One off them had found some edge cases in the part she was reviewing and wanted to hold the release until they were fixed properly.
+
+Rahul Mehta
+The other one had built most of the feature, felt we would made a promises to the people for it and thought the edge cases were rare enough to ship and fix afterwards.
+
+Maria Lopez
+Sorry to jump in, Rahul, you froze for a moments there. The last thing I heard was ship and fix afterwards.
+
+Rahul Mehta
+Ah, sorry. Is it better now?
+
+Maria Lopez
+Yes you're back.
+
+Rahul Mehta
+Okay, good. So that is the situation.
+
+Rahul Mehta
+And it got tense, because by then it have been going back and forth in the team chat for a while and people had started quietly picking sides.
+
+Olga Petrova
+What did you do?
+
+Rahul Mehta
+First, I took it out of the chat. I spoke to each of them that sames day separately like I said.
+
+Rahul Mehta
+And it turned out the real issue for the first engineer wasn't a edge cases as such,
+
+Rahul Mehta
+it was that she didn't believe we'd ever come back and fix them, because that had happened before.
+
+Rahul Mehta
+The other one was mostly worried about looking unreliable to the people who were waiting for the feature.
+
+Olga Petrova
+So two different fears.
+
+Rahul Mehta
+Exactly. And neither of thems was really about the code.
+
+Olga Petrova
+And then?
+
+Rahul Mehta
+Then I got them together with one very simple question: whats would have to be trues for both of you to be comfortable shipping?
+
+Rahul Mehta
+We went through the edge case won by one. Some of them were genuinely risky and we agreed those had to be fixed before the release.
+
+Rahul Mehta
+The rest we wrote down as tickets with the clear owner and I put them at the top off the next sprint myself,
+
+Rahul Mehta
+so it wasn't just another promise.
+
+Olga Petrova
+Did the release go out as planned?
+
+Rahul Mehta
+A bit later than the original plan, but not buy much.
+
+Rahul Mehta
+And the bigger result for me was that the next time those two disagreed, they sorted it out without me.
+
+Olga Petrova
+How did you explain the delay to the people on the feature.
+
+Rahul Mehta
+a did that myself rather than leaving it to the engineers. I just told them plainly what we'd found, what we were fixing first and what would come right after.
+
+Rahul Mehta
+Peoples are usually fine with a small delays if they understand why. What theys don't like is finding out that the last minute.
+
+Olga Petrova
+Mm-hm. What would you do differently, looking back?
+
+Rahul Mehta
+I'd step in earlier. I let it run in the chat for too long because I hopeds they'd work it out themselves and by the time I got involved,
+
+Rahul Mehta
+it had turned into a question of who was
+
+Olga Petrova
+Fair enough. And how do you know when to step in and when to let people work it out on there That's the tricky part, I think.
+
+Rahul Mehta
+It is the tricky part.
+
+Rahul Mehta
+My rule of thumb now is that people can argue about the solution as long as they want that's healthy, that's how ya get good solutions.
+
+Rahul Mehta
+But once it starts being about the person, or once other people on the team start choosing sides, that's my signal.
+
+Rahul Mehta
+At that point it's not a technical disagreement anymore, it is a team problem, and that's my job.
+
+Olga Petrova
+Okay. Thank you, that's clear.
+
+Rahul Mehta
+Thank you.
+
+Maria Lopez
+Quicks time check from me, we're about halfway through, so we're fine.
+
+Olga Petrova
+Good. Then I'd like to talk about hiring.
+
+Rahul Mehta
+Sure.
+
+Olga Petrova
+When you need to bring someone new into your team, how do ya go about it? I am interested in the whole thing, really.
+
+Olga Petrova
+How you decide what you're looking for how you run the interviews, who's involved, and how you make the call at the end.
+
+Olga Petrova
+And if you've ever got it wrong, I'd like to hear about than as well.
+
+Rahul Mehta
+Okay so, from the start. The first thing I do is right down what the team is actually missing, instead of just copying the old job description.
+
+Rahul Mehta
+Sometimes what we need is another strong person on the backend sometimes it's someone who is good at untangling messy requirements with the product side.
+
+Rahul Mehta
+I try to agree on that with my manager and with the team before we even open the role, so everyone is looking for the same person.
+
+Olga Petrova
+When you say the team, do your engineers actually have a say?
+
+Rahul Mehta
+They do, yes. I think that's important, they're the ones who'll work with this person everys day, not me.
+
+Olga Petrova
+How does that work and practice?
+
+Rahul Mehta
+Usual two people from the team join the process.
+
+Rahul Mehta
+One does a technical conversation together with me and the other does a more practical session, like pairing on a small problem that look like are real work.
+
+Rahul Mehta
+Afterwards everyone writes their feedback down separately before we talk, so nobody gets influenced by whoever speaks first.
+
+Maria Lopez
+Sorry Rahul, so I have it right: two people froms the team, plus you?
+
+Rahul Mehta
+Yes, plus me.
+
+Olga Petrova
+Writing it down before the discussion. Why does that matter so much to you?
+
+Rahul Mehta
+Because otherwise the mosts confident person in the rooms decide, and everyone else just agrees.
+
+Rahul Mehta
+I've seen it happen, and to be fair I've been that person too.
+
+Olga Petrova
+Whats do you look for in the practical part.
+
+Rahul Mehta
+Less whether they get to the right answer, more how theys get there.
+
+Rahul Mehta
+Do they ask questions before they start Do they say when they're stuck, or do they go quiet and hope nobody notices?
+
+Rahul Mehta
+For a small team that last one matters a lot, because one person sitting on a problem without telling anyone can slows everybody down.
+
+Olga Petrova
+And the part where you got it wrong?
+
+Rahul Mehta
+Right, yes. I was hoping you'd forget than one.
+
+Maria Lopez
+She doesn't forget things, unfortunately.
+
+Olga Petrova
+Not a chance.
+
+Rahul Mehta
+Okay. Early on I hired someone mostly because the technical interview was excellent. Strong.
+
+Rahul Mehta
+But I didn't pay enough attention to how they talked about their previous teams, and it turned out they really struggled with code review, both giving it and receiving it.
+
+Rahul Mehta
+It took us quiet a while to get to a good place. Since then a always ask about a difficult piece of feedback someone got and what they did with it.
+
+Olga Petrova
+How you to a good place in the end?
+
+Rahul Mehta
+Lots of honest conversations and pairing them with the most patient person on the team for a while. It wasn't quicks, but it worked.
+
+Olga Petrova
+One more on hiring. Do you choose between someone who is strong right now and someone who would grow into the role.
+
+Rahul Mehta
+It depend on what a team looks like at that moment.
+
+Rahul Mehta
+If everyone is fairly junior, I need someone who can carry things from day one, and growth is a bonus.
+
+Rahul Mehta
+If the team is already solid, I would rather take someone hungry who'll learn fast because the team can absorb the ramp-up.
+
+Rahul Mehta
+In a small team you really can't afford too get that balance wrong.
+
+Olga Petrova
+And when the team disagrees about a candidate? Say one person loves them and the other one doesn't.
+
+Rahul Mehta
+Then I treat it a bit like the release story, actually. I ask each of them what exactly they saw, not how they felt about it.
+
+Rahul Mehta
+Often one of them noticed something the other didn't haves a chance to see, and once that's on the table, the decision gets a lot easiers.
+
+Olga Petrova
+And if it does not get easier?
+
+Rahul Mehta
+Then it's my call, and I make it. But I explain why to both of them, especially to the person I did not agree with.
+
+Olga Petrova
+Okay. Once someone joins, what do their first week look like with you.
+
+Rahul Mehta
+I give them a small real task and the first days, something that goes all the way to production so they see the whole process early.
+
+Rahul Mehta
+And I pair them withs someone who isn't me, so they have a person to ask the sillys questions to.
+
+Olga Petrova
+Why not you?
+
+Rahul Mehta
+Because people do not like asking their manager the silly questions. And the silly questions are usually the important ones.
+
+Olga Petrova
+Fair. Okay, that's everything from my side. Maria, over to you.
+
+Maria Lopez
+Thank you Olga. Rahul before I tell you about nexts steps, is there anything you'd like to ask us?
+
+Rahul Mehta
+Mostly about the process, actually. What happens
+
+Maria Lopez
+after today? Good, that's exactly what I is to cover. So after this, Olga and I wills sit down and compare our notes.
+
+Maria Lopez
+That usually takes us a little while because we like to do it properly rather than in a rush between two meetings.
+
+Maria Lopez
+Then I'll get back to you buy email either way, and if we move forward, I'll explain the next stage in that email,
+
+Maria Lopez
+who it's with, what it covers, and how long it takes.
+
+Rahul Mehta
+Okay, that's helpful. And the email will come from you directly.
+
+Maria Lopez
+Yes, from me.
+
+Rahul Mehta
+Got that.
+
+Maria Lopez
+And if anything changes on your side in the meantime, or you have questions that come up later just reply to my email.
+
+Maria Lopez
+I'd rathers hear from you than have you sitting there wondering.
+
+Rahul Mehta
+Is there anything I should prepare for the next stage, in case there is one.
+
+Maria Lopez
+Nothing at this point. If there's anything too prepare, it'll be in the email, so you won't have to guess.
+
+Rahul Mehta
+Great. Thank you both, I enjoyed this, it didn't feel like an exam.
+
+Olga Petrova
+Good, that was the idea. Thanks, Rahul I enjoyed it too.
+
+Maria Lopez
+Thank you, Rahul. Have a good rest of your Wednesday.
+
+Rahul Mehta
+You too. Bye!
+
+Olga Petrova
+Bye, take care.
+
+Maria Lopez
+Bye-bye.

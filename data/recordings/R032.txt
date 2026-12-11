@@ -1,0 +1,81 @@
+Hiring pipeline review - 2025/02/05 14:00 CET - Transcript
+Attendees
+Maria Lopez, Tim Fischer, David Kim, Olga Petrova
+Transcript
+This editable transcript was computer generated and might contain errors.
+Maria Lopez: Hi, everyone. Can you all hear me? David, I see you've joined, but your mic seems to be off.
+David Kim: Sorry, there we go. Good afternoon, Maria. Hi, Tim, hi, Olga.
+Olga Petrova: Hi all. I'm in the middle of something, so if I look away from the camera now and then, that's why.
+Tim Fischer: Afternoon. Nice and cold outside, isn't it? I almost didn't make it in time.
+Maria Lopez: Ha, same here. Okay, let's start. This is the regular hiring pipeline review, and today I wanted to make it a bit more useful for the engineering side, so thanks for joining, David and Olga. I'll share my screen in a second.
+David Kim: No problem.
+Maria Lopez: Can you see the funnel? It's the one with all the open roles in a single view.
+Olga Petrova: Yes, we see it.
+Maria Lopez: Good. Sorry, one more second, I need to zoom in so it's readable.
+David Kim: It's fine now.
+Maria Lopez: Okay. I'm not going to read numbers out today, because the picture matters more than the exact counts. What I see is that the Backend Engineer role is moving in a steady way, there is a healthy stream of people at the early stages, and the open team lead role is where things are still quite thin.
+David Kim: Thin in what sense? Few applications, or few people getting through?
+Maria Lopez: Both, a bit. Not many people apply for the team lead role, and the ones who do often don't match what you need, which is why I'd like to hear from Olga about the profile later.
+Olga Petrova: Sure.
+Maria Lopez: And in the later stages, the technical rounds are where people wait the longest. I'll come back to that, I think David has something on it. But first, Tim, you had a call last month, right?
+Tim Fischer: Yes. I'd like to tell you about it, because it connects directly to the team lead role. In January I spoke by phone with Rahul Mehta. You may remember the name, he went through our interviews for Backend Engineer last spring.
+David Kim: Yes, I remember the name.
+Olga Petrova: Good, that gives us the background we need before we talk about the role itself.
+Tim Fischer: He reached out to me, actually. It was a friendly call, he wanted to catch up and hear how things were going at Lumen. And then he told me what he has been doing since, which is that he now leads a team where he works.
+Olga Petrova: Oh, interesting.
+David Kim: Hm, that's a nice surprise. People do change a lot in a year.
+Tim Fischer: Right. And he said he likes it, and he wants to keep going in that direction. Rahul Mehta wants to come back for the team lead role.
+David Kim: So he's applying for the open team lead position?
+Tim Fischer: He wasn't completely formal about it, but yes, that's the intention. He asked what the process would look like for him and I told him I'd check with the team first, so I haven't promised him anything.
+Olga Petrova: That's good, because there's nothing to promise yet.
+Tim Fischer: Exactly, that's how I left it.
+Maria Lopez: Right. Tim, did he say anything about what kind of team he leads?
+Tim Fischer: Only in general terms, that it's a team of engineers and he is responsible for how they work day to day. I didn't push for details, because I thought that's something for a proper conversation, if we get there.
+David Kim: Fair enough.
+Olga Petrova: Right, details can wait.
+Maria Lopez: Agreed. And Tim, just to be clear for everyone, nothing about Rahul is decided today, this is only so the team knows he is in the picture.
+Tim Fischer: Yes, completely, that's how I see it too.
+Maria Lopez: Okay, so I'll note it. Olga, this is a good moment, since you're involved in this hiring. Can you describe what the team lead profile should be? I'd like to compare it with what we have in the vacancy text.
+Olga Petrova: Yes. So, I've been thinking about this for a while. For us, the team lead is not a manager who stopped writing code, and also not a senior engineer who happens to have a title. It's someone in between. They need to be credible technically, so the team trusts their decisions, but a big part of their time goes to people, planning, and making the work flow.
+Maria Lopez: Mm-hm.
+Olga Petrova: What I look for is experience with guiding other engineers, comfort with giving honest feedback, and the ability to explain priorities to people outside engineering. And someone who can say no, politely, when the team is overloaded. That's something many applicants don't mention at all.
+David Kim: I'd add that they should be able to work well with product and with other teams, not only their own people.
+Olga Petrova: Yes, absolutely, David, thank you. That belongs in it too.
+David Kim: Good.
+Tim Fischer: Is hands-on coding still expected, Olga? Because candidates always ask me that.
+Olga Petrova: Some, yes. They don't need to be the main person writing features, but they should be able to review code and join technical discussions as an equal. I'd say it that way in the text, not leave it vague.
+Maria Lopez: That's helpful. Because right now the vacancy text is a bit generic, and I think that's partly why we don't get matching applications.
+Olga Petrova: I agree. It reads like a standard management role.
+David Kim: Yes, please do. I think it will make a difference.
+Maria Lopez: Okay. I'll rewrite it with what you just said. David, you wanted to add something about the technical stages.
+David Kim: Yes. Thanks, Maria. This is something I've heard from the engineers and also from candidates. After the first conversation, people wait too long for the technical round, and then wait again for the result. Part of it is our fault, because we are all fighting for the same calendar slots, and part of it is just process.
+Maria Lopez: I see that in the funnel too.
+David Kim: So my request is to speed up the technical stages. I don't want to cut the quality of the interviews, but I'd like us to find a way to book them faster. Maybe the interviewers could block time in advance, instead of us finding a slot every time.
+Olga Petrova: I can support that. If it's agreed on my side as well, I can ask my engineers to keep regular windows free for interviews.
+Maria Lopez: That would already help a lot.
+David Kim: That would be great. And honestly, candidates notice. When we answer quickly they take us more seriously, and when we are slow they start talking to other companies, which is the last thing we want for a role that is already hard to fill.
+Tim Fischer: From the recruiting side, we could also schedule the technical round at the end of the first call, while the candidate is still in the conversation. Right now we send an email afterwards and it ping-pongs for days.
+Maria Lopez: Yes, that's a good idea, Tim. We'd just need the windows from Olga's side to be visible to us.
+Olga Petrova: I'll share them with you.
+Tim Fischer: Thanks, Olga.
+David Kim: And I'd like feedback after the technical round to come quicker too. If an interviewer takes long to write it down, everything stops.
+Maria Lopez: We can add a reminder for the interviewers. I'm happy to do that on our side.
+David Kim: Thanks, that helps.
+Olga Petrova: Should we check again in the next review whether it got better?
+David Kim: Yes, let's make that a standing point in these reviews, so we can see whether the waiting actually got shorter or whether we only talked about it.
+Maria Lopez: Okay, let me check I have everything. Tim keeps the contact with Rahul warm, without promises, until we know how the role will look. Olga shares the interview windows, David pushes his engineers to write feedback on time, and I'll update the vacancy description with the profile Olga gave us.
+Tim Fischer: One question on that. Should I tell Rahul that the description is being updated?
+Maria Lopez: I'd wait until it's ready, then you can send it to him together with the next steps, if we decide to go ahead.
+Tim Fischer: Okay, makes sense.
+Olga Petrova: Maria, could you send me the new text before it goes live? I'd like to read it once.
+Maria Lopez: Of course, I'll send it to you first, and to David as well.
+David Kim: Good.
+Maria Lopez: Is there anything else we should cover? Any other role you're worried about?
+David Kim: Not from my side.
+Olga Petrova: No, I think we covered what matters.
+Tim Fischer: Nothing here.
+Maria Lopez: Great. Then thank you all. That was a productive one. I'll send the notes later today.
+David Kim: Thanks, everyone. Bye.
+Olga Petrova: Bye.
+Tim Fischer: See you.
+Meeting ended after 00:40:43

@@ -1,0 +1,47 @@
+{
+  "id": "MSoFZo115criu3ZmWvYsTXzNBiL39Yg/AOsrHzxiKmY8klHnTs7NUp9AlyfO1AVN8232UCqyBdfZ9oK",
+  "subject": "Weekly sync",
+  "organizer": {
+    "upn": "richard.moss@lumen.example",
+    "identity": {
+      "user": {
+        "displayName": "Richard Moss"
+      }
+    }
+  },
+  "startDateTime": "2025-05-14T14:00:00Z",
+  "endDateTime": "2025-05-14T14:30:40Z",
+  "spokenLanguage": "en-US",
+  "attendanceRecords": [
+    {
+      "identity": {
+        "displayName": "Richard Moss"
+      },
+      "emailAddress": "richard.moss@lumen.example",
+      "role": "Organizer",
+      "totalAttendanceInSeconds": 1834,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2025-05-14T14:00:02Z",
+          "leaveDateTime": "2025-05-14T14:30:36Z",
+          "durationInSeconds": 1834
+        }
+      ]
+    },
+    {
+      "identity": {
+        "displayName": "Hannah Klein"
+      },
+      "emailAddress": "hannah.klein@lumen.example",
+      "role": "Presenter",
+      "totalAttendanceInSeconds": 1823,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2025-05-14T14:00:14Z",
+          "leaveDateTime": "2025-05-14T14:30:38Z",
+          "durationInSeconds": 1823
+        }
+      ]
+    }
+  ]
+}

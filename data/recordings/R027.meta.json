@@ -1,0 +1,31 @@
+{
+  "driveFileId": "1lldojzFyBDppAfmgoiJkzGYj1EcdxGPf",
+  "documentTitle": "Rahul Mehta — catch-up - 2025/01/15 11:00 CET - Transcript",
+  "meetingCode": "zdt-nllz-wuq",
+  "organizer": {
+    "displayName": "Tim Fischer",
+    "email": "tim.fischer@lumen.example"
+  },
+  "title": "Rahul Mehta — catch-up",
+  "startTime": "2025-01-15T10:00:00Z",
+  "endTime": "2025-01-15T10:25:22Z",
+  "languageCode": "en-US",
+  "attendees": [
+    {
+      "First name": "Tim",
+      "Last name": "Fischer",
+      "Email": "tim.fischer@lumen.example",
+      "Duration": "25 min",
+      "Time joined": "11:00 AM",
+      "Time exited": "11:25 AM"
+    },
+    {
+      "First name": "Rahul",
+      "Last name": "Mehta",
+      "Email": "rahul.mehta@inbox.example",
+      "Duration": "25 min",
+      "Time joined": "11:00 AM",
+      "Time exited": "11:25 AM"
+    }
+  ]
+}

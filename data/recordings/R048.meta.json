@@ -1,0 +1,15 @@
+{
+  "id": "MSoXjIRfTfx3q3xuD0wh2kD34u8wpFCAY3fJKgrJV5HV/uEnKAwMZGVLR47LhF8Yqv0VJxl1a17RN3L",
+  "subject": "Синк Harbor",
+  "organizer": {
+    "upn": "olga.petrova@lumen.example",
+    "identity": {
+      "user": {
+        "displayName": "Olga Petrova"
+      }
+    }
+  },
+  "startDateTime": "2025-05-07T08:00:00Z",
+  "endDateTime": "2025-05-07T08:30:29Z",
+  "spokenLanguage": "ru-RU"
+}

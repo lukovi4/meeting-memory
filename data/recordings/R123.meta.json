@@ -1,0 +1,47 @@
+{
+  "driveFileId": "1tPMpGXk5nJDAH1mUPmYMA62o7TJkN5Ci",
+  "documentTitle": "Final interview: Sofia Marin - 2026/11/12 13:00 CET - Transcript",
+  "meetingCode": "xtk-lpxi-kfi",
+  "organizer": {
+    "displayName": "Maria Lopez",
+    "email": "maria.lopez@lumen.example"
+  },
+  "title": "Final interview: Sofia Marin",
+  "startTime": "2026-11-12T12:00:00Z",
+  "endTime": "2026-11-12T12:50:13Z",
+  "languageCode": "en-US",
+  "attendees": [
+    {
+      "First name": "Maria",
+      "Last name": "Lopez",
+      "Email": "maria.lopez@lumen.example",
+      "Duration": "50 min",
+      "Time joined": "1:00 PM",
+      "Time exited": "1:49 PM"
+    },
+    {
+      "First name": "David",
+      "Last name": "Kim",
+      "Email": "david.kim@lumen.example",
+      "Duration": "49 min",
+      "Time joined": "1:01 PM",
+      "Time exited": "1:50 PM"
+    },
+    {
+      "First name": "Olga",
+      "Last name": "Petrova",
+      "Email": "olga.petrova@lumen.example",
+      "Duration": "49 min",
+      "Time joined": "1:01 PM",
+      "Time exited": "1:50 PM"
+    },
+    {
+      "First name": "Sofia",
+      "Last name": "Marin",
+      "Email": "sofia.marin@mail.example",
+      "Duration": "50 min",
+      "Time joined": "1:00 PM",
+      "Time exited": "1:50 PM"
+    }
+  ]
+}

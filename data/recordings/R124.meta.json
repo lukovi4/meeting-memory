@@ -1,0 +1,77 @@
+{
+  "id": "MSoQRSgWseZwPD58v4Xx30gnLhteGfOioXoPOtsntEkveZWVR3bFnl5a/hMGyqZllLWqgnAmyx98C6G",
+  "subject": "Final interview: Sofia Marin",
+  "organizer": {
+    "upn": "maria.lopez@lumen.example",
+    "identity": {
+      "user": {
+        "displayName": "Maria Lopez"
+      }
+    }
+  },
+  "startDateTime": "2026-11-12T12:00:03Z",
+  "endDateTime": "2026-11-12T12:50:11Z",
+  "spokenLanguage": "en-US",
+  "attendanceRecords": [
+    {
+      "identity": {
+        "displayName": "Maria Lopez"
+      },
+      "emailAddress": "maria.lopez@lumen.example",
+      "role": "Organizer",
+      "totalAttendanceInSeconds": 2998,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2026-11-12T12:00:07Z",
+          "leaveDateTime": "2026-11-12T12:50:05Z",
+          "durationInSeconds": 2998
+        }
+      ]
+    },
+    {
+      "identity": {
+        "displayName": "David Kim"
+      },
+      "emailAddress": "david.kim@lumen.example",
+      "role": "Presenter",
+      "totalAttendanceInSeconds": 2978,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2026-11-12T12:00:26Z",
+          "leaveDateTime": "2026-11-12T12:50:05Z",
+          "durationInSeconds": 2978
+        }
+      ]
+    },
+    {
+      "identity": {
+        "displayName": "Olga Petrova"
+      },
+      "emailAddress": "olga.petrova@lumen.example",
+      "role": "Presenter",
+      "totalAttendanceInSeconds": 2932,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2026-11-12T12:01:08Z",
+          "leaveDateTime": "2026-11-12T12:50:00Z",
+          "durationInSeconds": 2932
+        }
+      ]
+    },
+    {
+      "identity": {
+        "displayName": "Sofia Marin"
+      },
+      "emailAddress": "sofia.marin@mail.example",
+      "role": "Attendee",
+      "totalAttendanceInSeconds": 2949,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2026-11-12T12:00:53Z",
+          "leaveDateTime": "2026-11-12T12:50:02Z",
+          "durationInSeconds": 2949
+        }
+      ]
+    }
+  ]
+}

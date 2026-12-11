@@ -1,0 +1,15 @@
+{
+  "id": "MSoJTtHmZMcngJGWLiPGBIRgGuQIq5w7e6wQqcKifcdLa5Dx7liNOAtR9V2EEG/2FDMNwJsX+4FMf25",
+  "subject": "Acme onboarding workshop",
+  "organizer": {
+    "upn": "ben.carter@lumen.example",
+    "identity": {
+      "user": {
+        "displayName": "Ben Carter"
+      }
+    }
+  },
+  "startDateTime": "2026-11-18T09:00:00Z",
+  "endDateTime": "2026-11-18T09:55:13Z",
+  "spokenLanguage": "en-US"
+}

@@ -1,0 +1,353 @@
+WEBVTT
+
+c4e2f95e-86b9-4493-ab9f-ba3fb6d97e60/3-0
+00:00:18.000 --> 00:00:43.767
+<v Julia Weber>Hello Amara, welcome. I'm Julia Weber from Lumen. Can you hear me and see me properly?</v>
+
+1c3ec043-f28d-4b31-a517-21b416682357/8-0
+00:00:44.927 --> 00:01:30.019
+<v Amara Okoye>Hi Julia. Yes, both are fine. Thank you for having me, and sorry, I'm connecting from a clinic office, so you may hear some people walking behind me.</v>
+
+c4e2f95e-86b9-4493-ab9f-ba3fb6d97e60/4-0
+00:01:31.351 --> 00:02:08.391
+<v Julia Weber>No worries at all, that's real life. Thank you for making time. I know a head of digital never has an empty calendar.</v>
+
+1c3ec043-f28d-4b31-a517-21b416682357/9-0
+00:02:08.862 --> 00:02:33.018
+<v Amara Okoye>It's true, but this is the kind of call I'm happy to make room for.</v>
+
+c4e2f95e-86b9-4493-ab9f-ba3fb6d97e60/5-0
+00:02:34.013 --> 00:03:10.932
+<v Julia Weber>Good, then I'll make it worthwhile. Since this is our first conversation, I'd like to start with you and not with a presentation.</v>
+
+c4e2f95e-86b9-4493-ab9f-ba3fb6d97e60/5-1
+00:03:11.052 --> 00:03:49.702
+<v Julia Weber>I don't want to show you things you don't need. So, tell me, what are you trying to solve? What brought you to us?</v>
+
+1c3ec043-f28d-4b31-a517-21b416682357/10-0
+00:03:50.546 --> 00:04:09.751
+<v Amara Okoye>Of course. Maybe I should say a few words about us first.</v>
+
+1c3ec043-f28d-4b31-a517-21b416682357/10-1
+00:04:09.871 --> 00:04:43.570
+<v Amara Okoye>Tidemark Clinics is a network of clinics, and I'm responsible for everything digital, the website, the patient communication, the internal tools.</v>
+
+1c3ec043-f28d-4b31-a517-21b416682357/10-2
+00:04:43.690 --> 00:04:59.674
+<v Amara Okoye>Right now every clinic organizes appointments in its own way.</v>
+
+1c3ec043-f28d-4b31-a517-21b416682357/10-3
+00:04:59.794 --> 00:05:32.002
+<v Amara Okoye>Some use paper, some use a calendar tool, some use a mix, and patients get confused because it's different everywhere.</v>
+
+c4e2f95e-86b9-4493-ab9f-ba3fb6d97e60/6-0
+00:05:32.423 --> 00:05:50.138
+<v Julia Weber>That sounds familiar for a network that grew step by step.</v>
+
+1c3ec043-f28d-4b31-a517-21b416682357/11-0
+00:05:50.903 --> 00:06:16.670
+<v Amara Okoye>Exactly, that's how it grew. And we want to finally have one way to do it.</v>
+
+c4e2f95e-86b9-4493-ab9f-ba3fb6d97e60/7-0
+00:06:17.238 --> 00:06:33.342
+<v Julia Weber>So what would the ideal situation look like for you?</v>
+
+1c3ec043-f28d-4b31-a517-21b416682357/12-0
+00:06:33.779 --> 00:06:45.052
+<v Amara Okoye>We need appointment booking for twelve clinics.</v>
+
+c4e2f95e-86b9-4493-ab9f-ba3fb6d97e60/8-0
+00:06:46.470 --> 00:07:17.068
+<v Julia Weber>Okay. Twelve clinics, one booking system. Do they all work the same way, or do they differ a lot?</v>
+
+1c3ec043-f28d-4b31-a517-21b416682357/13-0
+00:07:17.437 --> 00:07:51.135
+<v Amara Okoye>They differ quite a bit. Some are small, with a few doctors, some are big, with several departments and many rooms.</v>
+
+1c3ec043-f28d-4b31-a517-21b416682357/13-1
+00:07:51.255 --> 00:08:33.126
+<v Amara Okoye>But the patient should see one simple thing. They choose the clinic, the doctor or the type of visit, and a free time, and that's it.</v>
+
+c4e2f95e-86b9-4493-ab9f-ba3fb6d97e60/9-0
+00:08:34.141 --> 00:09:03.129
+<v Julia Weber>And the staff in the clinics, do they also need to see it and change it, I assume?</v>
+
+1c3ec043-f28d-4b31-a517-21b416682357/14-0
+00:09:03.516 --> 00:09:45.386
+<v Amara Okoye>Yes, that's important. The reception people must see every appointment, move it, cancel it, and the doctors want to see their own day without asking anyone.</v>
+
+c4e2f95e-86b9-4493-ab9f-ba3fb6d97e60/10-0
+00:09:46.079 --> 00:09:47.689
+<v Julia Weber>Mm-hm.</v>
+
+1c3ec043-f28d-4b31-a517-21b416682357/15-0
+00:09:48.880 --> 00:10:33.971
+<v Amara Okoye>Yes. And ideally, a patient who cancels frees the slot automatically, so someone else can take it. Right now a lot of time is lost with phone calls.</v>
+
+c4e2f95e-86b9-4493-ab9f-ba3fb6d97e60/11-0
+00:10:34.881 --> 00:11:02.138
+<v Julia Weber>Understood. I think I have a good picture. Can I show you how it looks in Lumen?</v>
+
+c4e2f95e-86b9-4493-ab9f-ba3fb6d97e60/11-1
+00:11:02.258 --> 00:11:26.414
+<v Julia Weber>It's easier than describing it, and you can tell me right away what doesn't fit.</v>
+
+1c3ec043-f28d-4b31-a517-21b416682357/16-0
+00:11:27.406 --> 00:11:30.627
+<v Amara Okoye>Please, yes.</v>
+
+c4e2f95e-86b9-4493-ab9f-ba3fb6d97e60/12-0
+00:11:31.083 --> 00:11:52.019
+<v Julia Weber>Okay, give me a second to share my screen. Can you see it?</v>
+
+1c3ec043-f28d-4b31-a517-21b416682357/17-0
+00:11:53.483 --> 00:12:03.146
+<v Amara Okoye>Yes, I see the schedule view.</v>
+
+c4e2f95e-86b9-4493-ab9f-ba3fb6d97e60/13-0
+00:12:03.617 --> 00:12:48.588
+<v Julia Weber>Good. So this is the schedule. Each row is a doctor or a room, and across the top you have the time. Appointments are blocks in that grid.</v>
+
+c4e2f95e-86b9-4493-ab9f-ba3fb6d97e60/13-1
+00:12:48.708 --> 00:13:09.644
+<v Julia Weber>You can drag a block to another time, and the person gets updated.</v>
+
+1c3ec043-f28d-4b31-a517-21b416682357/18-0
+00:13:10.078 --> 00:13:18.130
+<v Amara Okoye>And this is one clinic?</v>
+
+c4e2f95e-86b9-4493-ab9f-ba3fb6d97e60/14-0
+00:13:18.698 --> 00:13:26.630
+<v Julia Weber>This is one location, yes.</v>
+
+c4e2f95e-86b9-4493-ab9f-ba3fb6d97e60/14-1
+00:13:26.750 --> 00:14:08.500
+<v Julia Weber>Here at the top left you switch between locations, so the same person at reception can look at another clinic if they have the right to.</v>
+
+c4e2f95e-86b9-4493-ab9f-ba3fb6d97e60/14-2
+00:14:08.620 --> 00:14:24.725
+<v Julia Weber>And an administrator sees all of them in one place.</v>
+
+1c3ec043-f28d-4b31-a517-21b416682357/19-0
+00:14:25.551 --> 00:14:38.434
+<v Amara Okoye>That's good. My team will want that overview.</v>
+
+c4e2f95e-86b9-4493-ab9f-ba3fb6d97e60/15-0
+00:14:39.102 --> 00:14:58.307
+<v Julia Weber>Right. Then there's the part the patient sees. Let me open it.</v>
+
+c4e2f95e-86b9-4493-ab9f-ba3fb6d97e60/15-1
+00:14:58.427 --> 00:15:27.294
+<v Julia Weber>A simple page, you pick the location, pick the visit type, and you see only the free slots.</v>
+
+c4e2f95e-86b9-4493-ab9f-ba3fb6d97e60/15-2
+00:15:27.414 --> 00:15:53.181
+<v Julia Weber>You can put it on your own website so it feels like part of your site.</v>
+
+1c3ec043-f28d-4b31-a517-21b416682357/20-0
+00:15:53.730 --> 00:16:09.834
+<v Amara Okoye>Can patients cancel or move their appointment on their own?</v>
+
+c4e2f95e-86b9-4493-ab9f-ba3fb6d97e60/16-0
+00:16:10.354 --> 00:16:29.559
+<v Julia Weber>Yes. They get a link, and they can change their appointment there.</v>
+
+c4e2f95e-86b9-4493-ab9f-ba3fb6d97e60/16-1
+00:16:29.679 --> 00:16:58.667
+<v Julia Weber>And then the slot becomes free again and shows up for others, which is the thing you mentioned.</v>
+
+1c3ec043-f28d-4b31-a517-21b416682357/21-0
+00:16:59.749 --> 00:17:09.412
+<v Amara Okoye>Good. And do they get reminders?</v>
+
+c4e2f95e-86b9-4493-ab9f-ba3fb6d97e60/17-0
+00:17:10.376 --> 00:17:55.468
+<v Julia Weber>Yes, you can set up reminders before the visit. It reduces the number of people who simply don't show up, which for a clinic is a real cost.</v>
+
+1c3ec043-f28d-4b31-a517-21b416682357/22-0
+00:17:55.970 --> 00:18:08.854
+<v Amara Okoye>It is. That's one of our biggest problems.</v>
+
+c4e2f95e-86b9-4493-ab9f-ba3fb6d97e60/18-0
+00:18:09.260 --> 00:18:26.974
+<v Julia Weber>Okay. Let me stop sharing for a moment. Any first reaction?</v>
+
+1c3ec043-f28d-4b31-a517-21b416682357/23-0
+00:18:28.379 --> 00:19:00.467
+<v Amara Okoye>Honestly, it looks simpler than I expected, which is a good sign. Our doctors don't have patience for complicated tools.</v>
+
+1c3ec043-f28d-4b31-a517-21b416682357/23-1
+00:19:00.587 --> 00:19:36.017
+<v Amara Okoye>But I have to ask the question that my management will ask first, and honestly it's the one that worries me too.</v>
+
+c4e2f95e-86b9-4493-ab9f-ba3fb6d97e60/19-0
+00:19:37.149 --> 00:19:38.760
+<v Julia Weber>Please.</v>
+
+1c3ec043-f28d-4b31-a517-21b416682357/24-0
+00:19:39.416 --> 00:20:01.962
+<v Amara Okoye>Data protection. These are patients, so it's sensitive information. How do you handle it?</v>
+
+c4e2f95e-86b9-4493-ab9f-ba3fb6d97e60/20-0
+00:20:03.331 --> 00:20:41.981
+<v Julia Weber>That's a fair and important question, and I'm glad you ask it early. Let me explain in general terms how we think about it.</v>
+
+1c3ec043-f28d-4b31-a517-21b416682357/25-0
+00:20:42.840 --> 00:20:46.060
+<v Amara Okoye>Please do.</v>
+
+c4e2f95e-86b9-4493-ab9f-ba3fb6d97e60/21-0
+00:20:46.746 --> 00:21:31.718
+<v Julia Weber>First, access. Each person sees only what they need for their work, and the administrator decides who gets what. Reception sees appointments, a doctor sees their own patients.</v>
+
+c4e2f95e-86b9-4493-ab9f-ba3fb6d97e60/21-1
+00:21:31.838 --> 00:21:52.653
+<v Julia Weber>Second, everything is stored in a protected way and the connection is encrypted.</v>
+
+c4e2f95e-86b9-4493-ab9f-ba3fb6d97e60/21-2
+00:21:52.773 --> 00:22:24.981
+<v Julia Weber>And third, there's a record of who looked at what and who changed what, so you can always check afterwards.</v>
+
+1c3ec043-f28d-4b31-a517-21b416682357/26-0
+00:22:25.471 --> 00:22:51.238
+<v Amara Okoye>Okay. That's the kind of thing I wanted to hear. And where is the data kept?</v>
+
+c4e2f95e-86b9-4493-ab9f-ba3fb6d97e60/22-0
+00:22:52.470 --> 00:23:18.116
+<v Julia Weber>I don't want to give you a half-answer from memory, because for you the details matter.</v>
+
+c4e2f95e-86b9-4493-ab9f-ba3fb6d97e60/22-1
+00:23:18.236 --> 00:23:51.935
+<v Julia Weber>I'll ask our technical colleagues to put it in writing, so you can give it to your legal and security people,</v>
+
+c4e2f95e-86b9-4493-ab9f-ba3fb6d97e60/22-2
+00:23:52.055 --> 00:24:03.328
+<v Julia Weber>and they can ask their own questions.</v>
+
+1c3ec043-f28d-4b31-a517-21b416682357/27-0
+00:24:04.472 --> 00:24:23.797
+<v Amara Okoye>That would be right. They will want to read it themselves anyway.</v>
+
+c4e2f95e-86b9-4493-ab9f-ba3fb6d97e60/23-0
+00:24:25.163 --> 00:24:34.826
+<v Julia Weber>Of course. I'd do the same.</v>
+
+1c3ec043-f28d-4b31-a517-21b416682357/28-0
+00:24:35.655 --> 00:25:17.526
+<v Amara Okoye>And would we be able to control who in our organization sees the patient information? For example, not every clinic should see every other clinic's patients.</v>
+
+c4e2f95e-86b9-4493-ab9f-ba3fb6d97e60/24-0
+00:25:18.921 --> 00:25:55.840
+<v Julia Weber>Yes, that comes from the same access rules. You define groups, for example by clinic, and each group sees only its own part.</v>
+
+c4e2f95e-86b9-4493-ab9f-ba3fb6d97e60/24-1
+00:25:55.960 --> 00:26:29.779
+<v Julia Weber>Again, I'd suggest we show it in the demo, so you see it working and not only hear me say it.</v>
+
+1c3ec043-f28d-4b31-a517-21b416682357/29-0
+00:26:31.228 --> 00:26:34.449
+<v Amara Okoye>Good idea.</v>
+
+c4e2f95e-86b9-4493-ab9f-ba3fb6d97e60/25-0
+00:26:35.587 --> 00:26:37.198
+<v Julia Weber>Okay.</v>
+
+1c3ec043-f28d-4b31-a517-21b416682357/30-0
+00:26:38.157 --> 00:26:39.767
+<v Amara Okoye>Yes.</v>
+
+c4e2f95e-86b9-4493-ab9f-ba3fb6d97e60/26-0
+00:26:41.132 --> 00:27:00.337
+<v Julia Weber>Speaking of which, what would be the best next step for you?</v>
+
+c4e2f95e-86b9-4493-ab9f-ba3fb6d97e60/26-1
+00:27:00.457 --> 00:27:32.665
+<v Julia Weber>I'm thinking of a demo, but for the people who will really use it, so the doctors and the reception.</v>
+
+1c3ec043-f28d-4b31-a517-21b416682357/31-0
+00:27:33.287 --> 00:27:54.102
+<v Amara Okoye>Yes, that's exactly what I wanted to propose. I can't decide this alone.</v>
+
+1c3ec043-f28d-4b31-a517-21b416682357/31-1
+00:27:54.222 --> 00:28:18.379
+<v Amara Okoye>The doctors have to believe it works for them, otherwise they'll go back to paper.</v>
+
+c4e2f95e-86b9-4493-ab9f-ba3fb6d97e60/27-0
+00:28:18.759 --> 00:29:00.510
+<v Julia Weber>That's honest, and I think it's the right way. I can tailor the demo to their day, so they see a doctor's schedule, a reception view,</v>
+
+c4e2f95e-86b9-4493-ab9f-ba3fb6d97e60/27-1
+00:29:00.630 --> 00:29:16.734
+<v Julia Weber>and a patient booking, without too much talk from me.</v>
+
+1c3ec043-f28d-4b31-a517-21b416682357/32-0
+00:29:17.972 --> 00:29:27.634
+<v Amara Okoye>And how long should it be?</v>
+
+c4e2f95e-86b9-4493-ab9f-ba3fb6d97e60/28-0
+00:29:28.550 --> 00:30:13.641
+<v Julia Weber>Short, I'd say, so people stay with us. We can agree the exact length when we set it up. Will you be able to bring a few doctors?</v>
+
+1c3ec043-f28d-4b31-a517-21b416682357/33-0
+00:30:14.131 --> 00:30:49.560
+<v Amara Okoye>I'll invite a small group, the ones who are most open to new tools. If they like it, they'll convince the others.</v>
+
+c4e2f95e-86b9-4493-ab9f-ba3fb6d97e60/29-0
+00:30:49.959 --> 00:31:31.709
+<v Julia Weber>Perfect. Then let me suggest this. You tell me who will join and what you want them to see, and I'll prepare the demo around that.</v>
+
+c4e2f95e-86b9-4493-ab9f-ba3fb6d97e60/29-1
+00:31:31.829 --> 00:31:51.154
+<v Julia Weber>We'll agree on a time by email, so it fits their calendars.</v>
+
+1c3ec043-f28d-4b31-a517-21b416682357/34-0
+00:31:52.508 --> 00:32:08.612
+<v Amara Okoye>That works. I'll check with them and write to you.</v>
+
+c4e2f95e-86b9-4493-ab9f-ba3fb6d97e60/30-0
+00:32:09.341 --> 00:32:25.445
+<v Julia Weber>Great. Is there anything else you'd like to ask today?</v>
+
+1c3ec043-f28d-4b31-a517-21b416682357/35-0
+00:32:26.931 --> 00:32:43.035
+<v Amara Okoye>Not now. I think that's enough for the first call.</v>
+
+c4e2f95e-86b9-4493-ab9f-ba3fb6d97e60/31-0
+00:32:44.194 --> 00:32:45.805
+<v Julia Weber>Okay.</v>
+
+1c3ec043-f28d-4b31-a517-21b416682357/36-0
+00:32:46.717 --> 00:32:48.327
+<v Amara Okoye>Yes.</v>
+
+c4e2f95e-86b9-4493-ab9f-ba3fb6d97e60/32-0
+00:32:49.702 --> 00:33:36.284
+<v Julia Weber>Good. Let me summarize what I'm taking away. You need one booking solution for all your clinics, you care a lot about patient data and want it in writing,</v>
+
+c4e2f95e-86b9-4493-ab9f-ba3fb6d97e60/32-1
+00:33:36.404 --> 00:34:02.170
+<v Julia Weber>and we'll do a demo for the doctors, with the time to be agreed by email.</v>
+
+1c3ec043-f28d-4b31-a517-21b416682357/37-0
+00:34:03.538 --> 00:34:18.031
+<v Amara Okoye>Yes, that's right. That's the whole conversation, in short.</v>
+
+c4e2f95e-86b9-4493-ab9f-ba3fb6d97e60/33-0
+00:34:18.683 --> 00:34:38.008
+<v Julia Weber>Wonderful. Thank you for your openness, Amara. It helped me a lot.</v>
+
+1c3ec043-f28d-4b31-a517-21b416682357/38-0
+00:34:38.700 --> 00:34:53.194
+<v Amara Okoye>Thank you, Julia. It was a good first conversation.</v>
+
+c4e2f95e-86b9-4493-ab9f-ba3fb6d97e60/34-0
+00:34:53.770 --> 00:35:16.316
+<v Julia Weber>I'll send you a short note today. Have a good rest of the day.</v>
+
+1c3ec043-f28d-4b31-a517-21b416682357/39-0
+00:35:17.351 --> 00:35:22.183
+<v Amara Okoye>You too. Goodbye.</v>
+
+c4e2f95e-86b9-4493-ab9f-ba3fb6d97e60/35-0
+00:35:22.512 --> 00:35:24.122
+<v Julia Weber>Goodbye.</v>

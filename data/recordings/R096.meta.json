@@ -1,0 +1,13 @@
+{
+  "id": "MSownRQYMqtuyIIJc49yaFx33njd+DYjJ+VOhY5qVFrCREzayQXlIv3SxQkJpljtfFBwvjFQ1m5r9QM",
+  "subject": "Acme: integration status",
+  "organizer": {
+    "upn": "ivan.sokolov@lumen.example",
+    "identity": {
+      "user": {
+        "displayName": "Ivan Sokolov"
+      }
+    }
+  },
+  "spokenLanguage": "en-US"
+}

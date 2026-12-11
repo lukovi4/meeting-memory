@@ -1,0 +1,421 @@
+WEBVTT
+
+1
+00:00:19.000 --> 00:00:45.923
+Sara Costa: Hi Felipe, good afternoon. Can you hear me? I had some trouble with my headphones a minute ago.
+
+2
+00:00:46.300 --> 00:00:59.761
+Felipe O.: Hi Sara. Yes, I can hear you fine. Afternoon.
+
+3
+00:01:00.880 --> 00:01:15.718
+Sara Costa: Great. Thanks for making the time for our quarterly call.
+
+4
+00:01:15.838 --> 00:01:42.761
+Sara Costa: I know your team is busy rolling things out, so I'll try to keep this tight and useful.
+
+5
+00:01:44.222 --> 00:01:47.093
+Felipe O.: No worries.
+
+6
+00:01:47.213 --> 00:02:11.025
+Felipe O.: I actually look forward to these, it's the one slot where I get to say everything
+
+7
+00:02:11.145 --> 00:02:27.598
+Felipe O.: in one go instead of sending a pile of separate emails.
+
+8
+00:02:28.993 --> 00:02:51.309
+Sara Costa: Ha, good, that's exactly what it's for. So, let me start with the big picture.
+
+9
+00:02:51.429 --> 00:03:07.762
+Sara Costa: How are the regions doing with the platform at the moment?
+
+10
+00:03:07.882 --> 00:03:42.283
+Sara Costa: I know the rollout is going step by step, so I'd like to hear where things stand and what's been easy or hard.
+
+11
+00:03:42.766 --> 00:03:50.124
+Felipe O.: Sure. Overall it's going well.
+
+12
+00:03:50.244 --> 00:04:17.047
+Felipe O.: Most of the regions that have started are using it daily, people have stopped complaining about the logins,
+
+13
+00:04:17.167 --> 00:04:32.005
+Felipe O.: and the admins are getting comfortable with groups and reports.
+
+14
+00:04:32.125 --> 00:04:50.073
+Felipe O.: There are a few rough edges, but nothing that stops anyone working.
+
+15
+00:04:51.550 --> 00:05:13.986
+Sara Costa: That's great to hear. And the rest of the regions, are they waiting their turn?
+
+16
+00:05:14.990 --> 00:05:40.417
+Felipe O.: Yes, they're in the queue. The order is more or less set, so there's no confusion there.
+
+17
+00:05:40.793 --> 00:05:42.288
+Sara Costa: Okay.
+
+18
+00:05:43.594 --> 00:05:45.089
+Felipe O.: Yes.
+
+19
+00:05:45.641 --> 00:06:03.590
+Sara Costa: Good. Is there anything that's blocking the rollout, or slowing it down?
+
+20
+00:06:04.652 --> 00:06:25.473
+Felipe O.: Yes, there is one thing, and it's the main reason I wanted this call.
+
+21
+00:06:25.593 --> 00:06:41.926
+Felipe O.: Some of our sites are in places with really unreliable connections.
+
+22
+00:06:42.046 --> 00:06:55.507
+Felipe O.: Two of our regions want offline mode before winter.
+
+23
+00:06:55.946 --> 00:07:09.288
+Sara Costa: Okay. That's important. Let me make sure I understand.
+
+24
+00:07:09.408 --> 00:07:34.715
+Sara Costa: These are people working in locations where the connection drops, and they need to carry on working
+
+25
+00:07:34.835 --> 00:07:40.818
+Sara Costa: and then sync later?
+
+26
+00:07:41.182 --> 00:08:04.994
+Felipe O.: Exactly. Our field teams are often out at remote sites, and the signal comes and goes.
+
+27
+00:08:05.114 --> 00:08:36.404
+Felipe O.: They can't stop work because the network is down, so right now they fall back to paper or their own files,
+
+28
+00:08:36.524 --> 00:09:04.943
+Felipe O.: and then someone types it all in later. It's slow, and it defeats the point of having a platform.
+
+29
+00:09:06.322 --> 00:09:24.271
+Sara Costa: I can imagine. That's a real cost in time and in accuracy.
+
+30
+00:09:25.193 --> 00:09:26.688
+Felipe O.: Yes.
+
+31
+00:09:28.179 --> 00:09:49.120
+Sara Costa: Does the fallback to paper cause mistakes later, when people enter things by hand?
+
+32
+00:09:50.459 --> 00:10:11.279
+Felipe O.: Sometimes, yes. Someone reads a note wrongly, or forgets to enter something at all,
+
+33
+00:10:11.399 --> 00:10:32.219
+Felipe O.: and then we spend a day finding out why the report doesn't match reality.
+
+34
+00:10:32.339 --> 00:10:57.766
+Felipe O.: It's not dramatic, but it eats time, and it makes the admins nervous about trusting the numbers.
+
+35
+00:10:58.207 --> 00:11:22.019
+Sara Costa: That's useful context, thank you. And do those two regions have a hard reason for winter,
+
+36
+00:11:22.139 --> 00:11:32.609
+Sara Costa: or is it more of a preference?
+
+37
+00:11:33.637 --> 00:11:36.508
+Felipe O.: It's practical.
+
+38
+00:11:36.628 --> 00:12:01.936
+Felipe O.: Conditions get worse in the colder months, the connections are worse, and the teams are out more.
+
+39
+00:12:02.056 --> 00:12:22.876
+Felipe O.: So if it's not there by then, they'll either wait or work around us.
+
+40
+00:12:22.996 --> 00:12:39.449
+Felipe O.: I'd like to avoid that, since they were happy to join.
+
+41
+00:12:39.811 --> 00:13:08.110
+Sara Costa: Understood. I won't pretend I can promise anything on timing, because I'm not the one who decides the roadmap.
+
+42
+00:13:08.230 --> 00:13:29.170
+Sara Costa: But what I can do is tell you what I know about our plans.
+
+43
+00:13:30.361 --> 00:13:40.831
+Felipe O.: Please, that's what I was hoping for.
+
+44
+00:13:41.489 --> 00:14:00.813
+Sara Costa: So, offline mode is one of the priorities for the product this year.
+
+45
+00:14:00.933 --> 00:14:24.745
+Sara Costa: It's not something at the bottom of a list, it's a topic the product team is
+
+46
+00:14:24.865 --> 00:14:41.198
+Sara Costa: actively working on, and I hear it from other customers too,
+
+47
+00:14:41.318 --> 00:14:53.164
+Sara Costa: so your need is not a lone voice.
+
+48
+00:14:53.284 --> 00:15:17.095
+Sara Costa: What I can't tell you is a date or what exactly will be included in the
+
+49
+00:15:17.215 --> 00:15:32.053
+Sara Costa: first version, because those things are still being worked out,
+
+50
+00:15:32.173 --> 00:15:53.113
+Sara Costa: and I don't want to give you a number I'd have to take back.
+
+51
+00:15:53.826 --> 00:16:16.262
+Felipe O.: I understand. And I appreciate that you're not just saying what I want to hear.
+
+52
+00:16:16.876 --> 00:16:24.354
+Sara Costa: I'd rather you trust me.
+
+53
+00:16:25.275 --> 00:16:32.753
+Felipe O.: That's why I trust you.
+
+54
+00:16:33.410 --> 00:16:36.402
+Sara Costa: Thank you.
+
+55
+00:16:37.004 --> 00:16:47.354
+Felipe O.: Okay, so it's a priority. That's good.
+
+56
+00:16:47.474 --> 00:17:17.269
+Felipe O.: But priority is not the same as delivered, so let me ask for something practical. Could we get beta access?
+
+57
+00:17:17.389 --> 00:17:39.704
+Felipe O.: Even a rough early version would let my team try it in the real conditions,
+
+58
+00:17:39.824 --> 00:17:54.662
+Felipe O.: with the real connections, and tell you what actually breaks.
+
+59
+00:17:54.782 --> 00:18:20.209
+Felipe O.: That feedback is probably more valuable to you than anything I could tell you in a call.
+
+60
+00:18:21.455 --> 00:18:36.292
+Sara Costa: That's a very reasonable request, and honestly a smart one.
+
+61
+00:18:36.412 --> 00:18:57.233
+Sara Costa: Real sites with bad connections are exactly where something like this gets tested properly.
+
+62
+00:18:57.353 --> 00:19:18.173
+Sara Costa: I can't approve beta access myself, though, and I can't promise it will happen,
+
+63
+00:19:18.293 --> 00:19:28.763
+Sara Costa: so let me be careful with that.
+
+64
+00:19:29.544 --> 00:19:43.005
+Felipe O.: Sure, I understand that you're not the final decision.
+
+65
+00:19:43.415 --> 00:19:58.252
+Sara Costa: What I can do is pass your request to Paul.
+
+66
+00:19:58.372 --> 00:20:28.167
+Sara Costa: He looks after your account on our side, and he's the right person to take it into the product conversation.
+
+67
+00:20:28.287 --> 00:20:44.620
+Sara Costa: I'll put in the details, the situation with the two regions,
+
+68
+00:20:44.740 --> 00:21:05.680
+Sara Costa: the winter reason, and the fact that you'd like to test in real conditions.
+
+69
+00:21:06.990 --> 00:21:27.930
+Felipe O.: Perfect. Paul and I have talked a bit before, so he'll know the background.
+
+70
+00:21:29.352 --> 00:21:44.309
+Sara Costa: Good, then he'll be able to move quickly on it.
+
+71
+00:21:45.218 --> 00:21:57.184
+Felipe O.: And should I also write to him directly?
+
+72
+00:21:58.219 --> 00:22:17.544
+Sara Costa: Yes, feel free, but I'll make sure he already has it from me,
+
+73
+00:22:17.664 --> 00:22:31.125
+Sara Costa: so you don't need to repeat the whole story.
+
+74
+00:22:32.353 --> 00:22:50.301
+Felipe O.: Great. Then I'll just send him a short note to say hello.
+
+75
+00:22:50.975 --> 00:22:53.966
+Sara Costa: That works.
+
+76
+00:22:55.318 --> 00:23:07.164
+Felipe O.: One more question, while we're on the topic.
+
+77
+00:23:07.284 --> 00:23:28.104
+Felipe O.: If we do get a beta, who on my side should be the contact?
+
+78
+00:23:28.224 --> 00:23:53.652
+Felipe O.: I'm thinking of someone from IT, but I'd have to check with the regional teams as well.
+
+79
+00:23:54.434 --> 00:24:15.255
+Sara Costa: I'd say whoever is closest to the sites, since they'll see the problems first.
+
+80
+00:24:15.375 --> 00:24:34.819
+Sara Costa: We can sort out the detail when there's a real conversation about it.
+
+81
+00:24:35.698 --> 00:24:49.159
+Felipe O.: Makes sense. I'll think about who that would be.
+
+82
+00:24:49.470 --> 00:25:05.803
+Sara Costa: Good. Let me go back to the rollout for a moment.
+
+83
+00:25:05.923 --> 00:25:25.247
+Sara Costa: Beyond offline mode, is there anything else you'd like us to look at?
+
+84
+00:25:25.367 --> 00:25:34.342
+Sara Costa: Support, training, anything for the admins?
+
+85
+00:25:35.318 --> 00:25:51.651
+Felipe O.: Not really. The support has been fine, my admins are happy.
+
+86
+00:25:51.771 --> 00:26:05.232
+Felipe O.: If anything, I'd say keep doing what you're doing.
+
+87
+00:26:05.583 --> 00:26:25.027
+Sara Costa: That's very kind. I'll pass on the compliment, the team will like it.
+
+88
+00:26:25.652 --> 00:26:28.643
+Felipe O.: Of course.
+
+89
+00:26:29.374 --> 00:26:30.870
+Sara Costa: Okay.
+
+90
+00:26:31.895 --> 00:26:34.886
+Felipe O.: Please do.
+
+91
+00:26:35.560 --> 00:26:48.902
+Sara Costa: Okay, let me recap so I make no mistakes.
+
+92
+00:26:49.022 --> 00:27:11.338
+Sara Costa: Two regions need offline mode before winter, I've told you it's a priority but without
+
+93
+00:27:11.458 --> 00:27:29.286
+Sara Costa: any dates, you'd like beta access to test it in real conditions,
+
+94
+00:27:29.406 --> 00:27:44.364
+Sara Costa: and I'll pass that request to Paul. Is that right?
+
+95
+00:27:44.823 --> 00:27:53.798
+Felipe O.: Yes, that's exactly it. Thanks, Sara.
+
+96
+00:27:54.388 --> 00:28:10.721
+Sara Costa: Thank you for being so clear, it makes my job easier.
+
+97
+00:28:10.841 --> 00:28:36.268
+Sara Costa: And I'll make sure you hear back, even if the answer is that it takes more time.
+
+98
+00:28:36.848 --> 00:28:41.335
+Felipe O.: I appreciate it.
+
+99
+00:28:41.796 --> 00:28:49.275
+Sara Costa: Anything else before we finish?
+
+100
+00:28:49.816 --> 00:29:12.252
+Felipe O.: No, that's all. Oh, how's the weather there? It's been unbearably hot here all week.
+
+101
+00:29:13.488 --> 00:29:31.437
+Sara Costa: Ha, mild here, so I'm a bit jealous of nothing. Stay cool.
+
+102
+00:29:32.859 --> 00:29:40.337
+Felipe O.: I'll try. Thanks again, Sara.
+
+103
+00:29:41.806 --> 00:29:49.285
+Sara Costa: Thanks, Felipe. Talk next quarter.
+
+104
+00:29:50.051 --> 00:29:51.547
+Felipe O.: Bye.
+
+105
+00:29:52.568 --> 00:29:54.063
+Sara Costa: Bye.

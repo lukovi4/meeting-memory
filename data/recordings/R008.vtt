@@ -1,0 +1,421 @@
+WEBVTT
+
+b46e7553-110e-4438-8390-bf18b8102894/3-0
+00:00:18.000 --> 00:00:56.542
+<v Tim Fischer>Hi Hugo, good morning. Can you hear me all right? And can you see me, or is my camera still doing its thing?</v>
+
+60d68f25-db6c-416b-84a0-743e894e16ae/15-0
+00:00:57.449 --> 00:01:27.613
+<v Hugo Laurent>Good morning, Tim. Yes, I can hear you, and I see you too. Everything works on my side.</v>
+
+b46e7553-110e-4438-8390-bf18b8102894/4-0
+00:01:28.512 --> 00:02:02.027
+<v Tim Fischer>Great. Thanks for joining. Ivan should be here in a second, I think he is just finishing a previous call.</v>
+
+60d68f25-db6c-416b-84a0-743e894e16ae/16-0
+00:02:02.703 --> 00:02:14.433
+<v Hugo Laurent>No problem, I am in no hurry.</v>
+
+a963bd4e-6d6b-4109-87b4-9fa7ffc8bc55/22-0
+00:02:15.221 --> 00:02:50.411
+<v Ivan Sokolov>Hi everyone, sorry, I am here. My previous meeting ran a little over and I had to find the link again.</v>
+
+b46e7553-110e-4438-8390-bf18b8102894/5-0
+00:02:51.612 --> 00:03:06.574
+<v Tim Fischer>No worries, Ivan. Hugo, let me introduce you properly.</v>
+
+b46e7553-110e-4438-8390-bf18b8102894/5-1
+00:03:06.694 --> 00:03:43.561
+<v Tim Fischer>This is Ivan Sokolov, he is a Backend Engineer here at Lumen, and he will run the technical part of today's conversation.</v>
+
+60d68f25-db6c-416b-84a0-743e894e16ae/17-0
+00:03:45.050 --> 00:03:53.429
+<v Hugo Laurent>Nice to meet you, Ivan.</v>
+
+a963bd4e-6d6b-4109-87b4-9fa7ffc8bc55/23-0
+00:03:54.311 --> 00:04:11.069
+<v Ivan Sokolov>Nice to meet you too, Hugo. Thanks for your time.</v>
+
+b46e7553-110e-4438-8390-bf18b8102894/6-0
+00:04:11.987 --> 00:04:55.436
+<v Tim Fischer>Before we start, a quick word on how it will go. We begin with you telling us about your background and the projects you worked on.</v>
+
+b46e7553-110e-4438-8390-bf18b8102894/6-1
+00:04:55.556 --> 00:05:30.747
+<v Tim Fischer>After that Ivan has a small practical task for you. At the end I will tell you about what happens next.</v>
+
+60d68f25-db6c-416b-84a0-743e894e16ae/18-0
+00:05:31.282 --> 00:05:48.039
+<v Hugo Laurent>Sounds good to me, thank you for explaining the order.</v>
+
+b46e7553-110e-4438-8390-bf18b8102894/7-0
+00:05:49.352 --> 00:06:34.597
+<v Tim Fischer>Perfect. Hugo, whenever you are ready, tell us a bit about what you have been working on. Whatever you find interesting, we have a lot of time.</v>
+
+60d68f25-db6c-416b-84a0-743e894e16ae/19-0
+00:06:36.046 --> 00:07:06.089
+<v Hugo Laurent>Sure. So, I have been working as a backend developer for a while now, mostly in data-heavy products.</v>
+
+60d68f25-db6c-416b-84a0-743e894e16ae/19-1
+00:07:06.209 --> 00:07:51.455
+<v Hugo Laurent>I would say my work is a mix, some services, some tooling, but if I have to put it simply, I mostly write data pipelines in Scala.</v>
+
+a963bd4e-6d6b-4109-87b4-9fa7ffc8bc55/24-0
+00:07:52.631 --> 00:08:12.740
+<v Ivan Sokolov>Okay, interesting. Pipelines for what kind of data, if you can say?</v>
+
+60d68f25-db6c-416b-84a0-743e894e16ae/20-0
+00:08:14.237 --> 00:08:35.902
+<v Hugo Laurent>Mainly events coming from user activity, and some business data from other systems.</v>
+
+60d68f25-db6c-416b-84a0-743e894e16ae/20-1
+00:08:36.022 --> 00:09:16.240
+<v Hugo Laurent>The pipelines collect them, clean them, join them with reference data, and put the result somewhere the analysts and other services can use it.</v>
+
+a963bd4e-6d6b-4109-87b4-9fa7ffc8bc55/25-0
+00:09:17.678 --> 00:09:19.354
+<v Ivan Sokolov>Right.</v>
+
+60d68f25-db6c-416b-84a0-743e894e16ae/21-0
+00:09:20.145 --> 00:09:45.282
+<v Hugo Laurent>And of course, the volume matters, so I try not to move more than needed.</v>
+
+a963bd4e-6d6b-4109-87b4-9fa7ffc8bc55/26-0
+00:09:45.942 --> 00:09:50.970
+<v Ivan Sokolov>Yes, of course.</v>
+
+60d68f25-db6c-416b-84a0-743e894e16ae/22-0
+00:09:51.413 --> 00:10:06.375
+<v Hugo Laurent>The part I like most is making them reliable.</v>
+
+60d68f25-db6c-416b-84a0-743e894e16ae/22-1
+00:10:06.495 --> 00:10:41.566
+<v Hugo Laurent>When a pipeline fails at night nobody is happy in the morning, so I spend a lot of time on retries,</v>
+
+60d68f25-db6c-416b-84a0-743e894e16ae/22-2
+00:10:41.686 --> 00:11:15.201
+<v Hugo Laurent>on checking the data at the entrance, and on making it easy to rerun a piece without breaking everything else.</v>
+
+a963bd4e-6d6b-4109-87b4-9fa7ffc8bc55/27-0
+00:11:15.884 --> 00:11:51.075
+<v Ivan Sokolov>That sounds familiar. How do you usually deal with late or duplicated events? That was always the painful part for us.</v>
+
+60d68f25-db6c-416b-84a0-743e894e16ae/23-0
+00:11:51.498 --> 00:12:28.245
+<v Hugo Laurent>Good question. For duplicates I like to give every event a stable identity, so that processing it twice gives the same result.</v>
+
+60d68f25-db6c-416b-84a0-743e894e16ae/23-1
+00:12:28.365 --> 00:13:06.907
+<v Hugo Laurent>For late events I accept that they arrive, keep the window open a bit longer, and make the output possible to correct afterwards.</v>
+
+a963bd4e-6d6b-4109-87b4-9fa7ffc8bc55/28-0
+00:13:08.364 --> 00:13:11.716
+<v Ivan Sokolov>Makes sense.</v>
+
+60d68f25-db6c-416b-84a0-743e894e16ae/24-0
+00:13:12.780 --> 00:13:14.456
+<v Hugo Laurent>Thanks.</v>
+
+b46e7553-110e-4438-8390-bf18b8102894/8-0
+00:13:15.910 --> 00:13:49.425
+<v Tim Fischer>Hugo, can I ask something about the team side? Did you work alone on these pipelines, or with other people?</v>
+
+60d68f25-db6c-416b-84a0-743e894e16ae/25-0
+00:13:50.849 --> 00:14:42.677
+<v Hugo Laurent>With a small team. We had a few backend people, one person who cared mostly about the data side, and we talked a lot with the analysts who used the results.</v>
+
+60d68f25-db6c-416b-84a0-743e894e16ae/25-1
+00:14:42.797 --> 00:14:57.879
+<v Hugo Laurent>I reviewed other people's code and they reviewed mine.</v>
+
+b46e7553-110e-4438-8390-bf18b8102894/9-0
+00:14:58.562 --> 00:15:13.644
+<v Tim Fischer>Good, thank you. That helps me to picture it.</v>
+
+a963bd4e-6d6b-4109-87b4-9fa7ffc8bc55/29-0
+00:15:14.351 --> 00:15:44.515
+<v Ivan Sokolov>And what about the storage side? Did you design the tables yourself, or were they given to you?</v>
+
+60d68f25-db6c-416b-84a0-743e894e16ae/26-0
+00:15:45.195 --> 00:16:18.590
+<v Hugo Laurent>A bit of both. In the beginning the structure was given, but later I proposed changes when queries became slow.</v>
+
+60d68f25-db6c-416b-84a0-743e894e16ae/26-1
+00:16:18.710 --> 00:16:48.874
+<v Hugo Laurent>I am quite comfortable with relational databases, so I often debugged things by looking at the queries directly.</v>
+
+a963bd4e-6d6b-4109-87b4-9fa7ffc8bc55/30-0
+00:16:49.731 --> 00:17:28.273
+<v Ivan Sokolov>Nice, that is a good bridge to the next part. Tim, would it be okay if I move to the practical task now?</v>
+
+b46e7553-110e-4438-8390-bf18b8102894/10-0
+00:17:29.240 --> 00:17:35.943
+<v Tim Fischer>Yes, please, go ahead.</v>
+
+a963bd4e-6d6b-4109-87b4-9fa7ffc8bc55/31-0
+00:17:36.809 --> 00:18:20.259
+<v Ivan Sokolov>Hugo, I will give you a short task, and it is about SQL. You can think out loud, and if something is unclear just ask me.</v>
+
+a963bd4e-6d6b-4109-87b4-9fa7ffc8bc55/31-1
+00:18:20.379 --> 00:18:47.191
+<v Ivan Sokolov>I do not expect a perfect answer, I am more interested in how you approach it.</v>
+
+60d68f25-db6c-416b-84a0-743e894e16ae/27-0
+00:18:47.922 --> 00:18:51.273
+<v Hugo Laurent>Okay, understood.</v>
+
+a963bd4e-6d6b-4109-87b4-9fa7ffc8bc55/32-0
+00:18:52.050 --> 00:19:37.176
+<v Ivan Sokolov>Imagine we have a table of orders and a table of customers. Each order has a customer, a date and an amount. Each customer has a country.</v>
+
+a963bd4e-6d6b-4109-87b4-9fa7ffc8bc55/32-1
+00:19:37.296 --> 00:20:15.838
+<v Ivan Sokolov>I would like to see, for each country, the total amount of orders, but only for customers who made more than one order.</v>
+
+60d68f25-db6c-416b-84a0-743e894e16ae/28-0
+00:20:17.220 --> 00:21:05.816
+<v Hugo Laurent>Let me repeat it, to be sure. Orders with customer, date and amount. Customers with country. Total amount per country, counting only customers with more than one order. Right?</v>
+
+a963bd4e-6d6b-4109-87b4-9fa7ffc8bc55/33-0
+00:21:06.563 --> 00:21:09.914
+<v Ivan Sokolov>Exactly right.</v>
+
+60d68f25-db6c-416b-84a0-743e894e16ae/29-0
+00:21:10.287 --> 00:21:22.018
+<v Hugo Laurent>Okay, give me a moment to think.</v>
+
+a963bd4e-6d6b-4109-87b4-9fa7ffc8bc55/34-0
+00:21:23.397 --> 00:21:30.101
+<v Ivan Sokolov>Sure, take your time.</v>
+
+60d68f25-db6c-416b-84a0-743e894e16ae/30-0
+00:21:31.337 --> 00:21:46.419
+<v Hugo Laurent>Mm-hm. Let me write it down for myself first.</v>
+
+a963bd4e-6d6b-4109-87b4-9fa7ffc8bc55/35-0
+00:21:47.541 --> 00:21:50.893
+<v Ivan Sokolov>Of course.</v>
+
+60d68f25-db6c-416b-84a0-743e894e16ae/31-0
+00:21:51.880 --> 00:22:15.220
+<v Hugo Laurent>Hm, so first I need to know which customers have more than one order.</v>
+
+60d68f25-db6c-416b-84a0-743e894e16ae/31-1
+00:22:15.340 --> 00:22:47.180
+<v Hugo Laurent>That is a grouping on the orders table by customer, with a condition on the count after the grouping.</v>
+
+a963bd4e-6d6b-4109-87b4-9fa7ffc8bc55/36-0
+00:22:48.678 --> 00:22:58.732
+<v Ivan Sokolov>Yes, that sounds right so far.</v>
+
+60d68f25-db6c-416b-84a0-743e894e16ae/32-0
+00:23:00.080 --> 00:23:13.366
+<v Hugo Laurent>Then I would use this as a sub-step.</v>
+
+60d68f25-db6c-416b-84a0-743e894e16ae/32-1
+00:23:13.486 --> 00:23:56.936
+<v Hugo Laurent>Either as a subquery or a temporary step, and then I join it back to the orders, and also join the customers to get the country.</v>
+
+60d68f25-db6c-416b-84a0-743e894e16ae/32-2
+00:23:57.056 --> 00:24:13.814
+<v Hugo Laurent>After that I group by country and sum the amount.</v>
+
+a963bd4e-6d6b-4109-87b4-9fa7ffc8bc55/37-0
+00:24:15.122 --> 00:24:38.582
+<v Ivan Sokolov>Good. Why a subquery and not a direct join with a count over everything?</v>
+
+60d68f25-db6c-416b-84a0-743e894e16ae/33-0
+00:24:39.661 --> 00:25:04.677
+<v Hugo Laurent>Because if I count and sum in the same grouping, I mix two different levels.</v>
+
+60d68f25-db6c-416b-84a0-743e894e16ae/33-1
+00:25:04.797 --> 00:25:34.840
+<v Hugo Laurent>I want the count to decide which customers are in, but the sum to include all their orders.</v>
+
+60d68f25-db6c-416b-84a0-743e894e16ae/33-2
+00:25:34.960 --> 00:26:00.097
+<v Hugo Laurent>Keeping it as two steps makes it easier to read and harder to get wrong.</v>
+
+a963bd4e-6d6b-4109-87b4-9fa7ffc8bc55/38-0
+00:26:00.607 --> 00:26:07.310
+<v Ivan Sokolov>I like that explanation.</v>
+
+60d68f25-db6c-416b-84a0-743e894e16ae/34-0
+00:26:08.657 --> 00:26:58.929
+<v Hugo Laurent>I could also do it with a window function, counting orders per customer over the whole table, and then filter. But for this case the subquery is simpler to explain.</v>
+
+a963bd4e-6d6b-4109-87b4-9fa7ffc8bc55/39-0
+00:27:00.397 --> 00:27:23.857
+<v Ivan Sokolov>Fine, that works too. What happens to customers who have no orders at all?</v>
+
+60d68f25-db6c-416b-84a0-743e894e16ae/35-0
+00:27:24.226 --> 00:27:57.621
+<v Hugo Laurent>They would not appear, because they are not in the orders table, and anyway they would not satisfy the condition.</v>
+
+60d68f25-db6c-416b-84a0-743e894e16ae/35-1
+00:27:57.741 --> 00:28:27.905
+<v Hugo Laurent>If we wanted them listed with zero, I would start from the customers and use a left join.</v>
+
+a963bd4e-6d6b-4109-87b4-9fa7ffc8bc55/40-0
+00:28:29.370 --> 00:28:49.479
+<v Ivan Sokolov>Okay, good. And what if the same order appears twice by mistake?</v>
+
+60d68f25-db6c-416b-84a0-743e894e16ae/36-0
+00:28:50.689 --> 00:29:27.435
+<v Hugo Laurent>Then the sums would be wrong. I would check for it first, maybe by asking if the order has a unique identity.</v>
+
+60d68f25-db6c-416b-84a0-743e894e16ae/36-1
+00:29:27.555 --> 00:29:56.043
+<v Hugo Laurent>If it does, I would rely on it, and if not, I would deduplicate before everything else.</v>
+
+a963bd4e-6d6b-4109-87b4-9fa7ffc8bc55/41-0
+00:29:57.467 --> 00:30:00.819
+<v Ivan Sokolov>Good point.</v>
+
+60d68f25-db6c-416b-84a0-743e894e16ae/37-0
+00:30:01.638 --> 00:30:21.747
+<v Hugo Laurent>Thanks, that is what I try to check first in any query.</v>
+
+a963bd4e-6d6b-4109-87b4-9fa7ffc8bc55/42-0
+00:30:22.193 --> 00:30:57.384
+<v Ivan Sokolov>One more small thing. If the orders table is very large, what would you look at to keep the query fast?</v>
+
+60d68f25-db6c-416b-84a0-743e894e16ae/38-0
+00:30:57.900 --> 00:31:27.943
+<v Hugo Laurent>I would look at the indexes on the customer column and the date if we filter by date,</v>
+
+60d68f25-db6c-416b-84a0-743e894e16ae/38-1
+00:31:28.063 --> 00:31:49.728
+<v Hugo Laurent>and I would check the execution plan to see where the time goes.</v>
+
+60d68f25-db6c-416b-84a0-743e894e16ae/38-2
+00:31:49.848 --> 00:32:18.336
+<v Hugo Laurent>Usually it is a bad join order or a missing index, not the idea of the query.</v>
+
+a963bd4e-6d6b-4109-87b4-9fa7ffc8bc55/43-0
+00:32:19.374 --> 00:32:49.538
+<v Ivan Sokolov>Yes, that is also my experience. Okay, I think this is enough for the task, thank you Hugo.</v>
+
+60d68f25-db6c-416b-84a0-743e894e16ae/39-0
+00:32:49.951 --> 00:33:18.439
+<v Hugo Laurent>Thank you. I hope it was clear enough, I was thinking a bit slowly at the beginning.</v>
+
+a963bd4e-6d6b-4109-87b4-9fa7ffc8bc55/44-0
+00:33:19.742 --> 00:33:39.851
+<v Ivan Sokolov>No, it was fine. Everybody needs a moment with an unfamiliar problem.</v>
+
+b46e7553-110e-4438-8390-bf18b8102894/11-0
+00:33:41.170 --> 00:34:28.091
+<v Tim Fischer>Thanks Ivan. Hugo, before I tell you about the next steps, do you have any questions about the team or the role? Ivan can answer the technical ones.</v>
+
+60d68f25-db6c-416b-84a0-743e894e16ae/40-0
+00:34:29.238 --> 00:35:06.104
+<v Hugo Laurent>Yes, a couple. How is the backend team organised day to day? Do people work on their own parts, or more together?</v>
+
+a963bd4e-6d6b-4109-87b4-9fa7ffc8bc55/45-0
+00:35:07.475 --> 00:35:52.600
+<v Ivan Sokolov>It is a mix. Each person has an area they know best, but we review each other's work and we discuss bigger changes together before anyone starts.</v>
+
+a963bd4e-6d6b-4109-87b4-9fa7ffc8bc55/45-1
+00:35:52.720 --> 00:36:09.478
+<v Ivan Sokolov>Nobody is left alone with a hard problem for long.</v>
+
+60d68f25-db6c-416b-84a0-743e894e16ae/41-0
+00:36:10.583 --> 00:36:23.989
+<v Hugo Laurent>That sounds good, I like working that way.</v>
+
+60d68f25-db6c-416b-84a0-743e894e16ae/42-0
+00:36:24.705 --> 00:37:06.599
+<v Hugo Laurent>And what about the technology? I know the platform is a cloud product, but I am curious how the backend is built, in general words.</v>
+
+a963bd4e-6d6b-4109-87b4-9fa7ffc8bc55/46-0
+00:37:07.407 --> 00:37:52.532
+<v Ivan Sokolov>In general words, it is a set of services behind an API, with the data parts and the reporting parts separated. There is also the sign-in side.</v>
+
+a963bd4e-6d6b-4109-87b4-9fa7ffc8bc55/46-1
+00:37:52.652 --> 00:38:14.437
+<v Ivan Sokolov>I would not go deeper now, we can talk more if we continue.</v>
+
+60d68f25-db6c-416b-84a0-743e894e16ae/43-0
+00:38:15.924 --> 00:38:22.627
+<v Hugo Laurent>Of course, thank you.</v>
+
+a963bd4e-6d6b-4109-87b4-9fa7ffc8bc55/47-0
+00:38:23.826 --> 00:38:28.853
+<v Ivan Sokolov>You are welcome.</v>
+
+b46e7553-110e-4438-8390-bf18b8102894/12-0
+00:38:29.993 --> 00:38:35.021
+<v Tim Fischer>Anything else, Hugo?</v>
+
+60d68f25-db6c-416b-84a0-743e894e16ae/44-0
+00:38:35.640 --> 00:38:49.046
+<v Hugo Laurent>No, I think that covers it for now.</v>
+
+b46e7553-110e-4438-8390-bf18b8102894/13-0
+00:38:49.881 --> 00:39:04.843
+<v Tim Fischer>Okay. Let me tell you about the next steps.</v>
+
+b46e7553-110e-4438-8390-bf18b8102894/13-1
+00:39:04.963 --> 00:39:51.764
+<v Tim Fischer>We will talk internally after today, the two of us who met you, and then I will get back to you with feedback and with what comes next.</v>
+
+b46e7553-110e-4438-8390-bf18b8102894/13-2
+00:39:51.884 --> 00:40:01.938
+<v Tim Fischer>You will hear from me directly.</v>
+
+60d68f25-db6c-416b-84a0-743e894e16ae/45-0
+00:40:02.602 --> 00:40:14.332
+<v Hugo Laurent>Okay, great. Will it be by email?</v>
+
+b46e7553-110e-4438-8390-bf18b8102894/14-0
+00:40:14.792 --> 00:40:53.334
+<v Tim Fischer>Yes, I will write to you by email, and if it is easier we can arrange a short call to talk it through.</v>
+
+60d68f25-db6c-416b-84a0-743e894e16ae/46-0
+00:40:54.026 --> 00:41:07.432
+<v Hugo Laurent>Either way is fine for me, thank you.</v>
+
+b46e7553-110e-4438-8390-bf18b8102894/15-0
+00:41:07.783 --> 00:41:39.622
+<v Tim Fischer>And if you have a question in the meantime, just write to me, you do not need to wait.</v>
+
+60d68f25-db6c-416b-84a0-743e894e16ae/47-0
+00:41:40.364 --> 00:41:45.391
+<v Hugo Laurent>Understood, thanks Tim.</v>
+
+a963bd4e-6d6b-4109-87b4-9fa7ffc8bc55/48-0
+00:41:46.242 --> 00:42:19.757
+<v Ivan Sokolov>Hugo, thank you for the clear explanations. I enjoyed the SQL part more than I expected for a Wednesday morning.</v>
+
+60d68f25-db6c-416b-84a0-743e894e16ae/48-0
+00:42:20.506 --> 00:42:43.966
+<v Hugo Laurent>Ha, me too, honestly. It was a nice change from just talking about myself.</v>
+
+b46e7553-110e-4438-8390-bf18b8102894/16-0
+00:42:44.648 --> 00:43:09.784
+<v Tim Fischer>By the way, how is the weather there? Here it started to get warm, finally.</v>
+
+60d68f25-db6c-416b-84a0-743e894e16ae/49-0
+00:43:10.725 --> 00:44:00.998
+<v Hugo Laurent>Warm here as well, almost too warm for working in a small room. I opened the window and then the neighbours started drilling, so I had to close it again.</v>
+
+b46e7553-110e-4438-8390-bf18b8102894/17-0
+00:44:01.930 --> 00:44:22.039
+<v Tim Fischer>Ah, classic. Okay, I do not want to keep you any longer.</v>
+
+60d68f25-db6c-416b-84a0-743e894e16ae/50-0
+00:44:23.263 --> 00:44:41.697
+<v Hugo Laurent>Thank you both, it was a pleasure to talk to you.</v>
+
+a963bd4e-6d6b-4109-87b4-9fa7ffc8bc55/49-0
+00:44:42.282 --> 00:44:50.661
+<v Ivan Sokolov>Same here, Hugo. Take care.</v>
+
+b46e7553-110e-4438-8390-bf18b8102894/18-0
+00:44:51.588 --> 00:45:03.318
+<v Tim Fischer>Thanks again, Hugo. Have a good day.</v>
+
+60d68f25-db6c-416b-84a0-743e894e16ae/51-0
+00:45:03.864 --> 00:45:13.918
+<v Hugo Laurent>Goodbye, have a good day too.</v>

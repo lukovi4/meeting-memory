@@ -1,0 +1,77 @@
+{
+  "id": "MSo7Mp9P2aJFZC7N3ai53ma9j99qepBEtRciicdpYuKrybiDuZVF6d85+ebzABL/B/YwyOBUfJ74ER7",
+  "subject": "Brightwave & Kestrel: joint pilot",
+  "organizer": {
+    "upn": "paul.meyer@lumen.example",
+    "identity": {
+      "user": {
+        "displayName": "Paul Meyer"
+      }
+    }
+  },
+  "startDateTime": "2025-11-19T09:00:04Z",
+  "endDateTime": "2025-11-19T09:50:13Z",
+  "spokenLanguage": "en-US",
+  "attendanceRecords": [
+    {
+      "identity": {
+        "displayName": "Paul Meyer"
+      },
+      "emailAddress": "paul.meyer@lumen.example",
+      "role": "Organizer",
+      "totalAttendanceInSeconds": 2987,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2025-11-19T09:00:06Z",
+          "leaveDateTime": "2025-11-19T09:49:53Z",
+          "durationInSeconds": 2987
+        }
+      ]
+    },
+    {
+      "identity": {
+        "displayName": "Ben Carter"
+      },
+      "emailAddress": "ben.carter@lumen.example",
+      "role": "Presenter",
+      "totalAttendanceInSeconds": 2996,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2025-11-19T09:00:08Z",
+          "leaveDateTime": "2025-11-19T09:50:05Z",
+          "durationInSeconds": 2996
+        }
+      ]
+    },
+    {
+      "identity": {
+        "displayName": "Yuki Tanaka"
+      },
+      "emailAddress": "yuki.tanaka@brightwave.example",
+      "role": "Attendee",
+      "totalAttendanceInSeconds": 2975,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2025-11-19T09:00:31Z",
+          "leaveDateTime": "2025-11-19T09:50:06Z",
+          "durationInSeconds": 2975
+        }
+      ]
+    },
+    {
+      "identity": {
+        "displayName": "Hanna Lund"
+      },
+      "emailAddress": "hanna.lund@kestrel.example",
+      "role": "Attendee",
+      "totalAttendanceInSeconds": 2982,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2025-11-19T09:00:24Z",
+          "leaveDateTime": "2025-11-19T09:50:06Z",
+          "durationInSeconds": 2982
+        }
+      ]
+    }
+  ]
+}

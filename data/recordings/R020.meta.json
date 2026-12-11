@@ -1,0 +1,62 @@
+{
+  "id": "MSoXvTtXongEoYJjGYyRKb7Y+wMcBv2nDiyN2LehFZmgwA9fGPOAoGJsXFNCeYPAMvlBSiPldP3HX9X",
+  "subject": "Собеседование: Backend Engineer — Павел Орлов",
+  "organizer": {
+    "upn": "ivan.sokolov@lumen.example",
+    "identity": {
+      "user": {
+        "displayName": "Ivan Sokolov"
+      }
+    }
+  },
+  "startDateTime": "2024-10-16T13:00:00Z",
+  "endDateTime": "2024-10-16T13:55:17Z",
+  "spokenLanguage": "ru-RU",
+  "attendanceRecords": [
+    {
+      "identity": {
+        "displayName": "Ivan Sokolov"
+      },
+      "emailAddress": "ivan.sokolov@lumen.example",
+      "role": "Organizer",
+      "totalAttendanceInSeconds": 3308,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2024-10-16T13:00:02Z",
+          "leaveDateTime": "2024-10-16T13:55:10Z",
+          "durationInSeconds": 3308
+        }
+      ]
+    },
+    {
+      "identity": {
+        "displayName": "Sergei Volkov"
+      },
+      "emailAddress": "sergei.volkov@lumen.example",
+      "role": "Presenter",
+      "totalAttendanceInSeconds": 3240,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2024-10-16T13:01:07Z",
+          "leaveDateTime": "2024-10-16T13:55:06Z",
+          "durationInSeconds": 3240
+        }
+      ]
+    },
+    {
+      "identity": {
+        "displayName": "Pavel Orlov"
+      },
+      "emailAddress": "pavel.orlov@mail.example",
+      "role": "Attendee",
+      "totalAttendanceInSeconds": 3275,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2024-10-16T13:00:25Z",
+          "leaveDateTime": "2024-10-16T13:55:00Z",
+          "durationInSeconds": 3275
+        }
+      ]
+    }
+  ]
+}

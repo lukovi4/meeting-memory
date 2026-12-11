@@ -1,0 +1,47 @@
+{
+  "id": "MSoQZODO/ujQ29Gt3DU308lB6aYvpxu+4E6n/FuUHrSvwho/DAXbsv9N6WBRQMYtIIgV6u4ZU5Whd4V",
+  "subject": "Kestrel Foods: Projektbesprechung",
+  "organizer": {
+    "upn": "felix.wagner@lumen.example",
+    "identity": {
+      "user": {
+        "displayName": "Felix Wagner"
+      }
+    }
+  },
+  "startDateTime": "2025-02-04T09:00:00Z",
+  "endDateTime": "2025-02-04T09:30:34Z",
+  "spokenLanguage": "de-DE",
+  "attendanceRecords": [
+    {
+      "identity": {
+        "displayName": "Felix Wagner"
+      },
+      "emailAddress": "felix.wagner@lumen.example",
+      "role": "Organizer",
+      "totalAttendanceInSeconds": 1825,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2025-02-04T09:00:03Z",
+          "leaveDateTime": "2025-02-04T09:30:27Z",
+          "durationInSeconds": 1825
+        }
+      ]
+    },
+    {
+      "identity": {
+        "displayName": "Bruno Keller"
+      },
+      "emailAddress": "bruno.keller@kestrel.example",
+      "role": "Attendee",
+      "totalAttendanceInSeconds": 1804,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2025-02-04T09:00:25Z",
+          "leaveDateTime": "2025-02-04T09:30:30Z",
+          "durationInSeconds": 1804
+        }
+      ]
+    }
+  ]
+}

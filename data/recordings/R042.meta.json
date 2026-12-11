@@ -1,0 +1,62 @@
+{
+  "id": "MSoMXrQ7QN8cbVv5Ep/pVRu7F19Z79cY4lLmujZvF7OHjQgmdSOza41USJYH9kwh4YYZwavF4LWwVNZ",
+  "subject": "Fernlink integration partnership",
+  "organizer": {
+    "upn": "ben.carter@lumen.example",
+    "identity": {
+      "user": {
+        "displayName": "Ben Carter"
+      }
+    }
+  },
+  "startDateTime": "2025-03-18T13:00:07Z",
+  "endDateTime": "2025-03-18T13:45:25Z",
+  "spokenLanguage": "en-US",
+  "attendanceRecords": [
+    {
+      "identity": {
+        "displayName": "Ben Carter"
+      },
+      "emailAddress": "ben.carter@lumen.example",
+      "role": "Organizer",
+      "totalAttendanceInSeconds": 2717,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2025-03-18T13:00:08Z",
+          "leaveDateTime": "2025-03-18T13:45:25Z",
+          "durationInSeconds": 2717
+        }
+      ]
+    },
+    {
+      "identity": {
+        "displayName": "Ivan Sokolov"
+      },
+      "emailAddress": "ivan.sokolov@lumen.example",
+      "role": "Presenter",
+      "totalAttendanceInSeconds": 2694,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2025-03-18T13:00:22Z",
+          "leaveDateTime": "2025-03-18T13:45:16Z",
+          "durationInSeconds": 2694
+        }
+      ]
+    },
+    {
+      "identity": {
+        "displayName": "Raj Patel"
+      },
+      "emailAddress": "raj.patel@fernlink.example",
+      "role": "Attendee",
+      "totalAttendanceInSeconds": 2669,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2025-03-18T13:00:49Z",
+          "leaveDateTime": "2025-03-18T13:45:18Z",
+          "durationInSeconds": 2669
+        }
+      ]
+    }
+  ]
+}

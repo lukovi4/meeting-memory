@@ -1,0 +1,28 @@
+{
+  "uuid": "HCGWTGv2sIm/SksHxc2Kjg==",
+  "id": 84892060755,
+  "host_email": "mia.hoffmann@lumen.example",
+  "topic": "Q1 budget",
+  "start_time": "2026-01-14T07:30:00Z",
+  "duration": 16,
+  "timezone": "Europe/Berlin",
+  "transcript_language": "English",
+  "participants": [
+    {
+      "Name (Original Name)": "Mia Hoffmann",
+      "User Email": "mia.hoffmann@lumen.example",
+      "Join Time": "01/14/2026 08:30:01 AM",
+      "Leave Time": "01/14/2026 08:45:25 AM",
+      "Duration (Minutes)": "16",
+      "Guest": "No"
+    },
+    {
+      "Name (Original Name)": "Victor H.",
+      "User Email": "",
+      "Join Time": "01/14/2026 08:30:38 AM",
+      "Leave Time": "01/14/2026 08:45:26 AM",
+      "Duration (Minutes)": "15",
+      "Guest": "Yes"
+    }
+  ]
+}

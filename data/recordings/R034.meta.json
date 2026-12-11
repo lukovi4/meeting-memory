@@ -1,0 +1,52 @@
+{
+  "uuid": "u8UR7IZkiYHOK79EPsPGsQ==",
+  "id": 87858931660,
+  "host_email": "olga.petrova@lumen.example",
+  "topic": "Harbor architecture review",
+  "start_time": "2025-02-19T13:00:00Z",
+  "duration": 60,
+  "timezone": "Europe/Berlin",
+  "transcript_language": "English",
+  "participants": [
+    {
+      "Name (Original Name)": "Olga Petrova",
+      "User Email": "olga.petrova@lumen.example",
+      "Join Time": "02/19/2025 02:00:03 PM",
+      "Leave Time": "02/19/2025 02:59:48 PM",
+      "Duration (Minutes)": "60",
+      "Guest": "No"
+    },
+    {
+      "Name (Original Name)": "Ivan Sokolov",
+      "User Email": "ivan.sokolov@lumen.example",
+      "Join Time": "02/19/2025 02:00:42 PM",
+      "Leave Time": "02/19/2025 02:59:59 PM",
+      "Duration (Minutes)": "60",
+      "Guest": "No"
+    },
+    {
+      "Name (Original Name)": "Lukas Braun",
+      "User Email": "lukas.braun@lumen.example",
+      "Join Time": "02/19/2025 02:00:25 PM",
+      "Leave Time": "02/19/2025 02:59:47 PM",
+      "Duration (Minutes)": "60",
+      "Guest": "No"
+    },
+    {
+      "Name (Original Name)": "Sergei Volkov",
+      "User Email": "sergei.volkov@lumen.example",
+      "Join Time": "02/19/2025 02:00:36 PM",
+      "Leave Time": "02/19/2025 02:59:57 PM",
+      "Duration (Minutes)": "60",
+      "Guest": "No"
+    },
+    {
+      "Name (Original Name)": "Hannah Klein",
+      "User Email": "hannah.klein@lumen.example",
+      "Join Time": "02/19/2025 02:01:13 PM",
+      "Leave Time": "02/19/2025 02:59:45 PM",
+      "Duration (Minutes)": "59",
+      "Guest": "No"
+    }
+  ]
+}

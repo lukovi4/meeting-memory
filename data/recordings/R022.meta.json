@@ -1,0 +1,36 @@
+{
+  "uuid": "OT+wRy345gqOPvVJRuXliw==",
+  "id": 83375484329,
+  "host_email": "paul.meyer@lumen.example",
+  "topic": "Tidemark Freight onboarding",
+  "start_time": "2024-11-06T09:00:00Z",
+  "duration": 40,
+  "timezone": "Europe/Berlin",
+  "transcript_language": "English",
+  "participants": [
+    {
+      "Name (Original Name)": "Paul Meyer",
+      "User Email": "paul.meyer@lumen.example",
+      "Join Time": "11/06/2024 10:00:04 AM",
+      "Leave Time": "11/06/2024 10:39:52 AM",
+      "Duration (Minutes)": "40",
+      "Guest": "No"
+    },
+    {
+      "Name (Original Name)": "Sara Costa",
+      "User Email": "sara.costa@lumen.example",
+      "Join Time": "11/06/2024 10:00:47 AM",
+      "Leave Time": "11/06/2024 10:39:47 AM",
+      "Duration (Minutes)": "40",
+      "Guest": "No"
+    },
+    {
+      "Name (Original Name)": "Ingrid Solberg",
+      "User Email": "ingrid.solberg@tidemark-freight.example",
+      "Join Time": "11/06/2024 10:00:48 AM",
+      "Leave Time": "11/06/2024 10:39:43 AM",
+      "Duration (Minutes)": "39",
+      "Guest": "Yes"
+    }
+  ]
+}

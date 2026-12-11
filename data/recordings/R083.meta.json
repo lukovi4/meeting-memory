@@ -1,0 +1,62 @@
+{
+  "id": "MSoGvUS7YbEUeHBbXbBmcIY7AUI536epJ0F8BVra3iy44IDU0KW9fP3wwcaGQ4JBfKcxKxHZJ0Nl1xP",
+  "subject": "Acme budget check-in",
+  "organizer": {
+    "upn": "anna.smith@lumen.example",
+    "identity": {
+      "user": {
+        "displayName": "Anna Smith"
+      }
+    }
+  },
+  "startDateTime": "2026-01-20T10:00:00Z",
+  "endDateTime": "2026-01-20T10:30:30Z",
+  "spokenLanguage": "en-US",
+  "attendanceRecords": [
+    {
+      "identity": {
+        "displayName": "Anna Smith"
+      },
+      "emailAddress": "anna.smith@lumen.example",
+      "role": "Organizer",
+      "totalAttendanceInSeconds": 1827,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2026-01-20T10:00:01Z",
+          "leaveDateTime": "2026-01-20T10:30:28Z",
+          "durationInSeconds": 1827
+        }
+      ]
+    },
+    {
+      "identity": {
+        "displayName": "Laura Chen"
+      },
+      "emailAddress": "laura.chen@acme.example",
+      "role": "Attendee",
+      "totalAttendanceInSeconds": 1811,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2026-01-20T10:00:06Z",
+          "leaveDateTime": "2026-01-20T10:30:17Z",
+          "durationInSeconds": 1811
+        }
+      ]
+    },
+    {
+      "identity": {
+        "displayName": "Tom Reed"
+      },
+      "emailAddress": "tom.reed@acme.example",
+      "role": "Attendee",
+      "totalAttendanceInSeconds": 1779,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2026-01-20T10:00:36Z",
+          "leaveDateTime": "2026-01-20T10:30:15Z",
+          "durationInSeconds": 1779
+        }
+      ]
+    }
+  ]
+}

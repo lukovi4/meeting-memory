@@ -1,0 +1,2037 @@
+WEBVTT
+
+1
+00:00:11.000 --> 00:00:17.756
+Hannah Klein: Hi everyone, can you all hear me okay?
+
+2
+00:00:17.876 --> 00:00:31.629
+Hannah Klein: I think the sound is fine on my side, but tell me if it cuts out.
+
+3
+00:00:32.115 --> 00:00:35.553
+Olga Petrova: Loud and clear, Hannah.
+
+4
+00:00:36.385 --> 00:00:52.716
+Anna Smith: Yep, hear you fine. Just let me move to a quieter corner, the office is a bit noisy today.
+
+5
+00:00:54.073 --> 00:01:08.685
+Hannah Klein: No rush, Anna. Ben, Sergei, Elena, I see you all joined. Ivan, are you here as well?
+
+6
+00:01:09.502 --> 00:01:20.675
+Ivan Sokolov: Yeah, I'm here. Sorry, I was fighting with my headphones for a minute.
+
+7
+00:01:21.340 --> 00:01:34.233
+Ben Carter: Morning from my side, even though it's already afternoon for most of you, I guess.
+
+8
+00:01:35.050 --> 00:01:40.087
+Hannah Klein: Ha, right. Okay, thanks for coming.
+
+9
+00:01:40.207 --> 00:01:55.559
+Hannah Klein: This is the Harbor demo day, and the whole idea is to show sales what we've actually been
+
+10
+00:01:55.679 --> 00:02:04.274
+Hannah Klein: building, so you can stop guessing from the release notes.
+
+11
+00:02:05.007 --> 00:02:17.900
+Anna Smith: Honestly, I've been waiting for this. Everything I know about Harbor comes from hallway chats.
+
+12
+00:02:18.377 --> 00:02:24.393
+Hannah Klein: Ha, then you're in the right place.
+
+13
+00:02:25.107 --> 00:02:39.599
+Hannah Klein: That's exactly the problem we want to fix. So here is how I'd like to run it.
+
+14
+00:02:39.719 --> 00:02:52.611
+Hannah Klein: Olga will start with the architecture, so everyone has the same picture in their heads.
+
+15
+00:02:53.926 --> 00:02:58.963
+Ben Carter: Same for me, to be fair.
+
+16
+00:02:59.083 --> 00:03:17.873
+Ben Carter: I mostly learn what shipped when a customer mentions it, which is a strange way to find out about our own product,
+
+17
+00:03:17.993 --> 00:03:23.150
+Ben Carter: and I'd like that to change.
+
+18
+00:03:23.783 --> 00:03:38.275
+Hannah Klein: Then Ivan will show the fast export, and Elena will show the reports on the data side.
+
+19
+00:03:38.395 --> 00:03:49.569
+Hannah Klein: After that we open the floor, and sales can ask whatever they like.
+
+20
+00:03:50.675 --> 00:04:02.709
+Ben Carter: Can we interrupt during the demo, or should we save questions for the end?
+
+21
+00:04:03.292 --> 00:04:17.784
+Hannah Klein: Interrupt, please. If something is unclear in the middle, it will be unclear at the end too.
+
+22
+00:04:17.904 --> 00:04:29.078
+Hannah Klein: Just say my name or the speaker's name, and we'll sort it out.
+
+23
+00:04:29.842 --> 00:04:41.875
+Olga Petrova: Fine with me. I prefer questions in the middle anyway, it keeps me honest.
+
+24
+00:04:43.091 --> 00:04:44.810
+Hannah Klein: Okay, noted.
+
+25
+00:04:45.321 --> 00:04:55.515
+Hannah Klein: Great. Quick reminder of what Harbor is, for anyone who needs it.
+
+26
+00:04:55.635 --> 00:05:15.404
+Hannah Klein: It's the reports and exports service of Lumen, the part of the platform where customers pull their data out and look at it.
+
+27
+00:05:15.835 --> 00:05:32.046
+Hannah Klein: The team has been working on it for a long time, and this is the first time we put
+
+28
+00:05:32.166 --> 00:05:43.340
+Hannah Klein: it in front of sales properly. So be kind, but also be honest.
+
+29
+00:05:44.616 --> 00:05:56.649
+Sergei Volkov: I'll just listen for now, but I'm ready when the limits questions come up.
+
+30
+00:05:57.192 --> 00:06:09.225
+Hannah Klein: Thanks, Sergei. Okay, Olga, I'm handing over to you. Can you share your screen?
+
+31
+00:06:09.705 --> 00:06:24.317
+Olga Petrova: Sure, one second. Let me find the right window. I have too many tabs open, as usual.
+
+32
+00:06:25.395 --> 00:06:33.991
+Hannah Klein: We can see your browser, but not the diagram yet.
+
+33
+00:06:34.636 --> 00:06:45.809
+Olga Petrova: Right, now it should be there. Can you see the boxes and arrows?
+
+34
+00:06:46.343 --> 00:06:49.782
+Hannah Klein: Yes, perfect, it's showing.
+
+35
+00:06:51.222 --> 00:06:52.941
+Olga Petrova: Okay, good.
+
+36
+00:06:53.904 --> 00:07:05.817
+Olga Petrova: Okay. So, let me start with the big picture, and I'll keep it simple,
+
+37
+00:07:05.937 --> 00:07:16.991
+Olga Petrova: because I know most of you don't want the internals of every queue.
+
+38
+00:07:17.111 --> 00:07:26.445
+Olga Petrova: Harbor is a separate service next to the main Lumen platform.
+
+39
+00:07:26.565 --> 00:07:41.177
+Olga Petrova: It doesn't live inside the platform code, and that was a deliberate choice from the very beginning.
+
+40
+00:07:42.024 --> 00:07:48.041
+Ben Carter: Why separate? Was it a performance thing?
+
+41
+00:07:49.432 --> 00:07:55.328
+Olga Petrova: Partly, yes. Reports and exports are heavy.
+
+42
+00:07:55.448 --> 00:08:10.800
+Olga Petrova: When someone asks for a big export, you don't want that to slow down everybody else who is
+
+43
+00:08:10.920 --> 00:08:15.957
+Olga Petrova: just clicking around in their workspace.
+
+44
+00:08:16.077 --> 00:08:27.251
+Olga Petrova: So Harbor gets its own resources and can be scaled on its own.
+
+45
+00:08:28.672 --> 00:08:32.110
+Ben Carter: Okay, that makes sense.
+
+46
+00:08:32.952 --> 00:08:46.704
+Anna Smith: So if a customer runs a giant export, the rest of their team doesn't feel it?
+
+47
+00:08:47.867 --> 00:09:02.479
+Olga Petrova: That's the goal, Anna, yes. The platform stays responsive, and Harbor does the heavy lifting somewhere else.
+
+48
+00:09:02.782 --> 00:09:05.240
+Olga Petrova: Now, the flow.
+
+49
+00:09:05.360 --> 00:09:21.571
+Olga Petrova: On the left side of the diagram you have the platform, which keeps producing data about what the teams
+
+50
+00:09:21.691 --> 00:09:26.728
+Olga Petrova: do: seats, groups, admin actions, usage.
+
+51
+00:09:26.848 --> 00:09:43.059
+Olga Petrova: That data flows into Harbor through a feed, and Harbor keeps its own copy in a store that's shaped
+
+52
+00:09:43.179 --> 00:09:47.477
+Olga Petrova: for reading, not for editing.
+
+53
+00:09:47.953 --> 00:09:57.408
+Ivan Sokolov: That's the part that matters most for speed, by the way.
+
+54
+00:09:58.458 --> 00:10:04.355
+Olga Petrova: Exactly, and Ivan will get to it.
+
+55
+00:10:04.475 --> 00:10:20.686
+Olga Petrova: The key idea is that a report should never have to go back and bother the live platform database.
+
+56
+00:10:20.806 --> 00:10:25.963
+Olga Petrova: It reads from Harbor's own store.
+
+57
+00:10:26.622 --> 00:10:39.515
+Sergei Volkov: Which also helps with the stability side, because then we're not hammering the main database.
+
+58
+00:10:40.548 --> 00:10:57.618
+Olga Petrova: Right, thanks Sergei. Next box. When a user asks for an export, the request goes through the API layer first.
+
+59
+00:10:57.738 --> 00:11:14.809
+Olga Petrova: That layer checks who they are and what they're allowed to see, and then it doesn't do the work itself.
+
+60
+00:11:14.929 --> 00:11:20.945
+Olga Petrova: It puts a job on a queue.
+
+61
+00:11:22.043 --> 00:11:31.497
+Ben Carter: So the user doesn't just sit there waiting with a spinner?
+
+62
+00:11:32.559 --> 00:11:33.299
+Olga Petrova: No.
+
+63
+00:11:33.419 --> 00:11:48.770
+Olga Petrova: They get an answer straight away that the export has started, and the work happens in the background.
+
+64
+00:11:48.890 --> 00:11:59.205
+Olga Petrova: They can come back, or they get a notification when it's ready.
+
+65
+00:11:59.873 --> 00:12:05.770
+Hannah Klein: I think that's worth repeating for sales.
+
+66
+00:12:05.890 --> 00:12:17.923
+Hannah Klein: The customer doesn't have to keep a browser tab open while the export runs.
+
+67
+00:12:19.355 --> 00:12:29.549
+Olga Petrova: Yes, good point, Hannah. Then in the middle you see the workers.
+
+68
+00:12:29.669 --> 00:12:45.880
+Olga Petrova: These are small processes that pick jobs off the queue. A big job doesn't go to just one worker.
+
+69
+00:12:46.000 --> 00:12:58.893
+Olga Petrova: It gets split into parts, and several workers handle the parts at the same time.
+
+70
+00:12:59.694 --> 00:13:09.149
+Anna Smith: Like splitting a big pile of paper between a few people.
+
+71
+00:13:10.183 --> 00:13:16.939
+Olga Petrova: That's a perfect way to put it, yes.
+
+72
+00:13:17.059 --> 00:13:29.092
+Olga Petrova: And then the parts get stitched back together into one file at the end.
+
+73
+00:13:30.407 --> 00:13:45.879
+Elena Popova: And that's where my side connects, because the same read store also feeds the reports I'll show later.
+
+74
+00:13:46.963 --> 00:13:54.579
+Olga Petrova: Correct, Elena. Same store, two ways of using it.
+
+75
+00:13:54.699 --> 00:14:10.170
+Olga Petrova: One for files that people download, and one for the screens where people look at charts and tables.
+
+76
+00:14:10.480 --> 00:14:21.654
+Ben Carter: Where does the finished file go? Does it just sit on the server?
+
+77
+00:14:23.083 --> 00:14:30.699
+Olga Petrova: It goes into storage that's separate from the workers.
+
+78
+00:14:30.819 --> 00:14:48.749
+Olga Petrova: The user gets a link to it, and the link is protected, so only people who are allowed to see that
+
+79
+00:14:48.869 --> 00:14:52.307
+Olga Petrova: data can open it.
+
+80
+00:14:53.028 --> 00:15:02.483
+Ben Carter: Okay, that's the kind of detail customers' security teams ask about.
+
+81
+00:15:02.939 --> 00:15:14.113
+Olga Petrova: I assumed so. Anything that touches permissions we tried to take very seriously.
+
+82
+00:15:15.565 --> 00:15:28.458
+Anna Smith: Can I ask something possibly naive? How is this different from what customers had before?
+
+83
+00:15:29.590 --> 00:15:43.223
+Olga Petrova: Not naive at all. Before, exports were built in one long run inside a single process,
+
+84
+00:15:43.343 --> 00:15:54.397
+Olga Petrova: one piece after another, and everything was read from the busy live data.
+
+85
+00:15:54.517 --> 00:16:08.269
+Olga Petrova: It worked, but it was slow, and a really big export could simply fall over halfway.
+
+86
+00:16:08.674 --> 00:16:17.269
+Ivan Sokolov: I can confirm, I've watched those fall over. Not fun.
+
+87
+00:16:17.856 --> 00:16:19.575
+Olga Petrova: Same here.
+
+88
+00:16:20.255 --> 00:16:38.185
+Olga Petrova: Right. So the new design fixes both. Work is split up, and the data comes from a store built for reading.
+
+89
+00:16:38.305 --> 00:16:50.339
+Olga Petrova: And if one part fails, only that part gets retried, not the whole thing.
+
+90
+00:16:50.792 --> 00:16:58.528
+Anna Smith: That sounds like a very practical story to tell.
+
+91
+00:16:59.541 --> 00:17:12.434
+Anna Smith: Oh, that's a nice thing to tell a customer. It doesn't start from the beginning.
+
+92
+00:17:13.654 --> 00:17:22.249
+Olga Petrova: Exactly. That's a real benefit, not just an engineering nicety.
+
+93
+00:17:22.883 --> 00:17:40.074
+Hannah Klein: Olga, maybe one more minute on how Harbor talks to the outside world, because sales will hear about the API.
+
+94
+00:17:41.352 --> 00:17:54.125
+Olga Petrova: Sure. Besides the web screens, everything Harbor can do is also available over the API.
+
+95
+00:17:54.245 --> 00:18:06.158
+Olga Petrova: So a customer's own team can ask for an export from their own tools,
+
+96
+00:18:06.278 --> 00:18:14.873
+Olga Petrova: on a schedule if they want, without anyone clicking anything.
+
+97
+00:18:15.927 --> 00:18:22.804
+Ben Carter: And that goes through the same permission checks?
+
+98
+00:18:23.206 --> 00:18:26.524
+Olga Petrova: The same ones, yes.
+
+99
+00:18:26.644 --> 00:18:42.115
+Olga Petrova: Whatever you could do in the interface, you can do over the API, nothing more and nothing less.
+
+100
+00:18:42.886 --> 00:18:56.638
+Sergei Volkov: And the limits apply in the same way, which I'll explain when we get to that.
+
+101
+00:18:57.668 --> 00:19:06.263
+Olga Petrova: Yes, thanks, Sergei. I don't want to steal your topic.
+
+102
+00:19:07.653 --> 00:19:17.107
+Hannah Klein: Good. Any more questions on the architecture before we move on?
+
+103
+00:19:18.081 --> 00:19:24.957
+Anna Smith: Not from me. It's clearer than I expected.
+
+104
+00:19:25.539 --> 00:19:41.011
+Ben Carter: I'm fine for now. I might come back to the permissions piece when we talk about single sign-on.
+
+105
+00:19:42.214 --> 00:19:47.371
+Olga Petrova: That's fair, those two are connected.
+
+106
+00:19:47.733 --> 00:20:05.783
+Ivan Sokolov: Olga, one thing you forgot, I think. The part about the result files being kept in parts until the last moment.
+
+107
+00:20:06.208 --> 00:20:11.245
+Olga Petrova: Oh, yes, thank you Ivan. Right.
+
+108
+00:20:11.365 --> 00:20:24.998
+Olga Petrova: The parts are kept separately until all of them are done, and only then they're merged.
+
+109
+00:20:25.118 --> 00:20:36.291
+Olga Petrova: That's also why we can restart a single part without touching the rest.
+
+110
+00:20:37.327 --> 00:20:46.662
+Hannah Klein: Can I add something for the sales side while it's fresh?
+
+111
+00:20:46.782 --> 00:21:02.993
+Hannah Klein: When you explain this to a customer, please don't start with queues and workers. Start with what they feel.
+
+112
+00:21:03.113 --> 00:21:15.885
+Hannah Klein: Exports don't block the rest of their team, they don't have to sit and watch,
+
+113
+00:21:16.005 --> 00:21:32.336
+Hannah Klein: and if something breaks it doesn't start over. The architecture is the reason, but the benefit is the story.
+
+114
+00:21:33.337 --> 00:21:43.651
+Ivan Sokolov: And it's what makes my demo possible, so I wanted it said.
+
+115
+00:21:44.140 --> 00:21:50.896
+Olga Petrova: Ha, noted. Okay, I think that's the picture.
+
+116
+00:21:51.016 --> 00:22:08.946
+Olga Petrova: Harbor is its own service, it reads from its own store, it does heavy work in the background with several workers
+
+117
+00:22:09.066 --> 00:22:15.083
+Olga Petrova: at once, and the platform stays untouched.
+
+118
+00:22:15.702 --> 00:22:30.194
+Ben Carter: Can I just check I've understood the idea, in my own words? Harbor is its own service.
+
+119
+00:22:30.314 --> 00:22:42.227
+Ben Carter: It keeps a copy of the data in a form that's easy to read.
+
+120
+00:22:42.347 --> 00:22:52.541
+Ben Carter: When someone asks for something big, the job is cut into pieces,
+
+121
+00:22:52.661 --> 00:23:05.434
+Ben Carter: several workers do the pieces together, and the platform people are working in stays quiet.
+
+122
+00:23:05.554 --> 00:23:14.149
+Ben Carter: Did I get that right, or did I miss something?
+
+123
+00:23:14.946 --> 00:23:19.983
+Hannah Klein: That's a clean summary. Thanks, Olga.
+
+124
+00:23:20.103 --> 00:23:33.855
+Hannah Klein: I'll take a moment to say, if anyone gets lost later, come back to that sentence.
+
+125
+00:23:34.908 --> 00:23:39.206
+Olga Petrova: Feel free to quote me.
+
+126
+00:23:40.496 --> 00:23:52.529
+Hannah Klein: Okay then. Ivan, you're up. Should I stop sharing or will you take over?
+
+127
+00:23:53.239 --> 00:24:01.834
+Ivan Sokolov: I'll take over. Hannah, you can stop, then I'll start.
+
+128
+00:24:03.073 --> 00:24:06.511
+Hannah Klein: Done. It's all yours.
+
+129
+00:24:07.036 --> 00:24:19.929
+Ivan Sokolov: Thanks. Sharing now. Can you see a terminal, or is it just a blank window?
+
+130
+00:24:20.706 --> 00:24:26.723
+Anna Smith: I see a dark window with text.
+
+131
+00:24:27.255 --> 00:24:42.727
+Ivan Sokolov: Good, that's the one. Hold on, let me make the font bigger, I know this is unreadable otherwise.
+
+132
+00:24:43.093 --> 00:24:45.672
+Hannah Klein: Take your time.
+
+133
+00:24:46.352 --> 00:24:52.368
+Ben Carter: Bigger is better, yes. I was squinting.
+
+134
+00:24:53.352 --> 00:24:55.071
+Ivan Sokolov: Better now?
+
+135
+00:24:56.201 --> 00:24:57.921
+Ben Carter: Much better.
+
+136
+00:24:59.025 --> 00:24:59.765
+Ivan Sokolov: Okay.
+
+137
+00:24:59.885 --> 00:25:16.955
+Ivan Sokolov: What you're looking at is a real run against a test workspace that has a lot of activity in it,
+
+138
+00:25:17.075 --> 00:25:21.253
+Ivan Sokolov: a full month of it.
+
+139
+00:25:21.373 --> 00:25:36.844
+Ivan Sokolov: Nothing is faked and nothing is cached in advance, I wanted that to be clear before I start.
+
+140
+00:25:37.159 --> 00:25:43.176
+Hannah Klein: Good, that's important for sales to know.
+
+141
+00:25:43.754 --> 00:25:56.527
+Ivan Sokolov: Yes. I know how these demos sometimes work, where everything was prepared the night before,
+
+142
+00:25:56.647 --> 00:26:05.981
+Ivan Sokolov: so I'd like nobody in this room to wonder about that.
+
+143
+00:26:06.101 --> 00:26:22.432
+Ivan Sokolov: This is a normal run against a normal test workspace, started from nothing, in front of all of you.
+
+144
+00:26:22.984 --> 00:26:33.178
+Ivan Sokolov: So I'm going to ask for the export of the whole month,
+
+145
+00:26:33.298 --> 00:26:45.332
+Ivan Sokolov: all the events, all the groups, everything in the workspace. I'll hit enter now.
+
+146
+00:26:46.619 --> 00:26:47.478
+Ben Carter: Already?
+
+147
+00:26:48.844 --> 00:27:06.774
+Ivan Sokolov: Already. See, the job got accepted straight away, and here is its identifier. Now the workers are picking up the parts.
+
+148
+00:27:06.894 --> 00:27:12.051
+Ivan Sokolov: These lines are the parts starting.
+
+149
+00:27:13.238 --> 00:27:19.254
+Anna Smith: They're all starting at the same time?
+
+150
+00:27:19.574 --> 00:27:35.045
+Ivan Sokolov: Yes, that's the splitting Olga talked about. Each line is a part, and they're running side by side.
+
+151
+00:27:35.595 --> 00:27:40.752
+Elena Popova: The lines are scrolling really fast.
+
+152
+00:27:42.080 --> 00:27:57.552
+Ivan Sokolov: They are. Give it a moment, the whole point is that you shouldn't have time to get coffee.
+
+153
+00:27:58.277 --> 00:28:05.153
+Olga Petrova: Ivan, tell them what they used to wait.
+
+154
+00:28:06.319 --> 00:28:21.670
+Ivan Sokolov: Right, I was about to. So before this change, an export like this ran as one long process.
+
+155
+00:28:21.790 --> 00:28:38.861
+Ivan Sokolov: You started it, and then you went and did something else, and you checked back later, hoping it hadn't died.
+
+156
+00:28:38.981 --> 00:28:44.138
+Ivan Sokolov: Today you can just watch it.
+
+157
+00:28:45.030 --> 00:28:59.522
+Ivan Sokolov: Okay, it's merging the parts now. This line is the stitching step. And, there. It says done.
+
+158
+00:28:59.642 --> 00:29:09.097
+Ivan Sokolov: A full month export now takes four minutes instead of forty.
+
+159
+00:29:09.712 --> 00:29:13.150
+Anna Smith: Wait, say that again?
+
+160
+00:29:13.530 --> 00:29:29.860
+Ivan Sokolov: Four minutes instead of forty. That's the same data, the same file contents, just built in a different way.
+
+161
+00:29:31.159 --> 00:29:44.052
+Anna Smith: That's incredible. Sorry, I need a second. I've heard customers complain about this for ages.
+
+162
+00:29:44.926 --> 00:29:48.364
+Ivan Sokolov: Take a second, sure.
+
+163
+00:29:49.276 --> 00:30:01.309
+Ben Carter: Is the file the same format as before? Does anything change on their side?
+
+164
+00:30:01.717 --> 00:30:13.630
+Ivan Sokolov: Same format. I opened both of them side by side while I was testing,
+
+165
+00:30:13.750 --> 00:30:23.205
+Ivan Sokolov: and they match, so nobody has to change their own scripts.
+
+166
+00:30:24.356 --> 00:30:31.972
+Anna Smith: I'm thinking about how customers talk about this today.
+
+167
+00:30:32.092 --> 00:30:43.146
+Anna Smith: They don't say the export is slow, they say they plan around it.
+
+168
+00:30:43.266 --> 00:30:54.320
+Anna Smith: They start it before lunch, or they leave it running overnight and hope.
+
+169
+00:30:54.440 --> 00:31:14.209
+Anna Smith: So if the wait stops being something you plan your day around, that changes how people use the data at all, I think.
+
+170
+00:31:14.865 --> 00:31:22.601
+Ben Carter: That's the kind of thing they always worry about.
+
+171
+00:31:23.371 --> 00:31:24.970
+Ivan Sokolov: Of course.
+
+172
+00:31:25.090 --> 00:31:41.421
+Ivan Sokolov: Let me open the file quickly so you can see it's a normal file and not some demo trick.
+
+173
+00:31:41.964 --> 00:31:56.576
+Hannah Klein: While it opens, can I ask something? Does the time depend on how big the workspace is?
+
+174
+00:31:57.988 --> 00:32:09.042
+Ivan Sokolov: It does, naturally. A smaller workspace is faster, a bigger one takes longer.
+
+175
+00:32:09.162 --> 00:32:26.353
+Ivan Sokolov: What I showed is a realistic heavy case, so I'd call it the number to remember, not the best case.
+
+176
+00:32:27.135 --> 00:32:40.767
+Olga Petrova: I'd add one more reason to be careful, since I know how these things get repeated.
+
+177
+00:32:40.887 --> 00:32:53.660
+Olga Petrova: A demo workspace is tidy. Real customers have messy data, odd history and unusual setups.
+
+178
+00:32:53.780 --> 00:33:03.974
+Olga Petrova: Ivan's run is honest, but it is one picture of the speed,
+
+179
+00:33:04.094 --> 00:33:15.268
+Olga Petrova: and the real result for any single customer can look a bit different.
+
+180
+00:33:16.747 --> 00:33:21.044
+Hannah Klein: Good, that's the honest framing.
+
+181
+00:33:21.675 --> 00:33:37.027
+Ivan Sokolov: And I'd rather under-promise. The speed also depends on how busy the whole system is at that moment,
+
+182
+00:33:37.147 --> 00:33:45.742
+Ivan Sokolov: so I wouldn't tell a customer it's always exactly this.
+
+183
+00:33:47.198 --> 00:33:59.231
+Anna Smith: Understood. I'd say it's a big improvement and let you give the exact figures.
+
+184
+00:34:00.275 --> 00:34:03.713
+Ivan Sokolov: That works for me.
+
+185
+00:34:04.860 --> 00:34:23.650
+Sergei Volkov: Right, and the parallel part is exactly why we have limits, so people don't all start giant jobs at the same time.
+
+186
+00:34:23.770 --> 00:34:27.208
+Sergei Volkov: I'll get to that.
+
+187
+00:34:27.917 --> 00:34:45.107
+Ivan Sokolov: Yes, those two go together. Okay, file's open. It's just the rows, with the columns in the order people expect.
+
+188
+00:34:45.623 --> 00:34:51.640
+Anna Smith: It looks very ordinary, which is great.
+
+189
+00:34:52.850 --> 00:34:54.569
+Hannah Klein: Ordinary wins.
+
+190
+00:34:55.034 --> 00:35:04.489
+Ivan Sokolov: Ordinary is the goal, honestly. Fast, and boring on the outside.
+
+191
+00:35:05.817 --> 00:35:18.590
+Ben Carter: Ivan, can I try something? What if the export fails halfway, like you said earlier?
+
+192
+00:35:18.710 --> 00:35:23.008
+Ben Carter: Can you show a retry?
+
+193
+00:35:23.590 --> 00:35:30.347
+Ivan Sokolov: I can show it in a simplified way.
+
+194
+00:35:30.467 --> 00:35:40.661
+Ivan Sokolov: I'll stop one of the workers on purpose while a job runs.
+
+195
+00:35:40.781 --> 00:35:47.657
+Ivan Sokolov: Give me a second to set it up.
+
+196
+00:35:48.959 --> 00:35:51.538
+Hannah Klein: Take your time.
+
+197
+00:35:52.283 --> 00:36:06.895
+Ivan Sokolov: Okay, starting another export. And I'm killing this worker now. See, the part is marked as failed.
+
+198
+00:36:08.215 --> 00:36:09.934
+Ben Carter: And then?
+
+199
+00:36:10.836 --> 00:36:25.328
+Ivan Sokolov: And then another worker picks it up. Look, it's started again. The other parts just keep going.
+
+200
+00:36:25.448 --> 00:36:28.027
+Ivan Sokolov: They don't care.
+
+201
+00:36:28.926 --> 00:36:34.084
+Anna Smith: So a customer wouldn't even notice.
+
+202
+00:36:34.599 --> 00:36:49.091
+Ivan Sokolov: They'd probably see it was taking a little bit longer, but they wouldn't have to start over.
+
+203
+00:36:49.211 --> 00:36:51.790
+Ivan Sokolov: That's the difference.
+
+204
+00:36:52.254 --> 00:36:59.990
+Olga Petrova: And that's the retry logic I mentioned, in practice.
+
+205
+00:37:00.502 --> 00:37:16.833
+Ivan Sokolov: Exactly. Okay, it finished. That's really all I wanted to show. Fast, restartable, and the same files as before.
+
+206
+00:37:17.543 --> 00:37:30.436
+Hannah Klein: Thanks, Ivan. That was great. Does anyone have a quick question before Elena takes over?
+
+207
+00:37:31.766 --> 00:37:42.081
+Anna Smith: Just a comment. I'm going to be telling this story for weeks.
+
+208
+00:37:42.914 --> 00:37:47.211
+Ivan Sokolov: Please tell it carefully though.
+
+209
+00:37:48.219 --> 00:37:51.657
+Anna Smith: I will, I promise.
+
+210
+00:37:53.111 --> 00:37:59.987
+Hannah Klein: Okay. Elena, can you take it from here?
+
+211
+00:38:00.414 --> 00:38:07.290
+Elena Popova: Sure, give me a second to open it.
+
+212
+00:38:08.212 --> 00:38:22.824
+Elena Popova: Sure. Let me share my screen. Is this the right window, or do you see my email?
+
+213
+00:38:23.221 --> 00:38:30.956
+Ben Carter: We see a chart with a lot of colours.
+
+214
+00:38:32.057 --> 00:38:40.653
+Elena Popova: Good, that's the correct one. Not my email, thank goodness.
+
+215
+00:38:41.606 --> 00:38:49.342
+Hannah Klein: That would have been a different kind of demo.
+
+216
+00:38:50.292 --> 00:39:03.925
+Elena Popova: Ha, yes. Okay. So, what Ivan showed is about getting the raw data out as files.
+
+217
+00:39:04.045 --> 00:39:21.235
+Elena Popova: What I'll show is the other side, the screens where people look at the data in Harbor without exporting anything.
+
+218
+00:39:21.596 --> 00:39:36.088
+Elena Popova: I'm a data engineer, so my job is mostly making sure that what appears on the screen
+
+219
+00:39:36.208 --> 00:39:40.385
+Elena Popova: is correct and comes quickly.
+
+220
+00:39:40.505 --> 00:39:51.679
+Elena Popova: I'll show a few things, the overview, the breakdowns and the scheduled reports.
+
+221
+00:39:52.173 --> 00:40:06.665
+Elena Popova: This is the overview. At the top you see how the workspace is being used over time.
+
+222
+00:40:06.785 --> 00:40:21.277
+Elena Popova: It's a simple picture, how many people are active, how the activity moves from day to day,
+
+223
+00:40:21.397 --> 00:40:24.835
+Elena Popova: and where it drops.
+
+224
+00:40:25.537 --> 00:40:34.992
+Anna Smith: Is that something a customer's administrator would look at every day?
+
+225
+00:40:35.965 --> 00:40:52.176
+Elena Popova: I think so, yes. Admins love this one, because it answers the question they always get from their managers,
+
+226
+00:40:52.296 --> 00:41:00.032
+Elena Popova: which is whether people are actually using the platform.
+
+227
+00:41:00.725 --> 00:41:09.320
+Anna Smith: Oh, that is exactly what comes up in my calls.
+
+228
+00:41:10.328 --> 00:41:16.225
+Elena Popova: Good, then you'll like the next part.
+
+229
+00:41:16.345 --> 00:41:29.117
+Elena Popova: If I click on a group here, the whole page filters down to that group.
+
+230
+00:41:29.237 --> 00:41:41.271
+Elena Popova: So you can compare one team against another, or look at only one department.
+
+231
+00:41:42.427 --> 00:41:56.059
+Elena Popova: And maybe I should say how I think about these screens, because it explains the choices.
+
+232
+00:41:56.179 --> 00:42:01.217
+Elena Popova: I don't want admins to dig.
+
+233
+00:42:01.337 --> 00:42:18.407
+Elena Popova: If somebody has to build a report from scratch every time, they'll give up and ask for a file instead.
+
+234
+00:42:18.527 --> 00:42:33.139
+Elena Popova: So the screens answer the common questions straight away, and the export is there for everything else.
+
+235
+00:42:33.593 --> 00:42:42.188
+Ben Carter: Does it filter quickly or is there a loading time?
+
+236
+00:42:42.675 --> 00:42:57.167
+Elena Popova: It's quick, because it reads from the same store Olga described, the one that's built for reading.
+
+237
+00:42:57.287 --> 00:43:13.618
+Elena Popova: That's actually why I'm happy about this architecture, I can build screens on top of it that stay responsive.
+
+238
+00:43:15.117 --> 00:43:18.555
+Olga Petrova: Glad to hear it.
+
+239
+00:43:19.193 --> 00:43:33.685
+Elena Popova: Now the breakdowns. Here I can split the activity by seats, by groups, by type of action.
+
+240
+00:43:33.805 --> 00:43:52.714
+Elena Popova: This table is sortable, and every table can be turned into an export with a click, which sends it to Ivan's pipeline.
+
+241
+00:43:53.310 --> 00:44:05.344
+Ivan Sokolov: So the two parts really are connected, you click, and it becomes a job.
+
+242
+00:44:05.886 --> 00:44:23.816
+Elena Popova: Yes, the screen and the export are the same data, so what you see is what you get in the file.
+
+243
+00:44:23.936 --> 00:44:40.267
+Elena Popova: We worked hard on that, because mismatches between a screen and a file generate a lot of support tickets.
+
+244
+00:44:41.012 --> 00:44:43.591
+Anna Smith: I can imagine.
+
+245
+00:44:44.921 --> 00:45:01.991
+Elena Popova: Okay, here's the admin actions view. This one shows who changed what, such as adding people, removing them, changing permissions.
+
+246
+00:45:02.111 --> 00:45:05.549
+Elena Popova: It's useful for audits.
+
+247
+00:45:07.046 --> 00:45:13.922
+Ben Carter: That's the one security teams like, I bet.
+
+248
+00:45:15.022 --> 00:45:22.638
+Elena Popova: They do, they usually ask about it right away.
+
+249
+00:45:22.758 --> 00:45:32.093
+Elena Popova: And you can filter by the person who made the change,
+
+250
+00:45:32.213 --> 00:45:39.948
+Elena Popova: by the type of change, and by time range.
+
+251
+00:45:40.756 --> 00:45:46.773
+Ben Carter: Can I filter by a single person?
+
+252
+00:45:47.234 --> 00:46:02.705
+Elena Popova: Yes, there's the field here. I'll type a name from the test data. And there, only their actions.
+
+253
+00:46:04.093 --> 00:46:19.444
+Ivan Sokolov: While Elena does that, I can add that the audit view is a good example of why we
+
+254
+00:46:19.564 --> 00:46:25.461
+Ivan Sokolov: wanted the exports to match the screens.
+
+255
+00:46:25.581 --> 00:46:37.494
+Ivan Sokolov: When a security team looks at the changes on screen and then exports them,
+
+256
+00:46:37.614 --> 00:46:46.090
+Ivan Sokolov: nobody should have to wonder whether the file is complete.
+
+257
+00:46:46.210 --> 00:47:00.821
+Ivan Sokolov: It's built from the same data, so they can trust the file as much as the screen.
+
+258
+00:47:02.212 --> 00:47:12.526
+Hannah Klein: Elena, how fresh is the data on these screens? Is it live?
+
+259
+00:47:13.214 --> 00:47:19.111
+Elena Popova: It's close to live, but not exactly.
+
+260
+00:47:19.231 --> 00:47:31.144
+Elena Popova: There's a small delay between something happening in the platform and it appearing here,
+
+261
+00:47:31.264 --> 00:47:45.876
+Elena Popova: because the feed has to carry it across. I wouldn't call it instant, I'd call it recent.
+
+262
+00:47:47.142 --> 00:47:54.878
+Hannah Klein: Good, so we describe it as recent, not live.
+
+263
+00:47:55.489 --> 00:47:59.786
+Elena Popova: Yes, that's the accurate word.
+
+264
+00:48:00.398 --> 00:48:01.258
+Hannah Klein: Thanks.
+
+265
+00:48:02.105 --> 00:48:08.981
+Anna Smith: That's helpful to know before a customer asks.
+
+266
+00:48:09.604 --> 00:48:22.377
+Elena Popova: Right, I'd rather you hear it from me now. Okay, the last part, scheduled reports.
+
+267
+00:48:22.497 --> 00:48:32.691
+Elena Popova: Here I set up a report that is built on its own,
+
+268
+00:48:32.811 --> 00:48:46.563
+Elena Popova: for example at the start of every week, and sent to chosen people as a file.
+
+269
+00:48:47.587 --> 00:49:05.517
+Anna Smith: I appreciate that, honestly. The worst thing for me is when a customer asks something simple, I say yes with confidence,
+
+270
+00:49:05.637 --> 00:49:12.393
+Anna Smith: and then the next call reveals a catch.
+
+271
+00:49:12.513 --> 00:49:27.005
+Anna Smith: If I know where the edges are before I speak, I can sound relaxed instead of defensive,
+
+272
+00:49:27.125 --> 00:49:34.861
+Anna Smith: and that makes customers trust the whole story more.
+
+273
+00:49:35.509 --> 00:49:44.105
+Anna Smith: So the admin doesn't need to remember to run it?
+
+274
+00:49:45.294 --> 00:49:58.066
+Elena Popova: Exactly. They set it up once, choose who receives it, and Harbor does the rest.
+
+275
+00:49:58.186 --> 00:50:12.798
+Elena Popova: Under the hood it's using the same fast export path, so the heavy ones don't clog anything.
+
+276
+00:50:13.782 --> 00:50:14.641
+Anna Smith: Lovely.
+
+277
+00:50:15.534 --> 00:50:19.832
+Ivan Sokolov: That's our shared plumbing again.
+
+278
+00:50:21.274 --> 00:50:34.907
+Elena Popova: Yes. And a nice thing about scheduled reports is that they're also available over the API,
+
+279
+00:50:35.027 --> 00:50:46.200
+Elena Popova: so a customer can manage them from their own systems if they prefer.
+
+280
+00:50:46.552 --> 00:50:55.147
+Ben Carter: That might matter later when we talk about single sign-on.
+
+281
+00:50:55.933 --> 00:51:11.404
+Elena Popova: I'd say they're related, since permissions apply everywhere. I'll stay out of that topic, Ben, that's your area.
+
+282
+00:51:11.993 --> 00:51:13.712
+Ben Carter: Fair enough.
+
+283
+00:51:14.488 --> 00:51:28.120
+Elena Popova: I think that's what I wanted to show. Overview, breakdowns, the audit view, and scheduled reports.
+
+284
+00:51:28.240 --> 00:51:37.695
+Elena Popova: Everything reads from the same store, and everything can be exported.
+
+285
+00:51:38.872 --> 00:51:50.905
+Hannah Klein: Thank you, Elena, that was clear. And the screens look good, by the way.
+
+286
+00:51:51.719 --> 00:52:00.315
+Elena Popova: Thanks, I'll pass that to the person who designed them.
+
+287
+00:52:01.137 --> 00:52:05.434
+Sergei Volkov: They're really well done, yes.
+
+288
+00:52:06.228 --> 00:52:18.141
+Hannah Klein: Okay, that finishes the demo part. Everyone has seen what there is to see.
+
+289
+00:52:18.261 --> 00:52:28.575
+Hannah Klein: Let me stop here for a moment before we start the questions.
+
+290
+00:52:30.019 --> 00:52:37.755
+Anna Smith: Can I get water first? A couple of minutes.
+
+291
+00:52:38.535 --> 00:52:47.131
+Hannah Klein: Of course. Let's take a short breather and come back.
+
+292
+00:52:48.040 --> 00:52:53.197
+Anna Smith: Thank you, I'll be right back.
+
+293
+00:52:53.590 --> 00:52:59.606
+Ben Carter: Same here, I'll top up my tea.
+
+294
+00:53:00.634 --> 00:53:14.387
+Hannah Klein: No problem. Olga, Ivan, Elena, thanks again, that's a strong demo. I think people liked it.
+
+295
+00:53:15.348 --> 00:53:23.943
+Olga Petrova: Glad it went well. I was worried about the diagram.
+
+296
+00:53:24.593 --> 00:53:38.345
+Hannah Klein: The diagram was fine. I'd even say it was the best part to set the scene.
+
+297
+00:53:38.824 --> 00:53:45.700
+Ivan Sokolov: Don't tell her that, her ego will grow.
+
+298
+00:53:46.639 --> 00:53:49.218
+Olga Petrova: Too late, Ivan.
+
+299
+00:53:50.523 --> 00:54:01.696
+Anna Smith: Okay, I'm back. Sorry, the kettle took forever, and then the phone rang.
+
+300
+00:54:03.144 --> 00:54:16.897
+Hannah Klein: No worries, we only waited for Ben a bit longer. Ben, are you back as well?
+
+301
+00:54:17.253 --> 00:54:20.691
+Ben Carter: Here, yes. Tea secured.
+
+302
+00:54:21.993 --> 00:54:38.204
+Hannah Klein: Great. Now the second half. This is sales' time, so Anna, Ben, whatever you want to ask, go ahead.
+
+303
+00:54:38.324 --> 00:54:44.340
+Hannah Klein: Anna, I think you had something ready.
+
+304
+00:54:45.129 --> 00:54:51.025
+Anna Smith: I do. And it's the obvious one.
+
+305
+00:54:51.145 --> 00:55:03.059
+Anna Smith: After seeing all this, my question is when I can show Harbor to Acme.
+
+306
+00:55:03.179 --> 00:55:16.811
+Anna Smith: They've been asking me about this for a long time, and every time I say soon,
+
+307
+00:55:16.931 --> 00:55:22.948
+Anna Smith: I feel a little worse about it.
+
+308
+00:55:23.538 --> 00:55:41.468
+Hannah Klein: I understand that completely, Anna, and I'm glad you asked it straight. Let me answer it as plainly as I can.
+
+309
+00:55:41.588 --> 00:55:57.799
+Hannah Klein: The demo environment that Ivan and Elena just used is stable, and the fast export you saw is real,
+
+310
+00:55:57.919 --> 00:56:10.812
+Hannah Klein: so there's nothing that blocks you from showing it to Acme in a guided session.
+
+311
+00:56:11.953 --> 00:56:20.548
+Anna Smith: In a guided session meaning one of you is there?
+
+312
+00:56:21.406 --> 00:56:33.319
+Hannah Klein: Yes, ideally with Ivan or Elena on the call, at least the first time.
+
+313
+00:56:33.439 --> 00:56:41.914
+Hannah Klein: I don't want you to be alone with the terminal.
+
+314
+00:56:42.034 --> 00:56:51.369
+Hannah Klein: A guided demo means we pick the parts that are strong,
+
+315
+00:56:51.489 --> 00:57:00.944
+Hannah Klein: and we stay honest about the parts that are still recent.
+
+316
+00:57:01.672 --> 00:57:11.986
+Anna Smith: That makes sense. I wouldn't be able to answer technical questions anyway.
+
+317
+00:57:12.348 --> 00:57:21.803
+Ivan Sokolov: Happy to join. Just tell me what they want to see.
+
+318
+00:57:22.886 --> 00:57:33.201
+Anna Smith: What would you suggest I focus on, from what they'd care about?
+
+319
+00:57:34.021 --> 00:57:50.232
+Hannah Klein: From everything Acme has told us, the two things that matter to them are fast exports and single sign-on.
+
+320
+00:57:50.352 --> 00:57:56.249
+Hannah Klein: So I'd build the session around those.
+
+321
+00:57:56.369 --> 00:58:11.840
+Hannah Klein: Start with the export, because the difference is so visible, and then talk about how people sign in.
+
+322
+00:58:12.840 --> 00:58:18.857
+Anna Smith: And the reports, the screens Elena showed?
+
+323
+00:58:19.905 --> 00:58:34.397
+Hannah Klein: Those are a nice extra, but I wouldn't lead with them. Acme hasn't been asking about charts.
+
+324
+00:58:34.517 --> 00:58:51.707
+Hannah Klein: They've been asking about getting their data out quickly and about how their people log in. Keep the story tight.
+
+325
+00:58:52.542 --> 00:59:01.137
+Anna Smith: Okay. Fast exports first, then sign-in. That's easy to remember.
+
+326
+00:59:02.634 --> 00:59:03.494
+Hannah Klein: Exactly.
+
+327
+00:59:04.756 --> 00:59:18.509
+Ben Carter: And I can help with the sign-in part, as long as I know what to say.
+
+328
+00:59:19.465 --> 00:59:30.639
+Hannah Klein: Yes, that's the next question, I think. Anna, anything else before Ben goes?
+
+329
+00:59:31.918 --> 00:59:42.112
+Anna Smith: One more thing. Is there anything I should avoid saying to them?
+
+330
+00:59:42.232 --> 00:59:49.968
+Anna Smith: I don't want to promise something that isn't there.
+
+331
+00:59:51.073 --> 00:59:52.672
+Hannah Klein: Good instinct.
+
+332
+00:59:52.792 --> 01:00:12.441
+Hannah Klein: Don't describe the speed as a guarantee, because it depends on how large the workspace is and on the load at that moment.
+
+333
+01:00:12.561 --> 01:00:25.454
+Hannah Klein: Say it's much faster than before, and let Ivan explain the details if they push.
+
+334
+01:00:26.834 --> 01:00:38.867
+Ivan Sokolov: Yes, please. I'd rather explain it myself than see a number repeated without context.
+
+335
+01:00:39.220 --> 01:00:47.815
+Anna Smith: That's fair. I'll keep it general and bring you in.
+
+336
+01:00:48.791 --> 01:00:53.948
+Hannah Klein: Perfect. Does that answer your question?
+
+337
+01:00:54.333 --> 01:01:01.089
+Anna Smith: It does. Thank you, that's what I needed.
+
+338
+01:01:01.209 --> 01:01:09.804
+Anna Smith: At least I have something to say to them now.
+
+339
+01:01:10.556 --> 01:01:21.730
+Hannah Klein: Good. Ben, over to you. You said you'd come back to single sign-on.
+
+340
+01:01:23.188 --> 01:01:24.047
+Ben Carter: Thanks.
+
+341
+01:01:24.984 --> 01:01:26.583
+Ben Carter: I did.
+
+342
+01:01:26.703 --> 01:01:41.195
+Ben Carter: So, the way I see it, single sign-on is where customers' security and IT teams get involved,
+
+343
+01:01:41.315 --> 01:01:47.211
+Ben Carter: and these people ask very precise questions.
+
+344
+01:01:47.331 --> 01:02:01.823
+Ben Carter: They want to know how users sign in to Harbor, whether it's connected to the company's own
+
+345
+01:02:01.943 --> 01:02:13.976
+Ben Carter: identity system, and what happens when someone leaves the company and loses their account.
+
+346
+01:02:14.872 --> 01:02:26.905
+Ben Carter: Can I get a plain answer on that? Olga, I think this is yours.
+
+347
+01:02:28.131 --> 01:02:40.904
+Olga Petrova: Yes, it's mine. The short version is that Harbor doesn't have its own separate login.
+
+348
+01:02:41.024 --> 01:02:52.937
+Olga Petrova: It sits behind the same single sign-on as the rest of the Lumen platform.
+
+349
+01:02:53.057 --> 01:03:08.528
+Olga Petrova: So if a customer already has it configured for the platform, people reach Harbor through that same door.
+
+350
+01:03:09.062 --> 01:03:15.938
+Ben Carter: So there is no second password to manage?
+
+351
+01:03:17.376 --> 01:03:18.115
+Olga Petrova: None.
+
+352
+01:03:18.235 --> 01:03:36.165
+Olga Petrova: That was one of the reasons we kept Harbor tied to the platform's identity rather than building something on the side.
+
+353
+01:03:36.285 --> 01:03:49.178
+Olga Petrova: It would have been easier for us in some ways, but a nightmare for customers.
+
+354
+01:03:50.616 --> 01:04:03.509
+Ben Carter: That's what I wanted to hear. And when someone is removed from the company system?
+
+355
+01:04:04.003 --> 01:04:12.478
+Olga Petrova: Then they lose access in the platform, and Harbor follows.
+
+356
+01:04:12.598 --> 01:04:28.929
+Olga Petrova: The checks happen at the API layer I described earlier, every time. It doesn't trust an old session indefinitely.
+
+357
+01:04:29.793 --> 01:04:46.983
+Sergei Volkov: And any links to result files are protected in the same way, so an old link doesn't become a hole.
+
+358
+01:04:47.774 --> 01:04:59.807
+Olga Petrova: Right. Thanks, Sergei. The file links aren't just public addresses that anyone can open.
+
+359
+01:05:00.126 --> 01:05:06.883
+Ben Carter: Okay. And what about the permissions inside Harbor?
+
+360
+01:05:07.003 --> 01:05:23.334
+Ben Carter: If a manager can see one group in the platform, can they see only that group in the reports?
+
+361
+01:05:24.192 --> 01:05:36.965
+Olga Petrova: Yes. The report screens and the exports respect the same group visibility as the platform.
+
+362
+01:05:37.085 --> 01:05:47.399
+Olga Petrova: Elena, you filtered by group earlier, maybe you want to add something.
+
+363
+01:05:48.127 --> 01:06:04.338
+Elena Popova: Yes, what I show on the screens is always cut by what the signed-in person is allowed to see.
+
+364
+01:06:04.458 --> 01:06:14.652
+Elena Popova: An admin sees the whole workspace, a group manager sees their group.
+
+365
+01:06:14.772 --> 01:06:31.963
+Elena Popova: It's the same logic for the screens and for the files, I make sure of that in the data layer.
+
+366
+01:06:32.374 --> 01:06:49.564
+Ben Carter: That's a very good answer, because that's literally the question I'm asked most. Does my manager see what he shouldn't.
+
+367
+01:06:50.909 --> 01:07:08.959
+Elena Popova: Yes, and I'd say the honest way to describe it is that Harbor never invents its own permissions. It inherits them.
+
+368
+01:07:09.807 --> 01:07:16.684
+Ben Carter: Inherits. I like that word, I'll use it.
+
+369
+01:07:18.055 --> 01:07:19.774
+Olga Petrova: Please do.
+
+370
+01:07:21.248 --> 01:07:28.004
+Ben Carter: Another question, and maybe this is a trap.
+
+371
+01:07:28.124 --> 01:07:42.736
+Ben Carter: If a customer uses a different identity system than the one we usually see, does Harbor care?
+
+372
+01:07:43.880 --> 01:07:55.794
+Olga Petrova: Not directly. Harbor doesn't talk to the identity system at all, the platform does.
+
+373
+01:07:55.914 --> 01:08:05.248
+Olga Petrova: As long as the platform's sign-in works for them, Harbor works.
+
+374
+01:08:05.368 --> 01:08:19.980
+Olga Petrova: I'd rather not go deeper on the identity side from memory, because that's the platform team's domain.
+
+375
+01:08:21.294 --> 01:08:23.013
+Elena Popova: Makes sense.
+
+376
+01:08:24.296 --> 01:08:32.891
+Ben Carter: That's fair, and honest. I'd rather ask them than guess.
+
+377
+01:08:33.948 --> 01:08:42.424
+Hannah Klein: That's exactly the attitude I'd like everyone to take away.
+
+378
+01:08:42.544 --> 01:08:50.159
+Hannah Klein: Where we are sure, we say it with confidence.
+
+379
+01:08:50.279 --> 01:08:58.754
+Hannah Klein: Where we aren't, we say we'll check and come back.
+
+380
+01:08:58.874 --> 01:09:16.924
+Hannah Klein: Customers remember the people who told them the truth about what's not ready much longer than the ones who promised everything.
+
+381
+01:09:17.881 --> 01:09:30.654
+Hannah Klein: Ben, can I suggest that you note the technical questions Acme might ask about sign-in,
+
+382
+01:09:30.774 --> 01:09:44.527
+Hannah Klein: and we get the platform people to answer them properly before you talk to the customer?
+
+383
+01:09:45.286 --> 01:09:54.741
+Ben Carter: Sure, I'd do that anyway. Better to be prepared than improvise.
+
+384
+01:09:55.723 --> 01:10:09.475
+Anna Smith: And I'll bring it back to Acme. Single sign-on and fast exports. Those are the two.
+
+385
+01:10:09.925 --> 01:10:14.223
+Hannah Klein: Yes. Keep it like that.
+
+386
+01:10:15.225 --> 01:10:17.683
+Ben Carter: One more, Olga.
+
+387
+01:10:17.803 --> 01:10:34.014
+Ben Carter: For the API, if a customer's own tools call Harbor to start an export, how do they sign in?
+
+388
+01:10:34.134 --> 01:10:36.713
+Ben Carter: The same way?
+
+389
+01:10:38.188 --> 01:10:44.084
+Olga Petrova: The same permissions apply, as I said.
+
+390
+01:10:44.204 --> 01:10:58.696
+Olga Petrova: The practical details of how an automated tool identifies itself I'd rather leave to the written documentation,
+
+391
+01:10:58.816 --> 01:11:07.291
+Olga Petrova: so you don't pass on a wrong detail by memory.
+
+392
+01:11:07.411 --> 01:11:14.288
+Olga Petrova: I'll make sure the docs answer it clearly.
+
+393
+01:11:14.742 --> 01:11:26.775
+Ben Carter: Okay, that's reasonable. As long as the docs cover it, I'll point customers there.
+
+394
+01:11:27.235 --> 01:11:28.954
+Olga Petrova: They will.
+
+395
+01:11:30.063 --> 01:11:43.815
+Hannah Klein: Good. I think that covers single sign-on for now. Sergei, you were waiting patiently. Limits, please.
+
+396
+01:11:44.251 --> 01:11:47.569
+Sergei Volkov: Thanks, Hannah. Yes, finally.
+
+397
+01:11:47.689 --> 01:12:04.759
+Sergei Volkov: Okay, so I'm going to talk about limits only in words, because the exact settings depend on the workspace and
+
+398
+01:12:04.879 --> 01:12:16.912
+Sergei Volkov: change over time, and I don't want anyone quoting a figure from this call.
+
+399
+01:12:18.192 --> 01:12:24.948
+Sergei Volkov: There are basically a few kinds of limits.
+
+400
+01:12:25.068 --> 01:12:41.279
+Sergei Volkov: To begin with, there's a limit on how many large exports one workspace can run at the same time.
+
+401
+01:12:41.399 --> 01:12:54.172
+Sergei Volkov: If a customer starts too many at once, the extra ones wait in the queue,
+
+402
+01:12:54.292 --> 01:13:02.028
+Sergei Volkov: they don't fail, they just start a bit later.
+
+403
+01:13:02.950 --> 01:13:09.826
+Anna Smith: Waiting in line, like at the post office.
+
+404
+01:13:10.837 --> 01:13:30.486
+Sergei Volkov: Exactly. Next, there's a limit on how large a single export can be, so one huge request can't take over all the workers.
+
+405
+01:13:30.606 --> 01:13:51.235
+Sergei Volkov: Past that point, the customer is asked to narrow it down, for example by choosing a smaller range of dates or a particular group.
+
+406
+01:13:51.538 --> 01:14:00.993
+Ben Carter: Is that a hard stop, or does it just warn them?
+
+407
+01:14:02.366 --> 01:14:18.577
+Sergei Volkov: It tells them clearly what happened and what to do, it doesn't fail silently. That was important to us.
+
+408
+01:14:18.697 --> 01:14:25.573
+Sergei Volkov: A confusing error is worse than a limit.
+
+409
+01:14:27.045 --> 01:14:36.500
+Anna Smith: That's good, because support tickets about unclear errors are the worst.
+
+410
+01:14:36.983 --> 01:14:48.896
+Sergei Volkov: Right. And then there are limits on how often the API can be called.
+
+411
+01:14:49.016 --> 01:14:59.210
+Sergei Volkov: It's to protect the service from loops and mistakes in customers' scripts.
+
+412
+01:14:59.330 --> 01:15:14.802
+Sergei Volkov: A customer's tool that calls too fast gets slowed down, and a clear message tells it to wait.
+
+413
+01:15:15.342 --> 01:15:17.920
+Anna Smith: Okay, I follow.
+
+414
+01:15:19.138 --> 01:15:32.891
+Ivan Sokolov: I've seen a script do exactly that by accident. It was not malicious, just a bug.
+
+415
+01:15:34.315 --> 01:15:49.786
+Sergei Volkov: Most of the time it's a bug, yes. So the limit helps the customer as well as us.
+
+416
+01:15:50.558 --> 01:16:04.310
+Anna Smith: So if I tell a customer their export is waiting, that's normal behaviour, not an error?
+
+417
+01:16:04.791 --> 01:16:16.824
+Sergei Volkov: Correct. A waiting export is a healthy export. It's just not its turn yet.
+
+418
+01:16:17.420 --> 01:16:19.999
+Anna Smith: I like that.
+
+419
+01:16:20.471 --> 01:16:31.645
+Ben Carter: Sergei, does the same hold for scheduled reports? Do they queue as well?
+
+420
+01:16:32.364 --> 01:16:49.555
+Sergei Volkov: Yes, they go through the same door, so they follow the same rules. A scheduled report doesn't jump the line.
+
+421
+01:16:49.950 --> 01:16:51.670
+Ben Carter: Makes sense.
+
+422
+01:16:52.767 --> 01:17:10.697
+Sergei Volkov: One more thing about limits, and it's more of a mindset. We designed them so a normal customer never notices them.
+
+423
+01:17:10.817 --> 01:17:28.867
+Sergei Volkov: They exist for the strange days, when somebody starts a huge job by mistake or a script goes into a loop.
+
+424
+01:17:30.247 --> 01:17:41.421
+Olga Petrova: That's how I'd describe it as well. They're guardrails, not a toll booth.
+
+425
+01:17:42.872 --> 01:17:46.310
+Sergei Volkov: Nice, I'm stealing that.
+
+426
+01:17:46.820 --> 01:17:59.713
+Anna Smith: Can customers ask for higher limits? Or is that a question I shouldn't even touch?
+
+427
+01:18:00.468 --> 01:18:06.364
+Sergei Volkov: I'd stay away from that one, Anna.
+
+428
+01:18:06.484 --> 01:18:20.117
+Sergei Volkov: Whether and how limits change for a particular customer isn't something I can say from here,
+
+429
+01:18:20.237 --> 01:18:26.993
+Sergei Volkov: and I don't want you to promise anything.
+
+430
+01:18:27.113 --> 01:18:36.568
+Sergei Volkov: If it comes up, bring it to Hannah and the team.
+
+431
+01:18:37.324 --> 01:18:40.762
+Anna Smith: Fair, I'll do that.
+
+432
+01:18:41.763 --> 01:18:51.217
+Hannah Klein: Yes, send it my way and we'll look at it properly.
+
+433
+01:18:51.845 --> 01:19:02.039
+Sergei Volkov: Just so the reason is clear, limits aren't there to annoy anyone,
+
+434
+01:19:02.159 --> 01:19:11.494
+Sergei Volkov: and they aren't a way to push people to something else.
+
+435
+01:19:11.614 --> 01:19:25.246
+Sergei Volkov: If a customer feels a limit regularly, that tells us something useful about how they work,
+
+436
+01:19:25.366 --> 01:19:40.838
+Sergei Volkov: and it's better to hear about it in a normal conversation than to have them quietly get frustrated.
+
+437
+01:19:42.041 --> 01:19:42.901
+Anna Smith: Perfect.
+
+438
+01:19:44.303 --> 01:19:52.778
+Elena Popova: Sergei, can I ask a question for my own understanding?
+
+439
+01:19:52.898 --> 01:20:04.931
+Elena Popova: Do reports on the screens count toward those limits the same way exports do?
+
+440
+01:20:06.394 --> 01:20:15.729
+Sergei Volkov: Good question, Elena. The screens are lighter, so they're treated differently.
+
+441
+01:20:15.849 --> 01:20:24.324
+Sergei Volkov: The heavy limits are mostly about exports and the API.
+
+442
+01:20:24.444 --> 01:20:33.899
+Sergei Volkov: A person browsing a dashboard is not what we're protecting against.
+
+443
+01:20:34.978 --> 01:20:40.135
+Elena Popova: Okay, that matches what I assumed.
+
+444
+01:20:41.155 --> 01:20:53.068
+Ivan Sokolov: And for the record, the fast export is not a way around the limits.
+
+445
+01:20:53.188 --> 01:20:56.626
+Ivan Sokolov: It's faster inside them.
+
+446
+01:20:56.954 --> 01:21:08.988
+Sergei Volkov: Right, that's a good way to say it, Ivan. Faster within the same rules.
+
+447
+01:21:09.874 --> 01:21:16.750
+Ben Carter: That's a good sentence for a customer too.
+
+448
+01:21:17.538 --> 01:21:32.030
+Olga Petrova: If I can add one thing for the sign-in discussion, because it connects to the limits too.
+
+449
+01:21:32.150 --> 01:21:43.204
+Olga Petrova: People sometimes imagine that a single sign-on setup is a switch you flip,
+
+450
+01:21:43.324 --> 01:21:48.361
+Olga Petrova: and that everything downstream just works.
+
+451
+01:21:48.481 --> 01:21:59.535
+Olga Petrova: In practice it's the platform that does the hard part, and Harbor benefits.
+
+452
+01:21:59.655 --> 01:22:10.828
+Olga Petrova: That's why I wouldn't want anyone to describe it as a separate feature.
+
+453
+01:22:12.033 --> 01:22:29.223
+Hannah Klein: Okay, I think we've been through all the question areas. Is there anything anybody still wants to ask? Anna? Ben?
+
+454
+01:22:30.423 --> 01:22:32.142
+Anna Smith: I'm good.
+
+455
+01:22:32.965 --> 01:22:36.284
+Ben Carter: Just a small thing.
+
+456
+01:22:36.404 --> 01:22:49.296
+Ben Carter: Will there be some short written summary for sales, so we don't depend on memory?
+
+457
+01:22:50.515 --> 01:23:02.428
+Hannah Klein: Good point. I'll write up what we covered in plain language, the architecture picture,
+
+458
+01:23:02.548 --> 01:23:18.759
+Hannah Klein: the fast export, the reports, the sign-in answer and the limits, and share it with you after the meeting.
+
+459
+01:23:18.879 --> 01:23:22.317
+Hannah Klein: I'll keep it short.
+
+460
+01:23:23.341 --> 01:23:28.498
+Ben Carter: Perfect, that would help a lot.
+
+461
+01:23:29.743 --> 01:23:31.462
+Anna Smith: Yes, please.
+
+462
+01:23:32.941 --> 01:23:46.693
+Hannah Klein: Of course. Anyone from engineering want to correct or add something before I wrap up? Olga?
+
+463
+01:23:47.375 --> 01:23:48.235
+Sergei Volkov: Sure.
+
+464
+01:23:49.008 --> 01:24:07.058
+Olga Petrova: Nothing from me. I'd only say, if sales are unsure about anything, ask, don't guess. We prefer questions to wrong claims.
+
+465
+01:24:07.553 --> 01:24:08.412
+Hannah Klein: Ivan?
+
+466
+01:24:09.607 --> 01:24:25.079
+Ivan Sokolov: Same. Just keep the speed claims honest and bring me along to the Acme call if you want.
+
+467
+01:24:25.551 --> 01:24:26.410
+Hannah Klein: Elena?
+
+468
+01:24:27.876 --> 01:24:37.330
+Elena Popova: Nothing to add. Happy to answer questions about the reports anytime.
+
+469
+01:24:38.048 --> 01:24:38.908
+Hannah Klein: Sergei?
+
+470
+01:24:39.344 --> 01:24:46.220
+Sergei Volkov: I'm done. I think the limits are covered.
+
+471
+01:24:47.043 --> 01:25:00.675
+Hannah Klein: Great. Okay, let me do the wrap-up. Today we looked at Harbor from start to finish.
+
+472
+01:25:00.795 --> 01:25:11.849
+Hannah Klein: Olga showed that it's a separate service with its own store for reading,
+
+473
+01:25:11.969 --> 01:25:31.738
+Hannah Klein: so the heavy work doesn't touch the live platform, and that jobs are split into parts so a failure only repeats a part.
+
+474
+01:25:33.164 --> 01:25:34.883
+Ben Carter: Go ahead.
+
+475
+01:25:35.522 --> 01:25:49.154
+Hannah Klein: Ivan showed the result of that design, with a real run against a busy test workspace.
+
+476
+01:25:49.274 --> 01:26:08.923
+Hannah Klein: The big thing to remember is the speed of the full month export, and the fact that the files look just like before.
+
+477
+01:26:09.043 --> 01:26:21.936
+Hannah Klein: Elena showed the screens and the scheduled reports, which share the same data and permissions.
+
+478
+01:26:23.013 --> 01:26:41.802
+Hannah Klein: On the sales side, Anna asked when Acme can see this, and the answer is that it can be shown in a
+
+479
+01:26:41.922 --> 01:26:49.538
+Hannah Klein: guided session, built around fast exports and single sign-on.
+
+480
+01:26:49.658 --> 01:27:03.290
+Hannah Klein: Ben got the sign-in answer, which is that Harbor inherits the platform's single sign-on and permissions.
+
+481
+01:27:03.410 --> 01:27:11.146
+Hannah Klein: And Sergei explained the limits in words, as guardrails.
+
+482
+01:27:12.644 --> 01:27:17.801
+Anna Smith: That's a good summary. Thank you.
+
+483
+01:27:18.544 --> 01:27:23.581
+Hannah Klein: A couple of reminders for sales.
+
+484
+01:27:23.701 --> 01:27:39.052
+Hannah Klein: Describe the speed as a big improvement, not a guarantee, and bring engineering in for the technical details.
+
+485
+01:27:39.172 --> 01:27:48.627
+Hannah Klein: And anything about changing limits for a customer comes to me.
+
+486
+01:27:49.242 --> 01:27:50.961
+Ben Carter: Got it.
+
+487
+01:27:51.760 --> 01:27:52.619
+Anna Smith: Noted.
+
+488
+01:27:53.884 --> 01:28:11.934
+Hannah Klein: Also, thank you to the team for the preparation. I know a demo day takes more work than it looks like.
+
+489
+01:28:13.287 --> 01:28:17.585
+Ivan Sokolov: Thanks for organising it, Hannah.
+
+490
+01:28:18.447 --> 01:28:23.604
+Olga Petrova: Yes, it was a good format.
+
+491
+01:28:24.700 --> 01:28:28.138
+Elena Popova: It was fun, actually.
+
+492
+01:28:28.557 --> 01:28:29.416
+Sergei Volkov: Agreed.
+
+493
+01:28:29.717 --> 01:28:48.627
+Hannah Klein: Anna, I'll ping you about the Acme session so we can find a good moment for it together with Ivan or Elena.
+
+494
+01:28:49.876 --> 01:28:56.752
+Anna Smith: Sounds good, Hannah. I'll wait for your message.
+
+495
+01:28:57.562 --> 01:29:07.876
+Hannah Klein: And Ben, please send me your sign-in questions when you've collected them.
+
+496
+01:29:08.390 --> 01:29:12.688
+Ben Carter: Will do, today or tomorrow.
+
+497
+01:29:13.367 --> 01:29:18.524
+Hannah Klein: Perfect. Any last thing from anyone?
+
+498
+01:29:19.614 --> 01:29:29.069
+Anna Smith: Just thanks. Really. This was the clearest I've seen Harbor explained.
+
+499
+01:29:30.466 --> 01:29:34.763
+Olga Petrova: Happy to hear that, Anna.
+
+500
+01:29:35.230 --> 01:29:39.528
+Ben Carter: Same for me. Thanks, everyone.
+
+501
+01:29:40.607 --> 01:29:47.484
+Hannah Klein: Alright. Enjoy the rest of your Wednesday, everybody.
+
+502
+01:29:48.573 --> 01:29:51.151
+Anna Smith: You too, Hannah.
+
+503
+01:29:52.264 --> 01:29:56.562
+Ivan Sokolov: You too. See you around.
+
+504
+01:29:57.396 --> 01:29:59.115
+Elena Popova: Bye, all.
+
+505
+01:30:00.345 --> 01:30:01.204
+Sergei Volkov: Bye.
+
+506
+01:30:01.789 --> 01:30:04.368
+Olga Petrova: Bye, thanks everyone.
+
+507
+01:30:05.833 --> 01:30:09.271
+Anna Smith: Bye bye, thanks again.
+
+508
+01:30:09.786 --> 01:30:11.505
+Ben Carter: Take care.
+
+509
+01:30:12.566 --> 01:30:17.723
+Hannah Klein: Bye, everyone, have a good one.

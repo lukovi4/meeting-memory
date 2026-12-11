@@ -1,0 +1,211 @@
+[
+  {
+    "id": "K01",
+    "external_id": "CRM-CON-2001",
+    "company": "C01",
+    "email": "tom.reed@acme.example",
+    "full_name": "Tom Reed",
+    "job_title": "Head of Procurement",
+    "added_on": "2023-05-10",
+    "removed_on": null,
+    "note": "С доски (L2)."
+  },
+  {
+    "id": "K02",
+    "external_id": "CRM-CON-2002",
+    "company": "C01",
+    "email": "laura.chen@acme.example",
+    "full_name": "Laura Chen",
+    "job_title": "Finance Manager",
+    "added_on": "2023-05-10",
+    "removed_on": null,
+    "note": "С доски (L2)."
+  },
+  {
+    "id": "K03",
+    "external_id": "CRM-CON-2003",
+    "company": "C01",
+    "email": "gerald.brooks@acme.example",
+    "full_name": "Gerald Brooks",
+    "job_title": "CFO",
+    "added_on": "2024-01-15",
+    "removed_on": null
+  },
+  {
+    "id": "K04",
+    "external_id": "CRM-CON-2004",
+    "company": "C01",
+    "email": null,
+    "full_name": "Hans Becker",
+    "job_title": "IT Operations Lead",
+    "added_on": "2024-03-01",
+    "removed_on": null,
+    "note": "Контакт без почты."
+  },
+  {
+    "id": "K05",
+    "external_id": "CRM-CON-2005",
+    "company": "C01",
+    "email": "paula.ruiz@acme.example",
+    "full_name": "Paula Ruiz",
+    "job_title": "Operations Manager",
+    "added_on": "2023-05-10",
+    "removed_on": "2025-12-31",
+    "note": "Ушла из Acme и из CRM. Старые встречи опознаются по ней как раньше."
+  },
+  {
+    "id": "K06",
+    "external_id": "CRM-CON-2006",
+    "company": "C01",
+    "email": "diana.frost@acme.example",
+    "full_name": "Diana Frost",
+    "job_title": "Procurement Specialist",
+    "added_on": "2024-06-01",
+    "removed_on": null
+  },
+  {
+    "id": "K07",
+    "external_id": "CRM-CON-2007",
+    "company": "C02",
+    "email": "nina.park@globex.example",
+    "full_name": "Nina Park",
+    "job_title": "Head of Operations",
+    "added_on": "2024-03-20",
+    "removed_on": null,
+    "note": "С доски (L2)."
+  },
+  {
+    "id": "K08",
+    "external_id": "CRM-CON-2008",
+    "company": "C02",
+    "email": "owen.fletcher@globex-labs.example",
+    "full_name": "Owen Fletcher",
+    "job_title": "CTO, Globex Labs",
+    "added_on": "2024-09-01",
+    "removed_on": null,
+    "note": "Почта на втором домене Globex."
+  },
+  {
+    "id": "K09",
+    "external_id": "CRM-CON-2009",
+    "company": "C02",
+    "email": "pierre.dumont@globex.example",
+    "full_name": "Pierre Dumont",
+    "job_title": "Directeur financier",
+    "added_on": "2025-04-01",
+    "removed_on": null
+  },
+  {
+    "id": "K10",
+    "external_id": "CRM-CON-2010",
+    "company": "C02",
+    "email": "marta.kowalski@globex.example",
+    "full_name": "Marta Kowalski",
+    "job_title": "Senior Developer",
+    "added_on": "2025-11-01",
+    "removed_on": null,
+    "note": "Одновременно кандидат A06: интервью проверяется раньше правила о клиенте."
+  },
+  {
+    "id": "K11",
+    "external_id": "CRM-CON-2011",
+    "company": "C03",
+    "email": "steve.olsen@initech.example",
+    "full_name": "Steve Olsen",
+    "job_title": "IT Director",
+    "added_on": "2023-11-01",
+    "removed_on": "2025-04-30"
+  },
+  {
+    "id": "K12",
+    "external_id": "CRM-CON-2012",
+    "company": "C04",
+    "email": "ingrid.solberg@tidemark-freight.example",
+    "full_name": "Ingrid Solberg",
+    "job_title": "COO",
+    "added_on": "2024-09-15",
+    "removed_on": null
+  },
+  {
+    "id": "K13",
+    "external_id": "CRM-CON-2013",
+    "company": "C05",
+    "email": "amara.okoye@tidemark-clinics.example",
+    "full_name": "Amara Okoye",
+    "job_title": "Head of Digital",
+    "added_on": "2025-02-01",
+    "removed_on": null
+  },
+  {
+    "id": "K14",
+    "external_id": "CRM-CON-2014",
+    "company": "C06",
+    "email": "rita.gomez@inbox.example",
+    "full_name": "Rita Gomez",
+    "job_title": "Founder",
+    "added_on": "2024-04-01",
+    "removed_on": null,
+    "note": "Контакт на общем почтовом домене."
+  },
+  {
+    "id": "K15",
+    "external_id": "CRM-CON-2015",
+    "company": "C06",
+    "email": "ali.kaya@mail.example",
+    "full_name": "Ali Kaya",
+    "job_title": "Studio Manager",
+    "added_on": "2025-05-21",
+    "removed_on": null,
+    "note": "Заведён в CRM на день позже своей первой встречи (20 мая 2025). Тоже общий домен."
+  },
+  {
+    "id": "K16",
+    "external_id": "CRM-CON-2016",
+    "company": "C07",
+    "email": "yuki.tanaka@brightwave.example",
+    "full_name": "Yuki Tanaka",
+    "job_title": "CEO",
+    "added_on": "2024-06-10",
+    "removed_on": null
+  },
+  {
+    "id": "K17",
+    "external_id": "CRM-CON-2017",
+    "company": "C07",
+    "email": "felipe.ortega@brightwave.example",
+    "full_name": "Felipe Ortega",
+    "job_title": "IT Manager",
+    "added_on": "2024-06-10",
+    "removed_on": null
+  },
+  {
+    "id": "K18",
+    "external_id": "CRM-CON-2018",
+    "company": "C08",
+    "email": "hanna.lund@kestrel.example",
+    "full_name": "Hanna Lund",
+    "job_title": "Security Officer",
+    "added_on": "2024-12-01",
+    "removed_on": null
+  },
+  {
+    "id": "K19",
+    "external_id": "CRM-CON-2019",
+    "company": "C08",
+    "email": "bruno.keller@kestrel.example",
+    "full_name": "Bruno Keller",
+    "job_title": "Finanzleiter",
+    "added_on": "2024-12-01",
+    "removed_on": null
+  },
+  {
+    "id": "K20",
+    "external_id": "CRM-CON-2020",
+    "company": "C05",
+    "email": "lars.eriksen@tidemark-clinics.example",
+    "full_name": "Lars Eriksen",
+    "job_title": "Procurement Lead",
+    "added_on": "2025-02-01",
+    "removed_on": null
+  }
+]

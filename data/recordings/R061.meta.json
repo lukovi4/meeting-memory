@@ -1,0 +1,92 @@
+{
+  "id": "MSohj5WUo4JSJZiewDNMlCD8FpS/aJbk3/iCwbE+YH2kl8DgviXOCVAcr96ck9N76I+x4fjQhELTXU5",
+  "subject": "Product roadmap 2026",
+  "organizer": {
+    "upn": "hannah.klein@lumen.example",
+    "identity": {
+      "user": {
+        "displayName": "Hannah Klein"
+      }
+    }
+  },
+  "startDateTime": "2025-07-15T11:00:00Z",
+  "endDateTime": "2025-07-15T12:40:33Z",
+  "spokenLanguage": "en-US",
+  "attendanceRecords": [
+    {
+      "identity": {
+        "displayName": "Hannah Klein"
+      },
+      "emailAddress": "hannah.klein@lumen.example",
+      "role": "Organizer",
+      "totalAttendanceInSeconds": 6031,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2025-07-15T11:00:01Z",
+          "leaveDateTime": "2025-07-15T12:40:32Z",
+          "durationInSeconds": 6031
+        }
+      ]
+    },
+    {
+      "identity": {
+        "displayName": "Omar Haddad"
+      },
+      "emailAddress": "omar.haddad@lumen.example",
+      "role": "Presenter",
+      "totalAttendanceInSeconds": 5953,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2025-07-15T11:01:04Z",
+          "leaveDateTime": "2025-07-15T12:40:17Z",
+          "durationInSeconds": 5953
+        }
+      ]
+    },
+    {
+      "identity": {
+        "displayName": "Olga Petrova"
+      },
+      "emailAddress": "olga.petrova@lumen.example",
+      "role": "Presenter",
+      "totalAttendanceInSeconds": 5983,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2025-07-15T11:00:32Z",
+          "leaveDateTime": "2025-07-15T12:40:15Z",
+          "durationInSeconds": 5983
+        }
+      ]
+    },
+    {
+      "identity": {
+        "displayName": "Paul Meyer"
+      },
+      "emailAddress": "paul.meyer@lumen.example",
+      "role": "Presenter",
+      "totalAttendanceInSeconds": 5960,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2025-07-15T11:00:54Z",
+          "leaveDateTime": "2025-07-15T12:40:14Z",
+          "durationInSeconds": 5960
+        }
+      ]
+    },
+    {
+      "identity": {
+        "displayName": "Chris Doyle"
+      },
+      "emailAddress": "chris.doyle@lumen.example",
+      "role": "Presenter",
+      "totalAttendanceInSeconds": 5958,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2025-07-15T11:00:59Z",
+          "leaveDateTime": "2025-07-15T12:40:17Z",
+          "durationInSeconds": 5958
+        }
+      ]
+    }
+  ]
+}

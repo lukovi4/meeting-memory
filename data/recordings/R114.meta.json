@@ -1,0 +1,62 @@
+{
+  "id": "MSoG842JQwwVZMcjFpHefysXJO7TVT2cUlKN9SMsQ8sEwaFDYFE7sP/tD9ddj8Zwp0z+eKs5ZKtitTC",
+  "subject": "Globex expansion",
+  "organizer": {
+    "upn": "julia.weber@lumen.example",
+    "identity": {
+      "user": {
+        "displayName": "Julia Weber"
+      }
+    }
+  },
+  "startDateTime": "2026-09-29T12:00:00Z",
+  "endDateTime": "2026-09-29T12:40:08Z",
+  "spokenLanguage": "en-US",
+  "attendanceRecords": [
+    {
+      "identity": {
+        "displayName": "Julia Weber"
+      },
+      "emailAddress": "julia.weber@lumen.example",
+      "role": "Organizer",
+      "totalAttendanceInSeconds": 2402,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2026-09-29T12:00:03Z",
+          "leaveDateTime": "2026-09-29T12:40:05Z",
+          "durationInSeconds": 2402
+        }
+      ]
+    },
+    {
+      "identity": {
+        "displayName": "Nina Park"
+      },
+      "emailAddress": "nina.park@globex.example",
+      "role": "Attendee",
+      "totalAttendanceInSeconds": 2401,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2026-09-29T12:00:04Z",
+          "leaveDateTime": "2026-09-29T12:40:05Z",
+          "durationInSeconds": 2401
+        }
+      ]
+    },
+    {
+      "identity": {
+        "displayName": "Owen Fletcher"
+      },
+      "emailAddress": "owen.fletcher@globex-labs.example",
+      "role": "Attendee",
+      "totalAttendanceInSeconds": 2343,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2026-09-29T12:00:55Z",
+          "leaveDateTime": "2026-09-29T12:39:58Z",
+          "durationInSeconds": 2343
+        }
+      ]
+    }
+  ]
+}

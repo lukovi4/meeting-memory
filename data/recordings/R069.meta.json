@@ -1,0 +1,44 @@
+{
+  "uuid": "pg/TvRyYXawjt4hd6im/Cg==",
+  "id": 89974312834,
+  "host_email": "anna.smith@lumen.example",
+  "topic": "Acme renewal pricing strategy",
+  "start_time": "2025-09-23T14:00:00Z",
+  "duration": 45,
+  "timezone": "Europe/Berlin",
+  "transcript_language": "English",
+  "participants": [
+    {
+      "Name (Original Name)": "Anna Smith",
+      "User Email": "anna.smith@lumen.example",
+      "Join Time": "09/23/2025 04:00:02 PM",
+      "Leave Time": "09/23/2025 04:45:26 PM",
+      "Duration (Minutes)": "46",
+      "Guest": "No"
+    },
+    {
+      "Name (Original Name)": "Paul Meyer",
+      "User Email": "paul.meyer@lumen.example",
+      "Join Time": "09/23/2025 04:00:16 PM",
+      "Leave Time": "09/23/2025 04:45:26 PM",
+      "Duration (Minutes)": "46",
+      "Guest": "No"
+    },
+    {
+      "Name (Original Name)": "Ben Carter",
+      "User Email": "ben.carter@lumen.example",
+      "Join Time": "09/23/2025 04:00:40 PM",
+      "Leave Time": "09/23/2025 04:45:18 PM",
+      "Duration (Minutes)": "45",
+      "Guest": "No"
+    },
+    {
+      "Name (Original Name)": "Victor Hale",
+      "User Email": "victor.hale@lumen.example",
+      "Join Time": "09/23/2025 04:00:39 PM",
+      "Leave Time": "09/23/2025 04:45:22 PM",
+      "Duration (Minutes)": "45",
+      "Guest": "No"
+    }
+  ]
+}

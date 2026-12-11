@@ -1,0 +1,31 @@
+{
+  "driveFileId": "13ntkmXdvADbnaUJvun9ZFb0wu671HuFk",
+  "documentTitle": "Larkspur Studio kickoff - 2024/05/15 15:00 CEST - Transcript",
+  "meetingCode": "tus-ohmd-xwo",
+  "organizer": {
+    "displayName": "Julia Weber",
+    "email": "julia.weber@lumen.example"
+  },
+  "title": "Larkspur Studio kickoff",
+  "startTime": "2024-05-15T13:00:00Z",
+  "endTime": "2024-05-15T13:35:28Z",
+  "languageCode": "en-US",
+  "attendees": [
+    {
+      "First name": "Julia",
+      "Last name": "Weber",
+      "Email": "julia.weber@lumen.example",
+      "Duration": "35 min",
+      "Time joined": "3:00 PM",
+      "Time exited": "3:35 PM"
+    },
+    {
+      "First name": "Rita",
+      "Last name": "Gomez",
+      "Email": "rita.gomez@inbox.example",
+      "Duration": "35 min",
+      "Time joined": "3:00 PM",
+      "Time exited": "3:35 PM"
+    }
+  ]
+}

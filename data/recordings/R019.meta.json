@@ -1,0 +1,39 @@
+{
+  "driveFileId": "1pY46KDQnNyRPNqjKjPNx0MJRt3VQaN03",
+  "documentTitle": "Globex pricing follow-up - 2024/10/15 14:00 CEST - Transcript",
+  "meetingCode": "okc-jviu-lle",
+  "organizer": {
+    "displayName": "Julia Weber",
+    "email": "julia.weber@lumen.example"
+  },
+  "title": "Globex pricing follow-up",
+  "startTime": "2024-10-15T12:00:00Z",
+  "endTime": "2024-10-15T12:40:05Z",
+  "languageCode": "en-US",
+  "attendees": [
+    {
+      "First name": "Julia",
+      "Last name": "Weber",
+      "Email": "julia.weber@lumen.example",
+      "Duration": "40 min",
+      "Time joined": "2:00 PM",
+      "Time exited": "2:39 PM"
+    },
+    {
+      "First name": "Ben",
+      "Last name": "Carter",
+      "Email": "ben.carter@lumen.example",
+      "Duration": "39 min",
+      "Time joined": "2:00 PM",
+      "Time exited": "2:39 PM"
+    },
+    {
+      "First name": "Owen",
+      "Last name": "Fletcher",
+      "Email": "owen.fletcher@globex-labs.example",
+      "Duration": "40 min",
+      "Time joined": "2:00 PM",
+      "Time exited": "2:40 PM"
+    }
+  ]
+}

@@ -1,0 +1,685 @@
+WEBVTT
+
+1
+00:00:12.000 --> 00:00:37.845
+Anna Smith: Hi, good afternoon everyone. Tom, can you hear me okay? My headset keeps switching itself back to the laptop speakers.
+
+2
+00:00:38.422 --> 00:00:46.175
+Tom Reed: Yes, I can hear you fine.
+
+3
+00:00:46.564 --> 00:01:07.119
+Anna Smith: Great, good. Leo is here with me as well. And I think Paula is still joining...
+
+4
+00:01:07.239 --> 00:01:14.993
+Anna Smith: ah, there she is. Hi, Paula.
+
+5
+00:01:15.546 --> 00:01:21.887
+Paula Ruiz: Hi, hello, sorry about that.
+
+6
+00:01:22.007 --> 00:01:49.024
+Paula Ruiz: I was down on the floor with my team when the reminder popped up, so I'm a little out of breath.
+
+7
+00:01:49.144 --> 00:01:59.482
+Paula Ruiz: Give me a second to find my notes.
+
+8
+00:02:00.286 --> 00:02:05.454
+Anna Smith: No rush at all.
+
+9
+00:02:06.588 --> 00:02:18.218
+Leo Brandt: Hi Tom, hi Paula. Nice to meet you both.
+
+10
+00:02:18.946 --> 00:02:20.238
+Tom Reed: Likewise.
+
+11
+00:02:20.767 --> 00:02:33.569
+Anna Smith: So, thank you both for making the time this afternoon.
+
+12
+00:02:33.689 --> 00:02:49.076
+Anna Smith: Since this is our first conversation, I thought we'd keep it simple.
+
+13
+00:02:49.196 --> 00:03:09.751
+Anna Smith: Leo and I will say a few words about who we are and what Lumen does,
+
+14
+00:03:09.871 --> 00:03:25.258
+Anna Smith: Leo will show you the platform for a few minutes, and then,
+
+15
+00:03:25.378 --> 00:03:42.057
+Anna Smith: honestly, I'd much rather spend the rest of the time listening to you.
+
+16
+00:03:42.177 --> 00:04:04.145
+Anna Smith: How you work today, what isn't working, and whether we can actually help. Does that sound okay?
+
+17
+00:04:05.530 --> 00:04:10.699
+Tom Reed: That works for me.
+
+18
+00:04:11.217 --> 00:04:16.386
+Paula Ruiz: Yes, fine. Go ahead.
+
+19
+00:04:17.858 --> 00:04:33.245
+Anna Smith: Okay. So, very briefly. Lumen is a cloud platform for working teams.
+
+20
+00:04:33.365 --> 00:04:52.628
+Anna Smith: The idea is that everything you need to organise your people sits in one place.
+
+21
+00:04:52.748 --> 00:05:06.843
+Anna Smith: You buy seats, you have administrators who look after those seats,
+
+22
+00:05:06.963 --> 00:05:23.642
+Anna Smith: you put users into groups that match how your company is really structured,
+
+23
+00:05:23.762 --> 00:05:36.564
+Anna Smith: and on top of that you get reports and exports.
+
+24
+00:05:36.684 --> 00:06:02.529
+Anna Smith: And for bigger setups there's an API and single sign-on, so it fits in with the systems you already run.
+
+25
+00:06:03.103 --> 00:06:04.396
+Tom Reed: Okay.
+
+26
+00:06:05.212 --> 00:06:20.718
+Anna Smith: Leo, do you want to take it from here and show them?
+
+27
+00:06:21.745 --> 00:06:50.054
+Leo Brandt: Sure. Let me share my screen. Just a second... it's asking me for permission again, it does that every single time. Okay.
+
+28
+00:06:50.174 --> 00:07:05.681
+Leo Brandt: Can you see a dashboard with a list down the left side?
+
+29
+00:07:06.407 --> 00:07:11.576
+Paula Ruiz: Yes, we see it.
+
+30
+00:07:12.396 --> 00:07:22.614
+Leo Brandt: Perfect. So this is what an administrator sees.
+
+31
+00:07:22.734 --> 00:07:48.458
+Leo Brandt: On the left are your seats: who has one, who's been invited but hasn't logged in yet, who's been removed.
+
+32
+00:07:48.578 --> 00:08:07.842
+Leo Brandt: When someone leaves, you take the seat back and give it to the next person,
+
+33
+00:08:07.962 --> 00:08:22.176
+Leo Brandt: and that's it, nobody has to raise a ticket for it.
+
+34
+00:08:22.934 --> 00:08:30.688
+Paula Ruiz: And who does that, the administrator?
+
+35
+00:08:32.089 --> 00:08:42.307
+Leo Brandt: Right, the administrators. You decide who they are.
+
+36
+00:08:42.427 --> 00:09:13.441
+Leo Brandt: Some companies have one central person doing it, others prefer an administrator in each team, it really depends on how you like to work.
+
+37
+00:09:14.507 --> 00:09:18.383
+Paula Ruiz: Okay, makes sense.
+
+38
+00:09:19.389 --> 00:09:28.315
+Leo Brandt: Then over here are the user groups.
+
+39
+00:09:28.435 --> 00:09:45.114
+Leo Brandt: Usually you'd build them around departments or locations, and permissions follow the group,
+
+40
+00:09:45.234 --> 00:09:56.744
+Leo Brandt: so you're not setting things up person by person.
+
+41
+00:09:56.864 --> 00:10:13.543
+Leo Brandt: Someone moves to a different team, you move them to a different group,
+
+42
+00:10:13.663 --> 00:10:24.001
+Leo Brandt: and everything they can see changes with them.
+
+43
+00:10:24.909 --> 00:10:26.201
+Tom Reed: Mm-hm.
+
+44
+00:10:26.842 --> 00:10:49.983
+Leo Brandt: And this tab is reports. Activity by group, how the seats are being used, that kind of thing.
+
+45
+00:10:50.103 --> 00:11:13.363
+Leo Brandt: Anything you see here you can export and take into your own spreadsheets or whatever systems you use.
+
+46
+00:11:13.949 --> 00:11:30.748
+Tom Reed: The exports, is that something someone has to do by hand every time?
+
+47
+00:11:31.597 --> 00:11:45.692
+Leo Brandt: You can do it by hand, but you don't have to.
+
+48
+00:11:45.812 --> 00:12:10.244
+Leo Brandt: The API gives you access to the same data, so if your IT people want to pull it automatically,
+
+49
+00:12:10.364 --> 00:12:23.286
+Leo Brandt: they can set that up once and forget about it.
+
+50
+00:12:24.073 --> 00:12:27.950
+Tom Reed: Good to know.
+
+51
+00:12:29.285 --> 00:12:34.334
+Leo Brandt: Last thing, single sign-on.
+
+52
+00:12:34.454 --> 00:12:58.886
+Leo Brandt: I won't go deep on it, but basically your people log in with the company accounts they already have,
+
+53
+00:12:59.006 --> 00:13:20.854
+Leo Brandt: so there's no extra password for them to remember and no extra account for anyone to manage.
+
+54
+00:13:20.974 --> 00:13:37.773
+Leo Brandt: Okay, I'll stop sharing there. I think that's enough of me clicking around.
+
+55
+00:13:38.680 --> 00:13:50.190
+Anna Smith: Thanks, Leo. So that's the platform in a nutshell.
+
+56
+00:13:50.310 --> 00:14:05.816
+Anna Smith: Any questions on what you've just seen, before we turn it around?
+
+57
+00:14:06.683 --> 00:14:19.605
+Paula Ruiz: Not right now. It looks clean, I'll say that much.
+
+58
+00:14:20.582 --> 00:14:37.261
+Anna Smith: Good to hear. So, Tom, Paula, tell us a bit about your side.
+
+59
+00:14:37.381 --> 00:14:55.473
+Anna Smith: What are you using today, and what made you say yes to this call?
+
+60
+00:14:56.884 --> 00:15:05.810
+Tom Reed: Sure. So, we're not starting from scratch.
+
+61
+00:15:05.930 --> 00:15:31.654
+Tom Reed: We already have a tool for most of this, from another provider, and we've had it for a good while.
+
+62
+00:15:31.774 --> 00:15:56.207
+Tom Reed: It covers the basics, user accounts, some grouping, a handful of reports. Nobody is in a panic about it.
+
+63
+00:15:56.327 --> 00:16:28.513
+Tom Reed: But it hasn't really kept up with how the company has changed, and Paula's team in particular keeps asking whether there's something better out there.
+
+64
+00:16:28.633 --> 00:16:38.970
+Tom Reed: So we said, fine, let's look around properly.
+
+65
+00:16:40.015 --> 00:17:08.444
+Anna Smith: That's very fair. And how is it priced, if you don't mind me asking? Per user, or some kind of flat fee?
+
+66
+00:17:09.169 --> 00:17:16.922
+Tom Reed: Per seat. Same model as yours.
+
+67
+00:17:17.960 --> 00:17:37.343
+Anna Smith: Okay. And roughly where does that land per seat, just so we understand the gap?
+
+68
+00:17:38.157 --> 00:17:53.663
+Tom Reed: Sorry, you cut out for a moment there. Where does what land?
+
+69
+00:17:54.123 --> 00:18:12.214
+Anna Smith: The price per seat with your current provider. Roughly, if you're comfortable sharing it.
+
+70
+00:18:13.475 --> 00:18:36.615
+Tom Reed: Ah, okay. I'd rather not put a number on it at this stage, if that's alright with you.
+
+71
+00:18:36.735 --> 00:18:50.949
+Tom Reed: What I can tell you is that it's less than yours.
+
+72
+00:18:52.116 --> 00:18:58.577
+Anna Smith: Of course, that's completely fine.
+
+73
+00:18:59.915 --> 00:19:14.009
+Paula Ruiz: And if I can add the operations side for a second.
+
+74
+00:19:14.129 --> 00:19:30.808
+Paula Ruiz: From where I sit, the problem isn't really the price, that's Tom's world.
+
+75
+00:19:30.928 --> 00:19:46.315
+Paula Ruiz: It's that the current setup doesn't fit how my people actually work.
+
+76
+00:19:46.435 --> 00:20:13.452
+Paula Ruiz: Most of them aren't sitting at a desk all day, and every time I need to know who has access to
+
+77
+00:20:13.572 --> 00:20:32.835
+Paula Ruiz: what, or I just want a simple overview, I end up chasing it by hand.
+
+78
+00:20:32.955 --> 00:20:53.631
+Paula Ruiz: So for me it's less about money and more about whether something makes my week easier.
+
+79
+00:20:54.837 --> 00:21:15.513
+Leo Brandt: That's honestly something we hear a lot, the "I end up chasing it by hand" part.
+
+80
+00:21:16.334 --> 00:21:21.503
+Paula Ruiz: I'm sure you do.
+
+81
+00:21:21.838 --> 00:21:41.221
+Anna Smith: And Tom, from the procurement side, what does a good outcome look like for you?
+
+82
+00:21:42.404 --> 00:22:12.126
+Tom Reed: For me? Something that works and that I can defend when finance asks why we're paying for it. That's really the whole job.
+
+83
+00:22:12.591 --> 00:22:15.175
+Anna Smith: Fair enough.
+
+84
+00:22:16.331 --> 00:22:33.010
+Tom Reed: Which brings me to the uncomfortable part, so let me just be direct,
+
+85
+00:22:33.130 --> 00:22:53.686
+Tom Reed: because I think it saves everybody time. I looked at your price list before the call.
+
+86
+00:22:53.806 --> 00:23:09.193
+Tom Reed: At forty-five euros per seat this is above what we pay today.
+
+87
+00:23:09.313 --> 00:23:27.284
+Tom Reed: I'm not saying the product isn't good, from what Leo showed it looks good.
+
+88
+00:23:27.404 --> 00:23:47.960
+Tom Reed: But I have to be able to explain internally why we'd pay more for something that,
+
+89
+00:23:48.080 --> 00:23:59.710
+Tom Reed: on paper, covers a lot of the same ground.
+
+90
+00:24:00.467 --> 00:24:28.896
+Anna Smith: No, I appreciate you being direct, really. That's much better than finding out much later that price was the issue all along.
+
+91
+00:24:30.068 --> 00:24:31.360
+Tom Reed: Good.
+
+92
+00:24:32.059 --> 00:24:51.322
+Anna Smith: And I won't pretend forty-five euros is the cheapest thing you can buy, it isn't.
+
+93
+00:24:51.442 --> 00:25:13.290
+Anna Smith: What I would say is that comparing the price per seat only tells part of the story.
+
+94
+00:25:13.410 --> 00:25:44.304
+Anna Smith: If Paula's team stops chasing things by hand, if the reports are just there without someone building them, that time is worth something too.
+
+95
+00:25:44.424 --> 00:26:08.976
+Anna Smith: But I also understand that "trust me, it's worth it" is not something you can walk into finance with.
+
+96
+00:26:09.375 --> 00:26:14.544
+Tom Reed: No, it really isn't.
+
+97
+00:26:15.218 --> 00:26:42.355
+Leo Brandt: Can I ask, Tom, when you say explain internally, is that mostly finance, or are there other people who'd need convincing?
+
+98
+00:26:43.267 --> 00:27:10.404
+Tom Reed: Mostly finance. They look at the line item first and the story second, if they get to the story at all.
+
+99
+00:27:11.043 --> 00:27:12.335
+Leo Brandt: Understood.
+
+100
+00:27:12.821 --> 00:27:33.497
+Paula Ruiz: Can I jump in here? Because Tom and I actually talked about this before the call.
+
+101
+00:27:34.088 --> 00:27:37.965
+Anna Smith: Please, go ahead.
+
+102
+00:27:38.906 --> 00:28:02.046
+Paula Ruiz: So, what we'd prefer is not to make a big decision based on a demo, no offence, Leo.
+
+103
+00:28:02.166 --> 00:28:18.845
+Paula Ruiz: We would like a three-month pilot at a reduced price before we commit.
+
+104
+00:28:18.965 --> 00:28:35.644
+Paula Ruiz: That gives my people enough time to use it in their normal work,
+
+105
+00:28:35.764 --> 00:29:01.489
+Paula Ruiz: not just click around for an afternoon, and it gives Tom something real to show finance instead of a brochure.
+
+106
+00:29:01.609 --> 00:29:10.534
+Paula Ruiz: If it works, the decision is easy.
+
+107
+00:29:10.654 --> 00:29:28.745
+Paula Ruiz: If it doesn't, we've learned something and nobody has signed up for anything big.
+
+108
+00:29:29.484 --> 00:29:38.530
+Leo Brandt: None taken, that's what demos are for.
+
+109
+00:29:39.415 --> 00:29:52.218
+Tom Reed: And just to be clear, the reduced price part matters.
+
+110
+00:29:52.338 --> 00:30:16.890
+Tom Reed: I can't really sell a pilot internally at full price when we're already paying less for what we have.
+
+111
+00:30:17.773 --> 00:30:21.530
+Anna Smith: That makes sense.
+
+112
+00:30:21.650 --> 00:30:47.374
+Anna Smith: And I actually like the idea of a pilot, because it means you'll judge us on how it works for
+
+113
+00:30:47.494 --> 00:31:00.417
+Anna Smith: your people and not on how good our slides are.
+
+114
+00:31:01.577 --> 00:31:02.869
+Paula Ruiz: Exactly.
+
+115
+00:31:03.210 --> 00:31:19.889
+Leo Brandt: Can I ask a practical question before we get to the price side?
+
+116
+00:31:20.009 --> 00:31:34.104
+Leo Brandt: How many people are you thinking of putting in the pilot?
+
+117
+00:31:34.224 --> 00:31:57.484
+Leo Brandt: Because that changes how we'd set it up, who the administrators would be, which groups you'd want first.
+
+118
+00:31:58.091 --> 00:32:05.845
+Paula Ruiz: Around twenty people from the warehouse.
+
+119
+00:32:06.535 --> 00:32:09.120
+Leo Brandt: Twenty, okay.
+
+120
+00:32:09.975 --> 00:32:12.440
+Paula Ruiz: Yes, roughly.
+
+121
+00:32:12.560 --> 00:32:36.992
+Paula Ruiz: It's the team I know best, and honestly it's the team that complains the loudest about the current tool.
+
+122
+00:32:37.112 --> 00:32:51.207
+Paula Ruiz: So if it works for them, it'll work for most people.
+
+123
+00:32:51.327 --> 00:33:15.759
+Paula Ruiz: I'd rather start with people who will tell me the truth than with a group that's happy with anything
+
+124
+00:33:15.879 --> 00:33:23.632
+Paula Ruiz: you put in front of them.
+
+125
+00:33:25.105 --> 00:33:54.826
+Leo Brandt: That's a good way to pick a pilot group, actually. The people who complain the most usually give you the most useful feedback.
+
+126
+00:33:55.488 --> 00:34:05.826
+Paula Ruiz: Oh, they'll give feedback, don't worry about that.
+
+127
+00:34:06.917 --> 00:34:23.596
+Anna Smith: I believe you. Okay, so let me think out loud for a second.
+
+128
+00:34:23.716 --> 00:34:39.103
+Anna Smith: You want a pilot, three months, around twenty people from the warehouse,
+
+129
+00:34:39.223 --> 00:35:02.363
+Anna Smith: and the price has to be below the list price for it to make sense on your side.
+
+130
+00:35:02.483 --> 00:35:20.454
+Anna Smith: I look after this account, so I can make a call on that today.
+
+131
+00:35:20.574 --> 00:35:38.545
+Anna Smith: For a pilot of up to twenty seats I can offer fifteen percent off.
+
+132
+00:35:38.665 --> 00:35:49.003
+Anna Smith: That's off the forty-five euros, for the pilot.
+
+133
+00:35:50.332 --> 00:35:58.085
+Tom Reed: Fifteen percent off the list price.
+
+134
+00:35:59.283 --> 00:36:16.082
+Anna Smith: Yes. Off the list price, for up to twenty seats, for the pilot.
+
+135
+00:36:16.672 --> 00:36:17.844
+Tom Reed: Okay.
+
+136
+00:36:17.964 --> 00:36:46.393
+Tom Reed: I won't pretend that settles everything, but it's a much better place to start than where we were when we dialled in.
+
+137
+00:36:47.652 --> 00:37:08.328
+Paula Ruiz: From my side that sounds reasonable. Twenty is pretty much what I had in mind anyway.
+
+138
+00:37:08.913 --> 00:37:19.251
+Leo Brandt: Good. That size is also nice and manageable.
+
+139
+00:37:19.968 --> 00:37:26.309
+Tom Reed: So here's what I'll do.
+
+140
+00:37:26.429 --> 00:37:46.985
+Tom Reed: I can't say yes on a call, that's just not how it works on our side,
+
+141
+00:37:47.105 --> 00:38:02.492
+Tom Reed: but I'll take this to finance and talk it through with them.
+
+142
+00:38:02.612 --> 00:38:25.752
+Tom Reed: Fifteen percent for a pilot is something I can at least put in front of them with a
+
+143
+00:38:25.872 --> 00:38:40.087
+Tom Reed: straight face, which I honestly couldn't say about the list price.
+
+144
+00:38:41.140 --> 00:38:46.189
+Anna Smith: That's all I'd ask.
+
+145
+00:38:46.309 --> 00:39:10.741
+Anna Smith: And to make your life easier, I'll put the pilot terms in writing and send them to you by
+
+146
+00:39:10.861 --> 00:39:31.537
+Anna Smith: email, so you have something concrete to show finance instead of your notes from this call.
+
+147
+00:39:32.825 --> 00:39:39.286
+Tom Reed: Yes, please. That would help.
+
+148
+00:39:40.773 --> 00:39:51.111
+Paula Ruiz: Could you copy me on that as well?
+
+149
+00:39:52.077 --> 00:40:03.707
+Anna Smith: Of course, I'll send it to both of you.
+
+150
+00:40:05.137 --> 00:40:06.429
+Paula Ruiz: Thanks.
+
+151
+00:40:07.592 --> 00:40:25.683
+Leo Brandt: And if finance has questions about the platform itself, just send them our way.
+
+152
+00:40:26.100 --> 00:40:28.685
+Tom Reed: Will do.
+
+153
+00:40:29.343 --> 00:40:51.311
+Anna Smith: Is there anything you'd like to see in the terms, so I get it right first time?
+
+154
+00:40:52.022 --> 00:41:13.989
+Tom Reed: Just keep it short and clear. Finance doesn't enjoy reading long documents any more than I do.
+
+155
+00:41:14.440 --> 00:41:20.901
+Anna Smith: Short and clear, got it.
+
+156
+00:41:22.140 --> 00:41:41.523
+Paula Ruiz: And no jargon, please, so I can forward it to my team as it is.
+
+157
+00:41:42.106 --> 00:41:57.613
+Anna Smith: No jargon, I promise. And no small print hiding at the bottom.
+
+158
+00:41:58.942 --> 00:42:05.403
+Tom Reed: I'll hold you to that.
+
+159
+00:42:06.042 --> 00:42:24.133
+Anna Smith: Please do. Okay, I think that's everything from our side. Leo, anything I missed?
+
+160
+00:42:25.266 --> 00:42:52.403
+Leo Brandt: No, I think we covered it. Thanks for being so open about the price, Tom, it makes things a lot easier.
+
+161
+00:42:53.485 --> 00:43:06.407
+Tom Reed: That's the job. Better to say it now than later.
+
+162
+00:43:07.006 --> 00:43:32.731
+Anna Smith: Agreed. So, Tom, you'll talk to finance, and I'll get the pilot terms over to you and Paula by email.
+
+163
+00:43:32.851 --> 00:43:53.526
+Anna Smith: Then we pick it up from there once you've had a chance to look at them.
+
+164
+00:43:54.093 --> 00:43:56.678
+Tom Reed: Sounds good.
+
+165
+00:43:57.060 --> 00:44:09.982
+Paula Ruiz: Thanks, both of you. And sorry again for joining late.
+
+166
+00:44:10.357 --> 00:44:17.991
+Anna Smith: Don't worry about it at all.
+
+167
+00:44:18.111 --> 00:44:38.787
+Anna Smith: And enjoy the rest of your afternoon, and the rest of Valentine's Day, if you're celebrating.
+
+168
+00:44:40.006 --> 00:44:54.220
+Paula Ruiz: Oh, I completely forgot it was today. Thanks for the reminder.
+
+169
+00:44:55.517 --> 00:44:59.394
+Leo Brandt: Happy to help.
+
+170
+00:44:59.991 --> 00:45:03.868
+Tom Reed: Thanks, everyone. Bye.
+
+171
+00:45:04.755 --> 00:45:08.632
+Anna Smith: Bye, take care.

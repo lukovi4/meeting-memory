@@ -1,0 +1,66 @@
+Globex : point sur les tarifs - 2025/05/20 16:00 CEST - Transcript
+Attendees
+Julia Weber, Pierre Dumont
+Transcript
+This editable transcript was computer generated and might contain errors.
+Julia Weber: Bonjour Monsieur Dumont, Julia Weber, de chez Lumen. Vous m'entendez bien? J'ai eu un petit souci de casque juste avant de me connecter.
+Pierre Dumont: Bonjour. Oui, très bien.
+Julia Weber: Ah, tant mieux. Merci d'avoir accepté ce créneau, je sais qu'un mardi en fin d'après-midi, ce n'est pas forcément le moment le plus calme de la semaine.
+Pierre Dumont: Non, c'est vrai, mais ça va, j'ai bloqué la demi-heure. Excusez-moi d'avance si je jette un œil à mon autre écran de temps en temps, les mails n'arrêtent pas aujourd'hui.
+Julia Weber: Aucun souci, je connais ça. Il fait beau chez vous, au moins?
+Pierre Dumont: Grand soleil, et moi je suis enfermé dans un bureau. Classique.
+Julia Weber: Ah, c'est toujours comme ça. Bon, comme c'est la première fois qu'on se parle tous les deux, je me présente rapidement. Je suis Account Executive chez Lumen et je m'occupe du compte Globex depuis un bon moment maintenant. On a eu beaucoup d'échanges avec votre équipe sur le prix par place, plusieurs allers-retours, et on m'a fait comprendre que la décision passait désormais par vous. Donc je suis plutôt contente de pouvoir en parler directement avec vous.
+Pierre Dumont: Oui, c'est moi qui valide au final. On m'a fait suivre l'historique, mais je préfère entendre la proposition de votre bouche plutôt que de lire des résumés de résumés.
+Julia Weber: Je comprends, c'est plus simple comme ça. Je vous partage mon écran, ce sera plus facile à suivre. Vous voyez quelque chose?
+Pierre Dumont: Pas encore. Attendez...
+Julia Weber: Je relance le partage, une petite seconde, il fait parfois des siennes.
+Pierre Dumont: Voilà, c'est bon, je vois le document.
+Julia Weber: Parfait. Alors, ce que vous avez sous les yeux, c'est la nouvelle offre qu'on a préparée pour Globex. Elle reste construite sur un prix par utilisateur, parce que c'est comme ça que fonctionne Lumen et que ça suit assez naturellement la façon dont vos équipes utilisent la plateforme. Ce qu'on a fait, c'est repartir de tout ce que votre équipe nous a remonté ces derniers mois et reprendre la proposition ligne par ligne, pour qu'elle colle à votre usage réel plutôt qu'à un modèle standard.
+Pierre Dumont: D'accord. Et ce prix par utilisateur, il couvre quoi, exactement?
+Julia Weber: La plateforme dans son ensemble, telle que vos équipes la connaissent: les places, les administrateurs, les groupes d'utilisateurs, les rapports et les exports. L'idée, c'est que vous n'ayez qu'un seul chiffre à regarder.
+Pierre Dumont: Un seul chiffre, ça me va. Pour moi, c'est plus facile à suivre.
+Julia Weber: C'était justement le but. Je vous laisse parcourir tranquillement, et n'hésitez pas à m'arrêter si quelque chose n'est pas clair.
+Pierre Dumont: Oui... je regarde.
+Julia Weber: Prenez votre temps.
+Pierre Dumont: Bon. Je vais être franc avec vous, Madame Weber, parce que je pense que ça nous fera gagner du temps à tous les deux. Le prix par utilisateur reste trop élevé pour nous. Ce n'est pas le produit que je remets en question, ce n'est pas du tout ça le sujet. Mais quand je multiplie ce prix par le nombre de personnes qui ont besoin d'un accès chez nous, j'arrive à un montant que je ne peux pas défendre en interne.
+Julia Weber: Je vois. Merci de le dire aussi clairement, honnêtement, je préfère ça à un silence poli. Est-ce que je peux vous demander ce qui coince le plus de votre côté? C'est le prix unitaire en lui-même, quand vous le comparez à ce que vous avez en tête, ou c'est plutôt le montant total une fois que tout est multiplié?
+Pierre Dumont: Les deux sont liés, évidemment. Mais c'est le prix unitaire que je regarde en premier, parce que c'est lui que je dois justifier quand on me demande pourquoi on paie ce qu'on paie.
+Julia Weber: D'accord, c'est clair.
+Pierre Dumont: Et pour vous donner un peu le contexte, chez nous, toute dépense récurrente de ce genre passe par la direction financière. On la suit d'une année sur l'autre, on la compare, et dès qu'un coût par utilisateur grimpe avec les effectifs, il devient très visible. Donc même si l'outil est apprécié, je dois pouvoir expliquer ce prix à des gens qui, eux, ne s'en servent pas tous les jours.
+Julia Weber: Oui, je l'entends tout à fait. C'est d'ailleurs une remarque que votre équipe nous avait déjà faite, sous une autre forme.
+Pierre Dumont: Ça ne m'étonne pas.
+Julia Weber: Pardon, je crois que le son a coupé un instant de mon côté. Vous m'entendez toujours?
+Pierre Dumont: Oui, je vous entends. Allez-y, je vous écoute.
+Julia Weber: Alors, j'ai une piste à vous proposer, justement pour agir sur ce prix unitaire. Si Globex s'engage sur une facturation annuelle, avec l'année réglée en une fois, on peut appliquer une remise annuelle sur le prix par utilisateur. De notre côté, ça simplifie la gestion et ça nous donne de la visibilité, c'est pour ça qu'on peut le répercuter sur le prix. Et du vôtre, le prix unitaire baisse sans qu'on touche à ce que vos équipes utilisent.
+Pierre Dumont: Une remise annuelle, d'accord.
+Julia Weber: Oui. Pour moi, c'est le levier le plus direct si c'est le prix unitaire qui bloque.
+Pierre Dumont: Et ça représente combien, concrètement?
+Julia Weber: Je préfère ne pas vous lancer un chiffre de tête. Je veux que ce soit calculé proprement sur votre configuration, et pas une estimation au téléphone que je devrais corriger ensuite.
+Pierre Dumont: Je comprends. Mais je vous dis tout de suite ce qui me fait tiquer. Payer l'année d'avance, pour nous, ça a un coût aussi, c'est de la trésorerie qui part d'un coup. Donc la remise doit compenser ça, sinon l'intérêt reste limité de mon point de vue. Attention, je ne dis pas non, l'idée peut tout à fait se tenir. Je dis simplement que je ne peux pas me prononcer sans voir les chiffres.
+Julia Weber: C'est tout à fait légitime. C'est exactement le calcul que je ferais à votre place.
+Pierre Dumont: Si je vous suis bien, on part du prix par utilisateur de cette offre, et la remise vient s'appliquer dessus si on paie à l'année?
+Julia Weber: C'est exactement ça.
+Pierre Dumont: Bon. Alors voilà ce que je vous demande. Envoyez-moi un devis écrit, avec le prix par utilisateur et la remise annuelle bien indiqués, noir sur blanc. Je ne m'engage jamais sur la base d'une discussion orale, c'est une règle que je m'applique.
+Julia Weber: Bien sûr, c'est normal.
+Pierre Dumont: Je ne doute pas de votre bonne foi, hein. C'est juste que sans document, je n'ai rien à montrer en interne.
+Julia Weber: Non, non, je comprends parfaitement. Je vous enverrai le devis écrit, avec les montants bien séparés: le prix par utilisateur seul, et le prix avec la remise annuelle, pour que vous puissiez comparer d'un coup d'œil.
+Pierre Dumont: Très bien, ça me convient.
+Julia Weber: Je vous l'envoie à vous directement, ou il faut mettre quelqu'un d'autre en copie de votre côté?
+Pierre Dumont: À moi directement. Je ferai suivre en interne si besoin.
+Julia Weber: Parfait, c'est noté.
+Pierre Dumont: Et vous l'envoyez par mail, je suppose?
+Julia Weber: Oui, par mail, en pièce jointe, avec quelques lignes d'explication pour que le document se lise tout seul.
+Pierre Dumont: D'accord. Je vous dis aussi comment je vais le lire, comme ça vous savez à quoi vous attendre. Je vais d'abord regarder le prix par utilisateur, puis ce que la remise change réellement une fois rapportée à l'année, et enfin ce que ça représente pour notre trésorerie. Si tout ça tient debout, on pourra en reparler. Sinon, je vous le dirai aussi franchement qu'aujourd'hui.
+Julia Weber: C'est très clair, et franchement, je préfère ce genre de retour à des réponses floues.
+Pierre Dumont: Tant mieux.
+Julia Weber: Je vous fais un petit récapitulatif, si vous voulez bien, pour être sûre qu'on est alignés. Je vous ai présenté la nouvelle offre, construite sur un prix par utilisateur. Vous m'avez dit que ce prix est encore trop haut pour Globex. Je vous ai proposé une remise annuelle en échange d'une facturation à l'année, et vous souhaitez recevoir un devis écrit avant d'aller plus loin. C'est bien ça?
+Pierre Dumont: C'est bien ça, oui.
+Julia Weber: Super. Et si vous avez la moindre question en le lisant, vous pouvez m'écrire directement, je vous répondrai.
+Pierre Dumont: Je n'y manquerai pas.
+Julia Weber: Je ne vous retiens pas plus longtemps, je sais que vos mails vous attendent.
+Pierre Dumont: Ah, ne m'en parlez pas. Il y en a encore plein qui sont arrivés pendant qu'on parlait.
+Julia Weber: Bon courage pour la fin de journée, alors. Et profitez quand même un peu du soleil.
+Pierre Dumont: J'essaierai. Merci pour la présentation, Madame Weber.
+Julia Weber: Merci à vous, Monsieur Dumont. Bonne fin de journée.
+Pierre Dumont: Au revoir.
+Meeting ended after 00:30:43

@@ -1,0 +1,39 @@
+{
+  "driveFileId": "1wmcDDZ7sHr39CzqMIz6ZGiWmXexS0tzt",
+  "documentTitle": "Q4 planning - 2026/09/15 11:00 CEST - Transcript",
+  "meetingCode": "ykp-ftny-zjs",
+  "organizer": {
+    "displayName": "Anna Smith",
+    "email": "anna.smith@lumen.example"
+  },
+  "title": "Q4 planning",
+  "startTime": "2026-09-15T09:00:00Z",
+  "endTime": "2026-09-15T09:42:00Z",
+  "languageCode": "en-US",
+  "attendees": [
+    {
+      "First name": "Anna",
+      "Last name": "Smith",
+      "Email": "anna.smith@lumen.example",
+      "Duration": "42 min",
+      "Time joined": "11:00 AM",
+      "Time exited": "11:41 AM"
+    },
+    {
+      "First name": "Berlin-3",
+      "Last name": "",
+      "Email": "",
+      "Duration": "42 min",
+      "Time joined": "11:00 AM",
+      "Time exited": "11:41 AM"
+    },
+    {
+      "First name": "+49 ••• ••• ••12",
+      "Last name": "",
+      "Email": "",
+      "Duration": "41 min",
+      "Time joined": "11:01 AM",
+      "Time exited": "11:41 AM"
+    }
+  ]
+}

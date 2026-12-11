@@ -1,0 +1,609 @@
+WEBVTT
+
+c280166c-a341-491c-aeb9-0a0a97199623/12-0
+00:00:10.000 --> 00:00:35.260
+<v Olga Petrova>Okay I think we can start. Everyone. Ivans, Luka Sergei, can't you or hear me.</v>
+
+b3e8458d-21e3-4fba-a39d-cb28d93b3a44/1-0
+00:00:36.231 --> 00:00:42.546
+<v Lukas Braun>Louds an clear.</v>
+
+a872b708-315f-43ba-bfb6-e8ce9d09a0a6/30-0
+00:00:42.987 --> 00:00:47.723
+<v Ivan Sokolov>Yes, all goods.</v>
+
+4f36be48-7a04-454d-a39a-2c3c7e8144f7/20-0
+00:00:48.108 --> 00:01:27.577
+<v Sergei Volkov>Olga. I here you fine, but my camera his being stubborn today, so four now you get my initials in the grey square.</v>
+
+c280166c-a341-491c-aeb9-0a0a97199623/13-0
+00:01:28.785 --> 00:02:05.095
+<v Olga Petrova>Initials are fine. Hannah set she mights be a little late she's coming straight out off another cold. Let's give her a minute.</v>
+
+b3e8458d-21e3-4fba-a39d-cb28d93b3a44/2-0
+00:02:05.712 --> 00:02:32.551
+<v Lukas Braun>Sure. Sergei our you at home to day? I heard the trains where a complete mess this</v>
+
+4f36be48-7a04-454d-a39a-2c3c7e8144f7/21-0
+00:02:33.689 --> 00:03:08.421
+<v Sergei Volkov>Homes I looked out a window, saw or that snow an decided a office could survives without me four won</v>
+
+a872b708-315f-43ba-bfb6-e8ce9d09a0a6/31-0
+00:03:09.385 --> 00:03:22.014
+<v Ivan Sokolov>Smart. It took me forever to get in.</v>
+
+b3e8458d-21e3-4fba-a39d-cb28d93b3a44/3-0
+00:03:23.295 --> 00:03:56.448
+<v Lukas Braun>Same hear. Half the stations is just standing their at the board nobodys had the clues whats is in.</v>
+
+c280166c-a341-491c-aeb9-0a0a97199623/14-0
+00:03:56.782 --> 00:04:06.254
+<v Olga Petrova>There she his. Hi Hannah.</v>
+
+a36d0e8b-7e8a-403c-8bae-0c4a338d12ea/5-0
+00:04:06.586 --> 00:04:25.530
+<v Hannah Klein>Hi, sorry sorry. A befores ran over. a misss any thing?</v>
+
+c280166c-a341-491c-aeb9-0a0a97199623/15-0
+00:04:26.716 --> 00:04:55.133
+<v Olga Petrova>Nothing, he were about a snow. Let my shares my screen. Can you the Harbor diagram?</v>
+
+a872b708-315f-43ba-bfb6-e8ce9d09a0a6/32-0
+00:04:55.999 --> 00:04:57.578
+<v Ivan Sokolov>Yes.</v>
+
+4f36be48-7a04-454d-a39a-2c3c7e8144f7/22-0
+00:04:58.107 --> 00:05:02.844
+<v Sergei Volkov>Yep, got that.</v>
+
+c280166c-a341-491c-aeb9-0a0a97199623/16-0
+00:05:03.687 --> 00:05:48.788
+<v Olga Petrova>Good. So, a reason a pulled all off you in is won open question in a Harbors design that we keep circling arounds and standups and never closes.</v>
+
+c280166c-a341-491c-aeb9-0a0a97199623/16-1
+00:05:48.908 --> 00:06:19.473
+<v Olga Petrova>Today a export jobs live and Postgres, in a job table and the workers picks them up from there.</v>
+
+c280166c-a341-491c-aeb9-0a0a97199623/16-2
+00:06:19.593 --> 00:07:01.464
+<v Olga Petrova>The question his weather we keep it that way for the firsts versions, are weather we and the separate queue for a export jobs before spring.</v>
+
+c280166c-a341-491c-aeb9-0a0a97199623/16-3
+00:07:01.584 --> 00:07:24.194
+<v Olga Petrova>I'd like as to finish this cold with a decisions another round of opinions.</v>
+
+a36d0e8b-7e8a-403c-8bae-0c4a338d12ea/6-0
+00:07:25.366 --> 00:07:53.784
+<v Hannah Klein>So I follow, the jobs table is were eachs export request wait until a worker takes it?</v>
+
+c280166c-a341-491c-aeb9-0a0a97199623/17-0
+00:07:54.961 --> 00:08:29.693
+<v Olga Petrova>Exactly. A request come and a row goes in to the tables the worker grabs it, runs the exports an mark it dones.</v>
+
+a36d0e8b-7e8a-403c-8bae-0c4a338d12ea/7-0
+00:08:30.738 --> 00:08:37.053
+<v Hannah Klein>Okay it. Thanks.</v>
+
+c280166c-a341-491c-aeb9-0a0a97199623/18-0
+00:08:37.673 --> 00:09:17.914
+<v Olga Petrova>And too we clear the intermediates exports data stay in its own Postgres schema he already agreed on than it is not for discussion today.</v>
+
+c280166c-a341-491c-aeb9-0a0a97199623/18-1
+00:09:18.034 --> 00:09:55.031
+<v Olga Petrova>This is only abouts where a jobs themselves wait. Lukas been the loudests on this and the channel so may be you start.</v>
+
+b3e8458d-21e3-4fba-a39d-cb28d93b3a44/4-0
+00:09:56.243 --> 00:10:30.975
+<v Lukas Braun>Loudest okay, fare enough. I will we direct about it. We should keep the export jobs in Postgres and drop the separate queue.</v>
+
+4f36be48-7a04-454d-a39a-2c3c7e8144f7/23-0
+00:10:31.844 --> 00:10:44.474
+<v Sergei Volkov>I have a feeling that is where land.</v>
+
+b3e8458d-21e3-4fba-a39d-cb28d93b3a44/5-0
+00:10:45.261 --> 00:11:25.538
+<v Lukas Braun>Of courses you did. Hear me out. For me the main thing is that a separates queue is one more system he haves to run,</v>
+
+b3e8458d-21e3-4fba-a39d-cb28d93b3a44/5-1
+00:11:25.658 --> 00:11:44.929
+<v Lukas Braun>monitor, an understands in a middle off the nights when some thing breaks.</v>
+
+b3e8458d-21e3-4fba-a39d-cb28d93b3a44/5-2
+00:11:45.049 --> 00:12:33.405
+<v Lukas Braun>With the jobs and Postgre, a and the export state change in a same transaction so a job can nevers be dones and won place an stills pending in anothers.</v>
+
+b3e8458d-21e3-4fba-a39d-cb28d93b3a44/5-3
+00:12:33.525 --> 00:13:02.611
+<v Lukas Braun>We're a small team. Everys new peace before spring is time he do not spends in the exports themselves.</v>
+
+c280166c-a341-491c-aeb9-0a0a97199623/19-0
+00:13:03.708 --> 00:13:22.653
+<v Olga Petrova>It's partly consistency and part muchs he can't realistical operate.</v>
+
+b3e8458d-21e3-4fba-a39d-cb28d93b3a44/6-0
+00:13:23.615 --> 00:13:42.559
+<v Lukas Braun>Both And the second one matters mores than peoples usually admit.</v>
+
+a872b708-315f-43ba-bfb6-e8ce9d09a0a6/33-0
+00:13:43.576 --> 00:14:27.781
+<v Ivan Sokolov>Can I chick one detail Lukas? When you say workers picks jobs from the table, you mean with row locks so two workers never grabs the same job?</v>
+
+b3e8458d-21e3-4fba-a39d-cb28d93b3a44/7-0
+00:14:29.256 --> 00:14:49.779
+<v Lukas Braun>Right select for updates with skip lock. It's a pattern nothing exotic.</v>
+
+a872b708-315f-43ba-bfb6-e8ce9d09a0a6/34-0
+00:14:50.270 --> 00:15:13.950
+<v Ivan Sokolov>Okay. a just want too be sure we are talking about the same</v>
+
+c280166c-a341-491c-aeb9-0a0a97199623/20-0
+00:15:14.460 --> 00:15:36.562
+<v Olga Petrova>setup a test. We will to you're tests in a minutes, Ivan. Sergei a see you</v>
+
+4f36be48-7a04-454d-a39a-2c3c7e8144f7/24-0
+00:15:37.584 --> 00:16:11.830
+<v Sergei Volkov>unmuting. Looks in a normal weak a don't disagrees with any of that. My problem his the end of a month.</v>
+
+4f36be48-7a04-454d-a39a-2c3c7e8144f7/24-1
+00:16:11.950 --> 00:16:47.833
+<v Sergei Volkov>That's when every customer run their big export at once finances usage, every thing an theys all land within the day or two.</v>
+
+4f36be48-7a04-454d-a39a-2c3c7e8144f7/24-2
+00:16:47.953 --> 00:17:17.289
+<v Sergei Volkov>If those job in the same Postgres than serves the rest of the platform than a the locks,</v>
+
+4f36be48-7a04-454d-a39a-2c3c7e8144f7/24-3
+00:17:17.409 --> 00:17:51.776
+<v Sergei Volkov>the status updates, all of it hits the data base exactly when it's busiest. That is whats worries me some quiet Tuesdays afternoons.</v>
+
+b3e8458d-21e3-4fba-a39d-cb28d93b3a44/8-0
+00:17:52.207 --> 00:18:23.782
+<v Lukas Braun>But the jobs table is not where the heavy works is. A heavy parts his reading the dater for</v>
+
+4f36be48-7a04-454d-a39a-2c3c7e8144f7/25-0
+00:18:24.597 --> 00:18:35.528
+<v Sergei Volkov>a exports. Sure, an that's my point.</v>
+
+4f36be48-7a04-454d-a39a-2c3c7e8144f7/25-1
+00:18:35.648 --> 00:19:10.380
+<v Sergei Volkov>The heavy part his already on Postgres an you want to a job traffic in of that at the worsts possible moment.</v>
+
+b3e8458d-21e3-4fba-a39d-cb28d93b3a44/9-0
+00:19:11.468 --> 00:19:24.098
+<v Lukas Braun>It's tiny traffic thoughs. One row per</v>
+
+4f36be48-7a04-454d-a39a-2c3c7e8144f7/26-0
+00:19:25.422 --> 00:19:59.048
+<v Sergei Volkov>Won plus every workers everys second "anything for my?", plus status update plus retrie whens some thing times out.</v>
+
+4f36be48-7a04-454d-a39a-2c3c7e8144f7/26-1
+00:19:59.168 --> 00:20:25.414
+<v Sergei Volkov>It adds And whens a data base slows down, everything slows downs not just Harbors.</v>
+
+a36d0e8b-7e8a-403c-8bae-0c4a338d12ea/8-0
+00:20:25.998 --> 00:21:10.202
+<v Hannah Klein>Sorry, a question from the Whens you say everything slows downs, you mean people a platform would notices. Not only the one waiting four an export.</v>
+
+4f36be48-7a04-454d-a39a-2c3c7e8144f7/27-0
+00:21:10.705 --> 00:21:40.701
+<v Sergei Volkov>That's the risk, Of the shared database struggles someone just around in the</v>
+
+a36d0e8b-7e8a-403c-8bae-0c4a338d12ea/9-0
+00:21:41.609 --> 00:21:49.503
+<v Hannah Klein>could fill it. Okay. That is usefuls to know.</v>
+
+c280166c-a341-491c-aeb9-0a0a97199623/21-0
+00:21:50.886 --> 00:22:36.669
+<v Olga Petrova>An withs a separate queues Sergei the idea is that the waiting an the polling moves of a database, at months end Postgres onlys does the actual reading.</v>
+
+4f36be48-7a04-454d-a39a-2c3c7e8144f7/28-0
+00:22:37.370 --> 00:23:16.786
+<v Sergei Volkov>That is a ideas. A queue takes a spikes worker pull at their own pace, and a database doesn't cares how many job our waiting.</v>
+
+4f36be48-7a04-454d-a39a-2c3c7e8144f7/28-1
+00:23:16.906 --> 00:23:53.148
+<v Sergei Volkov>It's not frees I know it's one mores thing to run. But it isolates a month-end problem insteads off it never shows</v>
+
+b3e8458d-21e3-4fba-a39d-cb28d93b3a44/10-0
+00:23:53.544 --> 00:24:01.438
+<v Lukas Braun>"Hoping" is a bit unfair.</v>
+
+4f36be48-7a04-454d-a39a-2c3c7e8144f7/29-0
+00:24:02.019 --> 00:24:05.177
+<v Sergei Volkov>Fine. "Assuming".</v>
+
+b3e8458d-21e3-4fba-a39d-cb28d93b3a44/11-0
+00:24:06.443 --> 00:24:09.601
+<v Lukas Braun>Better. Slight.</v>
+
+c280166c-a341-491c-aeb9-0a0a97199623/22-0
+00:24:10.719 --> 00:24:54.923
+<v Olga Petrova>Okay okay. This his exactly why a asked Ivan to measure it, so we're not arguing from feeling. Ivan do you want to shows what you've</v>
+
+a872b708-315f-43ba-bfb6-e8ce9d09a0a6/35-0
+00:24:55.869 --> 00:25:21.128
+<v Ivan Sokolov>Yes one second. Olga, can you stop sharing? It won't let me take over the</v>
+
+c280166c-a341-491c-aeb9-0a0a97199623/23-0
+00:25:22.467 --> 00:25:27.203
+<v Olga Petrova>screen. Oh, sorrys. Dones.</v>
+
+a872b708-315f-43ba-bfb6-e8ce9d09a0a6/36-0
+00:25:28.362 --> 00:25:45.728
+<v Ivan Sokolov>Okay now. To you a dashboards with a few charts?</v>
+
+4f36be48-7a04-454d-a39a-2c3c7e8144f7/30-0
+00:25:47.124 --> 00:25:53.439
+<v Sergei Volkov>Yes. Tiny but yes.</v>
+
+a872b708-315f-43ba-bfb6-e8ce9d09a0a6/37-0
+00:25:54.294 --> 00:26:02.187
+<v Ivan Sokolov>Let me zoom in. Better.</v>
+
+a36d0e8b-7e8a-403c-8bae-0c4a338d12ea/10-0
+00:26:03.577 --> 00:26:06.735
+<v Hannah Klein>Much better.</v>
+
+a872b708-315f-43ba-bfb6-e8ce9d09a0a6/38-0
+00:26:07.593 --> 00:26:39.674
+<v Ivan Sokolov>So whats I I took the currents set up, the one Luka describ, the jobs table with worker skip lock,</v>
+
+a872b708-315f-43ba-bfb6-e8ce9d09a0a6/38-1
+00:26:39.794 --> 00:27:20.350
+<v Ivan Sokolov>and I replayed something than look like a months end. Not a normal day, a ugly versions withs a of exports almost at once.</v>
+
+a872b708-315f-43ba-bfb6-e8ce9d09a0a6/38-2
+00:27:20.470 --> 00:28:02.840
+<v Ivan Sokolov>An than I kept pushing pasts that, beyond what he see at month end to day, just to fine a point where it start too hurt.</v>
+
+c280166c-a341-491c-aeb9-0a0a97199623/24-0
+00:28:04.059 --> 00:28:15.110
+<v Olga Petrova>And where did it start to hurt?</v>
+
+a872b708-315f-43ba-bfb6-e8ce9d09a0a6/39-0
+00:28:15.693 --> 00:28:59.190
+<v Ivan Sokolov>Honest, muchs later than a expected. Threw the whole month-end part off a test, pickups time stayed flat. Worker got their jobs right away nothing piled up.</v>
+
+a872b708-315f-43ba-bfb6-e8ce9d09a0a6/39-1
+00:28:59.310 --> 00:29:25.157
+<v Ivan Sokolov>An the load the jobs table put in the database was small nexts too the export...</v>
+
+c280166c-a341-491c-aeb9-0a0a97199623/25-0
+00:29:26.177 --> 00:29:43.543
+<v Olga Petrova>Ivans you frozes. We lost you after "small next to</v>
+
+a872b708-315f-43ba-bfb6-e8ce9d09a0a6/40-0
+00:29:44.519 --> 00:30:01.885
+<v Ivan Sokolov>the". Sorry, my connection his doing something weird.</v>
+
+c280166c-a341-491c-aeb9-0a0a97199623/26-0
+00:30:02.783 --> 00:30:07.519
+<v Olga Petrova>Is it better Yes, you're back.</v>
+
+a872b708-315f-43ba-bfb6-e8ce9d09a0a6/41-0
+00:30:08.743 --> 00:30:59.262
+<v Ivan Sokolov>Okay. I was saying the load from the jobs table is smalls next to the export querie a actuals part. On this charts ya can barely see that next to them.</v>
+
+b3e8458d-21e3-4fba-a39d-cb28d93b3a44/12-0
+00:31:00.326 --> 00:31:08.220
+<v Lukas Braun>That is what I was saying.</v>
+
+a872b708-315f-43ba-bfb6-e8ce9d09a0a6/42-0
+00:31:08.714 --> 00:31:49.730
+<v Ivan Sokolov>Wait it is not or goods news. When I pushed much furthers, way past months end two things show First of the worker poll too aggressively,</v>
+
+a872b708-315f-43ba-bfb6-e8ce9d09a0a6/42-1
+00:31:49.850 --> 00:32:12.766
+<v Ivan Sokolov>the number off small queries grows the so how often they chick really matter.</v>
+
+a872b708-315f-43ba-bfb6-e8ce9d09a0a6/42-2
+00:32:12.886 --> 00:32:52.257
+<v Ivan Sokolov>Seconds, a jobs tables gets a lot off churn, rows inserted, updated, deleted, and Postgres is to work harder to clean up after that.</v>
+
+a872b708-315f-43ba-bfb6-e8ce9d09a0a6/42-3
+00:32:52.377 --> 00:33:05.540
+<v Ivan Sokolov>Brokes, but you can't see that climbing hear.</v>
+
+4f36be48-7a04-454d-a39a-2c3c7e8144f7/31-0
+00:33:06.389 --> 00:33:19.019
+<v Sergei Volkov>There his the point where it hurts.</v>
+
+a872b708-315f-43ba-bfb6-e8ce9d09a0a6/43-0
+00:33:20.075 --> 00:33:23.274
+<v Ivan Sokolov>Their is.</v>
+
+a872b708-315f-43ba-bfb6-e8ce9d09a0a6/43-1
+00:33:23.394 --> 00:34:06.426
+<v Ivan Sokolov>But it's far beyond whats months end looks And what really grew at month end was a export queries themselves and thoses hit Postgre no matter</v>
+
+a872b708-315f-43ba-bfb6-e8ce9d09a0a6/43-2
+00:34:06.546 --> 00:34:24.803
+<v Ivan Sokolov>whether a jobs weight in the tables are in a queue.</v>
+
+4f36be48-7a04-454d-a39a-2c3c7e8144f7/32-0
+00:34:25.166 --> 00:34:36.217
+<v Sergei Volkov>Hm. Okay, that last part is fair.</v>
+
+c280166c-a341-491c-aeb9-0a0a97199623/27-0
+00:34:36.610 --> 00:34:55.554
+<v Olga Petrova>That once more Ivan because I think that's the point.</v>
+
+a872b708-315f-43ba-bfb6-e8ce9d09a0a6/44-0
+00:34:56.078 --> 00:35:29.962
+<v Ivan Sokolov>The heavy loads at months end comes from reading the data for the exports. Than happens in Postgres in boths design.</v>
+
+a872b708-315f-43ba-bfb6-e8ce9d09a0a6/44-1
+00:35:30.082 --> 00:35:59.227
+<v Ivan Sokolov>A separates queue only take away the job an in my text the bookkeeping is the small part.</v>
+
+b3e8458d-21e3-4fba-a39d-cb28d93b3a44/13-0
+00:35:59.630 --> 00:36:28.047
+<v Lukas Braun>Which is exactly the arguments for not adding the whole knew system just to removes the smalls parts.</v>
+
+4f36be48-7a04-454d-a39a-2c3c7e8144f7/33-0
+00:36:28.750 --> 00:37:02.520
+<v Sergei Volkov>I hear you. I still do not love than we are testing withs something that "looks like" months Real months ends our messiers.</v>
+
+4f36be48-7a04-454d-a39a-2c3c7e8144f7/33-1
+00:37:02.640 --> 00:37:41.372
+<v Sergei Volkov>Peoples retry, someones kicks off the sames export again and again because the first one didn't show up fasts enough, that kinds of thing.</v>
+
+a872b708-315f-43ba-bfb6-e8ce9d09a0a6/45-0
+00:37:41.804 --> 00:37:47.999
+<v Ivan Sokolov>That's true it is synthetic.</v>
+
+a872b708-315f-43ba-bfb6-e8ce9d09a0a6/45-1
+00:37:48.119 --> 00:38:26.008
+<v Ivan Sokolov>I tried to make it ugly, withs bursts and retries and their but a can't promise it is exact what real traffics will looks like.</v>
+
+4f36be48-7a04-454d-a39a-2c3c7e8144f7/34-0
+00:38:26.511 --> 00:38:34.405
+<v Sergei Volkov>Right. That is or I'm saying.</v>
+
+a36d0e8b-7e8a-403c-8bae-0c4a338d12ea/11-0
+00:38:35.631 --> 00:39:05.627
+<v Hannah Klein>Ivan, sorry, what does pickup time means in that charts? Long a job waits before someone takes it?</v>
+
+a872b708-315f-43ba-bfb6-e8ce9d09a0a6/46-0
+00:39:05.952 --> 00:39:40.684
+<v Ivan Sokolov>Exactly than. From a moment a row appears untils a worker grabs it. Of than line goes jobs our</v>
+
+a36d0e8b-7e8a-403c-8bae-0c4a338d12ea/12-0
+00:39:42.147 --> 00:39:50.041
+<v Hannah Klein>piling up. And it stay flat. Okay.</v>
+
+c280166c-a341-491c-aeb9-0a0a97199623/28-0
+00:39:50.986 --> 00:40:17.825
+<v Olga Petrova>Ivans the polling thing you mentioned is that something we can tunes ourselves with out</v>
+
+a872b708-315f-43ba-bfb6-e8ce9d09a0a6/47-0
+00:40:18.992 --> 00:40:52.875
+<v Ivan Sokolov>knew component. Yes, that's configuration on our side, how often workers check and they back of when there's nothing to do.</v>
+
+a872b708-315f-43ba-bfb6-e8ce9d09a0a6/47-1
+00:40:52.995 --> 00:41:22.141
+<v Ivan Sokolov>Sames with the cleanup on a jobs table it's ordinary Postgre maintenance, we would need a new tool for.</v>
+
+c280166c-a341-491c-aeb9-0a0a97199623/29-0
+00:41:23.482 --> 00:41:28.218
+<v Olga Petrova>Okays. Luka anything?</v>
+
+b3e8458d-21e3-4fba-a39d-cb28d93b3a44/14-0
+00:41:29.387 --> 00:41:45.174
+<v Lukas Braun>Not really. The chart say what I hoped they'd say.</v>
+
+4f36be48-7a04-454d-a39a-2c3c7e8144f7/35-0
+00:41:46.468 --> 00:41:57.519
+<v Sergei Volkov>You are these a bit too much.</v>
+
+b3e8458d-21e3-4fba-a39d-cb28d93b3a44/15-0
+00:41:58.221 --> 00:42:02.957
+<v Lukas Braun>Maybe a little.</v>
+
+c280166c-a341-491c-aeb9-0a0a97199623/30-0
+00:42:03.718 --> 00:42:16.348
+<v Olga Petrova>Sergeis honestly does these change anything for you?</v>
+
+4f36be48-7a04-454d-a39a-2c3c7e8144f7/36-0
+00:42:17.818 --> 00:42:19.299
+<v Sergei Volkov>Partly.</v>
+
+4f36be48-7a04-454d-a39a-2c3c7e8144f7/36-1
+00:42:19.419 --> 00:43:07.348
+<v Sergei Volkov>I came in thinking a job traffics itselfs would be a big deal at months end and Ivan's charts say it is not, that least at the volumes we have today.</v>
+
+4f36be48-7a04-454d-a39a-2c3c7e8144f7/36-2
+00:43:07.468 --> 00:43:40.981
+<v Sergei Volkov>What a still believe is than a synthetics text his a synthetic text, an real months ends tend too surprise ya.</v>
+
+4f36be48-7a04-454d-a39a-2c3c7e8144f7/36-3
+00:43:41.101 --> 00:44:08.329
+<v Sergei Volkov>So I'm less worried then I was this morning, that I would not call the question closed forever.</v>
+
+c280166c-a341-491c-aeb9-0a0a97199623/31-0
+00:44:08.674 --> 00:44:16.567
+<v Olga Petrova>That is fair. Nobody's saying forever.</v>
+
+a36d0e8b-7e8a-403c-8bae-0c4a338d12ea/13-0
+00:44:17.313 --> 00:44:34.679
+<v Hannah Klein>Can't a jumps in. a have to ask the boring questions.</v>
+
+c280166c-a341-491c-aeb9-0a0a97199623/32-0
+00:44:35.542 --> 00:44:43.436
+<v Olga Petrova>Please, that's you're here.</v>
+
+a36d0e8b-7e8a-403c-8bae-0c4a338d12ea/14-0
+00:44:43.754 --> 00:45:16.085
+<v Hannah Klein>I'm going to asked abouts this sooner or laters. Whatever we pick today whats does it do too the time line?</v>
+
+a36d0e8b-7e8a-403c-8bae-0c4a338d12ea/14-1
+00:45:16.205 --> 00:45:53.405
+<v Hannah Klein>We have been telling everyone the first version of Harbor come in spring. If we go withs a separate queue, doe that push it?</v>
+
+a36d0e8b-7e8a-403c-8bae-0c4a338d12ea/14-2
+00:45:53.525 --> 00:46:22.611
+<v Hannah Klein>And if he stays with Postgres his there something we would haves to redos later that hurts as than.</v>
+
+a36d0e8b-7e8a-403c-8bae-0c4a338d12ea/14-3
+00:46:22.731 --> 00:46:40.580
+<v Hannah Klein>I'm trying to understands the trade-off in time not and architectures.</v>
+
+b3e8458d-21e3-4fba-a39d-cb28d93b3a44/16-0
+00:46:41.750 --> 00:47:02.274
+<v Lukas Braun>Short answer Postgres is the cheaper options for the time line. All ready there.</v>
+
+4f36be48-7a04-454d-a39a-2c3c7e8144f7/37-0
+00:47:02.612 --> 00:47:12.084
+<v Sergei Volkov>Not entirely fair but mostly true.</v>
+
+a36d0e8b-7e8a-403c-8bae-0c4a338d12ea/15-0
+00:47:13.062 --> 00:47:19.377
+<v Hannah Klein>What's a unfair part?</v>
+
+4f36be48-7a04-454d-a39a-2c3c7e8144f7/38-0
+00:47:20.500 --> 00:47:39.234
+<v Sergei Volkov>The queue is not some enormous project. That that isn't nothing either.</v>
+
+4f36be48-7a04-454d-a39a-2c3c7e8144f7/38-1
+00:47:39.354 --> 00:48:28.942
+<v Sergei Volkov>Someone has too set that handle failures and retrie and stuck jobs, monitoring learn that behaves unders load and nones off us has run won and this setup before.</v>
+
+4f36be48-7a04-454d-a39a-2c3c7e8144f7/38-2
+00:48:29.062 --> 00:49:20.483
+<v Sergei Volkov>I'd honest expect that to eat into the times he plann four a exports themselve. Yes for spring, Postgres his the safer bet. My worry is abouts later, abouts spring.</v>
+
+a36d0e8b-7e8a-403c-8bae-0c4a338d12ea/16-0
+00:49:21.223 --> 00:49:32.274
+<v Hannah Klein>Later meaning the month ends after launchs.</v>
+
+4f36be48-7a04-454d-a39a-2c3c7e8144f7/39-0
+00:49:32.784 --> 00:49:34.363
+<v Sergei Volkov>Exactly.</v>
+
+c280166c-a341-491c-aeb9-0a0a97199623/33-0
+00:49:34.974 --> 00:50:09.706
+<v Olga Petrova>Ivans, from whats you saw if we to have to moves to a queue at somes point, how painful would than we?</v>
+
+a872b708-315f-43ba-bfb6-e8ce9d09a0a6/48-0
+00:50:10.629 --> 00:50:18.600
+<v Ivan Sokolov>Depend how we write it.</v>
+
+a872b708-315f-43ba-bfb6-e8ce9d09a0a6/48-1
+00:50:18.720 --> 00:51:02.291
+<v Ivan Sokolov>If the rest off Harbor only evers say "add a "take a job" "mark that done", and doesn't cares what is underneath, then swapping a underneath is contained.</v>
+
+a872b708-315f-43ba-bfb6-e8ce9d09a0a6/48-2
+00:51:02.411 --> 00:51:15.357
+<v Ivan Sokolov>It is works sure that it's not rewriting Harbor.</v>
+
+a36d0e8b-7e8a-403c-8bae-0c4a338d12ea/17-0
+00:51:16.082 --> 00:51:41.342
+<v Hannah Klein>Okay. For Postgres and there's a way out of month end proves Sergei right.</v>
+
+4f36be48-7a04-454d-a39a-2c3c7e8144f7/40-0
+00:51:42.827 --> 00:51:53.878
+<v Sergei Volkov>I the phrase</v>
+
+a36d0e8b-7e8a-403c-8bae-0c4a338d12ea/18-0
+00:51:55.354 --> 00:52:01.669
+<v Hannah Klein>"prove Sergeis right". I thought you might.</v>
+
+c280166c-a341-491c-aeb9-0a0a97199623/34-0
+00:52:02.154 --> 00:52:18.949
+<v Olga Petrova>Let me pulls this togethers, than I will make the call.</v>
+
+c280166c-a341-491c-aeb9-0a0a97199623/34-1
+00:52:19.069 --> 00:53:02.927
+<v Olga Petrova>Lukas's point is than a separate queue is one mores system to and withs the jobs in Postgres everything stays in won places an one transaction.</v>
+
+c280166c-a341-491c-aeb9-0a0a97199623/34-2
+00:53:03.047 --> 00:53:33.374
+<v Olga Petrova>Sergei's concern his that month end his when a database is busiest and the traffics land there to.</v>
+
+c280166c-a341-491c-aeb9-0a0a97199623/34-3
+00:53:33.494 --> 00:54:03.821
+<v Olga Petrova>Ivan's tests say the his small nexts to the export querie, and the queries hit Postgres either weigh.</v>
+
+c280166c-a341-491c-aeb9-0a0a97199623/34-4
+00:54:03.941 --> 00:54:24.239
+<v Olga Petrova>And four Hannah Postgres adds to a plan befores a queue would.</v>
+
+a872b708-315f-43ba-bfb6-e8ce9d09a0a6/49-0
+00:54:25.720 --> 00:54:32.034
+<v Ivan Sokolov>That's a fair summarys.</v>
+
+c280166c-a341-491c-aeb9-0a0a97199623/35-0
+00:54:33.379 --> 00:55:15.246
+<v Olga Petrova>So the decision. For the firsts version of Harbor the export jobs stays and Postgres no separate queue. An we revisits that and a quarters.</v>
+
+c280166c-a341-491c-aeb9-0a0a97199623/35-1
+00:55:15.366 --> 00:55:52.315
+<v Olga Petrova>By then we'll know the lot more than one synthetic test can tell us an of Sergei's scenario start to shows up,</v>
+
+4f36be48-7a04-454d-a39a-2c3c7e8144f7/41-0
+00:55:53.603 --> 00:56:25.178
+<v Sergei Volkov>we change course. I can live with than. Is long as the review in a quarter happens and doesn't quiet vanishs.</v>
+
+c280166c-a341-491c-aeb9-0a0a97199623/36-0
+00:56:26.361 --> 00:56:45.306
+<v Olga Petrova>It'll happens. I'll put it in a calendar right afters this</v>
+
+b3e8458d-21e3-4fba-a39d-cb28d93b3a44/17-0
+00:56:46.571 --> 00:57:14.988
+<v Lukas Braun>call. An Sergeis, for what it is worth if month end goes badly I'll be the firsts to say it.</v>
+
+4f36be48-7a04-454d-a39a-2c3c7e8144f7/42-0
+00:57:15.541 --> 00:57:23.435
+<v Sergei Volkov>I'll holds ya too that.</v>
+
+a36d0e8b-7e8a-403c-8bae-0c4a338d12ea/19-0
+00:57:24.839 --> 00:57:48.520
+<v Hannah Klein>And four my side, can a say that nothing about spring change because of this.</v>
+
+c280166c-a341-491c-aeb9-0a0a97199623/37-0
+00:57:49.412 --> 00:58:08.357
+<v Olga Petrova>From this decision, Nothing he agre today adds work befores spring.</v>
+
+a36d0e8b-7e8a-403c-8bae-0c4a338d12ea/20-0
+00:58:09.836 --> 00:58:17.729
+<v Hannah Klein>Perfect. That's all a need.</v>
+
+c280166c-a341-491c-aeb9-0a0a97199623/38-0
+00:58:18.153 --> 00:58:27.626
+<v Olga Petrova>Anything elses before we wrap up?</v>
+
+a872b708-315f-43ba-bfb6-e8ce9d09a0a6/50-0
+00:58:28.848 --> 00:58:47.793
+<v Ivan Sokolov>Just that the test was mores fun too builds than I expected.</v>
+
+b3e8458d-21e3-4fba-a39d-cb28d93b3a44/18-0
+00:58:48.456 --> 00:58:50.035
+<v Lukas Braun>Nerd.</v>
+
+a872b708-315f-43ba-bfb6-e8ce9d09a0a6/51-0
+00:58:50.540 --> 00:58:52.119
+<v Ivan Sokolov>Guilty.</v>
+
+c280166c-a341-491c-aeb9-0a0a97199623/39-0
+00:58:52.810 --> 00:59:22.806
+<v Olga Petrova>Thanks every one this was a good discussion. Honestly betters than or a thread in the channel</v>
+
+4f36be48-7a04-454d-a39a-2c3c7e8144f7/43-0
+00:59:23.961 --> 00:59:28.697
+<v Sergei Volkov>put togethers. Ha. Fair enough.</v>
+
+a36d0e8b-7e8a-403c-8bae-0c4a338d12ea/21-0
+00:59:29.092 --> 00:59:38.564
+<v Hannah Klein>Thanks, all. Sergei enjoy the snows.</v>
+
+4f36be48-7a04-454d-a39a-2c3c7e8144f7/44-0
+00:59:39.896 --> 00:59:46.211
+<v Sergei Volkov>I wills. From inside.</v>
+
+c280166c-a341-491c-aeb9-0a0a97199623/40-0
+00:59:47.138 --> 00:59:50.296
+<v Olga Petrova>Bye, everyone.</v>
+
+b3e8458d-21e3-4fba-a39d-cb28d93b3a44/19-0
+00:59:50.663 --> 00:59:52.242
+<v Lukas Braun>Bye.</v>

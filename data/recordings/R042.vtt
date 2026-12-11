@@ -1,0 +1,413 @@
+WEBVTT
+
+18f4d25c-a139-4587-ad83-7560249ec1fe/12-0
+00:00:06.000 --> 00:00:49.812
+<v Ben Carter>good afternoon. Can you hear us. I have Ivan next to me on the call he'll join in a moments he's just getting his headset.</v>
+
+7b5cb6e2-6bd2-4833-8ebc-13b71bd8e114/12-0
+00:00:50.191 --> 00:01:11.286
+<v Raj Patel>Hi Ben, yes I hear you well. Good afternoon. No rush at all.</v>
+
+e1490768-fe2d-404f-a0d2-214b805502f7/1-0
+00:01:11.948 --> 00:01:28.174
+<v Ivan Sokolov>Sorry, I'm here. Hello Is my audio okay?</v>
+
+7b5cb6e2-6bd2-4833-8ebc-13b71bd8e114/13-0
+00:01:28.672 --> 00:01:41.653
+<v Raj Patel>Perfect fine, Ivan. Nice to meet</v>
+
+18f4d25c-a139-4587-ad83-7560249ec1fe/13-0
+00:01:42.306 --> 00:02:14.759
+<v Ben Carter>you both. Nice to meet you too, Raj. I think you've only worked withs our marketing people so far, is that right.</v>
+
+7b5cb6e2-6bd2-4833-8ebc-13b71bd8e114/14-0
+00:02:15.715 --> 00:03:14.131
+<v Raj Patel>That's Last autumn I spent a months with your marketing team on a joint webinar and that is a very pleasant experience, but this is the first time I'm talking to the technical side.</v>
+
+18f4d25c-a139-4587-ad83-7560249ec1fe/14-0
+00:03:14.789 --> 00:04:00.224
+<v Ben Carter>Then it's good that we finally connect. Let my start by saying who we our and why I proposed these call, an then we can hear from you.</v>
+
+7b5cb6e2-6bd2-4833-8ebc-13b71bd8e114/15-0
+00:04:00.823 --> 00:04:02.446
+<v Raj Patel>Pleases.</v>
+
+18f4d25c-a139-4587-ad83-7560249ec1fe/15-0
+00:04:03.743 --> 00:04:57.171
+<v Ben Carter>So, I am Ben I'm a sales engineer at Lumen, which means I sit between customers and our products team and help people figure out how our platform fits into what they already have.</v>
+
+18f4d25c-a139-4587-ad83-7560249ec1fe/15-1
+00:04:57.291 --> 00:05:31.247
+<v Ben Carter>Lumen is the cloud platform four work teams with seats, administrators user groups reports an exports an A.P.I. and single sign-on.</v>
+
+18f4d25c-a139-4587-ad83-7560249ec1fe/15-2
+00:05:31.367 --> 00:06:05.443
+<v Ben Carter>Ivans is a backend engineer he works on the API side, so he's the one who can answer the detailed questions.</v>
+
+7b5cb6e2-6bd2-4833-8ebc-13b71bd8e114/16-0
+00:06:06.707 --> 00:06:11.575
+<v Raj Patel>Great that's helpful.</v>
+
+18f4d25c-a139-4587-ad83-7560249ec1fe/16-0
+00:06:12.566 --> 00:07:07.617
+<v Ben Carter>And the reason we're talking is that people keeps asking us the same thing, whether Lumen can connect with the system your company builds an we think a joint connector might make sense for</v>
+
+18f4d25c-a139-4587-ad83-7560249ec1fe/16-1
+00:07:07.737 --> 00:07:22.341
+<v Ben Carter>both sides rather than every customer building their own.</v>
+
+7b5cb6e2-6bd2-4833-8ebc-13b71bd8e114/17-0
+00:07:23.226 --> 00:07:49.189
+<v Raj Patel>Yes I had the sames taught from our sides. We hear similar questions from our customers.</v>
+
+18f4d25c-a139-4587-ad83-7560249ec1fe/17-0
+00:07:50.089 --> 00:08:32.278
+<v Ben Carter>So before I anything more, I'd loves too understand Fernlink betters. Could you tell us what your platform does and how people use it?</v>
+
+7b5cb6e2-6bd2-4833-8ebc-13b71bd8e114/18-0
+00:08:33.577 --> 00:09:26.031
+<v Raj Patel>Of course. So, Fernlink Systems builds an integration platform which basically means that our customers can connect the different tools they use so that dater moves betweens them in a controlled way.</v>
+
+7b5cb6e2-6bd2-4833-8ebc-13b71bd8e114/18-1
+00:09:26.151 --> 00:10:12.034
+<v Raj Patel>Customers it to avoid copying things by hand, and our partners build connectors for it, so that when a customer picks a tool there's already a ready connection.</v>
+
+7b5cb6e2-6bd2-4833-8ebc-13b71bd8e114/18-2
+00:10:12.154 --> 00:10:45.013
+<v Raj Patel>He take care of the framework, the monitoring, the authentication, and the partner provides the knowledge of their own product.</v>
+
+e1490768-fe2d-404f-a0d2-214b805502f7/2-0
+00:10:45.979 --> 00:11:33.036
+<v Ivan Sokolov>Okay. And doe a partner connector usually look like on you're side? Is it code that runs in your environment, or does it run on the partner's servers?</v>
+
+7b5cb6e2-6bd2-4833-8ebc-13b71bd8e114/19-0
+00:11:34.156 --> 00:12:17.848
+<v Raj Patel>Good question. Typically the connector is a package than follows our format, it describes which dater and actions the product exposes, and it runs in our environment.</v>
+
+7b5cb6e2-6bd2-4833-8ebc-13b71bd8e114/19-1
+00:12:17.968 --> 00:12:37.440
+<v Raj Patel>The partner maintains it and we handle a review and a publishing.</v>
+
+e1490768-fe2d-404f-a0d2-214b805502f7/3-0
+00:12:38.557 --> 00:12:54.783
+<v Ivan Sokolov>Got it. So he maintain the mapping you run</v>
+
+7b5cb6e2-6bd2-4833-8ebc-13b71bd8e114/20-0
+00:12:55.877 --> 00:12:57.499
+<v Raj Patel>it. Right.</v>
+
+e1490768-fe2d-404f-a0d2-214b805502f7/4-0
+00:12:58.686 --> 00:13:11.667
+<v Ivan Sokolov>And updates I guess are your side too.</v>
+
+7b5cb6e2-6bd2-4833-8ebc-13b71bd8e114/21-0
+00:13:11.987 --> 00:13:36.327
+<v Raj Patel>Yes, once it's publish, we handle the roll out, and you tells us when some thing changes.</v>
+
+e1490768-fe2d-404f-a0d2-214b805502f7/5-0
+00:13:36.628 --> 00:13:41.496
+<v Ivan Sokolov>Okay, fair enough.</v>
+
+18f4d25c-a139-4587-ad83-7560249ec1fe/18-0
+00:13:42.016 --> 00:14:01.488
+<v Ben Carter>And in terms of customers who asks you for connectors the most?</v>
+
+7b5cb6e2-6bd2-4833-8ebc-13b71bd8e114/22-0
+00:14:02.870 --> 00:14:35.203
+<v Raj Patel>Mostly operations teams, people who have to move data betweens a tool like yours and the rest of their landscape.</v>
+
+7b5cb6e2-6bd2-4833-8ebc-13b71bd8e114/22-1
+00:14:35.323 --> 00:14:53.173
+<v Raj Patel>They don't want a project every time they connect something new.</v>
+
+18f4d25c-a139-4587-ad83-7560249ec1fe/19-0
+00:14:54.139 --> 00:15:11.988
+<v Ben Carter>That matches what we hear. They want it to just work.</v>
+
+7b5cb6e2-6bd2-4833-8ebc-13b71bd8e114/23-0
+00:15:12.670 --> 00:15:14.292
+<v Raj Patel>Exact.</v>
+
+18f4d25c-a139-4587-ad83-7560249ec1fe/20-0
+00:15:15.681 --> 00:15:51.380
+<v Ben Carter>Okay Ivan, why don't ya tell Raj what our API looks like? Raj will want too no what he'll be building against.</v>
+
+e1490768-fe2d-404f-a0d2-214b805502f7/6-0
+00:15:52.301 --> 00:16:20.185
+<v Ivan Sokolov>Sure. I'll keep it general so I don't go into too much details on the firsts call.</v>
+
+e1490768-fe2d-404f-a0d2-214b805502f7/6-1
+00:16:20.305 --> 00:17:09.602
+<v Ivan Sokolov>So the API is a standard web API with authentications through tokens, and it covers a main object in the platform so users, groups, items, and the reports and exports.</v>
+
+e1490768-fe2d-404f-a0d2-214b805502f7/6-2
+00:17:09.722 --> 00:17:41.020
+<v Ivan Sokolov>Mosts of what you can't do in the interface you can also do through the API, both and writing.</v>
+
+7b5cb6e2-6bd2-4833-8ebc-13b71bd8e114/24-0
+00:17:42.055 --> 00:17:56.659
+<v Raj Patel>And is it documented publicly, or only for customers?</v>
+
+e1490768-fe2d-404f-a0d2-214b805502f7/7-0
+00:17:58.148 --> 00:18:22.948
+<v Ivan Sokolov>There's documentation that we give to customers and partners, with examples for the usual operations.</v>
+
+e1490768-fe2d-404f-a0d2-214b805502f7/7-1
+00:18:23.068 --> 00:19:07.923
+<v Ivan Sokolov>It's reasonably complete but I'd say it's the kind of documentation where you'll still have questions once you start and that's fine you can ask me directly.</v>
+
+7b5cb6e2-6bd2-4833-8ebc-13b71bd8e114/25-0
+00:19:08.227 --> 00:19:50.416
+<v Raj Patel>Goods I prefer that, honest. And what about change? How do you handle changes to the API he don't wake up with a</v>
+
+e1490768-fe2d-404f-a0d2-214b805502f7/8-0
+00:19:51.495 --> 00:20:39.779
+<v Ivan Sokolov>broken connector? We try too avoid breaking changes, and whens we have to make one, we announces it ahead of time and keep the old behavior available for a transition period.</v>
+
+e1490768-fe2d-404f-a0d2-214b805502f7/8-1
+00:20:39.899 --> 00:21:14.251
+<v Ivan Sokolov>I'd rather not promise specific abouts how longs that is on this call, but the intention is that partners don't get surprised.</v>
+
+7b5cb6e2-6bd2-4833-8ebc-13b71bd8e114/26-0
+00:21:15.609 --> 00:21:38.326
+<v Raj Patel>That's fair an it's what I hoped to hear. We haves a similar policy.</v>
+
+e1490768-fe2d-404f-a0d2-214b805502f7/9-0
+00:21:39.597 --> 00:22:18.421
+<v Ivan Sokolov>There is also a weigh to get notified whens something changes and a platform so you don't have to keep asking whether anything is new.</v>
+
+e1490768-fe2d-404f-a0d2-214b805502f7/9-1
+00:22:18.541 --> 00:22:36.390
+<v Ivan Sokolov>That's useful for a connector that has to stays in sync.</v>
+
+7b5cb6e2-6bd2-4833-8ebc-13b71bd8e114/27-0
+00:22:36.836 --> 00:22:49.817
+<v Raj Patel>Oh, you have notifications not</v>
+
+e1490768-fe2d-404f-a0d2-214b805502f7/10-0
+00:22:50.122 --> 00:23:19.251
+<v Ivan Sokolov>only requests? Yes we can push an event to an address you provide, for the main kinds off changes.</v>
+
+e1490768-fe2d-404f-a0d2-214b805502f7/10-1
+00:23:19.371 --> 00:23:50.161
+<v Ivan Sokolov>And for large amounts of data, there are exports so you don't need to pull everything threw many small requests.</v>
+
+7b5cb6e2-6bd2-4833-8ebc-13b71bd8e114/28-0
+00:23:51.163 --> 00:24:23.617
+<v Raj Patel>That's very goods. That's actually one of the things than makes a connector painful, when you have to poll constantly.</v>
+
+18f4d25c-a139-4587-ad83-7560249ec1fe/21-0
+00:24:24.163 --> 00:24:48.503
+<v Ben Carter>Ivan can say more about limit an details later, once we know what we're building.</v>
+
+7b5cb6e2-6bd2-4833-8ebc-13b71bd8e114/29-0
+00:24:49.657 --> 00:25:12.375
+<v Raj Patel>Sure that is fine. I would not want details before we agree on the idea anyway.</v>
+
+e1490768-fe2d-404f-a0d2-214b805502f7/11-0
+00:25:13.422 --> 00:25:32.894
+<v Ivan Sokolov>Right and a don't want too mislead you with numbers from memory.</v>
+
+7b5cb6e2-6bd2-4833-8ebc-13b71bd8e114/30-0
+00:25:33.255 --> 00:25:34.877
+<v Raj Patel>Understood.</v>
+
+18f4d25c-a139-4587-ad83-7560249ec1fe/22-0
+00:25:36.245 --> 00:26:05.453
+<v Ben Carter>Raj, baseds on what you've heard how does it looks from your side. Is it a good fit?</v>
+
+7b5cb6e2-6bd2-4833-8ebc-13b71bd8e114/31-0
+00:26:06.680 --> 00:26:17.919
+<v Raj Patel>It looks like a good fit, yes.</v>
+
+7b5cb6e2-6bd2-4833-8ebc-13b71bd8e114/31-1
+00:26:18.039 --> 00:27:08.221
+<v Raj Patel>Your API covers what a typical customer would want to move, the events are a very good sign, and the way you describe your own roadmap for stability gives my confidence.</v>
+
+7b5cb6e2-6bd2-4833-8ebc-13b71bd8e114/31-2
+00:27:08.341 --> 00:27:40.795
+<v Raj Patel>I've seen cases were the partner's interface is the real obstacle and that doesn't seems to be the case here.</v>
+
+18f4d25c-a139-4587-ad83-7560249ec1fe/23-0
+00:27:41.380 --> 00:27:46.248
+<v Ben Carter>Good to hear.</v>
+
+e1490768-fe2d-404f-a0d2-214b805502f7/12-0
+00:27:46.878 --> 00:27:50.123
+<v Ivan Sokolov>Yes, glad.</v>
+
+7b5cb6e2-6bd2-4833-8ebc-13b71bd8e114/32-0
+00:27:50.489 --> 00:28:05.197
+<v Raj Patel>Let me think abouts whats the work would be.</v>
+
+7b5cb6e2-6bd2-4833-8ebc-13b71bd8e114/32-1
+00:28:05.317 --> 00:28:46.388
+<v Raj Patel>On our side we haves a framework and templates for new connectors so a team doesn't start from We'd need to map the main objects,</v>
+
+7b5cb6e2-6bd2-4833-8ebc-13b71bd8e114/32-2
+00:28:46.508 --> 00:29:24.284
+<v Raj Patel>set up authentication, handle the event and test it with sample data. With a team that knows a API, that's all pretty manageables.</v>
+
+7b5cb6e2-6bd2-4833-8ebc-13b71bd8e114/32-3
+00:29:24.404 --> 00:29:37.585
+<v Raj Patel>We can ship the connector in six weeks.</v>
+
+18f4d25c-a139-4587-ad83-7560249ec1fe/24-0
+00:29:38.933 --> 00:29:51.915
+<v Ben Carter>Six weeks, okay. That's faster than I expected.</v>
+
+e1490768-fe2d-404f-a0d2-214b805502f7/13-0
+00:29:52.271 --> 00:29:57.139
+<v Ivan Sokolov>Same for me.</v>
+
+7b5cb6e2-6bd2-4833-8ebc-13b71bd8e114/33-0
+00:29:57.945 --> 00:30:27.153
+<v Raj Patel>I'd say that's realistic, as long as we have somebody in your side who answer technical questions quickly.</v>
+
+e1490768-fe2d-404f-a0d2-214b805502f7/14-0
+00:30:28.342 --> 00:31:02.418
+<v Ivan Sokolov>That would be me. I can make time for than as long as we know in advance what we're asking about.</v>
+
+7b5cb6e2-6bd2-4833-8ebc-13b71bd8e114/34-0
+00:31:03.464 --> 00:31:05.087
+<v Raj Patel>Perfect.</v>
+
+e1490768-fe2d-404f-a0d2-214b805502f7/15-0
+00:31:06.495 --> 00:31:37.326
+<v Ivan Sokolov>Raj one question about that. When you say ship do you mean it's ready for customers or just built?</v>
+
+7b5cb6e2-6bd2-4833-8ebc-13b71bd8e114/35-0
+00:31:37.771 --> 00:32:16.715
+<v Raj Patel>a mean ready for customer, so reviewed, tested an published in our catalog. Of course, I'd want to see how the first test goes.</v>
+
+e1490768-fe2d-404f-a0d2-214b805502f7/16-0
+00:32:17.169 --> 00:32:22.037
+<v Ivan Sokolov>Okay, that is clear.</v>
+
+7b5cb6e2-6bd2-4833-8ebc-13b71bd8e114/36-0
+00:32:22.930 --> 00:32:39.157
+<v Raj Patel>And off course we'd keeps you posted as we go.</v>
+
+e1490768-fe2d-404f-a0d2-214b805502f7/17-0
+00:32:39.596 --> 00:32:41.219
+<v Ivan Sokolov>Good.</v>
+
+18f4d25c-a139-4587-ad83-7560249ec1fe/25-0
+00:32:41.528 --> 00:33:31.831
+<v Ben Carter>So what should he do first? I'd suggest we don't jump straight to building, and instead run a pilot with a limited scope, to prove the idea before we commit more.</v>
+
+7b5cb6e2-6bd2-4833-8ebc-13b71bd8e114/37-0
+00:33:33.136 --> 00:34:15.325
+<v Raj Patel>I like that. A pilots would also help me convince my colleagues internally because I'll need to explain why we should use time on this won.</v>
+
+18f4d25c-a139-4587-ad83-7560249ec1fe/26-0
+00:34:15.638 --> 00:34:30.242
+<v Ben Carter>Right. What would a pilot look like for you.</v>
+
+7b5cb6e2-6bd2-4833-8ebc-13b71bd8e114/38-0
+00:34:31.481 --> 00:35:18.419
+<v Raj Patel>I'd say a small connector covering only a most important objects builts together tested on sample data and maybe with one friend customer who his willing to try it.</v>
+
+7b5cb6e2-6bd2-4833-8ebc-13b71bd8e114/38-1
+00:35:18.539 --> 00:35:39.634
+<v Raj Patel>Than we look at what we learned and decide about the full version.</v>
+
+18f4d25c-a139-4587-ad83-7560249ec1fe/27-0
+00:35:40.061 --> 00:35:54.665
+<v Ben Carter>That works for us as well. Ivan, any concern?</v>
+
+e1490768-fe2d-404f-a0d2-214b805502f7/18-0
+00:35:55.318 --> 00:36:42.376
+<v Ivan Sokolov>Know, I think it's a sensible way to start. I'd just ask that we agree on which objects come firsts so we don't try to cover everything at once.</v>
+
+7b5cb6e2-6bd2-4833-8ebc-13b71bd8e114/39-0
+00:36:43.720 --> 00:37:32.280
+<v Raj Patel>Agre, we can decide that and the nexts conversation, onces we've both had a chance to think about it and talk to the people who know our customers' habits best.</v>
+
+7b5cb6e2-6bd2-4833-8ebc-13b71bd8e114/39-1
+00:37:32.400 --> 00:38:03.231
+<v Raj Patel>I'd propose we each write down a short list of the objects we think are most important and compares.</v>
+
+e1490768-fe2d-404f-a0d2-214b805502f7/19-0
+00:38:04.216 --> 00:38:10.707
+<v Ivan Sokolov>Yes, I'll do that.</v>
+
+18f4d25c-a139-4587-ad83-7560249ec1fe/28-0
+00:38:11.785 --> 00:38:47.484
+<v Ben Carter>And I'll pull in our product peoples so they know about that since they'll want to understand what the pilot is about.</v>
+
+7b5cb6e2-6bd2-4833-8ebc-13b71bd8e114/40-0
+00:38:48.104 --> 00:39:14.066
+<v Raj Patel>Good. I'll do the same with my colleagues, starting with the person who owns the catalog.</v>
+
+18f4d25c-a139-4587-ad83-7560249ec1fe/29-0
+00:39:15.177 --> 00:39:57.246
+<v Ben Carter>One more thing with out getting into any customer names, I think we should also think abouts how we'd tell customers about it later when it's real.</v>
+
+18f4d25c-a139-4587-ad83-7560249ec1fe/29-1
+00:39:57.366 --> 00:40:15.216
+<v Ben Carter>Marketing will want to be involved, since ya already know them.</v>
+
+7b5cb6e2-6bd2-4833-8ebc-13b71bd8e114/41-0
+00:40:15.785 --> 00:40:53.106
+<v Raj Patel>Off course and I'd be happy to works with the sames marketing teem agains. That that's for laters, after the pilot prove it.</v>
+
+18f4d25c-a139-4587-ad83-7560249ec1fe/30-0
+00:40:53.469 --> 00:40:55.092
+<v Ben Carter>Agreed.</v>
+
+e1490768-fe2d-404f-a0d2-214b805502f7/20-0
+00:40:56.245 --> 00:40:59.491
+<v Ivan Sokolov>Makes sense.</v>
+
+7b5cb6e2-6bd2-4833-8ebc-13b71bd8e114/42-0
+00:41:00.144 --> 00:41:38.968
+<v Raj Patel>So just to summarize a think he agree that a connector makes sense that we start with a pilot on the most important objects,</v>
+
+7b5cb6e2-6bd2-4833-8ebc-13b71bd8e114/42-1
+00:41:39.088 --> 00:42:03.428
+<v Raj Patel>that Ivan is the technical contact for questions, and that we eachs prepare our list.</v>
+
+18f4d25c-a139-4587-ad83-7560249ec1fe/31-0
+00:42:04.674 --> 00:42:40.373
+<v Ben Carter>Yes that is exactly it. I'll send a short note after a call with a sames point so everyone has it in writing.</v>
+
+7b5cb6e2-6bd2-4833-8ebc-13b71bd8e114/43-0
+00:42:40.704 --> 00:42:48.818
+<v Raj Patel>Thank ya, that would helps.</v>
+
+e1490768-fe2d-404f-a0d2-214b805502f7/21-0
+00:42:49.993 --> 00:43:20.824
+<v Ivan Sokolov>And I'll send you the documentations links Raj, so you can look at a API before we talk again.</v>
+
+7b5cb6e2-6bd2-4833-8ebc-13b71bd8e114/44-0
+00:43:21.455 --> 00:43:27.945
+<v Raj Patel>Perfects, I'll read it.</v>
+
+18f4d25c-a139-4587-ad83-7560249ec1fe/32-0
+00:43:28.718 --> 00:43:49.813
+<v Ben Carter>Is there anything else you wanted to ask before we finish? Raj, Ivan?</v>
+
+e1490768-fe2d-404f-a0d2-214b805502f7/22-0
+00:43:50.517 --> 00:43:55.385
+<v Ivan Sokolov>Nothing from me.</v>
+
+7b5cb6e2-6bd2-4833-8ebc-13b71bd8e114/45-0
+00:43:56.262 --> 00:44:33.583
+<v Raj Patel>No, I thinks that's or for This was a better first technical conversation than I expected, and I am glad we did that.</v>
+
+18f4d25c-a139-4587-ad83-7560249ec1fe/33-0
+00:44:35.004 --> 00:44:47.986
+<v Ben Carter>Same here. Thank you, Raj, and thanks Ivan.</v>
+
+e1490768-fe2d-404f-a0d2-214b805502f7/23-0
+00:44:49.253 --> 00:44:55.744
+<v Ivan Sokolov>Thanks, Raj. Speaks soon.</v>
+
+7b5cb6e2-6bd2-4833-8ebc-13b71bd8e114/46-0
+00:44:56.694 --> 00:45:12.921
+<v Raj Patel>Thanks both. Have a good rest of your day. Bye.</v>
+
+18f4d25c-a139-4587-ad83-7560249ec1fe/34-0
+00:45:13.451 --> 00:45:15.074
+<v Ben Carter>Bye.</v>

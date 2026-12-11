@@ -1,0 +1,36 @@
+{
+  "uuid": "Ak7yd/W3AdDx49iwMC8k7Q==",
+  "id": 88624343714,
+  "host_email": "julia.weber@lumen.example",
+  "topic": "Tidemark Clinics: renewal",
+  "start_time": "2026-05-12T08:00:00Z",
+  "duration": 41,
+  "timezone": "Europe/Berlin",
+  "transcript_language": "English",
+  "participants": [
+    {
+      "Name (Original Name)": "Julia Weber",
+      "User Email": "julia.weber@lumen.example",
+      "Join Time": "05/12/2026 10:00:01 AM",
+      "Leave Time": "05/12/2026 10:40:15 AM",
+      "Duration (Minutes)": "41",
+      "Guest": "No"
+    },
+    {
+      "Name (Original Name)": "Amara Okoye",
+      "User Email": "amara.okoye@tidemark-clinics.example",
+      "Join Time": "05/12/2026 10:01:14 AM",
+      "Leave Time": "05/12/2026 10:40:31 AM",
+      "Duration (Minutes)": "40",
+      "Guest": "Yes"
+    },
+    {
+      "Name (Original Name)": "Lars Eriksen",
+      "User Email": "lars.eriksen@tidemark-clinics.example",
+      "Join Time": "05/12/2026 10:00:03 AM",
+      "Leave Time": "05/12/2026 10:40:22 AM",
+      "Duration (Minutes)": "41",
+      "Guest": "Yes"
+    }
+  ]
+}

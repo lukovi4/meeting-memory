@@ -1,0 +1,39 @@
+{
+  "driveFileId": "10J15kds5g9dusAdNTSO0KMqeKWKKnlcj",
+  "documentTitle": "Разбор инцидента выгрузки - 2025/08/19 10:00 CEST - Transcript",
+  "meetingCode": "xqx-egow-icq",
+  "organizer": {
+    "displayName": "Sergei Volkov",
+    "email": "sergei.volkov@lumen.example"
+  },
+  "title": "Разбор инцидента выгрузки",
+  "startTime": "2025-08-19T08:00:00Z",
+  "endTime": "2025-08-19T08:35:22Z",
+  "languageCode": "ru-RU",
+  "attendees": [
+    {
+      "First name": "Sergei",
+      "Last name": "Volkov",
+      "Email": "sergei.volkov@lumen.example",
+      "Duration": "35 min",
+      "Time joined": "10:00 AM",
+      "Time exited": "10:35 AM"
+    },
+    {
+      "First name": "Ivan",
+      "Last name": "Sokolov",
+      "Email": "ivan.sokolov@lumen.example",
+      "Duration": "35 min",
+      "Time joined": "10:00 AM",
+      "Time exited": "10:35 AM"
+    },
+    {
+      "First name": "Elena",
+      "Last name": "Popova",
+      "Email": "elena.popova@lumen.example",
+      "Duration": "35 min",
+      "Time joined": "10:00 AM",
+      "Time exited": "10:35 AM"
+    }
+  ]
+}

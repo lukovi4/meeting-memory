@@ -1,0 +1,74 @@
+Larkspur Studio kickoff - 2024/05/15 15:00 CEST - Transcript
+Attendees
+Julia Weber, Rita Gomez
+Transcript
+This editable transcript was computer generated and might contain errors.
+Julia Weber: Hi Rita, can you hear me okay? I think my microphone was muted for a second there.
+Rita Gomez: Hi Julia, yes, I can hear you fine. Sorry, I'm just finishing a cup of tea, give me one moment.
+Julia Weber: No rush at all. Take your time.
+Rita Gomez: Okay, I'm here. Thanks for setting this up, I've been meaning to look at something like this for a while.
+Julia Weber: No problem at all. Before we dig in, is this still a good time? I know a studio day can get busy, and I don't want to rush you if something is on fire.
+Rita Gomez: It's fine, nothing is on fire today, just the usual chaos. Go ahead.
+Julia Weber: Great, I'm really glad you reached out. This is our first conversation, so let me just say who I am. I look after new customers at Lumen, and my job today is to understand how your studio works and then walk you through how our plans are put together.
+Rita Gomez: That sounds good. I'm the founder, so I do a bit of everything, including picking the tools. Honestly I'm a little allergic to complicated pricing.
+Julia Weber: Ha, understood. Then I'll keep it simple.
+Rita Gomez: Please.
+Julia Weber: So, the way it works is that Lumen is a cloud platform for working teams. You get seats for your people, admins who manage access, groups, reports and exports, an API, and single sign-on. The plans differ mostly by how much of that you need and how many people are on it.
+Rita Gomez: Okay. And how many tiers are there, roughly? I looked at the website but it felt like a lot of options.
+Julia Weber: There are a few, and they step up from a small plan, to a middle one, to a larger one for big organisations. The small one covers the basics for a compact team, and the bigger ones add more admin control and more room for growth.
+Rita Gomez: Right.
+Julia Weber: Before I go further, can I ask how big your team is? That decides which of those we should even talk about.
+Rita Gomez: Sure. We're a team of eight, so we only need the smallest plan.
+Julia Weber: Perfect, that makes it easy. Eight people is exactly who the smallest plan is designed for.
+Rita Gomez: Good. I don't want to pay for things we won't use. We're a design studio, not a huge company, and everybody sits in the same few rooms.
+Julia Weber: And is it mostly the designers who would be in the platform, or do you also have people handling the business side, like invoices and scheduling?
+Rita Gomez: Mostly designers, to be honest. I handle the business side myself, late in the evening, usually with a coffee and a lot of regret. But I'd want my own account too, so I can see what everyone is up to.
+Julia Weber: That makes sense. And do you expect the team to change a lot in the near future, or is it fairly stable?
+Rita Gomez: Fairly stable. We might bring in a freelancer now and then, but mostly it's the same eight people doing the work.
+Julia Weber: Okay, good to know.
+Rita Gomez: Is that a problem?
+Julia Weber: Not at all, quite the opposite. It means you can start small and move up later if you ever need to. Nothing is locked in, and changing plans is a normal thing our customers do.
+Rita Gomez: Okay, that's reassuring. I've been burned before by tools where you couldn't go back down.
+Julia Weber: Yeah, I hear that a lot.
+Rita Gomez: So what's the catch? There's usually a catch.
+Julia Weber: No catch, but here's something that might help you decide. We offer a trial month, so your people can actually use the platform with real work before you commit to anything. You'd see how the seats, groups and reports feel in daily use, instead of guessing from a presentation.
+Rita Gomez: A trial month. Hm. That's longer than I expected.
+Julia Weber: It's meant to be enough to run a real project through it, not just click around for an afternoon.
+Rita Gomez: That's actually smart. Do we need to put in a card or anything?
+Julia Weber: I'll confirm exactly how the trial gets set up when we talk about the next steps, so I don't give you a half answer.
+Rita Gomez: Fair enough.
+Julia Weber: Thanks for being patient with that. I know pricing conversations can feel slippery, so I'd like you to leave with clear answers and not a pile of maybes.
+Rita Gomez: I appreciate that. Okay, so the smallest plan and a trial month. Can I ask about something different?
+Julia Weber: Of course, go ahead.
+Rita Gomez: Templates. We do a lot of similar documents for clients, proposals, moodboards, project summaries, that kind of thing. In our old setup everybody keeps their own version and it's a mess. Does Lumen have templates we could share across the team?
+Julia Weber: Good question, and it's one I get often from creative teams. Yes, there are templates, so you can build a document once and have everybody start from the same base. Shared groups make it easy to keep them in one place so nobody is hunting for the latest version.
+Rita Gomez: Can we make our own, or only use ones you provide?
+Julia Weber: You can make your own. That's the more common way, since every studio has its own look.
+Rita Gomez: One more thing about the templates. When somebody changes one, does it change for everybody, or do people get their own copy to play with? That was my biggest headache before, because someone always overwrote the good version.
+Julia Weber: That's a fair worry. I'd rather not describe the details from memory and get it slightly wrong, so I'll make sure we cover exactly how that works in the demo, and you can judge it yourself. And if you want, I can show you in practice. It's easier to see than to describe.
+Rita Gomez: Yes, please. I learn faster when I see it.
+Julia Weber: Then let's do a demo. I'd set it up around your kind of work, so you see templates for proposals and project summaries rather than something generic.
+Rita Gomez: That would be perfect. Who should I bring along?
+Julia Weber: Whoever will use it day to day, or whoever has opinions about how documents should look. Usually someone from the design side is the best person, because they'll spot the details.
+Rita Gomez: I have a designer in mind. She has strong opinions about everything, which is exactly what you want.
+Julia Weber: Perfect. And if she has questions that I can't answer on the spot, I'll note them down and come back to you, rather than guessing.
+Rita Gomez: That works for me. She'll definitely have questions, she always does.
+Julia Weber: Ha, those are my favourite people to demo for.
+Rita Gomez: Okay. So when should we do it?
+Julia Weber: Let me check the calendar and send you a few options after this call, and you pick whatever suits your team.
+Rita Gomez: Sounds good. I'll watch for it. I'm not great with email, so if I don't answer, just nudge me.
+Julia Weber: Will do, no problem.
+Rita Gomez: Thank you, Julia.
+Julia Weber: Let me quickly recap so we're on the same page. You're eight people, the smallest plan fits, we'll set up the trial month, and I'll arrange a demo that focuses on templates. Did I miss anything?
+Rita Gomez: No, that's everything. Maybe one more thing. Does the demo take long? We're always short on time.
+Julia Weber: It's short, and I'll keep it focused on what you care about.
+Rita Gomez: Great.
+Julia Weber: Is there anything else you wanted to ask me today?
+Rita Gomez: I don't think so. Oh, wait, how's the weather there? It's absolutely pouring here.
+Julia Weber: Ha, it's grey and drizzly here too. Perfect day to stay indoors and look at software.
+Rita Gomez: Exactly. Okay, then I'll let you go.
+Julia Weber: Thanks so much for your time, Rita. It was really nice to meet you.
+Rita Gomez: You too, Julia. Talk soon.
+Julia Weber: Bye for now.
+Rita Gomez: Bye.
+Meeting ended after 00:35:28

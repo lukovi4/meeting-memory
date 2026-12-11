@@ -1,0 +1,46 @@
+Rahul Mehta — catch-up - 2025/01/15 11:00 CET - Transcript
+Attendees
+Tim Fischer, Rahul Mehta
+Transcript
+This editable transcript was computer generated and might contain errors.
+Tim Fischer: Hi Rahul, can you hear me okay?
+Rahul Mehta: Hi Tim, yes, loud and clear. Can you hear me?
+Tim Fischer: Yep, perfect. And happy New Year, a bit late, I know. How were the holidays?
+Rahul Mehta: Quiet, which was exactly what I needed, to be honest. Mostly family, lots of food, not much screen time. How about you?
+Tim Fischer: Pretty much the same. Back to a very full inbox now, though.
+Rahul Mehta: Tell me about it.
+Tim Fischer: So, this is just a quick catch-up, nothing formal. But before anything else, I wanted to ask how you've been. The last time we spoke was at the end of the backend process last spring, and I know that didn't go the way you'd hoped. So, honestly, how have things been since then?
+Rahul Mehta: Honestly, good. It stung a bit at the time, I won't pretend it didn't, but I didn't spend long feeling sorry for myself. And a lot has changed since then, actually.
+Tim Fischer: Oh yeah? Go on.
+Rahul Mehta: The biggest thing is that I'm leading a team now. Not long after we last spoke, I was asked to take over as lead, and I said yes before I'd really thought through what that meant. So these days it's much less about writing code all day and much more about the people. One-on-ones, unblocking folks, sitting in planning, way more conversations with product than I ever had before.
+Tim Fischer: That's a big shift.
+Rahul Mehta: It is. Some weeks I miss just closing my laptop knowing I shipped something myself. But I've found I really like the other side of it too.
+Tim Fischer: What is it you like about it, if you had to put your finger on it?
+Rahul Mehta: I think it's seeing someone on the team get better at something because you gave them room, or because you had the awkward conversation early instead of late. When I was purely an engineer, my wins were mine. Now they're kind of spread out across everyone, and it took me a while to get used to that, but it's more satisfying than I expected. I'm still learning a lot, obviously, I don't want to oversell it.
+Tim Fischer: No, that makes sense. Are you still hands-on at all, or is it mostly managing at this point?
+Rahul Mehta: Still hands-on, just less than before. I review a lot, I pair with people when they're stuck, and I still pick up smaller pieces of work myself so I don't lose touch with the codebase.
+Tim Fischer: Got it.
+Rahul Mehta: Which is actually kind of why I wanted to talk to you. I saw the new opening. I'd like to be considered for the team lead role you posted.
+Tim Fischer: I had a feeling that might be coming.
+Rahul Mehta: Was I that obvious?
+Tim Fischer: A little, yeah. No, it's good, that's exactly what these calls are for. Let me walk you through what the role actually asks for, and you can tell me how it lines up with what you're doing now.
+Rahul Mehta: Sounds good.
+Tim Fischer: So, first and foremost, it's a people lead role. Whoever takes it is responsible for the engineers on the team, so one-on-ones, growth conversations, being involved in hiring. The posting is pretty clear that we're looking for real experience leading engineers, not just being the most senior person in the room. Then on the technical side, it's not a pure management job. We want someone who's still close enough to the code to review designs and make calls with the team when it matters.
+Rahul Mehta: Okay. That's pretty much what my week looks like right now, to be fair.
+Tim Fischer: And the third piece is planning. A good chunk of the job is working with product on priorities, pushing back sometimes, and keeping what the team commits to realistic.
+Rahul Mehta: Pushing back on product. Yeah, I've had some practice with that lately.
+Tim Fischer: I bet.
+Rahul Mehta: Can I ask, how big a part is the hiring side? Because that's honestly where I've done the least so far. I've sat in on interviews and given feedback, but I've never run a whole hiring process myself from start to finish, and I'd rather know now if that's a dealbreaker.
+Tim Fischer: It's definitely part of the role, I won't pretend otherwise. But nobody hires on their own here, there's always recruiting alongside you, so it's less about having done it all before and more about being willing to put the time in and take it seriously. If it's a gap, I'd just be upfront about it in your application rather than trying to paper over it. People generally respond better to that.
+Rahul Mehta: That's fair. I'd rather be upfront anyway.
+Tim Fischer: Good. Then the next step is simple. This would be a new application, separate from the backend one last year, so you'd apply for the team lead role on its own. I'll send you the link to the application after we hang up, and you can fill it in whenever you're ready.
+Rahul Mehta: Great, thank you. Should I attach an updated CV, or do you still have the old one on file?
+Tim Fischer: Definitely send an updated one with the application. Like you said, a lot has changed, and whoever reads it should see the current picture, not last spring's.
+Rahul Mehta: Makes sense. I'll get that sorted.
+Tim Fischer: And if anything in the posting is unclear once you've read it properly, just reply to my email and ask.
+Rahul Mehta: Will do.
+Tim Fischer: Anything else on your side before we wrap up?
+Rahul Mehta: No, I think that's it. Thanks for making the time, Tim, I really appreciate it.
+Tim Fischer: Of course. Good to catch up, Rahul. Speak soon.
+Rahul Mehta: Bye, take care.
+Meeting ended after 00:25:22

@@ -1,0 +1,44 @@
+{
+  "uuid": "dip0DuhJNBNraZsCoC/+Eg==",
+  "id": 82603614931,
+  "host_email": "paul.meyer@lumen.example",
+  "topic": "Brightwave & Kestrel: joint pilot",
+  "start_time": "2025-11-19T09:00:00Z",
+  "duration": 50,
+  "timezone": "Europe/Berlin",
+  "transcript_language": "English",
+  "participants": [
+    {
+      "Name (Original Name)": "Paul Meyer",
+      "User Email": "paul.meyer@lumen.example",
+      "Join Time": "11/19/2025 10:00:04 AM",
+      "Leave Time": "11/19/2025 10:50:10 AM",
+      "Duration (Minutes)": "51",
+      "Guest": "No"
+    },
+    {
+      "Name (Original Name)": "Ben Carter",
+      "User Email": "ben.carter@lumen.example",
+      "Join Time": "11/19/2025 10:00:18 AM",
+      "Leave Time": "11/19/2025 10:50:08 AM",
+      "Duration (Minutes)": "50",
+      "Guest": "No"
+    },
+    {
+      "Name (Original Name)": "Yuki Tanaka",
+      "User Email": "yuki.tanaka@brightwave.example",
+      "Join Time": "11/19/2025 10:00:55 AM",
+      "Leave Time": "11/19/2025 10:50:07 AM",
+      "Duration (Minutes)": "50",
+      "Guest": "Yes"
+    },
+    {
+      "Name (Original Name)": "Hanna Lund",
+      "User Email": "hanna.lund@kestrel.example",
+      "Join Time": "11/19/2025 10:00:07 AM",
+      "Leave Time": "11/19/2025 10:50:13 AM",
+      "Duration (Minutes)": "51",
+      "Guest": "Yes"
+    }
+  ]
+}

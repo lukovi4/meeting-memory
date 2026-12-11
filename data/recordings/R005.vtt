@@ -1,0 +1,601 @@
+WEBVTT
+
+1
+00:00:20.000 --> 00:00:32.784
+Julia Weber: Hi Nina, good afternoon. Can you hear me okay?
+
+2
+00:00:32.904 --> 00:00:52.976
+Julia Weber: I think my microphone was a bit quiet a minute ago when I joined.
+
+3
+00:00:54.417 --> 00:01:08.754
+Nina Park: Hi Julia. Yes, I can hear you fine. Good afternoon.
+
+4
+00:01:09.066 --> 00:01:11.814
+Julia Weber: Great, thanks.
+
+5
+00:01:11.934 --> 00:01:34.873
+Julia Weber: And thanks for making the time today, I know Tuesdays are usually packed for operations people.
+
+6
+00:01:36.365 --> 00:01:53.450
+Nina Park: They are, but this one I put in my calendar on purpose.
+
+7
+00:01:53.570 --> 00:02:04.920
+Nina Park: I wanted to hear how Lumen actually works,
+
+8
+00:02:05.040 --> 00:02:15.076
+Nina Park: not just look at the price list.
+
+9
+00:02:15.923 --> 00:02:24.405
+Julia Weber: That is exactly what I hoped.
+
+10
+00:02:24.525 --> 00:02:45.911
+Julia Weber: This is our first conversation, so I will start from the basics and you can
+
+11
+00:02:46.031 --> 00:02:51.766
+Julia Weber: stop me any time.
+
+12
+00:02:52.422 --> 00:02:53.856
+Nina Park: Sure.
+
+13
+00:02:54.450 --> 00:03:07.234
+Julia Weber: Okay. Lumen is a cloud platform for working teams.
+
+14
+00:03:07.354 --> 00:03:28.740
+Julia Weber: You give every person a seat, you have administrators who manage who can do what,
+
+15
+00:03:28.860 --> 00:03:47.498
+Julia Weber: and you can group people so each team sees only its own space.
+
+16
+00:03:48.167 --> 00:03:51.035
+Nina Park: Right, okay.
+
+17
+00:03:52.185 --> 00:04:04.968
+Julia Weber: On top of that there are reports and exports,
+
+18
+00:04:05.088 --> 00:04:25.041
+Julia Weber: so you can pull out what your teams are doing without asking anyone to
+
+19
+00:04:25.161 --> 00:04:30.776
+Julia Weber: prepare it by hand.
+
+20
+00:04:30.896 --> 00:04:52.402
+Julia Weber: There is also an API if your own systems need to talk to the platform.
+
+21
+00:04:53.180 --> 00:04:57.361
+Nina Park: And the sign-in?
+
+22
+00:04:57.481 --> 00:05:20.421
+Nina Park: We have a lot of different tools already and people complain about passwords all the time.
+
+23
+00:05:21.145 --> 00:05:31.061
+Julia Weber: Good point, I was just getting there.
+
+24
+00:05:31.181 --> 00:05:55.435
+Julia Weber: There is single sign-on, so people log in once with their company account and that is it.
+
+25
+00:05:55.555 --> 00:06:09.772
+Julia Weber: Administrators can switch people on and off in one place,
+
+26
+00:06:09.892 --> 00:06:19.928
+Julia Weber: which usually matters a lot for operations.
+
+27
+00:06:20.864 --> 00:06:27.912
+Nina Park: That part sounds useful, honestly.
+
+28
+00:06:28.032 --> 00:06:45.117
+Nina Park: Right now when someone joins or leaves, it is a small chain
+
+29
+00:06:45.237 --> 00:06:56.587
+Nina Park: of emails between me and the IT people,
+
+30
+00:06:56.707 --> 00:07:03.876
+Nina Park: and something always gets forgotten.
+
+31
+00:07:04.397 --> 00:07:15.747
+Julia Weber: Yes, that is the typical story I hear.
+
+32
+00:07:15.867 --> 00:07:25.783
+Julia Weber: With groups you set the rules once,
+
+33
+00:07:25.903 --> 00:07:41.554
+Julia Weber: and then a new person just lands in the right group
+
+34
+00:07:41.674 --> 00:07:53.144
+Julia Weber: and sees what they should see, nothing more.
+
+35
+00:07:54.492 --> 00:07:55.925
+Nina Park: Okay.
+
+36
+00:07:56.789 --> 00:08:08.139
+Julia Weber: Let me say it from the other side,
+
+37
+00:08:08.259 --> 00:08:19.609
+Julia Weber: because I think it helps to picture it.
+
+38
+00:08:19.729 --> 00:08:29.645
+Julia Weber: Imagine a new colleague starting on Monday.
+
+39
+00:08:29.765 --> 00:08:45.416
+Julia Weber: Instead of several separate requests, an administrator adds the person once,
+
+40
+00:08:45.536 --> 00:08:56.886
+Julia Weber: puts them into the group for their team,
+
+41
+00:08:57.006 --> 00:09:12.657
+Julia Weber: and by the time they open the platform the right reports
+
+42
+00:09:12.777 --> 00:09:19.945
+Julia Weber: are already waiting for them.
+
+43
+00:09:20.560 --> 00:09:33.343
+Nina Park: Hm, that is actually the thing I mentioned, yes.
+
+44
+00:09:33.463 --> 00:09:47.801
+Nina Park: So I would not need to remember each tool separately.
+
+45
+00:09:48.311 --> 00:09:49.744
+Julia Weber: Exactly.
+
+46
+00:09:50.652 --> 00:10:10.604
+Julia Weber: Maybe I should show you how the reports look. Let me share my screen.
+
+47
+00:10:10.724 --> 00:10:30.796
+Julia Weber: Can you see it, or is it still the browser tab with my notes?
+
+48
+00:10:31.454 --> 00:10:50.092
+Nina Park: I still see your notes. Oh, now the platform. Yes, that is it.
+
+49
+00:10:51.419 --> 00:11:02.769
+Julia Weber: Good. So this is a typical overview page.
+
+50
+00:11:02.889 --> 00:11:18.540
+Julia Weber: Each team has its own view, and the exports go out
+
+51
+00:11:18.660 --> 00:11:32.877
+Julia Weber: as files you can open in whatever you already use.
+
+52
+00:11:32.997 --> 00:11:53.069
+Julia Weber: Nothing exotic, and the idea is that your people get used to it quickly.
+
+53
+00:11:54.478 --> 00:12:04.394
+Nina Park: The layout is clean, I like that.
+
+54
+00:12:04.514 --> 00:12:24.466
+Nina Park: It is not too crowded, and I can see that somebody who is not
+
+55
+00:12:24.586 --> 00:12:37.370
+Nina Park: technical could find the export button without any training.
+
+56
+00:12:37.490 --> 00:12:57.562
+Nina Park: That matters for my people, because half of them avoid anything that looks complicated.
+
+57
+00:12:58.085 --> 00:13:15.170
+Julia Weber: Thank you. Let me stop there before I talk for an hour.
+
+58
+00:13:15.290 --> 00:13:30.941
+Julia Weber: What would you say, from what you have seen so far,
+
+59
+00:13:31.061 --> 00:13:42.531
+Julia Weber: does it fit the way your teams work?
+
+60
+00:13:43.916 --> 00:13:56.700
+Nina Park: The product itself, yes, it looks like a fit.
+
+61
+00:13:56.820 --> 00:14:18.206
+Nina Park: I will be direct with you, because I do not want to waste your time.
+
+62
+00:14:18.326 --> 00:14:41.266
+Nina Park: I have already looked at the price list, and the per-seat price is where we stumble.
+
+63
+00:14:41.697 --> 00:14:58.901
+Julia Weber: I appreciate that. Please go ahead, tell me how you see it.
+
+64
+00:14:59.519 --> 00:15:19.591
+Nina Park: The per-seat price is too high for us; we would need fifteen percent lower.
+
+65
+00:15:20.836 --> 00:15:33.739
+Julia Weber: Okay, understood. Thank you for saying it so clearly.
+
+66
+00:15:34.255 --> 00:15:49.906
+Nina Park: I know it is a big ask on a first call.
+
+67
+00:15:50.026 --> 00:16:09.978
+Nina Park: But I would rather say it now than pretend it is fine and come
+
+68
+00:16:10.098 --> 00:16:18.701
+Nina Park: back with it in a month.
+
+69
+00:16:19.268 --> 00:16:27.751
+Julia Weber: No, that is the right way.
+
+70
+00:16:27.871 --> 00:16:39.221
+Julia Weber: Let me make sure I have it correctly.
+
+71
+00:16:39.341 --> 00:16:57.859
+Julia Weber: The platform works for you, and the concern is only the price per
+
+72
+00:16:57.979 --> 00:17:09.449
+Julia Weber: seat, and you have a target in mind.
+
+73
+00:17:10.004 --> 00:17:22.787
+Nina Park: Exactly. The target is the number I just said,
+
+74
+00:17:22.907 --> 00:17:28.522
+Nina Park: nothing hidden behind it.
+
+75
+00:17:28.642 --> 00:17:44.293
+Nina Park: If we get there, I think I can take it further
+
+76
+00:17:44.413 --> 00:17:54.449
+Nina Park: inside the company without too much trouble.
+
+77
+00:17:55.163 --> 00:18:15.115
+Julia Weber: Got it. Let me ask something so I can put the right proposal together.
+
+78
+00:18:15.235 --> 00:18:28.139
+Julia Weber: How many people would use it on your side?
+
+79
+00:18:29.154 --> 00:18:32.021
+Nina Park: Around thirty.
+
+80
+00:18:32.961 --> 00:18:37.142
+Julia Weber: Around thirty, okay.
+
+81
+00:18:37.262 --> 00:19:00.202
+Julia Weber: And is that everyone in operations, or are some of them from other departments as well?
+
+82
+00:19:01.364 --> 00:19:22.750
+Nina Park: Mostly operations, with a few people from other teams who need to see the exports.
+
+83
+00:19:22.870 --> 00:19:35.654
+Nina Park: But I would not expect it to change much,
+
+84
+00:19:35.774 --> 00:19:44.376
+Nina Park: it is about thirty in total.
+
+85
+00:19:44.706 --> 00:19:50.321
+Julia Weber: Good, that is helpful.
+
+86
+00:19:50.441 --> 00:20:10.513
+Julia Weber: So a small number of administrators and the rest regular users, more or less?
+
+87
+00:20:11.572 --> 00:20:30.091
+Nina Park: Yes, I would be one administrator and probably one more person from IT.
+
+88
+00:20:30.211 --> 00:20:37.379
+Nina Park: The rest are just users.
+
+89
+00:20:37.950 --> 00:20:55.034
+Julia Weber: Perfect. That is the kind of setup the groups are meant for,
+
+90
+00:20:55.154 --> 00:21:02.323
+Julia Weber: so it should be simple.
+
+91
+00:21:02.808 --> 00:21:04.242
+Nina Park: Good.
+
+92
+00:21:05.294 --> 00:21:19.511
+Julia Weber: And just so you know what to expect from me.
+
+93
+00:21:19.631 --> 00:21:35.282
+Julia Weber: I will not push you for a decision after this call.
+
+94
+00:21:35.402 --> 00:21:53.921
+Julia Weber: I would rather you read the proposal with calm, talk to your colleagues,
+
+95
+00:21:54.041 --> 00:22:15.547
+Julia Weber: and then we speak again when you have had a chance to think about it.
+
+96
+00:22:15.921 --> 00:22:22.970
+Nina Park: I appreciate that, thank you.
+
+97
+00:22:23.090 --> 00:22:45.910
+Nina Park: Honestly I get a lot of calls where someone wants an answer by the end of
+
+98
+00:22:46.030 --> 00:22:54.632
+Nina Park: the day, and it is exhausting.
+
+99
+00:22:56.074 --> 00:23:04.676
+Julia Weber: Yes, I know. Not our style.
+
+100
+00:23:05.913 --> 00:23:17.263
+Julia Weber: Here is what I would like to do.
+
+101
+00:23:17.383 --> 00:23:38.769
+Julia Weber: I will take what you told me today, the price concern and the size of
+
+102
+00:23:38.889 --> 00:24:00.275
+Julia Weber: your team, and I will put it into a written proposal so you have something
+
+103
+00:24:00.395 --> 00:24:08.998
+Julia Weber: to look at with your colleagues.
+
+104
+00:24:09.904 --> 00:24:24.121
+Nina Park: That would be great. Will it be a long document?
+
+105
+00:24:24.241 --> 00:24:34.277
+Nina Park: My colleagues do not read long documents.
+
+106
+00:24:35.541 --> 00:24:44.023
+Julia Weber: No, I will keep it short.
+
+107
+00:24:44.143 --> 00:25:04.095
+Julia Weber: The main points on one page, what you get and how it is organised.
+
+108
+00:25:04.215 --> 00:25:15.685
+Julia Weber: You will not need to hunt for anything.
+
+109
+00:25:16.705 --> 00:25:33.910
+Nina Park: Perfect. Then I will forward it to the right people straight away.
+
+110
+00:25:34.955 --> 00:25:47.739
+Julia Weber: I will send you the proposal after this call,
+
+111
+00:25:47.859 --> 00:26:06.497
+Julia Weber: and then we can look at it together and see where we are.
+
+112
+00:26:07.327 --> 00:26:13.062
+Nina Park: Okay, thank you, Julia.
+
+113
+00:26:13.601 --> 00:26:34.987
+Julia Weber: Before we finish, is there anything else you wanted to ask about the platform itself?
+
+114
+00:26:35.107 --> 00:26:49.445
+Julia Weber: I have talked a lot and maybe skipped something important.
+
+115
+00:26:49.844 --> 00:27:04.061
+Nina Park: Not right now, I think you covered the main parts.
+
+116
+00:27:04.181 --> 00:27:21.266
+Nina Park: Maybe one thing, how long does it usually take for a team
+
+117
+00:27:21.386 --> 00:27:31.302
+Nina Park: to get going after they sign up?
+
+118
+00:27:31.422 --> 00:27:48.627
+Nina Park: I am just curious how we would plan it on our side.
+
+119
+00:27:49.140 --> 00:28:13.394
+Julia Weber: I would rather not guess, because it depends on how your teams are organised and how much
+
+120
+00:28:13.514 --> 00:28:23.430
+Julia Weber: you want to set up in advance.
+
+121
+00:28:23.550 --> 00:28:43.622
+Julia Weber: We can talk about it when you have the proposal in front of you.
+
+122
+00:28:44.959 --> 00:29:00.610
+Nina Park: Fair enough. I will write that down for the next call,
+
+123
+00:29:00.730 --> 00:29:20.682
+Nina Park: together with the questions from my IT colleague, so we do not run out
+
+124
+00:29:20.802 --> 00:29:43.742
+Nina Park: of time and we cover the sign-in topic and the administrator side properly in one go.
+
+125
+00:29:44.696 --> 00:29:47.564
+Julia Weber: Sounds good.
+
+126
+00:29:47.985 --> 00:29:53.600
+Nina Park: One more small thing.
+
+127
+00:29:53.720 --> 00:30:12.239
+Nina Park: Is it okay if I add my IT colleague to the next call?
+
+128
+00:30:12.359 --> 00:30:23.829
+Nina Park: He will have questions about the sign-in part.
+
+129
+00:30:25.174 --> 00:30:30.789
+Julia Weber: Of course, please do.
+
+130
+00:30:30.909 --> 00:30:50.981
+Julia Weber: The more the better, that will actually save us a round of questions later.
+
+131
+00:30:52.074 --> 00:30:53.508
+Nina Park: Great.
+
+132
+00:30:54.737 --> 00:31:00.352
+Julia Weber: Then it is settled.
+
+133
+00:31:00.472 --> 00:31:20.544
+Julia Weber: I will send the proposal over, and you pass it on to your colleagues.
+
+134
+00:31:21.639 --> 00:31:23.072
+Nina Park: Yes.
+
+135
+00:31:23.603 --> 00:31:37.820
+Julia Weber: How is the weather on your side, by the way?
+
+136
+00:31:37.940 --> 00:31:59.446
+Julia Weber: Here it has been raining all week and I am a bit tired of it.
+
+137
+00:32:00.503 --> 00:32:11.853
+Nina Park: Ha, here it is sunny, I am sorry.
+
+138
+00:32:11.973 --> 00:32:30.612
+Nina Park: Spring finally arrived, so my team is in a very good mood today.
+
+139
+00:32:31.069 --> 00:32:54.009
+Julia Weber: That explains why this call was so friendly. Okay, I should not keep you any longer.
+
+140
+00:32:54.557 --> 00:33:17.377
+Nina Park: It was a good conversation, really. I got a clearer picture of what the platform does,
+
+141
+00:33:17.497 --> 00:33:31.835
+Nina Park: and I think my colleagues will like the sign-in part.
+
+142
+00:33:32.518 --> 00:33:41.001
+Julia Weber: I am glad to hear that.
+
+143
+00:33:41.121 --> 00:33:58.206
+Julia Weber: I will do my best to make the proposal easy to read,
+
+144
+00:33:58.326 --> 00:34:16.964
+Julia Weber: and if something is unclear, just write to me and I will explain.
+
+145
+00:34:18.322 --> 00:34:21.190
+Nina Park: Will do.
+
+146
+00:34:22.008 --> 00:34:41.960
+Julia Weber: Thanks again for your time, Nina, and for being so open about the price.
+
+147
+00:34:42.080 --> 00:34:49.249
+Julia Weber: It helps me a lot.
+
+148
+00:34:50.193 --> 00:34:55.928
+Nina Park: My pleasure. Talk soon.
+
+149
+00:34:56.432 --> 00:35:09.336
+Julia Weber: Bye, Nina, have a good rest of the day.
+
+150
+00:35:10.565 --> 00:35:13.432
+Nina Park: Bye, Julia.

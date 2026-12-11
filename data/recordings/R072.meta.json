@@ -1,0 +1,36 @@
+{
+  "uuid": "L6A7AJ3KSTbr/jmYZB9J1A==",
+  "id": 81576390830,
+  "host_email": "maria.lopez@lumen.example",
+  "topic": "Interview: Sales Director — Lina Torres",
+  "start_time": "2025-10-14T09:00:00Z",
+  "duration": 45,
+  "timezone": "Europe/Berlin",
+  "transcript_language": "English",
+  "participants": [
+    {
+      "Name (Original Name)": "Maria Lopez",
+      "User Email": "maria.lopez@lumen.example",
+      "Join Time": "10/14/2025 11:00:02 AM",
+      "Leave Time": "10/14/2025 11:45:06 AM",
+      "Duration (Minutes)": "46",
+      "Guest": "No"
+    },
+    {
+      "Name (Original Name)": "Anna Smith",
+      "User Email": "anna.smith@lumen.example",
+      "Join Time": "10/14/2025 11:00:32 AM",
+      "Leave Time": "10/14/2025 11:45:21 AM",
+      "Duration (Minutes)": "45",
+      "Guest": "No"
+    },
+    {
+      "Name (Original Name)": "Lina Torres",
+      "User Email": "lina.torres@inbox.example",
+      "Join Time": "10/14/2025 11:00:32 AM",
+      "Leave Time": "10/14/2025 11:45:14 AM",
+      "Duration (Minutes)": "45",
+      "Guest": "Yes"
+    }
+  ]
+}

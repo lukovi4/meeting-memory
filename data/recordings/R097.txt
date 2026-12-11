@@ -1,0 +1,89 @@
+Kestrel security review - 2026/04/14 14:00 CEST - Transcript
+Attendees
+Olga Petrova, Helen Ford, Hanna Lund
+Transcript
+This editable transcript was computer generated and might contain errors.
+Olga Petrova: Hi everyone, let me just get the room sorted. Hanna, can you hear me?
+Hanna Lund: Hello Olga. Yes, I can hear you. Can you hear me properly? I'm in a small room and it echoes a bit.
+Olga Petrova: It's a little bit hollow, but understandable. Helen should be joining any second, she said she'd be right behind me.
+Hanna Lund: No problem. I'll wait.
+Helen Ford: Sorry, sorry, I'm here. Back to back calls this afternoon. Hi Hanna, hi Olga.
+Hanna Lund: Hello Helen. Nice to meet you properly, I've only seen your name in the contract paperwork.
+Helen Ford: Likewise. I know you've been the person on the Kestrel side who cares most about this topic, so I wanted to be in the room.
+Hanna Lund: I appreciate that. It tells me you take it seriously.
+Helen Ford: It's a topic that matters to us as much as to you. If customers can't trust us with their data, there's no company.
+Hanna Lund: Exactly my view.
+Olga Petrova: Great, so everyone's here. Thanks for making the time, Hanna. The plan for today is simple. I'll walk you through how we protect the platform and the data in it, and then I'd like you to tell us what you need from us, because I know Kestrel's contract is coming up for renewal.
+Hanna Lund: That's fine with me. I've got a list of questions, but let's start with your overview.
+Olga Petrova: Perfect. So let me start from the outside and work inward. Everything between your users and our servers is encrypted, and access to the platform goes through single sign-on, so your people use the identity system you already control. Inside, administrators decide who can see what, using groups and roles, and every sensitive action is recorded, so there's a trail.
+Hanna Lund: Okay. That's the usual list. How is access controlled on your side, I mean for your own engineers? That's usually where things are weaker.
+Olga Petrova: That's the right question. On our side, access to production systems is limited to a small group of people who need it for their work, it's reviewed regularly, and it's logged. Nobody has standing access just because they work here.
+Hanna Lund: And those logs, are they checked by someone, or only stored?
+Olga Petrova: They're checked. We don't only collect them, we look at them, and unusual activity raises an alert. I'm cautious about promising that we catch everything, because nobody can honestly say that, but we do review them and we act on what we see.
+Hanna Lund: Okay.
+Olga Petrova: And if you want more detail on any of this later, just say so.
+Hanna Lund: I like that you didn't say everything.
+Olga Petrova: I'd rather be straight with you.
+Helen Ford: And on top of the technical side, we take care with how our own people are onboarded and offboarded, because that's where many problems begin.
+Hanna Lund: Good. Let me ask about changes. When you release something new, who checks it from a security view?
+Olga Petrova: Changes go through review before they reach customers, and security-relevant ones get extra attention. We also keep our dependencies up to date, since that's one of the most common ways in, and we treat fixes for known weaknesses as a priority over new features.
+Hanna Lund: And that applies to small fixes too, or only larger releases?
+Olga Petrova: Both, though the depth of the review depends on what is changing. A tiny fix to a label doesn't get the same attention as a change to how permissions work, and I think that's the sensible way to do it, otherwise people start treating review as a formality and stop paying attention.
+Hanna Lund: Alright. Thank you, that's a fair overview. It's all reasonable, and I've seen it in other vendors. But I'm going to be very direct about what I need, since that's my job.
+Olga Petrova: Please, go ahead.
+Hanna Lund: The thing is, everything you've told me is a description. It's a good description, but it's still your own description of your own work. In my line of work I can't take that to my management on its own. We need a penetration test report before we sign the extension.
+Helen Ford: Okay. Thank you for saying it so clearly.
+Hanna Lund: It isn't personal. It's our internal rule for any supplier that handles our data, and the extension counts as a new decision for us, not just a continuation.
+Olga Petrova: Understood. Hanna, can I ask what you'd expect the report to show? Is it a summary, or the full document?
+Hanna Lund: I'd want something I can actually read and give to our auditors, so more than one page of marketing. It should say what was tested, what was found, and what's been done about it.
+Olga Petrova: That's reasonable.
+Hanna Lund: Good.
+Helen Ford: Hanna, let me answer that directly, because it's a decision for me, not for Olga. We haven't done a test of the kind you describe for this renewal, and I won't pretend otherwise. We will run one. I'll make sure we carry out a penetration test in May, and you'll get the report afterwards.
+Hanna Lund: In May. Okay. And will it be independent, or done by your own team?
+Helen Ford: It will be done by an outside specialist, not by the people who built the platform, because otherwise it isn't worth much to you. I'd rather not go into who that is right now.
+Hanna Lund: That's fine. I only need to know that it's independent. Names aren't important to me.
+Olga Petrova: And if the test finds problems, we'll fix them, and we'll tell you honestly what was found. I don't want you to receive a report that has been polished until nothing is left in it.
+Hanna Lund: That's what I want to hear, because a perfect report makes me more suspicious than a real one.
+Helen Ford: Ha, that's fair.
+Hanna Lund: Okay. Then I'll note that in my paperwork. A test in May, and the report comes to me before we sign. Is that correct?
+Helen Ford: Yes, that's what I'm committing to.
+Hanna Lund: Good. Thank you, Helen.
+Helen Ford: Of course.
+Hanna Lund: I'd like to move to a different area, if that's okay. Data storage.
+Olga Petrova: Sure, go ahead.
+Hanna Lund: Where is our data kept, and how is it separated from other customers' data? I need to describe it in our risk register, and right now I have almost nothing but assumptions.
+Olga Petrova: Right. So, I'll answer in general terms now, and then I'll send you a proper written description so you can use the exact wording in your register. In general, customer data is stored in managed cloud infrastructure, it's encrypted when it's stored as well as when it moves, and each customer's information is logically separated from everyone else's.
+Hanna Lund: Logically separated, meaning what exactly? Same database, different labels?
+Olga Petrova: It's a bit more careful than labels. Access is enforced at the application level and at the data level, so one customer's account can't read another's. But I'd prefer not to describe the internals from memory in a call, because I might oversimplify, and you'd put it in a document.
+Hanna Lund: Yes, I agree. I'd rather have the precise version in writing.
+Olga Petrova: Exactly, so I'll write it up properly.
+Hanna Lund: And backups? Are they covered as well?
+Olga Petrova: Yes, backups are protected in the same way, and they're included in the description I'll send.
+Hanna Lund: Okay. And what about deletion, if we leave or if we ask you to delete something?
+Olga Petrova: That will also be in the description. I don't want to give you half an answer now.
+Hanna Lund: Fair. It's better if it's all in one place.
+Helen Ford: I'd add that if the document leaves you with anything unclear, Hanna, just tell us. We'd rather clarify than have you sign off on an assumption.
+Hanna Lund: Thank you. I will.
+Olga Petrova: So, to make sure I get this right, you'd like the description to cover where the data lives in general terms, how it's separated, how it's protected, backups, and deletion. Anything else?
+Hanna Lund: That covers it. Also, how access by your staff is controlled. You've told me, but I'd like it in writing.
+Olga Petrova: Of course. I'll include it.
+Hanna Lund: Perfect.
+Olga Petrova: I'll send it to you after the call, once I've put it together carefully.
+Hanna Lund: Fine. Take your time, but not too much time, since the renewal is coming.
+Olga Petrova: Understood.
+Helen Ford: Hanna, is there anything else you'd like to raise today? Even something small?
+Hanna Lund: One small thing. Will you also tell me when the test is done, even before the report is ready?
+Helen Ford: Yes, I'll let you know when it's finished, and the report will follow.
+Hanna Lund: Good. Then I think I have what I need from this meeting.
+Olga Petrova: Great. Before we close, is there anyone else on your side who should receive the description, or should it just go to you?
+Hanna Lund: Just to me for now. I'll share it internally myself, since I know which of my colleagues need which parts.
+Olga Petrova: Let me recap, so we're all aligned. First, I've described our protections in general terms. Second, Kestrel needs a penetration test report before signing the extension. Third, Helen has committed to run the test in May. And finally, I'll send you the description of how and where data is stored.
+Hanna Lund: Yes, that's accurate. Thank you both. I'll be able to take this to my management with a clear conscience.
+Helen Ford: We're glad to hear that, and thank you for being so direct. It's made this easier, not harder.
+Hanna Lund: I try to be honest, though sometimes it makes me unpopular.
+Helen Ford: Not with me.
+Hanna Lund: Ha. Good.
+Olga Petrova: Okay, thanks everyone. Take care, Hanna.
+Hanna Lund: Thank you. Goodbye.
+Helen Ford: Goodbye, Hanna.
+Meeting ended after 00:45:26

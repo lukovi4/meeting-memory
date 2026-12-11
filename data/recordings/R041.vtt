@@ -1,0 +1,581 @@
+WEBVTT
+
+1
+00:00:13.000 --> 00:00:25.861
+Ben Carter: Hi Raj, good afternoon. Can you hear us?
+
+2
+00:00:25.981 --> 00:00:56.812
+Ben Carter: I have Ivan next to me on the call, he'll join in a moment, he's just getting his headset.
+
+3
+00:00:57.191 --> 00:01:18.286
+Raj Patel: Hi Ben, yes, I hear you well. Good afternoon. No rush at all.
+
+4
+00:01:18.948 --> 00:01:35.174
+Ivan Sokolov: Hi, sorry, I'm here. Hello Raj. Is my audio okay?
+
+5
+00:01:35.672 --> 00:01:48.653
+Raj Patel: Perfectly fine, Ivan. Nice to meet you both.
+
+6
+00:01:49.306 --> 00:01:58.922
+Ben Carter: Nice to meet you too, Raj.
+
+7
+00:01:59.042 --> 00:02:21.759
+Ben Carter: I think you've only worked with our marketing people so far, is that right?
+
+8
+00:02:22.715 --> 00:02:50.180
+Raj Patel: That's right. Last autumn I spent a few months with your marketing team on a joint webinar,
+
+9
+00:02:50.300 --> 00:03:21.131
+Raj Patel: and it was a very pleasant experience, but this is the first time I'm talking to the technical side.
+
+10
+00:03:21.789 --> 00:03:33.028
+Ben Carter: Then it's good that we finally connect.
+
+11
+00:03:33.148 --> 00:03:55.745
+Ben Carter: Let me start by saying who we are and why I proposed this call,
+
+12
+00:03:55.865 --> 00:04:07.224
+Ben Carter: and then we can hear from you.
+
+13
+00:04:07.823 --> 00:04:09.446
+Raj Patel: Please.
+
+14
+00:04:10.743 --> 00:04:38.208
+Ben Carter: So, I'm Ben, I'm a sales engineer at Lumen, which means I sit between customers and our
+
+15
+00:04:38.328 --> 00:05:04.171
+Ben Carter: product team and help people figure out how our platform fits into what they already have.
+
+16
+00:05:04.291 --> 00:05:22.021
+Ben Carter: Lumen is a cloud platform for work teams, with seats, administrators,
+
+17
+00:05:22.141 --> 00:05:38.247
+Ben Carter: user groups, reports and exports, an API and single sign-on.
+
+18
+00:05:38.367 --> 00:05:56.097
+Ben Carter: Ivan is a backend engineer, he works on the API side,
+
+19
+00:05:56.217 --> 00:06:12.443
+Ben Carter: so he's the one who can answer the detailed questions.
+
+20
+00:06:13.707 --> 00:06:18.575
+Raj Patel: Great, that's helpful.
+
+21
+00:06:19.566 --> 00:06:42.163
+Ben Carter: And the reason we're talking is that people keep asking us the same thing,
+
+22
+00:06:42.283 --> 00:07:17.862
+Ben Carter: whether Lumen can connect with the system your company builds, and we think a joint connector might make sense for both sides,
+
+23
+00:07:17.982 --> 00:07:29.341
+Ben Carter: rather than every customer building their own.
+
+24
+00:07:30.226 --> 00:07:56.189
+Raj Patel: Yes, I had the same thought from our side. We hear similar questions from our customers.
+
+25
+00:07:57.089 --> 00:08:16.441
+Ben Carter: So before I say anything more, I'd love to understand Fernlink better.
+
+26
+00:08:16.561 --> 00:08:39.278
+Ben Carter: Raj, could you tell us what your platform does and how people use it?
+
+27
+00:08:40.577 --> 00:08:43.702
+Raj Patel: Of course.
+
+28
+00:08:43.822 --> 00:09:16.156
+Raj Patel: So, Fernlink Systems builds an integration platform, which basically means that our customers can connect the different tools they use,
+
+29
+00:09:16.276 --> 00:09:32.382
+Raj Patel: so that data moves between them in a controlled way.
+
+30
+00:09:32.502 --> 00:09:58.345
+Raj Patel: Customers use it to avoid copying things by hand, and our partners build connectors for it,
+
+31
+00:09:58.465 --> 00:10:19.440
+Raj Patel: so that when a customer picks a tool, there's already a ready connection.
+
+32
+00:10:19.560 --> 00:10:52.013
+Raj Patel: We take care of the framework, the monitoring, the authentication, and the partner provides the knowledge of their own product.
+
+33
+00:10:52.979 --> 00:11:13.953
+Ivan Sokolov: Okay. And how does a partner connector usually look like on your side?
+
+34
+00:11:14.073 --> 00:11:40.036
+Ivan Sokolov: Is it code that runs in your environment, or does it run on the partner's servers?
+
+35
+00:11:41.156 --> 00:11:44.281
+Raj Patel: Good question.
+
+36
+00:11:44.401 --> 00:12:13.489
+Raj Patel: Typically the connector is a package that follows our format, it describes which data and actions the product
+
+37
+00:12:13.609 --> 00:12:24.848
+Raj Patel: exposes, and it runs in our environment.
+
+38
+00:12:24.968 --> 00:12:44.440
+Raj Patel: The partner maintains it, and we handle the review and the publishing.
+
+39
+00:12:45.557 --> 00:13:01.783
+Ivan Sokolov: Got it. So we maintain the mapping, you run it.
+
+40
+00:13:02.877 --> 00:13:04.499
+Raj Patel: Right.
+
+41
+00:13:05.686 --> 00:13:18.667
+Ivan Sokolov: And updates, I guess, are your side too?
+
+42
+00:13:18.987 --> 00:13:43.327
+Raj Patel: Yes, once it's published, we handle the rollout, and you tell us when something changes.
+
+43
+00:13:43.628 --> 00:13:48.496
+Ivan Sokolov: Okay, fair enough.
+
+44
+00:13:49.016 --> 00:14:08.488
+Ben Carter: And in terms of customers, who asks you for connectors the most?
+
+45
+00:14:09.870 --> 00:14:42.203
+Raj Patel: Mostly operations teams, people who have to move data between a tool like yours and the rest of their landscape.
+
+46
+00:14:42.323 --> 00:15:00.173
+Raj Patel: They don't want a project every time they connect something new.
+
+47
+00:15:01.139 --> 00:15:18.988
+Ben Carter: That matches what we hear. They want it to just work.
+
+48
+00:15:19.670 --> 00:15:21.292
+Raj Patel: Exactly.
+
+49
+00:15:22.681 --> 00:15:42.033
+Ben Carter: Okay, Ivan, why don't you tell Raj what our API looks like?
+
+50
+00:15:42.153 --> 00:15:58.380
+Ben Carter: Raj will want to know what he'll be building against.
+
+51
+00:15:59.301 --> 00:16:26.767
+Ivan Sokolov: Sure. I'll keep it general, so I don't go into too much detail on the first call.
+
+52
+00:16:26.887 --> 00:16:46.239
+Ivan Sokolov: So, the API is a standard web API, with authentication through tokens,
+
+53
+00:16:46.359 --> 00:17:15.447
+Ivan Sokolov: and it covers the main objects in the platform, so users, groups, items, and the reports and exports.
+
+54
+00:17:15.567 --> 00:17:48.020
+Ivan Sokolov: Most of what you can do in the interface you can also do through the API, both reading and writing.
+
+55
+00:17:49.055 --> 00:18:03.659
+Raj Patel: And is it documented publicly, or only for customers?
+
+56
+00:18:05.148 --> 00:18:29.368
+Ivan Sokolov: There's documentation that we give to customers and partners, with examples for the usual operations.
+
+57
+00:18:29.488 --> 00:19:01.822
+Ivan Sokolov: It's reasonably complete, but I'd say it's the kind of documentation where you'll still have questions once you start building,
+
+58
+00:19:01.942 --> 00:19:14.923
+Ivan Sokolov: and that's fine, you can ask me directly.
+
+59
+00:19:15.227 --> 00:19:29.711
+Raj Patel: Good, I prefer that, honestly. And what about changes?
+
+60
+00:19:29.831 --> 00:19:57.416
+Raj Patel: How do you handle changes to the API, so we don't wake up with a broken connector?
+
+61
+00:19:58.495 --> 00:20:19.469
+Ivan Sokolov: We try to avoid breaking changes, and when we have to make one,
+
+62
+00:20:19.589 --> 00:20:45.432
+Ivan Sokolov: we announce it ahead of time and keep the old behavior available for a transition period.
+
+63
+00:20:45.552 --> 00:21:06.527
+Ivan Sokolov: I'd rather not promise specifics about how long that is on this call,
+
+64
+00:21:06.647 --> 00:21:21.251
+Ivan Sokolov: but the intention is that partners don't get surprised.
+
+65
+00:21:22.609 --> 00:21:45.326
+Raj Patel: That's fair, and it's what I hoped to hear. We have a similar policy.
+
+66
+00:21:46.597 --> 00:22:07.571
+Ivan Sokolov: There's also a way to get notified when something changes in the platform,
+
+67
+00:22:07.691 --> 00:22:25.421
+Ivan Sokolov: so you don't have to keep asking whether anything is new.
+
+68
+00:22:25.541 --> 00:22:43.390
+Ivan Sokolov: That's useful for a connector that has to stay in sync.
+
+69
+00:22:43.836 --> 00:22:56.817
+Raj Patel: Oh, so you have notifications, not only requests?
+
+70
+00:22:57.122 --> 00:23:24.587
+Ivan Sokolov: Yes, we can push an event to an address you provide, for the main kinds of changes.
+
+71
+00:23:24.707 --> 00:23:57.161
+Ivan Sokolov: And for large amounts of data, there are exports, so you don't need to pull everything through many small requests.
+
+72
+00:23:58.163 --> 00:24:30.617
+Raj Patel: That's very good. That's actually one of the things that makes a connector painful, when you have to poll constantly.
+
+73
+00:24:31.163 --> 00:24:55.503
+Ben Carter: Ivan can say more about limits and details later, once we know what we're building.
+
+74
+00:24:56.657 --> 00:25:19.375
+Raj Patel: Sure, that's fine. I wouldn't want details before we agree on the idea anyway.
+
+75
+00:25:20.422 --> 00:25:39.894
+Ivan Sokolov: Right, and I don't want to mislead you with numbers from memory.
+
+76
+00:25:40.255 --> 00:25:41.877
+Raj Patel: Understood.
+
+77
+00:25:43.245 --> 00:26:04.219
+Ben Carter: Raj, based on what you've heard, how does it look from your side?
+
+78
+00:26:04.339 --> 00:26:12.453
+Ben Carter: Is it a good fit?
+
+79
+00:26:13.680 --> 00:26:24.919
+Raj Patel: It looks like a good fit, yes.
+
+80
+00:26:25.039 --> 00:26:42.768
+Raj Patel: Your API covers what a typical customer would want to move,
+
+81
+00:26:42.888 --> 00:27:08.731
+Raj Patel: the events are a very good sign, and the way you describe your own roadmap for
+
+82
+00:27:08.851 --> 00:27:33.071
+Raj Patel: stability gives me confidence. I've seen cases where the partner's interface was the real obstacle,
+
+83
+00:27:33.191 --> 00:27:47.795
+Raj Patel: and that doesn't seem to be the case here.
+
+84
+00:27:48.380 --> 00:27:53.248
+Ben Carter: Good to hear.
+
+85
+00:27:53.878 --> 00:27:57.123
+Ivan Sokolov: Yes, glad.
+
+86
+00:27:57.489 --> 00:28:11.973
+Raj Patel: Let me think about what the work would be.
+
+87
+00:28:12.093 --> 00:28:31.445
+Raj Patel: On our side we have a framework and templates for new connectors,
+
+88
+00:28:31.565 --> 00:28:42.803
+Raj Patel: so the team doesn't start from nothing.
+
+89
+00:28:42.923 --> 00:29:03.898
+Raj Patel: We'd need to map the main objects, set up authentication, handle the events,
+
+90
+00:29:04.018 --> 00:29:31.483
+Raj Patel: and test it with sample data. With a team that knows the API, that's all pretty manageable.
+
+91
+00:29:31.603 --> 00:29:44.585
+Raj Patel: We can ship the connector in six weeks.
+
+92
+00:29:45.933 --> 00:29:58.915
+Ben Carter: Six weeks, okay. That's faster than I expected.
+
+93
+00:29:59.271 --> 00:30:04.139
+Ivan Sokolov: Same for me.
+
+94
+00:30:04.945 --> 00:30:34.153
+Raj Patel: I'd say that's realistic, as long as we have somebody on your side who answers technical questions quickly.
+
+95
+00:30:35.342 --> 00:31:09.418
+Ivan Sokolov: That would be me. I can make time for that, as long as we know in advance what we're asking about.
+
+96
+00:31:10.464 --> 00:31:12.087
+Raj Patel: Perfect.
+
+97
+00:31:13.495 --> 00:31:44.326
+Ivan Sokolov: Raj, one question about that. When you say ship, do you mean it's ready for customers, or just built?
+
+98
+00:31:44.771 --> 00:32:05.745
+Raj Patel: I mean ready for customers, so reviewed, tested and published in our catalog.
+
+99
+00:32:05.865 --> 00:32:23.715
+Raj Patel: Of course, I'd want to see how the first test goes.
+
+100
+00:32:24.169 --> 00:32:29.037
+Ivan Sokolov: Okay, that's clear.
+
+101
+00:32:29.930 --> 00:32:46.157
+Raj Patel: And of course we'd keep you posted as we go.
+
+102
+00:32:46.596 --> 00:32:48.219
+Ivan Sokolov: Good.
+
+103
+00:32:48.528 --> 00:32:58.144
+Ben Carter: So what should we do first?
+
+104
+00:32:58.264 --> 00:33:19.238
+Ben Carter: I'd suggest we don't jump straight to building, and instead run a pilot,
+
+105
+00:33:19.358 --> 00:33:38.831
+Ben Carter: with a limited scope, to prove the idea before we commit more.
+
+106
+00:33:40.136 --> 00:34:01.111
+Raj Patel: I like that. A pilot would also help me convince my colleagues internally,
+
+107
+00:34:01.231 --> 00:34:22.325
+Raj Patel: because I'll need to explain why we should use time on this one.
+
+108
+00:34:22.638 --> 00:34:37.242
+Ben Carter: Right. What would a pilot look like for you?
+
+109
+00:34:38.481 --> 00:34:59.456
+Raj Patel: I'd say a small connector covering only the most important objects, built together,
+
+110
+00:34:59.576 --> 00:35:25.419
+Raj Patel: tested on sample data, and maybe with one friendly customer who is willing to try it.
+
+111
+00:35:25.539 --> 00:35:46.634
+Raj Patel: Then we look at what we learned and decide about the full version.
+
+112
+00:35:47.061 --> 00:36:01.665
+Ben Carter: That works for us as well. Ivan, any concern?
+
+113
+00:36:02.318 --> 00:36:16.802
+Ivan Sokolov: No, I think it's a sensible way to start.
+
+114
+00:36:16.922 --> 00:36:34.652
+Ivan Sokolov: I'd just ask that we agree on which objects come first,
+
+115
+00:36:34.772 --> 00:36:49.376
+Ivan Sokolov: so we don't try to cover everything at once.
+
+116
+00:36:50.720 --> 00:37:26.299
+Raj Patel: Agreed, we can decide that in the next conversation, once we've both had a chance to think about it and talk to
+
+117
+00:37:26.419 --> 00:37:39.280
+Raj Patel: the people who know our customers' habits best.
+
+118
+00:37:39.400 --> 00:38:10.231
+Raj Patel: I'd propose we each write down a short list of the objects we think are most important and compare.
+
+119
+00:38:11.216 --> 00:38:17.707
+Ivan Sokolov: Yes, I'll do that.
+
+120
+00:38:18.785 --> 00:38:38.137
+Ben Carter: And I'll pull in our product people so they know about it,
+
+121
+00:38:38.257 --> 00:38:54.484
+Ben Carter: since they'll want to understand what the pilot is about.
+
+122
+00:38:55.104 --> 00:39:21.066
+Raj Patel: Good. I'll do the same with my colleagues, starting with the person who owns the catalog.
+
+123
+00:39:22.177 --> 00:39:48.020
+Ben Carter: One more thing, without getting into any customer names, I think we should also think about
+
+124
+00:39:48.140 --> 00:40:04.246
+Ben Carter: how we'd tell customers about it, later, when it's real.
+
+125
+00:40:04.366 --> 00:40:22.216
+Ben Carter: Marketing will want to be involved, since you already know them.
+
+126
+00:40:22.785 --> 00:40:45.382
+Raj Patel: Of course, and I'd be happy to work with the same marketing team again.
+
+127
+00:40:45.502 --> 00:41:00.106
+Raj Patel: But that's for later, after the pilot proves it.
+
+128
+00:41:00.469 --> 00:41:02.092
+Ben Carter: Agreed.
+
+129
+00:41:03.245 --> 00:41:06.491
+Ivan Sokolov: Makes sense.
+
+130
+00:41:07.144 --> 00:41:28.119
+Raj Patel: So just to summarize, I think we agree that a connector makes sense,
+
+131
+00:41:28.239 --> 00:41:58.950
+Raj Patel: that we start with a pilot on the most important objects, that Ivan is the technical contact for questions,
+
+132
+00:41:59.070 --> 00:42:10.428
+Raj Patel: and that we each prepare our list.
+
+133
+00:42:11.674 --> 00:42:37.517
+Ben Carter: Yes, that's exactly it. I'll send a short note after the call with the same points,
+
+134
+00:42:37.637 --> 00:42:47.373
+Ben Carter: so everyone has it in writing.
+
+135
+00:42:47.704 --> 00:42:55.818
+Raj Patel: Thank you, that would help.
+
+136
+00:42:56.993 --> 00:43:27.824
+Ivan Sokolov: And I'll send you the documentation links, Raj, so you can look at the API before we talk again.
+
+137
+00:43:28.455 --> 00:43:34.945
+Raj Patel: Perfect, I'll read it.
+
+138
+00:43:35.718 --> 00:43:56.813
+Ben Carter: Is there anything else you wanted to ask before we finish? Raj, Ivan?
+
+139
+00:43:57.517 --> 00:44:02.385
+Ivan Sokolov: Nothing from me.
+
+140
+00:44:03.262 --> 00:44:14.500
+Raj Patel: No, I think that's all for now.
+
+141
+00:44:14.620 --> 00:44:40.583
+Raj Patel: This was a better first technical conversation than I expected, and I'm glad we did it.
+
+142
+00:44:42.004 --> 00:44:54.986
+Ben Carter: Same here. Thank you, Raj, and thanks, Ivan.
+
+143
+00:44:56.253 --> 00:45:02.744
+Ivan Sokolov: Thanks, Raj. Speak soon.
+
+144
+00:45:03.694 --> 00:45:19.921
+Raj Patel: Thanks both. Have a good rest of your day. Bye.
+
+145
+00:45:20.451 --> 00:45:22.074
+Ben Carter: Bye.

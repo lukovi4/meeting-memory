@@ -1,0 +1,47 @@
+{
+  "driveFileId": "1Ax648zPCBXbPFwN4NtjRpuqOCmXZwZR0",
+  "documentTitle": "Sales weekly - 2025/03/10 09:00 CET - Transcript",
+  "meetingCode": "ogp-vstt-zou",
+  "organizer": {
+    "displayName": "Paul Meyer",
+    "email": "paul.meyer@lumen.example"
+  },
+  "title": "Sales weekly",
+  "startTime": "2025-03-10T08:00:05Z",
+  "endTime": "2025-03-10T08:40:39Z",
+  "languageCode": "en-US",
+  "attendees": [
+    {
+      "First name": "Paul",
+      "Last name": "Meyer",
+      "Email": "paul.meyer@lumen.example",
+      "Duration": "40 min",
+      "Time joined": "9:00 AM",
+      "Time exited": "9:40 AM"
+    },
+    {
+      "First name": "Anna",
+      "Last name": "Smith",
+      "Email": "anna.smith@lumen.example",
+      "Duration": "40 min",
+      "Time joined": "9:00 AM",
+      "Time exited": "9:40 AM"
+    },
+    {
+      "First name": "Julia",
+      "Last name": "Weber",
+      "Email": "julia.weber@lumen.example",
+      "Duration": "40 min",
+      "Time joined": "9:00 AM",
+      "Time exited": "9:40 AM"
+    },
+    {
+      "First name": "Ben",
+      "Last name": "Carter",
+      "Email": "ben.carter@lumen.example",
+      "Duration": "39 min",
+      "Time joined": "9:01 AM",
+      "Time exited": "9:40 AM"
+    }
+  ]
+}

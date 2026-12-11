@@ -1,0 +1,428 @@
+Company all-hands - 2026/01/28 16:00 CET - Transcript
+Attendees
+Helen Ford, Victor Hale, Anna Smith, Olga Petrova, Berlin-3, Paul Meyer, Hannah Klein
+Transcript
+This editable transcript was computer generated and might contain errors.
+Helen Ford: Hi everyone, can you hear me okay? I can see the little level bar moving on my side, but I want to be sure the people on the call can hear me before I go any further.
+Victor Hale: Loud and clear here, Helen.
+Hannah Klein: Same for me. The sound is fine on my end.
+Olga Petrova: Yes, perfectly fine. Maybe the room speakers are a bit quiet, but I am on headphones so I can't judge that.
+Helen Ford: Good, thank you. Let's give people a little more time to join, I can see the participant list still filling up.
+Paul Meyer: Sorry, still getting my coffee. Starting without me is fine.
+Helen Ford: No, we wait, Paul. You are on the agenda.
+Paul Meyer: Ha, fair enough. Give me a moment.
+Anna Smith: Hi all. Is this the all-hands link or did I click the wrong calendar entry?
+Helen Ford: This is the right one, Anna. Welcome. It is the company meeting for the whole team.
+Anna Smith: Great, thanks. Wednesday afternoons are the best time for these, by the way. Mornings always get swallowed by calls.
+Helen Ford: I agree, that is why I picked the slot. Okay, I can see most of the names now, so let me get going.
+Berlin-3: Sounds good, Helen.
+Helen Ford: Before the content, one practical thing. Some of us are sitting together in the main meeting room at the office, so if you hear a little echo, that is from the room setup, not from your own headphones. I can see David, Maria, Sara and Chris there on the camera, so hello to all of you in the room, and hello to everyone joining from their desks at home.
+Berlin-3: Hi Helen, we are all here. The room mic is a bit sensitive, so apologies in advance for the coughing and the chairs.
+Helen Ford: No apologies needed, David. It is the all-hands, we expect some noise.
+Berlin-3: Hi everyone from the room. Sara is fighting with the projector cable, but I think she has it.
+Berlin-3: I have it, I have it. Sorry, Helen, go ahead.
+Helen Ford: Thank you both. So, welcome, everybody, and thank you for making the time on a Wednesday afternoon. The point of today is simple. We look back at last year, we look at how it went across the company, and we look forward to what we want to build this year.
+Victor Hale: Will do, Helen.
+Helen Ford: I want to keep this one fairly relaxed. Every team that has something to show will have a few minutes, and then we have a long block at the end for your questions. Please do not save your questions for the end if something is unclear, just unmute and say so, or put it in the chat.
+Victor Hale: And I will watch the chat, Helen, so nothing gets lost.
+Helen Ford: Perfect, thank you, Victor. Now, the headline first, because I think everyone has been waiting for it. We grew revenue by twenty-two percent in 2025.
+Hannah Klein: Sounds like a plan.
+Helen Ford: I want that to land for a second, because it is not a small thing. It happened because every team did its job, support, product, engineering, sales, marketing, and finance keeping us honest, and I want to say thank you before we talk about any detail.
+Hannah Klein: That is a nice start. Well done, everyone.
+Olga Petrova: Yes, thank you, Helen. It really does feel good to hear it said out loud.
+Helen Ford: It does. And it is also the reason I do not want this to be a victory lap. A good year gives us room to be ambitious, and I want us to use that room carefully, not carelessly.
+Berlin-3: Right, makes sense.
+Helen Ford: So here is the plan for the next hour or so. Victor will take us through the financial picture. Then Paul talks about sales. After that, Olga and David cover engineering, Hannah shows the roadmap, and Chris closes the presentations with marketing. Then it is your turn, with plenty of time.
+Paul Meyer: Sounds good. I will try not to run over, but no promises.
+Helen Ford: You always say that, Paul, and you always run over. We love you anyway.
+Paul Meyer: Fair.
+Helen Ford: Okay, one last thing from me before I hand over. Whatever you hear today, the numbers and the direction come from the work you did, so ask hard questions. I would much rather hear a doubt now than find out later that someone was not convinced.
+Anna Smith: Okay, got it.
+Helen Ford: Victor, the screen is yours whenever you are ready.
+Victor Hale: Thanks, Helen. Give me a second, I am sharing my screen now. Can everyone see the first slide, the one with the title?
+Anna Smith: I see it, a blue slide with the year on it.
+Victor Hale: Great, that is the one. Hello everyone. I will keep this part practical, because a finance presentation can easily turn into a wall of tables, and nobody enjoys that, including me.
+Hannah Klein: Okay, plain words, good.
+Victor Hale: What I want to do is explain a few things in plain words. How the year went, what shaped it, and what it means for how we plan this year. I will not read tables to you, the slides will be shared afterwards anyway.
+Berlin-3: Is the recording going to be shared as well, Victor?
+Victor Hale: Yes, Sara, the recording and the slides both, after the meeting.
+Berlin-3: Perfect, thanks.
+Victor Hale: Okay, so the starting point is what Helen already said. Revenue grew, and it grew in a way that I would call healthy. By that I mean it did not come from one lucky event, it came from many customers and many small improvements adding up.
+Berlin-3: Makes sense.
+Victor Hale: When finance looks at growth, the first question we ask is whether it repeats. A single big month can make a chart look wonderful and tell you nothing about next year. What we saw instead was a steady movement through the whole year, which is much easier to plan around.
+Berlin-3: So it was more of a slope than a spike.
+Victor Hale: Exactly, Chris. A slope. That is a good way to put it. Spikes are exciting, slopes pay the bills.
+Hannah Klein: Can I ask something quick? When you say it repeats, do you mean the subscriptions renew, or something else?
+Victor Hale: Mostly yes, Hannah. Most of our revenue comes from customers who keep the platform and keep using it, and that recurring part is what we care about most. It is the base that everything else sits on top of.
+Hannah Klein: Okay, that makes sense. Thanks.
+Victor Hale: Next slide, please bear with me. This one shows where the money went, and I want to be careful here, because people sometimes assume that a good revenue year means we can spend freely.
+Berlin-3: Right, okay.
+Victor Hale: Our approach was to invest where the work directly supports customers or the product, and to stay careful everywhere else. Think of it as spending where it improves the platform, and questioning anything that is only nice to have.
+Olga Petrova: That matches what we feel on the engineering side, honestly. We were never told no without a reason, but we were always asked why.
+Victor Hale: Which is exactly how it should be, Olga. A question is not a refusal. It is just the discipline of explaining the value before the spending, and I think most of you have found it fair.
+Berlin-3: From my side it worked well. The reasoning was always clear.
+Victor Hale: Thank you, David. I appreciate you saying that.
+Berlin-3: Understood.
+Victor Hale: Now, a word about how we look at risk, because people sometimes think finance is only about counting. We also try to ask what could go wrong. If a customer group became smaller, if a project took longer than hoped, would we still be comfortable?
+Victor Hale: The answer for last year is that we were comfortable. We kept a sensible cushion, we did not stretch ourselves, and we always had room to react if something unexpected happened. I think that discipline is part of why the year felt calm from the inside.
+Berlin-3: Sorry, Victor, small question from the room. Does that cushion idea change this year, or does it stay the same?
+Victor Hale: Good question, Maria. The idea stays the same. The cushion is a principle, not a one-time thing, and I would like us to keep that mindset even when the numbers look good.
+Berlin-3: Understood. Thank you.
+Victor Hale: Let me move on to the planning side. When we build the plan for a new year, we start from what the customers already have with us and what we realistically expect to be added to that, and then we line it up against the work the teams want to do.
+Anna Smith: Yes, that helps.
+Victor Hale: It is a conversation, not a decree. Each team brings what it needs and why, we look at it together, and then we choose what fits. Sometimes the answer is yes, sometimes it is not yet, and sometimes it is a smaller version of the idea.
+Paul Meyer: From the sales side I can confirm that. We always get a hearing, even when the answer is not yet.
+Victor Hale: Thank you, Paul. And I will say, it only works because teams are honest about what they need. If everyone asks for everything, the conversation gets harder.
+Anna Smith: Is there a way for us to see how the planning conversation works, as a regular employee, I mean?
+Victor Hale: Good thought, Anna. In general terms, yes. Your manager brings the needs of the team into that conversation, so the easiest path is to talk to them early, before the planning starts, and not after.
+Anna Smith: Got it, I will do that. Thanks.
+Victor Hale: Last part from me. I want to say something about transparency. You will notice that I am not showing a lot of numbers in this meeting. That is on purpose. The headline is the one Helen gave you, and the rest I would rather explain in words so we can talk about meaning and not only about digits.
+Olga Petrova: Mm, makes sense.
+Victor Hale: If you want a deeper walk through any part of the finance picture, come to me directly. I am happy to sit down with a team and go through how the year was built, how we reason about it, and what we are watching.
+Hannah Klein: That is useful. I may take you up on it when we do roadmap planning.
+Victor Hale: Please do, Hannah. Early is always better than late.
+Berlin-3: Good point.
+Victor Hale: So, to sum up my part. Revenue grew, the growth was steady and not accidental, we spent with care and kept a cushion, and the planning for this year is a shared conversation with every team. That is the financial story in a few sentences.
+Helen Ford: Thank you, Victor, that was clear and calm, which is exactly what I wanted. Any quick question before Paul starts?
+Berlin-3: Nothing from the room.
+Helen Ford: Good. Paul, then, whenever your coffee allows.
+Paul Meyer: Thanks, Helen, and thanks, Victor. Okay, I am in. I will not share slides, I just want to talk to you, because the sales story is really a story about people and I find it dull on a slide.
+Hannah Klein: Ha, true.
+Paul Meyer: So, how did the year go for sales? In one sentence, it went well. Sales grew, new customers came in, and the customers we already had mostly stayed with us. Everything else I say is just the how and the why.
+Anna Smith: Paul, are you going to skip the chart with the funnel? I thought that was your favourite.
+Paul Meyer: It is my favourite, Anna, but it makes the call longer. I will leave it in the shared deck and you can enjoy it later.
+Anna Smith: Fair, I will.
+Paul Meyer: Let me start with new customers, because that is the part everybody asks about. We opened a lot of new doors last year. Some were teams that had been looking at us for a long time and finally decided, and some were teams that found us almost by accident through a recommendation.
+Berlin-3: Interesting.
+Paul Meyer: What I liked most is the variety. We did not depend on one kind of buyer. Small teams, bigger groups, people who care mostly about reports, people who care mostly about access control. That mix makes the business sturdier, because if one segment slows down, another one can carry the weight.
+Berlin-3: From the customer success side, I can say those new teams were a pleasure to onboard. Many of them already knew what they wanted from the platform.
+Paul Meyer: That is great to hear, Sara, and honestly that is a credit to the sales team too. When a team arrives with clear expectations, it means someone had an honest conversation with them before they signed.
+Anna Smith: Yes, we try hard not to oversell. It saves everyone a headache later.
+Paul Meyer: Exactly. Anna lives that every day. We would rather lose a deal than win one the customer will regret in a quarter.
+Hannah Klein: Can I ask what the new customers said they liked most, Paul? As a product person I am always curious.
+Paul Meyer: Good one, Hannah. Honestly, it varied. A lot of them mentioned the exports and reports that came out last year, because that was a pain point for many teams. People like being able to pull their own data without asking someone for help.
+Hannah Klein: That is nice to hear. The team worked hard on that.
+Paul Meyer: It showed. People noticed it, and in the sales conversations it made the platform feel more complete.
+Berlin-3: Right, I see.
+Paul Meyer: The second thing I want to cover is how the sales team works day to day, because I think it is changing in a good way. We spend less time chasing and more time listening. Every conversation starts with what the customer is trying to do, and only then do we talk about how the platform helps.
+Berlin-3: Is that something marketing can help with? I feel like we could give you better material for those first conversations.
+Paul Meyer: Absolutely, Chris, and I will say more about that in a second, but yes. The better your material explains the problem, the easier my team can start from the problem.
+Berlin-3: Noted. Let's talk after the meeting.
+Paul Meyer: Please. Okay, next, existing customers. I do not want to forget them, because a business that only celebrates new customers is a business that forgets to look after the old ones.
+Hannah Klein: Okay, yes.
+Paul Meyer: Most of our existing customers stayed and many of them used the platform more broadly than before. That is the quiet kind of growth. Nobody writes a press release about it, but it matters a great deal, because a customer who uses more is a customer who is happier and who recommends us.
+Berlin-3: And that is where customer success and sales have to work well together, honestly. We hear things from customers that sales does not always hear.
+Paul Meyer: Right, and that is a part I want to improve this year, Sara. A better handover in both directions. When a customer tells you something important, sales should know it before the next call, not after.
+Berlin-3: Agreed. I would be happy to set something up.
+Paul Meyer: Let's do it. Do not let me forget.
+Helen Ford: I will remind you both, do not worry.
+Paul Meyer: Thanks, Helen. Now, a few words on what was hard. Not everything was smooth, and I would be lying if I said so. Some deals took longer than we expected, and some customers needed more convincing before they took the step.
+Olga Petrova: Fair enough.
+Paul Meyer: There is no secret there. Decisions in companies are slow, there are many people involved, and sometimes the timing is just not right for them. What we learned is to be patient and stay helpful even when the answer is not yet, because the answer often comes later.
+Olga Petrova: Is there a pattern in why they hesitate? I am wondering if there is something engineering could fix.
+Paul Meyer: Good question, Olga. Often it is not about the product, it is about their own internal process. But when it is about the product, the things we hear most are about reports and about how people sign in. So I think you will like what Hannah has for you later.
+Olga Petrova: Good, that is what I was hoping for.
+Paul Meyer: Let me say something about how we will approach this year. I want the team to keep that listening habit, I want us to be careful about promises, and I want us to make better use of the time we spend with existing customers.
+Anna Smith: Thanks, Paul.
+Paul Meyer: Promises, specifically. If we say a feature is coming, we need to be sure that it is. I will say it again to my own team, we do not promise what we cannot confirm with engineering first.
+Berlin-3: I appreciate that, Paul. It makes our life much calmer.
+Paul Meyer: I know, David. I hear you. We are going to be better at checking first.
+Berlin-3: Mm-hm.
+Paul Meyer: One more thing about people. The sales team, Anna and the others, did a really good job this year. They worked patiently, they helped each other, and they were kind to customers even when it was difficult. I want to say thank you publicly, so that you hear it.
+Anna Smith: That is very kind, Paul. Thank you.
+Paul Meyer: You earned it. Okay, I think that is most of it. I could go on, but you have been warned that I run over.
+Helen Ford: Thank you, Paul. A quick check, anyone with a question about sales before we move on?
+Berlin-3: Just a tiny one from the room. Is the handover idea between sales and customer success something we can all see, or only the two teams?
+Paul Meyer: At the start it is the two teams, Maria, but we will share what we learn, so everyone can follow.
+Berlin-3: Good, thanks.
+Helen Ford: Okay, then I think we are ready to switch to engineering. Olga, David, I believe you wanted to do this together.
+Olga Petrova: Yes, we agreed on a split. I will talk about what we delivered and how the work felt, and David will talk about how the team works and what we are doing about quality.
+Berlin-3: And I promise I will be quicker than Paul.
+Paul Meyer: That is a low bar, David.
+Helen Ford: Please begin, Olga.
+Olga Petrova: Thanks, Helen. Hi everyone. I will talk for a few minutes, and then I will hand over to David. I will keep it informal, because most of you know the engineers anyway.
+Hannah Klein: Right, exactly.
+Olga Petrova: The big thing from last year, for us, was that the big pieces actually shipped to customers and not just to a test environment. The export service, and the Harbor reports. Both took a long time, and both went through a lot of changes before they were ready.
+Hannah Klein: Which is the best part of the story, honestly, because those were the things customers asked about most.
+Olga Petrova: Right, Hannah. And I want to say how the export service came about, because it was not a straight line. At the start we thought it was a small feature. Then we looked at how customers really use their data, and we realised it needed its own service, built to handle large requests without slowing everything else.
+Berlin-3: Yeah, true.
+Olga Petrova: That decision made the work bigger, but it also meant that exports stopped being something that could affect the rest of the platform. If someone asks for a very large extract now, it runs on its own and the other users do not feel it. That is the main improvement, and it is invisible when it works, which is how you want it.
+Berlin-3: Is that why customers stopped complaining about timeouts?
+Olga Petrova: Mostly yes, Chris. The old way tried to do everything inside the same request, and when the data was big, the request just gave up. The new way takes the job, works on it in the background, and tells you when it is ready.
+Berlin-3: That is a much better story for me to tell, thanks.
+Olga Petrova: Then Harbor. Harbor is the reporting part, and for me it was the most satisfying piece of the year. It took a lot of conversations with customers about what a good report is. Not how many charts, but what question the person is trying to answer.
+Paul Meyer: Makes sense, Olga.
+Olga Petrova: We learned that people mostly want to see change, who joined, who left, who is using what, and not just a list of things. So we built the reports around those questions, and we made them easy to adjust, so each team can look at its own picture without asking us for custom work.
+Berlin-3: And that has been really noticeable on my side. Customers ask for fewer one-off reports now.
+Olga Petrova: That is exactly the goal, Sara. If customers do not need to ask, we have done our job.
+Anna Smith: Mm, I see.
+Olga Petrova: Another thing I want to mention is reliability. It is not a glamorous topic, but customers feel it more than any new feature. We spent a lot of effort this year on making the platform steady, on watching it more closely, and on being able to find problems before customers do.
+Berlin-3: I will say more about that in my part, Olga.
+Olga Petrova: Yes, I am leaving the details for you. I just want everyone to know it was a real investment, and not a side project.
+Berlin-3: Okay, interesting.
+Olga Petrova: One more item from my side. The API. Many customers connect their own tools to the platform, and we spent time on making that experience more predictable. Clear errors, consistent behaviour, and better documentation, so developers on the customer side do not get stuck.
+Anna Smith: From the sales side, that is a very easy thing to talk about. Technical buyers always ask about the API first.
+Olga Petrova: Good, that is what I wanted to hear. We did not change everything, but we tried to remove the sharp edges.
+Berlin-3: That is useful.
+Olga Petrova: Last point, then I hand over. The year was not easy for the team. There was a lot of pressure, and sometimes the plan had to change in the middle. People handled it with patience, and I want to thank them. The team is strong, and I am proud to work with them.
+Helen Ford: Thank you, Olga. That is a great summary. David, over to you.
+Berlin-3: Thanks, Helen, thanks, Olga. Hi everyone again from the meeting room. I will talk about how we work, because I think it explains why the things Olga described could ship at all.
+Olga Petrova: Right, exactly.
+Berlin-3: When I joined the discussion about how we deliver, the main problem was that work moved in big blocks. A lot of changes would pile up, then go out together, and when something broke, it was hard to tell which change had caused it.
+Berlin-3: Yeah, I see.
+Berlin-3: So we moved toward smaller steps. Smaller changes, reviewed quickly, tested automatically, and released more often. It sounds like a technical detail, but it changed the mood of the team. People stopped fearing release day, because release day became just another day.
+Berlin-3: Sorry, David, as a non-engineer, does that mean less overtime? I have heard some jokes.
+Berlin-3: It does help, Maria. Not completely, we are still a software team, but the late-night rescue moments became much rarer. I hear that from the engineers directly.
+Berlin-3: Good to know. Thanks.
+Berlin-3: The second part is quality. We have been more careful about what counts as done. A feature is not done when the code is written. It is done when it is tested, when the documentation exists, when support knows about it, and when we can see how it behaves in real use.
+Berlin-3: As support, I can say that last part makes a big difference. When we hear about a change before the customers do, we can answer calmly.
+Berlin-3: Yes, Sara, and that is the direction we want to go. We are working on a simple way to tell customer success what is coming, early, with plain explanations.
+Paul Meyer: Good.
+Berlin-3: Let me also talk about on-call and incidents, because we had a few bumpy moments last year, and I do not want to pretend we did not. When something went wrong, we tried to fix it, then explain it, and then learn from it.
+Berlin-3: After each serious problem, we wrote down what happened, without blaming anybody, and what we would change. Over time, those notes became a kind of map of where the platform was fragile, and the team used that map to decide what to repair first.
+Olga Petrova: And that map directly shaped the reliability work I mentioned.
+Berlin-3: Exactly. It all connects.
+Paul Meyer: Can I ask something from the sales side? When there is a serious problem, how fast can we tell customers something honest?
+Berlin-3: Good question, Paul. The goal is that you hear it early from us, in simple words, so you can speak to customers without guessing. We are not perfect at it yet, but we keep improving the habit.
+Paul Meyer: That helps, thanks.
+Berlin-3: Now the people side. The engineering team grew in skills, if not in anything else. People learned each other's areas, which means that fewer things depend on a single person. That is good for the product and also good for the people, because nobody should be the only one who knows how something works.
+Hannah Klein: Right.
+Berlin-3: We also invested in reviewing each other's work properly. A good review is not about finding mistakes, it is a conversation about whether this is the clearest way to solve the problem. I think that is a part of the culture we should keep.
+Hannah Klein: From the product side, I have really felt that. Questions get answered faster and with less friction.
+Berlin-3: Thank you, Hannah. That is the best compliment.
+Berlin-3: One more thing. We are trying to keep a healthy balance between building new things and looking after the old ones. It is tempting to only build new features, because they are visible, but a platform that is not maintained becomes slow and fragile, and customers feel that.
+Olga Petrova: So this year we will keep some space, a regular portion of the time, only for maintenance and cleanups.
+Berlin-3: Right, and we will protect that space even when there are exciting requests.
+Berlin-3: Will you tell us when that happens? So marketing does not promise anything that takes away from it.
+Berlin-3: Yes, Chris, we will keep you updated.
+Berlin-3: Mm-hm.
+Berlin-3: That is all from me. Olga, anything to add?
+Olga Petrova: Only that engineering is open, so if any of you want to understand how something works, come and ask. We like explaining, honestly.
+Helen Ford: Thank you both, that was really clear. A few seconds for the room, any quick question for the engineers before Hannah?
+Berlin-3: Not from me, it was all clear.
+Helen Ford: Good. Hannah, when you are ready.
+Hannah Klein: Thanks, Helen. Hi all. Let me share my screen. Can you see a map with some boxes and arrows, or is it still the previous slide?
+Anna Smith: Still the engineering one, I think.
+Hannah Klein: Okay, one second. Let me stop sharing and start again, I clicked the wrong window. There we go. Now?
+Anna Smith: Yes, now I see it.
+Olga Petrova: Same here. Nice map.
+Hannah Klein: Great. So this is the roadmap, and I want to start with how to read it, because roadmaps are often misunderstood. It is not a promise with dates, it is a statement of direction. It tells you what we think matters most and in what order we want to approach it.
+Anna Smith: Ah, okay.
+Hannah Klein: I deliberately kept dates off this slide. In a product company, dates make people hear commitments, and then every conversation becomes about the date and not about the problem we are solving. So please read this as priorities, not as a calendar.
+Paul Meyer: Wise choice. My team will thank you for that.
+Hannah Klein: I thought you might, Paul. Now, the priorities for this year. There are a few big themes, and I will explain each in turn, as simply as I can. Reports, offline mode, and single sign-on.
+Berlin-3: Mm, interesting.
+Hannah Klein: Let me start with reports, because it follows directly from what Olga said. Harbor gave customers a good first set of reports. Now the question is how to make them more useful, more flexible, and easier to share with people who do not log in every day.
+Hannah Klein: The way I think about it, a report should end a conversation, not start a new one. If a manager reads it and still has to ask a lot of other questions, the report has not done its job. So we will keep listening to how people use it, and keep adjusting what it shows.
+Berlin-3: Customers have asked me about scheduled reports quite often. Is that part of this?
+Hannah Klein: It is on the list of ideas, Sara, and I do not want to promise the exact shape yet. What I can say is that the general direction is reports that come to you when you need them, instead of you going to look for them.
+Berlin-3: That sounds right. I will pass that on carefully, with no promises.
+Hannah Klein: Thank you, careful is perfect.
+Olga Petrova: Yes, exactly.
+Hannah Klein: The second theme is offline mode. This one comes from a very human place. Many people use the platform from places where the connection is not great. Travelling, on site, in a building with weak coverage. Today, when the connection drops, they lose their flow and sometimes their work.
+Hannah Klein: The idea is that the most important parts of the platform keep working when the connection is poor, and then everything catches up when the connection returns. It sounds simple, but it is technically a hard problem, because you have to decide what happens when two people change the same thing while one of them is offline.
+Olga Petrova: That is the part that keeps me awake, honestly. Conflicts. We have a lot of design work to do before we write much code.
+Hannah Klein: Yes, and that is why I am being careful about describing it. We will start small, with the cases that matter most, and learn from real use before we make it broader.
+Berlin-3: For marketing, offline is going to be a fun story. Field teams especially will like it.
+Hannah Klein: I agree, Chris, but let's wait until it is real before we tell the story.
+Berlin-3: Message received. Not before it works.
+Hannah Klein: The third theme is single sign-on. For many bigger customers this is not a nice extra, it is the entry ticket. Their security teams want people to sign in with the same identity they use everywhere else, and want administrators to control access in one place.
+Berlin-3: Right.
+Hannah Klein: From the user's view, it means fewer passwords and fewer lost logins. From the administrator's view, it means that when someone leaves a team, their access disappears in one step. That is a much safer way to run a company, and it saves a lot of support questions as well.
+Berlin-3: Oh, that would help me a lot. Password resets are probably the most common thing I handle.
+Hannah Klein: I believe you, Sara. It should cut down on that kind of request, although I do not want to overstate it.
+Paul Meyer: And for sales it removes a very common blocker in conversations with larger customers. They ask about it immediately.
+Hannah Klein: Yes. I have heard that from you many times, Paul, and it is a big reason why this theme sits high on the list.
+Berlin-3: Good to know.
+Hannah Klein: Let me talk about how we decide, because someone will ask why these and not something else. We looked at what customers ask for most, what the sales team hears when deals slow down, what support sees, and what engineering says is realistic. These themes came up from several directions at the same time, which is a strong signal.
+Hannah Klein: We also asked ourselves what we are saying no to. Every priority means something else gets less attention, and I think it is healthy to say that out loud. There are many good ideas that did not make the list, and some of them may come back later.
+Berlin-3: Is there a way for people outside product to suggest ideas, Hannah? I get questions from candidates about the product sometimes, and they often have interesting points.
+Hannah Klein: Yes, Maria, please send them to me, in any form, even a short message. I read everything, and I try to answer, even if the answer is just that it is already on the list.
+Berlin-3: Will do. Thanks.
+Hannah Klein: How do the themes fit together? I like to think of them as a story. Reports make the platform valuable to the person looking at the data. Offline makes it dependable in everyday life. Single sign-on makes it acceptable to larger and more careful organisations. Each one supports a different kind of customer.
+Berlin-3: From the engineering side, I want to add that we plan the work so the themes can move in parallel, but with clear ownership, so nobody is stretched across everything.
+Hannah Klein: Thanks, David. And let me stress, I will report on progress honestly. If something is harder than we thought, you will hear it from me, and not from a customer.
+Paul Meyer: Okay, fair.
+Hannah Klein: Last topic, how to give feedback. I will have a place where you can see where each theme stands, in simple language. I will keep it current, and I would love comments, particularly if something sounds off from what you hear with customers.
+Helen Ford: That is a very good habit, Hannah. Honest status is rare.
+Hannah Klein: Thank you, Helen. That is my part. Any questions about the map before Chris?
+Olga Petrova: Not from me, it all matches what we discussed.
+Berlin-3: I have one for the end, but I can wait.
+Helen Ford: Good. We will keep a long block for questions, Chris, so save it. And then I think it is your turn.
+Hannah Klein: I will stop sharing then. Chris, the screen is yours.
+Berlin-3: Thanks, Hannah. Hi everybody. I am going to share a few slides, but I will mostly talk. Is it the marketing one now, the one with the colourful shapes?
+Helen Ford: Yes, we can see the colours, Chris.
+Berlin-3: Perfect. First of all, hello from the meeting room. I am sitting between Sara and Maria and they have been making faces at me since the start.
+Berlin-3: That is not true. Well, maybe a little.
+Berlin-3: Okay. So marketing. If I had to describe last year in one idea, it would be this. We stopped trying to talk to everyone, and we started talking to specific people about specific problems. Everything else follows from that.
+Hannah Klein: Ha, nice.
+Berlin-3: Before, our message was broad. The platform for teams, the platform for everything. That sounds nice, but nobody really sees themselves in it. So we sat down with sales and customer success and asked, who actually buys, what are they trying to fix, and what words do they use?
+Paul Meyer: And that was a useful session, Chris. I learned a lot about how my own team describes the product.
+Berlin-3: Same for us, Paul. We discovered that customers rarely say words like workspace or governance. They say things like, I need to see who has access, or I need my team to stop asking me for the same file.
+Anna Smith: Right.
+Berlin-3: So we rewrote how we talk. The website, the emails, the sales material, they all start with the situation of the customer and only then move to the platform. It is a small shift in order, but it changes how the whole thing reads.
+Anna Smith: And I noticed that straight away. The new material is easier to use in a call, because I can start with the problem.
+Berlin-3: That is the best feedback possible, Anna, thank you.
+Berlin-3: Yeah.
+Berlin-3: The second thing is content. We published more practical material, not product announcements but guides, examples, how teams handle access, how they run reports, how they onboard new people. Those pieces brought in people who were not looking for us by name but were looking for an answer.
+Hannah Klein: Which is where the exports and Harbor stories fit well. Real problems, real solutions.
+Berlin-3: Exactly, Hannah. When the export service and Harbor came out, we told the story from the user's point of view. What was painful before, and what is easier now. I think that made the launches feel honest and not like an advert.
+Victor Hale: Does the content bring customers directly, Chris, or is it more about awareness?
+Berlin-3: Mostly awareness, Victor, and I want to be honest about that. It is hard to draw a straight line from one article to one customer. What we see is that people who come in through that material arrive better informed, and sales conversations are smoother.
+Victor Hale: That is fair. I will not ask for a straight line then.
+Berlin-3: Please do ask me, but I may not have a tidy answer.
+Berlin-3: Interesting.
+Berlin-3: Third, events and community. We took part in a few gatherings and ran some small online sessions, and the lesson was that small and focused beats big and loud. A room with a few people who care about the same problem is worth much more than a crowd walking past a stand.
+Berlin-3: Those online sessions were great for customer success too. Some of my customers joined and asked really good questions.
+Berlin-3: Yes, Sara, and that cross-over is something I would love to grow. The people who show up are often the ones who use the platform the most, and they teach us a lot.
+Berlin-3: Now, what went less well. I want to be straight about this. We tried a few things that did not work, and a couple of campaigns brought attention that did not turn into anything. We learned from them, and we stopped them earlier than we would have a year ago.
+Berlin-3: The lesson for me is to test small and be willing to stop. It sounds obvious, but in marketing it is surprisingly hard to admit that an idea you like is not working.
+Berlin-3: That is true outside of marketing, too, honestly.
+Berlin-3: True, Maria. Everyone in this room has a pet project they should probably bury.
+Berlin-3: I am not looking at anyone.
+Berlin-3: Looking forward, the plan for this year is built around the themes Hannah just showed. Reports, offline mode, single sign-on. Each of them has a clear audience and a clear story, and we will tell each story when it is real, not before.
+Paul Meyer: Good point.
+Berlin-3: It also means a closer working relationship with the product team. I would like to hear about changes early, in simple words, so we can prepare explanations, examples, and guides before the customer sees anything. Hannah and I have already talked about a regular check-in.
+Hannah Klein: Yes, and I think it is a good idea. Early and honest.
+Berlin-3: The other thing is more listening. We want to hear from customers directly, more often, and share what we learn across the company. Marketing should not be a team that sits in a corner and writes, it should be the team that carries customer voices into the company.
+Berlin-3: You are welcome to join my calls, Chris, if the customers are fine with it.
+Berlin-3: I would love that, Sara. I will ask nicely and I will not talk.
+Berlin-3: That would be a first.
+Berlin-3: Ha. Fair. One last thing. Thank you to the team, and to everybody who helped with reviews, quotes, and stories. Marketing is only as good as what the rest of the company gives it.
+Berlin-3: That is all from me. I will stop sharing.
+Helen Ford: Thank you, Chris. And thank you all for the presentations. Everyone did a great job. Now we have the part I like best, the questions. The floor is open, so please just jump in. If you are in the room, wave or speak, and if you are remote, unmute or use the chat.
+Anna Smith: Okay, I will go first, if nobody minds. Helen, a question for the whole group, really. When a customer asks me about the roadmap, what exactly can I say? I do not want to promise something, but I also do not want to sound like I know nothing.
+Helen Ford: Good question to open with, Anna. Hannah, you probably have the best answer, so I will let you take it, and then I may add something.
+Hannah Klein: Sure. What you can say is the themes. You can say that reports, offline mode, and single sign-on are the direction. You can describe why they matter. What you cannot say is when, or exactly what shape they will have, because that is still being worked out.
+Anna Smith: So direction yes, details and timing no.
+Hannah Klein: Exactly. And if the customer pushes, say you will bring their need to the product team. That is true, because I actually do read what comes in.
+Anna Smith: That helps a lot. Thanks.
+Berlin-3: Can I ask something from the room? Hannah, you said you want ideas from outside product. Is there some form to fill out, or just a message?
+Hannah Klein: Just a message, Maria. Please do not make it formal. A couple of sentences and a bit of context about why it matters is all I need.
+Berlin-3: Okay, simple. Thanks.
+Berlin-3: My turn, since we are all asking. Victor, you said growth was steady and not accidental. As someone who talks to customers all day, how should I explain that kind of thing if a customer asks how the company is doing?
+Victor Hale: Good question, Sara. I would keep it simple and true. The company had a good year, it is growing steadily, and it is investing in the product. You do not need to say anything more specific, and you should not guess at details you do not have.
+Berlin-3: That is what I hoped. A short version.
+Victor Hale: Short and honest is always the best.
+Berlin-3: Can I ask a question about the first presentation? Victor, you mentioned a cushion. Did you mean something that affects the work of other teams, or is that purely a finance principle?
+Victor Hale: Mostly a finance principle, Chris. The effect for other teams is that we avoid sudden stops and sudden changes, so the plan is steadier. But it does not tell you what to do day to day.
+Berlin-3: Good, that is what I assumed.
+Berlin-3: Paul, a question from engineering. When sales hears about a request, is there a good way to pass it to us without it becoming a long email chain?
+Paul Meyer: Good question, David. We have been passing them through Hannah, which works, but it does get slow. I would be happy to find something lighter, even a shared note that we all read.
+Berlin-3: A shared note would be good. Short entries with the customer's own words, as far as possible.
+Paul Meyer: Yes, their own words is the key. I will talk to Hannah about it.
+Hannah Klein: I am happy with that. It would help me too, honestly.
+Olga Petrova: While we are on this topic, I have a question for the group. When customers report problems, how do we make sure engineering hears the reason, not only the symptom?
+Berlin-3: That is mostly me, Olga, so I will take it. When a customer reports something, I try to ask what they were trying to do, and I write that down, not only what went wrong. Often it makes the difference between a quick fix and a long hunt.
+Olga Petrova: That is exactly what I mean. Thank you, Sara.
+Berlin-3: I can do better at including more context, though. I know sometimes my notes are short.
+Olga Petrova: They are fine. I am just curious.
+Helen Ford: I like this. Let me throw something to the room. Is there anything from the presentations that surprised you, or that you did not expect?
+Berlin-3: From my side, it was how much the product side talks to sales and marketing. I did not realise how many conversations go on between teams.
+Helen Ford: That is a great observation, Maria. It is a bit invisible from the outside, but it is a big part of how the company works.
+Berlin-3: Yes, it makes the whole picture clearer. I understand better what people mean when they say alignment.
+Anna Smith: For me, it was how the story is now told from the customer's point of view. I feel the difference in my calls.
+Helen Ford: And that is thanks to Chris, so thank you, Chris.
+Berlin-3: Thanks, Helen. It was a team effort, though.
+Hannah Klein: A question for Chris, then. When you talk about content from the user's point of view, who decides what the problems are? Is it from calls, from support, from somewhere else?
+Berlin-3: All of those, Hannah. Mostly I listen to sales and support, and I read what customers write in. I try to find the same question asked in different words, and that tells me what is worth writing about.
+Hannah Klein: That makes sense. I would love to join one of those reviews sometime, if you do them.
+Berlin-3: We could do one together. Let me set it up.
+Victor Hale: Related to that, Chris, is there anything the finance side can do to help marketing? I realise I am usually the one saying questions, not offering things.
+Berlin-3: Honestly, Victor, just keep being open to small tests. If we can try something small and stop it quickly, that is the best support.
+Victor Hale: Absolutely. Small and quick is easy for me to agree to.
+Paul Meyer: Can I ask Olga something? When you described offline mode as hard, was that a warning to us in sales not to speak about it?
+Olga Petrova: It was a warning, Paul, yes, in a friendly way. Please do not describe it to customers yet. I would be more comfortable if you said we are exploring it.
+Paul Meyer: Understood. I will tell my team to use that word, exploring, and nothing stronger.
+Olga Petrova: Thank you.
+Berlin-3: But what do I say if a customer is asking about offline use right now? Some of them travel a lot.
+Hannah Klein: Say that you understand the need, that it is something we are looking at carefully, and ask them about their situation. Where do they work, what do they need to do, what goes wrong. That information is valuable to me.
+Berlin-3: Okay, so listen and take notes. I can do that.
+Berlin-3: Helen, I want to ask a question about this meeting itself. For future all-hands, would it be good to leave more time for questions? I feel we have only just started, and the presentations took most of the time.
+Helen Ford: It is a fair point, David. I think the presentations should be shorter, and the questions longer. That is something I will keep in mind when I plan the next one, and I am happy to hear more suggestions.
+Berlin-3: Great. Thanks.
+Berlin-3: Sorry, can I jump back for a second? Olga, when you talked about the export service running in the background, what does that look like for a regular customer? Do they get an email, or do they wait on the page?
+Olga Petrova: It is a notification when the job is done, Maria. The user can keep working, and when the export is ready, they are told and can download it. It should feel like sending something off, not like staring at a loading bar.
+Berlin-3: That sounds much nicer. I have waited on a few pages like that myself in other tools.
+Olga Petrova: Everybody has. It was one of the things that bothered us too.
+Anna Smith: Olga, a follow-up. Is there anything customers need to do differently to use the new reports, or does it just appear?
+Hannah Klein: I can take that, Anna. It is mostly just there. We did add a short guide so that people can find their way, and Sara's team helps when customers ask. But nobody has to change anything for the reports to work.
+Anna Smith: Good. I will tell my customers it is simply available.
+Hannah Klein: Yes, and if they want to get more out of it, point them to the guide.
+Berlin-3: And I can offer a short walkthrough on a call, if a customer wants one. We have done that for a few and it works well.
+Anna Smith: That is a good option. I will remember it.
+Berlin-3: Helen, can I ask a bigger question? Many of my customers like the platform, but they sometimes say they feel changes arrive without warning. How do we make updates feel more predictable for them?
+Helen Ford: That is a real concern, Sara, and I am glad you said it. Part of the answer is what David and Hannah described, telling customer success early, so that you hear before customers do. Part of it is keeping the explanations simple. Does that sound like it would help you?
+Berlin-3: Definitely. If I can say that a change is coming and what it means, customers feel respected, even if they do not love the change.
+Helen Ford: Exactly. Nobody enjoys surprises in the tools they depend on.
+Berlin-3: And on our side, we try to avoid changing behaviour without a reason. If a change is needed, we want it to be clear, and small if possible.
+Berlin-3: Thank you, David. That helps.
+Berlin-3: Helen, can I ask one more? Is there a plan to share the answers from today in writing? Some of the replies in the questions part were really useful, and I would hate to lose them.
+Helen Ford: Good thought, Chris. The recording will be available, like Victor said, and the slides too. If people want, I can ask someone to collect the main answers in a short note. Let me think about who is the best person.
+Berlin-3: That would be great. Even a few lines.
+Victor Hale: I can help with the finance portion, if needed.
+Helen Ford: Thank you, Victor. Let's see how it goes.
+Berlin-3: Helen, I have a question that is a bit more general. How should someone in my role think about all this, in the day to day? I mean, the priorities and the direction. Is there a way for me to connect what I do to these themes?
+Helen Ford: I really like that question, Maria. The honest answer is that every role connects somehow, even if it is not obvious. If the company is more valuable to customers, it is easier for everybody to do their work well. But also, ask your own manager, because they know how the themes touch your daily work.
+Berlin-3: Okay. I will do that. Thank you.
+Helen Ford: And if the answer is not clear, tell me. Then I know I need to explain better.
+Paul Meyer: Can I ask Hannah, Olga and David something together? Is there a way for sales to take part in some of the customer calls where you ask about problems? It would help us understand their world better.
+Hannah Klein: I think so, Paul. It would be good to have you and Anna join occasionally, as long as the customer is comfortable. I will ask the customers first.
+Paul Meyer: Great. We will listen and stay quiet.
+Anna Smith: I am very good at that. Ask anyone.
+Olga Petrova: That is actually true, Anna is a great listener.
+Anna Smith: Thank you, Olga. I will remember that.
+Helen Ford: Ha, very good. Does anyone else have something they have wanted to ask and did not get a chance?
+Berlin-3: I have a small one on the single sign-on theme. Will administrators on the customer side be able to see who signs in and when? I get that question a lot.
+Hannah Klein: That is a fair question, Sara. In general terms, yes, administrators want visibility, and it is part of what makes the theme useful. I do not want to describe details yet, but I will take it as a requirement we need to think about.
+Berlin-3: Perfect, that is what I hoped for.
+Victor Hale: On a related note, is single sign-on something that other teams will use internally too, or is it only for customers?
+Berlin-3: Good question, Victor. Our internal tools are separate from the product, so it is a different topic. But the experience we get from building it for customers will certainly help us understand it better.
+Victor Hale: That makes sense. Thanks.
+Berlin-3: And on the topic of customers, can I ask Sara how customers react to the idea of offline mode when they hear about it?
+Berlin-3: Interested, mostly. A lot of them say that is nice, but they also say they want it to be reliable above everything else. Nobody wants to lose work by accident.
+Olga Petrova: That is the right priority. If it is not trustworthy, it is worse than not having it.
+Berlin-3: Exactly, so please do not rush it.
+Olga Petrova: We will not. I promise we will take our time.
+Hannah Klein: Careful, Olga, that is nearly a date.
+Olga Petrova: It is the opposite of a date, Hannah.
+Helen Ford: Okay, I see a few raised hands in the room. Chris, Maria, go ahead, one at a time.
+Berlin-3: Mine is quick. Thank you to everyone for explaining things so clearly. As someone who is not in product or engineering, I understood almost everything, and that does not always happen.
+Helen Ford: That is very good to hear, Maria. We tried.
+Berlin-3: Mine is similar. Thank you for the honesty, especially from engineering and product. It is much easier to tell the story when I know what is real.
+Olga Petrova: Thank you, Chris. We will keep our side of it.
+Helen Ford: Wonderful. I think the questions have been useful, and I appreciate that so many of you spoke.
+Helen Ford: Before we close, let me try to pull the threads together, because we covered a lot of ground. Last year was a good year, and the growth was steady, not accidental. We shipped the export service and Harbor reports, sales brought in new customers and looked after existing ones, and marketing learned to speak in the customer's words.
+Helen Ford: Now, for this year, the direction is clear. Reports, offline mode, and single sign-on, built carefully, explained honestly, and not promised before they are real. That is what I would like you to take away.
+Victor Hale: If I may add one line, Helen. The steadiness is the part to protect. A good year makes it tempting to hurry, and I would rather we stay calm.
+Helen Ford: Well said, Victor. Calm and careful, with ambition underneath.
+Paul Meyer: And honest with customers. I keep coming back to that.
+Helen Ford: Yes, Paul. Honest is the word that ran through almost every presentation today, and I think that is a good sign about the company we are.
+Hannah Klein: Helen, one last practical thing. If anyone wants to talk through the roadmap one on one, I am around. Just message me.
+Helen Ford: Thank you, Hannah. Same for Victor, same for Olga and David, same for everyone who presented. These people are very approachable, please use them.
+Berlin-3: Always happy to explain things, just come to our channel.
+Helen Ford: I also want to thank the people who made today work. Everyone who prepared slides, everyone who asked questions, and everyone who stayed this long on a Wednesday afternoon. A meeting like this is only as good as the people who show up and speak.
+Berlin-3: It was great, Helen. I think the questions part was the best part.
+Helen Ford: I agree, Sara. And it makes me want to do more of that next time, with a bit less presentation time.
+Berlin-3: I will not complain about that.
+Helen Ford: I thought you would not, David.
+Anna Smith: Thank you, Helen. Thanks, everyone. This was clear and useful, and I feel better prepared for customer calls.
+Helen Ford: That is the best result I could ask for, Anna.
+Berlin-3: Thank you all. And thank you for explaining things in a way I could follow.
+Helen Ford: You are welcome, Maria. If there is anything that stayed unclear, ask your manager or ask me directly.
+Berlin-3: Last one from the room. Is anyone else's screen frozen on the first slide, or is that only ours?
+Berlin-3: Yes, ours is frozen too. I think the projector cable is having a moment again.
+Berlin-3: Never mind, we are leaving anyway. We will head back to our desks.
+Helen Ford: Okay, good. We will try to do the same kind of meeting again, and we will see how to make it even better. Thank you again, everyone, for your time and your honesty today.
+Olga Petrova: Thanks, Helen. Thanks, everybody. Great meeting.
+Victor Hale: Thank you, all. Have a good rest of the afternoon.
+Paul Meyer: Thanks, everyone. I managed to finish before the coffee got cold, mostly.
+Helen Ford: You did not, Paul, but that is fine. Take care, everybody.
+Hannah Klein: Bye, everyone.
+Anna Smith: Bye, thanks.
+Berlin-3: Bye all.
+Berlin-3: See you, thanks.
+Berlin-3: Bye, take care.
+Berlin-3: Bye, everybody. Safe trip home for those who are travelling.
+Helen Ford: Thank you, David. Have a good evening, all of you. Bye for now.
+Meeting ended after 01:15:38

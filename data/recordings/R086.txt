@@ -1,0 +1,105 @@
+Interview: Chloe Martin - 2026/02/03 10:00 CET - Transcript
+Attendees
+Tim Fischer, David Kim, Chloe Martin
+Transcript
+This editable transcript was computer generated and might contain errors.
+Tim Fischer: Hi Chloe, good morning! Can you hear me all right?
+Chloe Martin: Hi! Yes, I can hear you fine. Can you hear me?
+Tim Fischer: Perfectly, thanks. And thanks so much for joining. David should be with us any moment, he just messaged that he's wrapping up something.
+Chloe Martin: Oh, no problem at all.
+Tim Fischer: While we wait, how's your morning going? Did the link work okay for you?
+Chloe Martin: Yeah, all good. I had a tiny panic because my browser decided to update right as I clicked on it, but it sorted itself out.
+Tim Fischer: Classic. It always picks the worst possible moment.
+David Kim: Hi, sorry, I'm here. Apologies, the previous meeting ran over.
+Tim Fischer: No worries, David, perfect timing actually. Chloe, this is David.
+Chloe Martin: Hi David, nice to meet you.
+David Kim: Nice to meet you too, Chloe. Thanks for making the time this morning.
+Tim Fischer: Okay, so let me quickly set the scene. I'm Tim, I'm a recruiter here at Lumen, and David is an engineering manager, he's the hiring manager on the backend side. Chloe, you've applied for two roles with us, the Frontend Engineer one and the Senior Backend Engineer one, and both applications are open. So instead of two separate conversations, we thought we'd use this one to get to know you across both.
+Chloe Martin: That sounds great, honestly. I wasn't sure how that would work, with the two.
+Tim Fischer: Totally understandable. It happens, and it's actually helpful for us to see the whole picture. My suggestion would be that we start with the frontend side, since that's where most of your background seems to be, if I read your profile right, and then David will dig into the server side. Does that work for you?
+Chloe Martin: Yes, that works perfectly.
+David Kim: Sounds good to me.
+Tim Fischer: Great. So, Chloe, maybe start by walking us through your background in your own words. What have you been working on?
+Chloe Martin: Sure. So, the short version is, I've built React front ends for four years and recently moved into Node services. Most of that time I was on product teams building web apps that people use every day for their actual work. Lots of forms, tables, dashboards, the kind of screens where if something is slow or confusing, people tell you right away. And lately more and more of my time goes into the services behind those screens.
+Tim Fischer: Nice. And what does the frontend work look like day to day? What are you usually responsible for?
+Chloe Martin: Day to day it's mostly owning features end to end on the UI side. So I'd take something from a design, figure out how to break it into components, how the state should flow, what happens while the data is loading or when an API call fails. And then make sure it's accessible, that it actually works with a keyboard and a screen reader and not just with a mouse. I care a lot about that last part, probably more than is healthy.
+Tim Fischer: That's not a bad thing to care about.
+Chloe Martin: Ha, I hope not.
+Tim Fischer: And how do you usually work with designers? Is it more of a hand-off, or more back and forth?
+Chloe Martin: Definitely back and forth. I like getting pulled in early, before things are final, because that's when you can still say, hey, this interaction is going to be really painful to build, or it'll be slow once there's real data in it, can we do it slightly differently. It saves everybody a lot of time later.
+Tim Fischer: Makes sense. You mentioned tables and dashboards. Those can get pretty heavy on the front end, right?
+Chloe Martin: They can, yeah. The usual problems were rendering way more than what's actually on the screen, and re-rendering everything when one small thing changed.
+Tim Fischer: Mm-hm.
+Chloe Martin: So a lot of my work there was making sure components only update when their own data changes, and only rendering the rows you can actually see. But honestly, sometimes the fix wasn't in React at all. It was that the API was sending far more data than the screen needed, and that's kind of how I ended up on the server side.
+David Kim: Can I jump in with a quick one there, Tim?
+Tim Fischer: Of course, go ahead.
+David Kim: Chloe, before you were working on the services yourself, when you saw the API sending too much, what did you actually do about it?
+Chloe Martin: Mostly I annoyed people, politely. I'd open a ticket with the backend folks, explain what the screen needed and why the current response was hurting, sometimes with a little example of a better shape. Some of those got picked up, some sat in the backlog for a long time, because the team behind the services was busy with their own priorities.
+David Kim: Okay, that's fair. Sorry, Tim, back to you.
+Tim Fischer: No, that's a good bridge, actually. Chloe, so how did the move into Node services happen?
+Chloe Martin: Kind of organically, to be honest. The front end kept waiting on data that wasn't shaped the way the screen needed it, and the backend people had other things on their plate. So I started picking up small changes to the services myself, adding an endpoint here, reshaping a response there. And at some point my manager noticed and said, why don't you just take ownership of a couple of these services.
+Tim Fischer: That's a nice natural path. David, do you want to take it from here?
+David Kim: Yeah, thanks, Tim. Chloe, I'd like to go a bit deeper on the server side, if that's okay with you.
+Chloe Martin: Of course.
+David Kim: So, these Node services you took over. Can you describe roughly what they do and what shape they have? I'm not looking for anything confidential, just the general picture.
+Chloe Martin: Sure. They're mostly services that sit between our front ends and some older internal systems. So they take requests from the UI, call one or more systems behind them, combine the results, and return something the screen can use directly. Some of it is plain request and response, and there's also some background work, like jobs that prepare data ahead of time, so the user doesn't have to sit and wait for it.
+David Kim: Okay. And these older systems, how much control do you have over them?
+Chloe Martin: Almost none. That's the fun part.
+David Kim: Right.
+Chloe Martin: They're owned by other teams, some of them are pretty old, and they're not always fast or reliable. So a lot of what I do is defensive. Timeouts, handling partial failures, deciding what we show the user if one of them is down.
+David Kim: Let's stay on that for a moment. If one of the systems behind you is slow or failing, what does your service do? Walk me through how you think about it.
+Chloe Martin: So it depends on how important that piece of data is for the screen. If the page doesn't make sense without it, we fail clearly and tell the user something useful instead of spinning forever.
+David Kim: Okay.
+Chloe Martin: If it's secondary, we return what we have and mark the missing part, so the UI can show a placeholder. And either way the timeouts are tighter than the defaults, because waiting ages for something that's going to fail anyway is the worst of both worlds.
+David Kim: And retries?
+Chloe Martin: Carefully. Only for things that are safe to repeat, and with a backoff, never immediately. I learned that one the hard way, when a retry loop of ours basically made an outage on the other side even worse.
+David Kim: How do you know when something goes wrong in production? What kind of visibility do you have into these services?
+Chloe Martin: We have logging and metrics on each service, and alerts on error rates and response times. Honestly, when I started I didn't pay enough attention to that side. Coming from the front end, I was used to seeing the problem right there on the screen. On the server, if you don't instrument things, you just don't know. So now I'm a bit obsessive about adding a log line or a metric whenever I touch something.
+David Kim: And testing? How do you test them?
+Chloe Martin: Unit tests for the logic, and then integration tests where we fake the systems behind us, so we can simulate them being slow or sending back garbage. That part turned out to be really useful, because it's the only way to test the unhappy paths reliably.
+David Kim: Sorry, Chloe, you froze for a moment on my side. I got "unit tests for the logic" and then lost you.
+Chloe Martin: Oh, sorry. Can you hear me now?
+David Kim: Yes, you're back.
+Chloe Martin: Okay. So, unit tests for the logic, and integration tests where we fake the systems behind us, so we can make them slow or broken on purpose. That's how we test the unhappy paths.
+David Kim: Got it, thanks. And what about data? Do these services own any data themselves, or is it all pass-through?
+Chloe Martin: Mostly pass-through. Some of them keep a little bit of state, but the source of truth is always the systems behind them. Which actually leads into the project I wanted to mention, if that's useful.
+David Kim: Yes, please, go ahead. That was going to be my next question anyway, something you built that you're proud of.
+Chloe Martin: Okay, so. Caching project.
+David Kim: Go for it.
+Chloe Martin: So one of the screens our users opened all the time was pulling data from one of those slow older systems on every single page load. And the data didn't actually change that often, but every time someone opened the page we went all the way to that system and waited. Users hated it, and the team that owned the system wasn't thrilled either, because we kept hitting them with the same requests over and over.
+David Kim: Right, so you were paying the full cost every time for data that was mostly the same.
+Chloe Martin: Exactly. So I proposed putting a cache in our service, in front of that system. The idea itself was simple. The first request for a piece of data goes through and we keep the result, and the requests after that get the stored copy, until it expires or until we know it changed.
+David Kim: And how did you decide when things expire? That's usually the hard part.
+Chloe Martin: It is the hard part. We sat down with the product people and went through the data piece by piece and asked, how stale is acceptable here?
+David Kim: Mm-hm.
+Chloe Martin: For some things, being a little out of date was totally fine. For other things, like anything to do with permissions, we didn't want to cache at all, or only very briefly. So we ended up with different rules for different kinds of data instead of one setting for everything.
+David Kim: Did you do any active invalidation, or was it purely expiry?
+Chloe Martin: Both, in the end. Expiry as the safety net, and for the data where the other system could tell us that something changed, we cleared that entry straight away. Getting that right took longer than the caching itself, to be honest.
+David Kim: What went wrong along the way?
+Chloe Martin: Oh, a few things. The biggest one was right after launch, when the cache was still empty and a bunch of requests came in at the same time for the same thing. They all went through to the slow system at once, which was exactly what we were trying to avoid. So we added a way for just one request to fetch it while the others wait for that result.
+David Kim: The thundering herd.
+Chloe Martin: Yes, exactly that. I didn't know it had a name until afterwards.
+David Kim: And how did you know it was working? How did you measure it?
+Chloe Martin: We looked at response times for that screen before and after, and at the load on the system behind it, and both moved in the right direction, quite clearly. But honestly, the most convincing signal was that people stopped complaining about that page. The support tickets about it just kind of went away.
+David Kim: That's often the best metric.
+Chloe Martin: Right? Nobody writes in to say a page is fast.
+David Kim: True. One more on this. If you did it again today, what would you do differently?
+Chloe Martin: I'd involve the team that owned the slow system much earlier. We did talk to them, but kind of late, and it turned out they could have sent us change notifications from the start, which would have saved us a lot of guessing about expiry. And I'd write the caching rules down somewhere visible, because after a while people forgot why some data wasn't cached and kept asking me.
+David Kim: Okay, thanks, Chloe. Tim, I think I'm good on my side for now.
+Tim Fischer: Great, thanks, David. Chloe, before we wrap up, I want to ask you something more directly, since you've applied for both roles.
+Chloe Martin: Sure.
+Tim Fischer: Which of the two feels closer to you right now, Frontend Engineer or Senior Backend Engineer? And there's genuinely no wrong answer here. It's just really useful for us to understand where your head is at.
+Chloe Martin: Hmm. Good question. Give me a moment.
+Tim Fischer: Take your time.
+Chloe Martin: Honestly, frontend is closer to me. I really enjoyed the Node work, and I think it made me a much better engineer, because now I understand what's happening behind the screen and why things get slow or fail. But when I think about what actually gets me excited in the morning, it's still the interface, the part people touch. The server work feels like something I got good at because I had to, and the frontend feels like mine.
+Tim Fischer: Thank you for being so open about it, that's really helpful to hear.
+Chloe Martin: Of course. I figured it's better to be honest than to try to guess what you want to hear.
+Tim Fischer: Absolutely, we appreciate that. David, anything you want to add before we close?
+David Kim: No, nothing from me. Thanks, Chloe, I appreciate you walking me through all of that.
+Chloe Martin: Thank you, it was fun. It's not often someone lets me talk about cache invalidation for that long.
+Tim Fischer: Okay, I think that's everything for today. Chloe, thanks again for your time this morning.
+Chloe Martin: Thank you both, really. Have a great rest of your day.
+Tim Fischer: You too, take care.
+David Kim: Bye, Chloe.
+Chloe Martin: Bye!
+Meeting ended after 00:50:05

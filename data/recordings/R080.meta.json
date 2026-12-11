@@ -1,0 +1,87 @@
+{
+  "driveFileId": "14zCCP6Lm5KDSAb5hOCis0VK4q0cuR86Z",
+  "documentTitle": "Engineering all-hands - 2025/12/10 16:00 CET - Transcript",
+  "meetingCode": "bgr-fslh-wxx",
+  "organizer": {
+    "displayName": "David Kim",
+    "email": "david.kim@lumen.example"
+  },
+  "title": "Engineering all-hands",
+  "startTime": "2025-12-10T15:00:00Z",
+  "endTime": "2025-12-10T16:30:38Z",
+  "languageCode": "en-US",
+  "attendees": [
+    {
+      "First name": "David",
+      "Last name": "Kim",
+      "Email": "david.kim@lumen.example",
+      "Duration": "90 min",
+      "Time joined": "4:00 PM",
+      "Time exited": "5:30 PM"
+    },
+    {
+      "First name": "Olga",
+      "Last name": "Petrova",
+      "Email": "olga.petrova@lumen.example",
+      "Duration": "90 min",
+      "Time joined": "4:00 PM",
+      "Time exited": "5:30 PM"
+    },
+    {
+      "First name": "Ivan",
+      "Last name": "Sokolov",
+      "Email": "ivan.sokolov@lumen.example",
+      "Duration": "90 min",
+      "Time joined": "4:00 PM",
+      "Time exited": "5:30 PM"
+    },
+    {
+      "First name": "Sergei",
+      "Last name": "Volkov",
+      "Email": "sergei.volkov@lumen.example",
+      "Duration": "90 min",
+      "Time joined": "4:00 PM",
+      "Time exited": "5:30 PM"
+    },
+    {
+      "First name": "Elena",
+      "Last name": "Popova",
+      "Email": "elena.popova@lumen.example",
+      "Duration": "90 min",
+      "Time joined": "4:00 PM",
+      "Time exited": "5:30 PM"
+    },
+    {
+      "First name": "Nora",
+      "Last name": "Schmidt",
+      "Email": "nora.schmidt@lumen.example",
+      "Duration": "90 min",
+      "Time joined": "4:00 PM",
+      "Time exited": "5:30 PM"
+    },
+    {
+      "First name": "Felix",
+      "Last name": "Wagner",
+      "Email": "felix.wagner@lumen.example",
+      "Duration": "90 min",
+      "Time joined": "4:00 PM",
+      "Time exited": "5:30 PM"
+    },
+    {
+      "First name": "Priya",
+      "Last name": "Raman",
+      "Email": "priya.raman@lumen.example",
+      "Duration": "90 min",
+      "Time joined": "4:00 PM",
+      "Time exited": "5:30 PM"
+    },
+    {
+      "First name": "Lukas",
+      "Last name": "Braun",
+      "Email": "lukas.braun@lumen.example",
+      "Duration": "90 min",
+      "Time joined": "4:00 PM",
+      "Time exited": "5:30 PM"
+    }
+  ]
+}

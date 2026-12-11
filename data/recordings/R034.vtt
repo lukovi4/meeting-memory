@@ -1,0 +1,857 @@
+WEBVTT
+
+1
+00:00:14.000 --> 00:00:39.260
+Olga Petrova: Okay, I think we can start. Hi everyone. Ivan, Lukas, Sergei, can you all hear me?
+
+2
+00:00:40.231 --> 00:00:46.546
+Lukas Braun: Yep, loud and clear.
+
+3
+00:00:46.987 --> 00:00:51.723
+Ivan Sokolov: Yes, all good.
+
+4
+00:00:52.108 --> 00:01:12.512
+Sergei Volkov: Hi Olga. I hear you fine, but my camera is being stubborn today,
+
+5
+00:01:12.632 --> 00:01:31.577
+Sergei Volkov: so for now you just get my initials on a grey square.
+
+6
+00:01:32.785 --> 00:02:01.082
+Olga Petrova: Initials are fine. Hannah said she might be a little late, she's coming straight out of another call.
+
+7
+00:02:01.202 --> 00:02:09.095
+Olga Petrova: Let's give her a minute.
+
+8
+00:02:09.712 --> 00:02:20.643
+Lukas Braun: Sure. Sergei, are you at home today?
+
+9
+00:02:20.763 --> 00:02:36.551
+Lukas Braun: I heard the trains were a complete mess this morning.
+
+10
+00:02:37.689 --> 00:02:40.726
+Sergei Volkov: Home, yes.
+
+11
+00:02:40.846 --> 00:03:12.421
+Sergei Volkov: I looked out the window, saw all that snow, and decided the office could survive without me for one day.
+
+12
+00:03:13.385 --> 00:03:26.014
+Ivan Sokolov: Smart. It took me forever to get in.
+
+13
+00:03:27.295 --> 00:03:47.698
+Lukas Braun: Same here. Half the station was just standing there staring at the board,
+
+14
+00:03:47.818 --> 00:04:00.448
+Lukas Braun: nobody had a clue what was going on.
+
+15
+00:04:00.782 --> 00:04:10.254
+Olga Petrova: Ah, there she is. Hi Hannah.
+
+16
+00:04:10.586 --> 00:04:29.530
+Hannah Klein: Hi, sorry, sorry. The meeting before ran over. Did I miss anything?
+
+17
+00:04:30.716 --> 00:04:59.133
+Olga Petrova: Nothing, we were complaining about the snow. Let me share my screen. Can you see the Harbor diagram?
+
+18
+00:04:59.999 --> 00:05:01.578
+Ivan Sokolov: Yes.
+
+19
+00:05:02.107 --> 00:05:06.844
+Sergei Volkov: Yep, got it.
+
+20
+00:05:07.687 --> 00:05:09.146
+Olga Petrova: Good.
+
+21
+00:05:09.266 --> 00:05:32.827
+Olga Petrova: So, the reason I pulled all of you in is one open question in the
+
+22
+00:05:32.947 --> 00:05:51.771
+Olga Petrova: Harbor design that we keep circling around in standups and never close.
+
+23
+00:05:51.891 --> 00:06:09.137
+Olga Petrova: Today the export jobs live in Postgres, in a jobs table,
+
+24
+00:06:09.257 --> 00:06:21.767
+Olga Petrova: and the workers pick them up from there.
+
+25
+00:06:21.887 --> 00:06:42.291
+Olga Petrova: The question is whether we keep it that way for the first version,
+
+26
+00:06:42.411 --> 00:07:04.393
+Olga Petrova: or whether we bring in a separate queue for the export jobs before spring.
+
+27
+00:07:04.513 --> 00:07:28.194
+Olga Petrova: I'd like us to finish this call with a decision, not another round of opinions.
+
+28
+00:07:29.366 --> 00:07:57.784
+Hannah Klein: Just so I follow, the jobs table is where each export request waits until a worker takes it?
+
+29
+00:07:58.961 --> 00:08:22.522
+Olga Petrova: Exactly. A request comes in, a row goes into the table, a worker grabs it,
+
+30
+00:08:22.642 --> 00:08:33.693
+Olga Petrova: runs the export and marks it done.
+
+31
+00:08:34.738 --> 00:08:41.053
+Hannah Klein: Okay, got it. Thanks.
+
+32
+00:08:41.673 --> 00:09:03.656
+Olga Petrova: And to be clear, the intermediate export data stays in its own Postgres schema,
+
+33
+00:09:03.776 --> 00:09:22.600
+Olga Petrova: we already agreed on that, so it's not up for discussion today.
+
+34
+00:09:22.720 --> 00:09:36.809
+Olga Petrova: This is only about where the jobs themselves wait.
+
+35
+00:09:36.929 --> 00:09:59.031
+Olga Petrova: Lukas, you've been the loudest on this in the channel, so maybe you start.
+
+36
+00:10:00.243 --> 00:10:14.331
+Lukas Braun: Loudest, okay, fair enough. I'll be direct about it.
+
+37
+00:10:14.451 --> 00:10:34.975
+Lukas Braun: We should keep the export jobs in Postgres and drop the separate queue.
+
+38
+00:10:35.844 --> 00:10:48.474
+Sergei Volkov: I had a feeling that's where you'd land.
+
+39
+00:10:49.261 --> 00:11:00.193
+Lukas Braun: Of course you did. Hear me out.
+
+40
+00:11:00.313 --> 00:11:22.295
+Lukas Braun: For me the main thing is that a separate queue is one more system
+
+41
+00:11:22.415 --> 00:11:47.554
+Lukas Braun: we have to run, monitor, and understand in the middle of the night when something breaks.
+
+42
+00:11:47.674 --> 00:12:09.657
+Lukas Braun: With the jobs in Postgres, the job row and the export state change in
+
+43
+00:12:09.777 --> 00:12:31.759
+Lukas Braun: the same transaction, so a job can never be done in one place and
+
+44
+00:12:31.879 --> 00:12:44.389
+Lukas Braun: still pending in another. We're a small team.
+
+45
+00:12:44.509 --> 00:13:06.611
+Lukas Braun: Every new piece before spring is time we don't spend on the exports themselves.
+
+46
+00:13:07.708 --> 00:13:26.653
+Olga Petrova: So it's partly consistency and partly how much we can realistically operate.
+
+47
+00:13:27.615 --> 00:13:46.559
+Lukas Braun: Both, yeah. And the second one matters more than people usually admit.
+
+48
+00:13:47.576 --> 00:14:11.137
+Ivan Sokolov: Can I check one detail, Lukas? When you say workers pick jobs from the table,
+
+49
+00:14:11.257 --> 00:14:31.781
+Ivan Sokolov: you mean with row locks, so two workers never grab the same job?
+
+50
+00:14:33.256 --> 00:14:53.779
+Lukas Braun: Right, select for update with skip locked. It's a well-known pattern, nothing exotic.
+
+51
+00:14:54.270 --> 00:15:17.950
+Ivan Sokolov: Okay. I just want to be sure we're talking about the same setup I tested.
+
+52
+00:15:18.460 --> 00:15:40.562
+Olga Petrova: We'll get to your tests in a minute, Ivan. Sergei, I see you unmuting.
+
+53
+00:15:41.584 --> 00:16:00.409
+Sergei Volkov: Look, in a normal week I don't disagree with any of that.
+
+54
+00:16:00.529 --> 00:16:13.038
+Sergei Volkov: My problem is the end of the month.
+
+55
+00:16:13.158 --> 00:16:30.404
+Sergei Volkov: That's when basically every customer runs their big exports at once,
+
+56
+00:16:30.524 --> 00:16:49.349
+Sergei Volkov: finance, usage, everything, and they all land within a day or two.
+
+57
+00:16:49.469 --> 00:17:13.030
+Sergei Volkov: If those jobs sit in the same Postgres that serves the rest of the platform,
+
+58
+00:17:13.150 --> 00:17:41.447
+Sergei Volkov: then the polling, the locks, the status updates, all of it hits the database exactly when it's busiest.
+
+59
+00:17:41.567 --> 00:17:55.776
+Sergei Volkov: That's what worries me, not some quiet Tuesday afternoon.
+
+60
+00:17:56.207 --> 00:18:11.875
+Lukas Braun: But the jobs table isn't where the heavy work is.
+
+61
+00:18:11.995 --> 00:18:27.782
+Lukas Braun: The heavy part is reading the data for the export.
+
+62
+00:18:28.597 --> 00:18:36.370
+Sergei Volkov: Sure, and that's my point.
+
+63
+00:18:36.490 --> 00:19:06.366
+Sergei Volkov: The heavy part is already on Postgres, and you want to put the job traffic on top of it,
+
+64
+00:19:06.486 --> 00:19:14.380
+Sergei Volkov: at the worst possible moment.
+
+65
+00:19:15.468 --> 00:19:28.098
+Lukas Braun: It's tiny traffic, though. One row per job.
+
+66
+00:19:29.422 --> 00:19:51.405
+Sergei Volkov: One row per job, plus every worker asking every few seconds "anything for me?",
+
+67
+00:19:51.525 --> 00:20:10.349
+Sergei Volkov: plus status updates, plus retries when something times out. It adds up.
+
+68
+00:20:10.469 --> 00:20:29.414
+Sergei Volkov: And when the database slows down, everything slows down, not just Harbor.
+
+69
+00:20:29.998 --> 00:20:39.350
+Hannah Klein: Sorry, a question from the non-engineer.
+
+70
+00:20:39.470 --> 00:21:01.452
+Hannah Klein: When you say everything slows down, you mean people using the platform would notice?
+
+71
+00:21:01.572 --> 00:21:14.202
+Hannah Klein: Not only the ones waiting for an export?
+
+72
+00:21:14.705 --> 00:21:20.900
+Sergei Volkov: That's the risk, yes.
+
+73
+00:21:21.020 --> 00:21:44.701
+Sergei Volkov: If the shared database struggles, someone just clicking around in the app could feel it.
+
+74
+00:21:45.609 --> 00:21:53.503
+Hannah Klein: Okay. That's useful to know.
+
+75
+00:21:54.886 --> 00:22:24.762
+Olga Petrova: And with a separate queue, Sergei, the idea is that the waiting and the polling move off the database,
+
+76
+00:22:24.882 --> 00:22:40.669
+Olga Petrova: so at month end Postgres only does the actual reading?
+
+77
+00:22:41.370 --> 00:23:03.352
+Sergei Volkov: That's the idea. The queue takes the spike, workers pull at their own pace,
+
+78
+00:23:03.472 --> 00:23:19.139
+Sergei Volkov: and the database doesn't care how many jobs are waiting.
+
+79
+00:23:19.259 --> 00:23:36.505
+Sergei Volkov: It's not free, I know, it's one more thing to run.
+
+80
+00:23:36.625 --> 00:23:57.148
+Sergei Volkov: But it isolates the month-end problem instead of hoping it never shows up.
+
+81
+00:23:57.544 --> 00:24:05.438
+Lukas Braun: "Hoping" is a bit unfair.
+
+82
+00:24:06.019 --> 00:24:09.177
+Sergei Volkov: Fine. "Assuming".
+
+83
+00:24:10.443 --> 00:24:13.601
+Lukas Braun: Better. Slightly.
+
+84
+00:24:14.719 --> 00:24:33.544
+Olga Petrova: Okay, okay. This is exactly why I asked Ivan to measure it,
+
+85
+00:24:33.664 --> 00:24:44.595
+Olga Petrova: so we're not arguing from gut feeling.
+
+86
+00:24:44.715 --> 00:24:58.923
+Olga Petrova: Ivan, do you want to show what you've got?
+
+87
+00:24:59.869 --> 00:25:25.128
+Ivan Sokolov: Yes, one second. Olga, can you stop sharing? It won't let me take over the screen.
+
+88
+00:25:26.467 --> 00:25:31.203
+Olga Petrova: Oh, sorry. Done.
+
+89
+00:25:32.362 --> 00:25:49.728
+Ivan Sokolov: Okay, now? Do you see a dashboard with a few charts?
+
+90
+00:25:51.124 --> 00:25:57.439
+Sergei Volkov: Yes. Tiny, but yes.
+
+91
+00:25:58.294 --> 00:26:06.187
+Ivan Sokolov: Let me zoom in. Better?
+
+92
+00:26:07.577 --> 00:26:10.735
+Hannah Klein: Much better.
+
+93
+00:26:11.593 --> 00:26:31.996
+Ivan Sokolov: So, what I did. I took the current setup, the one Lukas described,
+
+94
+00:26:32.116 --> 00:26:54.099
+Ivan Sokolov: the jobs table with workers using skip locked, and I replayed something that looks
+
+95
+00:26:54.219 --> 00:27:00.414
+Ivan Sokolov: like a month end.
+
+96
+00:27:00.534 --> 00:27:25.673
+Ivan Sokolov: Not a normal day, the ugly version, with a lot of exports arriving almost at once.
+
+97
+00:27:25.793 --> 00:27:47.775
+Ivan Sokolov: And then I kept pushing past that, well beyond what we see at month
+
+98
+00:27:47.895 --> 00:28:06.840
+Ivan Sokolov: end today, just to find the point where it starts to hurt.
+
+99
+00:28:08.059 --> 00:28:19.110
+Olga Petrova: And where did it start to hurt?
+
+100
+00:28:19.693 --> 00:28:49.569
+Ivan Sokolov: Honestly, much later than I expected. Through the whole month-end part of the test, pickup time stayed basically flat.
+
+101
+00:28:49.689 --> 00:29:03.778
+Ivan Sokolov: Workers got their jobs right away, nothing piled up.
+
+102
+00:29:03.898 --> 00:29:29.157
+Ivan Sokolov: And the load the jobs table put on the database was small next to the export...
+
+103
+00:29:30.177 --> 00:29:47.543
+Olga Petrova: Ivan, you froze. We lost you after "small next to the".
+
+104
+00:29:48.519 --> 00:30:05.885
+Ivan Sokolov: Sorry, my connection is doing something weird. Is it better now?
+
+105
+00:30:06.783 --> 00:30:11.519
+Olga Petrova: Yes, you're back.
+
+106
+00:30:12.743 --> 00:30:14.202
+Ivan Sokolov: Okay.
+
+107
+00:30:14.322 --> 00:30:37.882
+Ivan Sokolov: I was saying, the load from the jobs table was small next to the export
+
+108
+00:30:38.002 --> 00:30:45.776
+Ivan Sokolov: queries, the actual reading part.
+
+109
+00:30:45.896 --> 00:31:03.262
+Ivan Sokolov: On this chart you can barely see it next to them.
+
+110
+00:31:04.326 --> 00:31:12.220
+Lukas Braun: That's what I was saying.
+
+111
+00:31:12.714 --> 00:31:22.067
+Ivan Sokolov: Wait, it's not all good news.
+
+112
+00:31:22.187 --> 00:31:42.590
+Ivan Sokolov: When I pushed much further, way past month end, two things showed up.
+
+113
+00:31:42.710 --> 00:32:04.692
+Ivan Sokolov: First, if the workers poll too aggressively, the number of small queries grows a
+
+114
+00:32:04.812 --> 00:32:17.322
+Ivan Sokolov: lot, so how often they check really matters.
+
+115
+00:32:17.442 --> 00:32:31.531
+Ivan Sokolov: Second, the jobs table gets a lot of churn,
+
+116
+00:32:31.651 --> 00:32:55.212
+Ivan Sokolov: rows inserted, updated, deleted, and Postgres has to work harder to clean up after it.
+
+117
+00:32:55.332 --> 00:33:09.540
+Ivan Sokolov: Nothing broke, but you can see it climbing here.
+
+118
+00:33:10.389 --> 00:33:23.019
+Sergei Volkov: So there is a point where it hurts.
+
+119
+00:33:24.075 --> 00:33:42.900
+Ivan Sokolov: There is. But it's far beyond what month end looks like now.
+
+120
+00:33:43.020 --> 00:34:01.844
+Ivan Sokolov: And what really grew at month end was the export queries themselves,
+
+121
+00:34:01.964 --> 00:34:28.803
+Ivan Sokolov: and those hit Postgres no matter whether the jobs wait in a table or in a queue.
+
+122
+00:34:29.166 --> 00:34:40.217
+Sergei Volkov: Hm. Okay, that last part is fair.
+
+123
+00:34:40.610 --> 00:34:59.554
+Olga Petrova: Say that once more, Ivan, because I think that's the key point.
+
+124
+00:35:00.078 --> 00:35:22.060
+Ivan Sokolov: The heavy load at month end comes from reading the data for the exports.
+
+125
+00:35:22.180 --> 00:35:33.111
+Ivan Sokolov: That happens in Postgres in both designs.
+
+126
+00:35:33.231 --> 00:36:03.227
+Ivan Sokolov: A separate queue only takes away the job bookkeeping, and in my test the bookkeeping was the small part.
+
+127
+00:36:03.630 --> 00:36:32.047
+Lukas Braun: Which is exactly the argument for not adding a whole new system just to remove the small part.
+
+128
+00:36:32.750 --> 00:36:59.469
+Sergei Volkov: I hear you. I still don't love that we're testing with something that "looks like" month end.
+
+129
+00:36:59.589 --> 00:37:07.362
+Sergei Volkov: Real month ends are messier.
+
+130
+00:37:07.482 --> 00:37:38.937
+Sergei Volkov: People retry, someone kicks off the same export again and again because the first one didn't show up fast enough,
+
+131
+00:37:39.057 --> 00:37:45.372
+Sergei Volkov: that kind of thing.
+
+132
+00:37:45.804 --> 00:38:10.944
+Ivan Sokolov: That's true, it's synthetic. I tried to make it ugly, with bursts and retries in there,
+
+133
+00:38:11.064 --> 00:38:30.008
+Ivan Sokolov: but I can't promise it's exactly what real traffic will look like.
+
+134
+00:38:30.511 --> 00:38:38.405
+Sergei Volkov: Right. That's all I'm saying.
+
+135
+00:38:39.631 --> 00:38:55.298
+Hannah Klein: Ivan, sorry, what does pickup time mean on that chart?
+
+136
+00:38:55.418 --> 00:39:09.627
+Hannah Klein: How long a job waits before someone takes it?
+
+137
+00:39:09.952 --> 00:39:30.355
+Ivan Sokolov: Exactly that. From the moment the row appears until a worker grabs it.
+
+138
+00:39:30.475 --> 00:39:44.684
+Ivan Sokolov: If that line goes up, jobs are piling up.
+
+139
+00:39:46.147 --> 00:39:54.041
+Hannah Klein: And it stayed flat. Okay.
+
+140
+00:39:54.986 --> 00:40:21.825
+Olga Petrova: Ivan, the polling thing you mentioned, is that something we can tune ourselves, without any new component?
+
+141
+00:40:22.992 --> 00:40:56.025
+Ivan Sokolov: Yes, that's just configuration on our side, how often workers check and how they back off when there's nothing to do.
+
+142
+00:40:56.145 --> 00:41:14.970
+Ivan Sokolov: Same with the cleanup on the jobs table, it's ordinary Postgres maintenance,
+
+143
+00:41:15.090 --> 00:41:26.141
+Ivan Sokolov: nothing we'd need a new tool for.
+
+144
+00:41:27.482 --> 00:41:32.218
+Olga Petrova: Okay. Lukas, anything?
+
+145
+00:41:33.387 --> 00:41:49.174
+Lukas Braun: Not really. The charts say what I hoped they'd say.
+
+146
+00:41:50.468 --> 00:42:01.519
+Sergei Volkov: You're enjoying this a bit too much.
+
+147
+00:42:02.221 --> 00:42:06.957
+Lukas Braun: Maybe a little.
+
+148
+00:42:07.718 --> 00:42:20.348
+Olga Petrova: Sergei, honestly, does this change anything for you?
+
+149
+00:42:21.818 --> 00:42:48.536
+Sergei Volkov: Partly. I came in thinking the job traffic itself would be a big deal at month end,
+
+150
+00:42:48.656 --> 00:43:12.217
+Sergei Volkov: and Ivan's charts say it isn't, at least not at the volumes we have today.
+
+151
+00:43:12.337 --> 00:43:32.741
+Sergei Volkov: What I still believe is that a synthetic test is a synthetic test,
+
+152
+00:43:32.861 --> 00:43:45.370
+Sergei Volkov: and real month ends tend to surprise you.
+
+153
+00:43:45.490 --> 00:44:12.329
+Sergei Volkov: So I'm less worried than I was this morning, but I wouldn't call the question closed forever.
+
+154
+00:44:12.674 --> 00:44:20.567
+Olga Petrova: That's fair. Nobody's saying forever.
+
+155
+00:44:21.313 --> 00:44:38.679
+Hannah Klein: Can I jump in? I have to ask the boring question.
+
+156
+00:44:39.542 --> 00:44:47.436
+Olga Petrova: Please, that's why you're here.
+
+157
+00:44:47.754 --> 00:45:05.000
+Hannah Klein: So I'm going to get asked about this sooner or later.
+
+158
+00:45:05.120 --> 00:45:22.366
+Hannah Klein: Whatever we pick today, what does it do to the timeline?
+
+159
+00:45:22.486 --> 00:45:41.311
+Hannah Klein: We've been telling everyone the first version of Harbor comes in spring.
+
+160
+00:45:41.431 --> 00:45:58.677
+Hannah Klein: If we go with a separate queue, does that push it?
+
+161
+00:45:58.797 --> 00:46:27.094
+Hannah Klein: And if we stay with Postgres, is there something we'd have to redo later that hurts us then?
+
+162
+00:46:27.214 --> 00:46:44.580
+Hannah Klein: I'm trying to understand the trade-off in time, not in architecture.
+
+163
+00:46:45.750 --> 00:47:06.274
+Lukas Braun: Short answer, Postgres is the cheaper option for the timeline. Everything's already there.
+
+164
+00:47:06.612 --> 00:47:16.084
+Sergei Volkov: Not entirely fair, but mostly true.
+
+165
+00:47:17.062 --> 00:47:23.377
+Hannah Klein: What's the unfair part?
+
+166
+00:47:24.500 --> 00:47:43.325
+Sergei Volkov: Well, a queue isn't some enormous project. But it isn't nothing either.
+
+167
+00:47:43.445 --> 00:48:03.848
+Sergei Volkov: Someone has to set it up, handle failures and retries and stuck jobs,
+
+168
+00:48:03.968 --> 00:48:33.844
+Sergei Volkov: add monitoring, learn how it behaves under load, and none of us has run one in this setup before.
+
+169
+00:48:33.964 --> 00:48:57.525
+Sergei Volkov: I'd honestly expect it to eat into the time we planned for the exports themselves.
+
+170
+00:48:57.645 --> 00:49:11.733
+Sergei Volkov: So yes, for spring, Postgres is the safer bet.
+
+171
+00:49:11.853 --> 00:49:24.483
+Sergei Volkov: My worry is about later, not about spring.
+
+172
+00:49:25.223 --> 00:49:36.274
+Hannah Klein: Later meaning the month ends after launch.
+
+173
+00:49:36.784 --> 00:49:38.363
+Sergei Volkov: Exactly.
+
+174
+00:49:38.974 --> 00:50:02.535
+Olga Petrova: Ivan, from what you saw, if we do have to move to a queue at
+
+175
+00:50:02.655 --> 00:50:13.706
+Olga Petrova: some point, how painful would that be?
+
+176
+00:50:14.629 --> 00:50:44.505
+Ivan Sokolov: Depends how we write it. If the rest of Harbor only ever says "add a job", "take a job",
+
+177
+00:50:44.625 --> 00:51:06.607
+Ivan Sokolov: "mark it done", and doesn't care what's underneath, then swapping the underneath is contained.
+
+178
+00:51:06.727 --> 00:51:19.357
+Ivan Sokolov: It's work, sure, but it's not rewriting Harbor.
+
+179
+00:51:20.082 --> 00:51:45.342
+Hannah Klein: Okay. So for spring, Postgres, and there's a way out if month end proves Sergei right.
+
+180
+00:51:46.827 --> 00:51:57.878
+Sergei Volkov: I like the phrase "proves Sergei right".
+
+181
+00:51:59.354 --> 00:52:05.669
+Hannah Klein: I thought you might.
+
+182
+00:52:06.154 --> 00:52:21.821
+Olga Petrova: Let me pull this together, then I'll make the call.
+
+183
+00:52:21.941 --> 00:52:42.344
+Olga Petrova: Lukas's point is that a separate queue is one more system to run,
+
+184
+00:52:42.464 --> 00:53:04.447
+Olga Petrova: and with the jobs in Postgres everything stays in one place and one transaction.
+
+185
+00:53:04.567 --> 00:53:23.391
+Olga Petrova: Sergei's concern is that month end is when the database is busiest,
+
+186
+00:53:23.511 --> 00:53:34.442
+Olga Petrova: and the job traffic lands there too.
+
+187
+00:53:34.562 --> 00:53:54.966
+Olga Petrova: Ivan's tests say the job bookkeeping is small next to the export queries,
+
+188
+00:53:55.086 --> 00:54:06.017
+Olga Petrova: and the queries hit Postgres either way.
+
+189
+00:54:06.137 --> 00:54:28.239
+Olga Petrova: And for Hannah, Postgres adds nothing to the plan before spring, a queue would.
+
+190
+00:54:29.720 --> 00:54:36.034
+Ivan Sokolov: That's a fair summary.
+
+191
+00:54:37.379 --> 00:54:41.995
+Olga Petrova: So, the decision.
+
+192
+00:54:42.115 --> 00:55:05.676
+Olga Petrova: For the first version of Harbor the export jobs stay in Postgres, no separate queue.
+
+193
+00:55:05.796 --> 00:55:16.727
+Olga Petrova: And we revisit it in a quarter.
+
+194
+00:55:16.847 --> 00:55:38.829
+Olga Petrova: By then we'll know a lot more than one synthetic test can tell us,
+
+195
+00:55:38.949 --> 00:55:56.315
+Olga Petrova: and if Sergei's scenario starts to show up, we change course.
+
+196
+00:55:57.603 --> 00:56:29.178
+Sergei Volkov: Okay. I can live with that. As long as the review in a quarter actually happens and doesn't quietly vanish.
+
+197
+00:56:30.361 --> 00:56:49.306
+Olga Petrova: It'll happen. I'll put it in the calendar right after this call.
+
+198
+00:56:50.571 --> 00:57:07.817
+Lukas Braun: And Sergei, for what it's worth, if month end goes badly,
+
+199
+00:57:07.937 --> 00:57:18.988
+Lukas Braun: I'll be the first to say it.
+
+200
+00:57:19.541 --> 00:57:27.435
+Sergei Volkov: I'll hold you to that.
+
+201
+00:57:28.839 --> 00:57:52.520
+Hannah Klein: And for my side, can I say that nothing about spring changes because of this?
+
+202
+00:57:53.412 --> 00:58:12.357
+Olga Petrova: From this decision, yes. Nothing we agreed today adds work before spring.
+
+203
+00:58:13.836 --> 00:58:21.729
+Hannah Klein: Perfect. That's all I needed.
+
+204
+00:58:22.153 --> 00:58:31.626
+Olga Petrova: Anything else before we wrap up?
+
+205
+00:58:32.848 --> 00:58:51.793
+Ivan Sokolov: Just that the test was more fun to build than I expected.
+
+206
+00:58:52.456 --> 00:58:54.035
+Lukas Braun: Nerd.
+
+207
+00:58:54.540 --> 00:58:56.119
+Ivan Sokolov: Guilty.
+
+208
+00:58:56.810 --> 00:59:09.320
+Olga Petrova: Okay. Thanks, everyone, this was a good discussion.
+
+209
+00:59:09.440 --> 00:59:26.806
+Olga Petrova: Honestly better than all the threads in the channel put together.
+
+210
+00:59:27.961 --> 00:59:32.697
+Sergei Volkov: Ha. Fair enough.
+
+211
+00:59:33.092 --> 00:59:42.564
+Hannah Klein: Thanks, all. Sergei, enjoy the snow.
+
+212
+00:59:43.896 --> 00:59:50.211
+Sergei Volkov: I will. From inside.
+
+213
+00:59:51.138 --> 00:59:54.296
+Olga Petrova: Bye, everyone.
+
+214
+00:59:54.663 --> 00:59:56.242
+Lukas Braun: Bye.

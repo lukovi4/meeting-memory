@@ -1,0 +1,84 @@
+{
+  "uuid": "PeAfsJ19ayc3aVTd3o10BQ==",
+  "id": 89916200582,
+  "host_email": "david.kim@lumen.example",
+  "topic": "Engineering all-hands",
+  "start_time": "2025-12-10T15:00:07Z",
+  "duration": 91,
+  "timezone": "Europe/Berlin",
+  "transcript_language": "English",
+  "participants": [
+    {
+      "Name (Original Name)": "David Kim",
+      "User Email": "david.kim@lumen.example",
+      "Join Time": "12/10/2025 04:00:11 PM",
+      "Leave Time": "12/10/2025 05:30:33 PM",
+      "Duration (Minutes)": "91",
+      "Guest": "No"
+    },
+    {
+      "Name (Original Name)": "Olga Petrova",
+      "User Email": "olga.petrova@lumen.example",
+      "Join Time": "12/10/2025 04:01:10 PM",
+      "Leave Time": "12/10/2025 05:30:34 PM",
+      "Duration (Minutes)": "90",
+      "Guest": "No"
+    },
+    {
+      "Name (Original Name)": "Ivan Sokolov",
+      "User Email": "ivan.sokolov@lumen.example",
+      "Join Time": "12/10/2025 04:00:44 PM",
+      "Leave Time": "12/10/2025 05:30:25 PM",
+      "Duration (Minutes)": "90",
+      "Guest": "No"
+    },
+    {
+      "Name (Original Name)": "Sergei Volkov",
+      "User Email": "sergei.volkov@lumen.example",
+      "Join Time": "12/10/2025 04:00:48 PM",
+      "Leave Time": "12/10/2025 05:30:33 PM",
+      "Duration (Minutes)": "90",
+      "Guest": "No"
+    },
+    {
+      "Name (Original Name)": "Elena Popova",
+      "User Email": "elena.popova@lumen.example",
+      "Join Time": "12/10/2025 04:00:57 PM",
+      "Leave Time": "12/10/2025 05:30:34 PM",
+      "Duration (Minutes)": "90",
+      "Guest": "No"
+    },
+    {
+      "Name (Original Name)": "Nora Schmidt",
+      "User Email": "nora.schmidt@lumen.example",
+      "Join Time": "12/10/2025 04:00:36 PM",
+      "Leave Time": "12/10/2025 05:30:26 PM",
+      "Duration (Minutes)": "90",
+      "Guest": "No"
+    },
+    {
+      "Name (Original Name)": "Felix Wagner",
+      "User Email": "felix.wagner@lumen.example",
+      "Join Time": "12/10/2025 04:00:27 PM",
+      "Leave Time": "12/10/2025 05:30:24 PM",
+      "Duration (Minutes)": "90",
+      "Guest": "No"
+    },
+    {
+      "Name (Original Name)": "Priya Raman",
+      "User Email": "priya.raman@lumen.example",
+      "Join Time": "12/10/2025 04:00:12 PM",
+      "Leave Time": "12/10/2025 05:30:37 PM",
+      "Duration (Minutes)": "91",
+      "Guest": "No"
+    },
+    {
+      "Name (Original Name)": "Lukas Braun",
+      "User Email": "lukas.braun@lumen.example",
+      "Join Time": "12/10/2025 04:01:13 PM",
+      "Leave Time": "12/10/2025 05:30:27 PM",
+      "Duration (Minutes)": "90",
+      "Guest": "No"
+    }
+  ]
+}

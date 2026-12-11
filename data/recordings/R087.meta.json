@@ -1,0 +1,28 @@
+{
+  "uuid": "3lmljE9HmJBTvpqghFLt4w==",
+  "id": 84538481773,
+  "host_email": "elena.popova@lumen.example",
+  "topic": "Синк по данным",
+  "start_time": "2026-02-11T10:00:00Z",
+  "duration": 31,
+  "timezone": "Europe/Berlin",
+  "transcript_language": "Russian",
+  "participants": [
+    {
+      "Name (Original Name)": "Elena Popova",
+      "User Email": "elena.popova@lumen.example",
+      "Join Time": "02/11/2026 11:00:04 AM",
+      "Leave Time": "02/11/2026 11:30:30 AM",
+      "Duration (Minutes)": "31",
+      "Guest": "No"
+    },
+    {
+      "Name (Original Name)": "Sergei Volkov",
+      "User Email": "sergei.volkov@lumen.example",
+      "Join Time": "02/11/2026 11:00:13 AM",
+      "Leave Time": "02/11/2026 11:30:19 AM",
+      "Duration (Minutes)": "31",
+      "Guest": "No"
+    }
+  ]
+}

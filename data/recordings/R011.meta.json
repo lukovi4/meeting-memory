@@ -1,0 +1,31 @@
+{
+  "driveFileId": "1ZZydO7KQ4Ml8yHSyJWHctivt9e25N3vA",
+  "documentTitle": "Brightwave discovery - 2024/07/09 14:00 CEST - Transcript",
+  "meetingCode": "fmm-scta-nsh",
+  "organizer": {
+    "displayName": "Paul Meyer",
+    "email": "paul.meyer@lumen.example"
+  },
+  "title": "Brightwave discovery",
+  "startTime": "2024-07-09T12:00:00Z",
+  "endTime": "2024-07-09T12:35:45Z",
+  "languageCode": "en-US",
+  "attendees": [
+    {
+      "First name": "Paul",
+      "Last name": "Meyer",
+      "Email": "paul.meyer@lumen.example",
+      "Duration": "35 min",
+      "Time joined": "2:00 PM",
+      "Time exited": "2:35 PM"
+    },
+    {
+      "First name": "Felipe",
+      "Last name": "Ortega",
+      "Email": "felipe.ortega@brightwave.example",
+      "Duration": "35 min",
+      "Time joined": "2:00 PM",
+      "Time exited": "2:35 PM"
+    }
+  ]
+}

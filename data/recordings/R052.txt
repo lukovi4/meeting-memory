@@ -1,0 +1,67 @@
+Acme support escalation - 2025/06/05 10:00 CEST - Transcript
+Attendees
+Jonas Berg, Sara Costa, Diana Frost
+Transcript
+This editable transcript was computer generated and might contain errors.
+Jonas Berg: Good morning, everyone. This is Jonas from Lumen support. Diana, Sara, can you both hear me properly?
+Diana Frost: Hi Jonas, good morning. Yes, I hear you. Thanks for setting this up so quickly.
+Sara Costa: Morning, Jonas, morning, Diana. I can hear you both, all good here.
+Jonas Berg: Great. Diana, I read your ticket, but I would really like to hear it from you directly, in your own words, before I say anything. Please start from the beginning.
+Diana Frost: Sure. So, I am in procurement, but I am also one of the administrators for Lumen on our side, and over the last days things started to go wrong. People came to me saying they could not get in, and I thought at first it was just a forgotten password.
+Jonas Berg: Okay.
+Sara Costa: Mm-hm.
+Diana Frost: But it was not that. When I looked more carefully, it was always the same kind of person. Three of our admins were locked out after the password policy change.
+Jonas Berg: I see. And when you say locked out, do they see an error, or does the page just not let them in at all?
+Diana Frost: They type the credentials, it looks like it works for a second, and then they get sent back to the start, again and again, as if the page does not remember them at all, and there is no message that explains what is wrong. Some of them tried to reset the password and it did not help either. One of them even called me from the warehouse, very annoyed.
+Jonas Berg: Right, okay.
+Jonas Berg: And just to be clear, nobody tried to log in many times in a row, did they? Sometimes people keep trying and that creates other trouble.
+Diana Frost: I told them to stop after a few tries, so I think they were careful.
+Jonas Berg: Good, that is helpful.
+Sara Costa: Diana, was it only the administrators, or were regular users affected too?
+Diana Frost: As far as I know only the administrators, and I checked with a few regular users just to be sure. Regular users are fine, they log in normally, they did not even notice that something changed in the rules, which is a bit funny. That is why it feels strange, and also why it is urgent, because without administrators I cannot change anything for anyone.
+Sara Costa: Yes, I understand, that makes it much more serious.
+Diana Frost: Exactly. We have a few requests waiting, people who need access to new groups, and I cannot do anything for them at the moment.
+Jonas Berg: Okay, let me tell you what I think happened, and then I will confirm it when I look at the accounts. Diana, when your side changed the password policy, did anything else change at the same time?
+Diana Frost: Not that I know of. Our IT people changed the rules for passwords, I heard it was for security reasons, but I did not take part in it myself.
+Jonas Berg: That fits. So the way it works is this. Administrator accounts keep the old credentials in a slightly different way than normal users, and they are checked against the rules separately. When the rules became stricter, the old stored credentials of those accounts no longer passed the check, and the system simply refuses them.
+Diana Frost: Hm.
+Diana Frost: So it is not that something is broken in our accounts, it is that the old ones do not fit the new rules?
+Jonas Berg: Yes, exactly. The accounts are fine and nothing is lost. They just need a new set of credentials that fits the new rules, and for administrators this has to be done on our side first, because they cannot reset it themselves.
+Diana Frost: Oh, that explains why the reset did not help them.
+Jonas Berg: Right, the reset link checks the same rules, so it fails in the same way. It is not a very friendly behaviour, I admit, and I will pass this feedback to the team.
+Diana Frost: Thank you, that would be good.
+Sara Costa: Jonas, just to be sure I understand. Does this mean other teams could meet the same problem if they change their rules?
+Jonas Berg: Possibly, Sara, if they change the rules without telling us in advance. It is something we should explain better in our documentation, so I will note it.
+Sara Costa: Okay, good.
+Diana Frost: Honestly, if I had known about it before, I would have asked our IT to wait. Nobody told us.
+Jonas Berg: That is fair, Diana, and I am sorry for the surprise. It is not on your side.
+Diana Frost: Thank you for saying that.
+Sara Costa: Diana, may I suggest something? It might be useful to have a short call between Jonas and your IT people. Then everybody is on the same page, and in the future when something changes, they know whom to talk to.
+Diana Frost: I like that idea. Our IT team is quite small, and they are often busy, but I think they would come if it is about the access of the administrators.
+Sara Costa: Perfect, thank you.
+Sara Costa: We keep it short and practical. Jonas explains what happens, your colleagues say what they plan to change, and we agree how to avoid this in the future.
+Jonas Berg: Fine with me. I can join whenever it suits them.
+Diana Frost: Okay, I will ask them and tell you who should be invited. I am sure they will want to understand it as well, because they were a bit surprised when the administrators started to complain, and they did not connect it with the change at all.
+Sara Costa: Thanks, Diana. Just send me their names and I will prepare the invitation.
+Diana Frost: Will do.
+Jonas Berg: Now, about the actual fix. Diana, this is what I will do. I will restore the access of your administrators today, so that they can log in again with new credentials.
+Diana Frost: Today? Really? That would be fantastic, because I was already preparing myself to explain to my manager that we could be stuck for a longer time, and that would not be a pleasant conversation for anybody.
+Jonas Berg: Yes, today. I will do it right after this call, and then I will write to you when it is finished, so that you can tell your people they can try.
+Diana Frost: Perfect. Do I need to give you anything? Names, or some kind of confirmation?
+Jonas Berg: No, I can see which accounts are affected from my side, so you do not need to send anything. Just make sure your administrators check their mail afterwards, because they will receive instructions for the new credentials.
+Diana Frost: Okay, I will tell them to watch their inbox.
+Sara Costa: And Jonas, if anything goes wrong during the restore, please tell me as well.
+Jonas Berg: Of course, Sara.
+Diana Frost: Thank you both. I was a bit stressed before this call, and now I feel much better, really. It helps a lot when somebody explains what happened in plain words and says clearly when it will be fixed.
+Jonas Berg: That is what we are here for. And please, if something still does not work after I finish, write to me directly, do not open a new ticket and wait.
+Diana Frost: Thanks, I appreciate that.
+Sara Costa: One more thing from me, Diana. If anything else looks strange on your side after the fix, just tell me and Jonas, and we will look at it together.
+Diana Frost: Sure, that is welcome.
+Jonas Berg: By the way, Diana, I like your background, is that the view from your office?
+Diana Frost: Ha, yes, it is the harbour behind our building. On a good day it is very pretty, today it is grey and rainy, unfortunately.
+Jonas Berg: Same here, grey all morning. Okay, then I will not hold you any longer.
+Diana Frost: Thanks again, Jonas, and thanks, Sara.
+Sara Costa: Thank you, Diana. Speak soon.
+Jonas Berg: Bye, Diana. Bye, Sara.
+Diana Frost: Bye.
+Meeting ended after 00:30:07

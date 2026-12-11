@@ -1,0 +1,39 @@
+{
+  "driveFileId": "1iDWrGMpwcTDkt1YqymHtMihHxJwLObha",
+  "documentTitle": "Leo handover: accounts - 2025/06/25 15:00 CEST - Transcript",
+  "meetingCode": "bkz-evnz-vbb",
+  "organizer": {
+    "displayName": "Paul Meyer",
+    "email": "paul.meyer@lumen.example"
+  },
+  "title": "Leo handover: accounts",
+  "startTime": "2025-06-25T13:00:00Z",
+  "endTime": "2025-06-25T13:35:08Z",
+  "languageCode": "en-US",
+  "attendees": [
+    {
+      "First name": "Paul",
+      "Last name": "Meyer",
+      "Email": "paul.meyer@lumen.example",
+      "Duration": "35 min",
+      "Time joined": "3:00 PM",
+      "Time exited": "3:34 PM"
+    },
+    {
+      "First name": "Leo",
+      "Last name": "Brandt",
+      "Email": "leo.brandt@lumen.example",
+      "Duration": "34 min",
+      "Time joined": "3:00 PM",
+      "Time exited": "3:34 PM"
+    },
+    {
+      "First name": "Anna",
+      "Last name": "Smith",
+      "Email": "anna.smith@lumen.example",
+      "Duration": "34 min",
+      "Time joined": "3:00 PM",
+      "Time exited": "3:34 PM"
+    }
+  ]
+}

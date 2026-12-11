@@ -1,0 +1,62 @@
+{
+  "id": "MSofWAklmgvrjwN9tBjLzZyBrighQKOmbZPnS6If1sW+TU1d87NnS8k0Y3konukniEdIFU2FerFodfb",
+  "subject": "Acme support escalation",
+  "organizer": {
+    "upn": "jonas.berg@lumen.example",
+    "identity": {
+      "user": {
+        "displayName": "Jonas Berg"
+      }
+    }
+  },
+  "startDateTime": "2025-06-05T08:00:03Z",
+  "endDateTime": "2025-06-05T08:30:05Z",
+  "spokenLanguage": "en-US",
+  "attendanceRecords": [
+    {
+      "identity": {
+        "displayName": "Jonas Berg"
+      },
+      "emailAddress": "jonas.berg@lumen.example",
+      "role": "Organizer",
+      "totalAttendanceInSeconds": 1799,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2025-06-05T08:00:04Z",
+          "leaveDateTime": "2025-06-05T08:30:03Z",
+          "durationInSeconds": 1799
+        }
+      ]
+    },
+    {
+      "identity": {
+        "displayName": "Sara Costa"
+      },
+      "emailAddress": "sara.costa@lumen.example",
+      "role": "Presenter",
+      "totalAttendanceInSeconds": 1741,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2025-06-05T08:01:00Z",
+          "leaveDateTime": "2025-06-05T08:30:01Z",
+          "durationInSeconds": 1741
+        }
+      ]
+    },
+    {
+      "identity": {
+        "displayName": "Diana Frost"
+      },
+      "emailAddress": "diana.frost@acme.example",
+      "role": "Attendee",
+      "totalAttendanceInSeconds": 1750,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2025-06-05T08:00:37Z",
+          "leaveDateTime": "2025-06-05T08:29:46Z",
+          "durationInSeconds": 1750
+        }
+      ]
+    }
+  ]
+}

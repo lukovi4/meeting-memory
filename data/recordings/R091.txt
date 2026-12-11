@@ -1,0 +1,76 @@
+Acme pricing review - 2026/03/12 15:00 CET - Transcript
+Attendees
+Anna Smith, Ben Carter, Tom Reed, Laura Chen
+Transcript
+This editable transcript was computer generated and might contain errors.
+Anna Smith: Hi Tom, good afternoon. Can you hear me okay? Laura messaged me a minute ago, she's just wrapping up another call and should be with us shortly.
+Tom Reed: Hi Anna. Loud and clear.
+Ben Carter: Afternoon, Tom. Ben here too. I'm mostly on for the technical side, so feel free to ignore me until something breaks.
+Tom Reed: Hi Ben. Is it as grey where you are? It's been raining here all week and I've honestly forgotten what the sun looks like.
+Ben Carter: Same here. Grey and cold.
+Laura Chen: Hello? Hi, sorry, can you hear me? I had to switch headsets, the other one died on me right in the middle of my last call.
+Anna Smith: We can hear you perfectly, Laura. Don't worry, you haven't missed anything, we were just complaining about the weather.
+Laura Chen: Okay, good. I'm all set.
+Anna Smith: Great. Before we get into it, is everyone alright if I keep the recording on? It's just so I'm not typing notes the whole time and missing what you're actually saying.
+Tom Reed: Fine by me.
+Laura Chen: Yes, go ahead.
+Anna Smith: Perfect, thank you. And really, thank you both for making the time today, I know it's not easy to get the two of you on one call. So as you know, on Monday I sent over the updated proposal for Acme, the one for 40 seats, and I wanted us to talk before anything else happens, because I'd much rather hear your first reaction directly than try to read between the lines of an email. So, who wants to start?
+Laura Chen: So I think the main thing for us is—
+Tom Reed: Oh, sorry. Go ahead, Laura.
+Laura Chen: No, no, you go, Tom. It's more your area anyway, I'll jump in on the finance part.
+Tom Reed: Okay. So Laura and I went through it together, and I want to be clear that nobody at Acme has a problem with the platform itself, it does what we need it to do and people are used to it. The product fits, but the per-seat price is too high for us. And once you multiply it by 40 seats, the total just ends up above what we have in the budget. That's really the whole story.
+Anna Smith: Okay. Thank you for being straight about it, Tom, that genuinely helps.
+Tom Reed: Better now than later.
+Anna Smith: Exactly. Can I just check one thing so I understand it properly? Is the issue the price of each seat, or is it that 40 is more seats than Acme actually needs right now?
+Tom Reed: No, no, the 40 is right.
+Laura Chen: The seat count is fine, Anna. It's the price.
+Anna Smith: Got it, that's helpful. So then help me understand where you would need to be. I'm not asking for an exact figure today, but roughly what kind of range would work for you, so that this actually gets approved on your side?
+Tom Reed: Laura, you've got the numbers open, do you want to take this one?
+Laura Chen: Sure. So, Anna, I think I mentioned this to you back in January, our budget for this year didn't go up. It's flat, and every line in it is being looked at much more closely than before, so anything above it is a very hard conversation internally. We'd need to come in about 15% lower. And the second thing is the billing. We'd want to move to annual billing instead of paying month by month like we do today.
+Anna Smith: Sorry, Laura, you froze for a second right at the end there. Did you say annual instead of monthly?
+Laura Chen: Yes. Annual, not monthly.
+Anna Smith: Okay, perfect. Ben, do you want to say something about the billing side first, before we get into the price itself?
+Ben Carter: Yeah, happy to. So, Laura, annual billing on its own is not a problem at all, it's something we set up all the time, and honestly it's simpler for everyone, there are fewer invoices going back and forth and fewer things for your team to approve. And the part that's actually useful here is that it makes the volume discount a lot easier, because once Acme is committing for the full year, there's much more room to work with on the price than there is with month-to-month.
+Laura Chen: That's good to hear.
+Tom Reed: Right, and since you mention the volume discount, Ben, that's exactly what I wanted to ask. How does that actually work with you? Because I'll be honest with you, we did speak to another vendor, and they offer a volume discount starting from 25 seats. So at 40 we'd be well past that point, and when I read the proposal I couldn't really see anything like that in it.
+Laura Chen: And that's going to be the very first question on our side.
+Anna Smith: Sure, and that's a completely fair question, Tom. So the way it works with us, the discount goes by tiers, and 40 seats puts Acme into the second tier. And now that you're asking for annual billing, I can actually put that tier to work for you properly. With annual billing paid up front, I can offer 12% off the list price.
+Tom Reed: Twelve. So not quite the fifteen Laura mentioned.
+Anna Smith: No, it's not, and I'm not going to pretend it's the same number. But I'd ask you to look at the whole picture rather than just the percentage. You get the annual billing you asked for, the second tier for 40 seats is applied, and instead of a charge that comes back every month you have one predictable figure for the year, which I'd hope makes the conversation on your side a lot simpler.
+Laura Chen: Hm. Okay.
+Tom Reed: And is there any flexibility beyond that, or is twelve where it stops?
+Anna Smith: Honestly, Tom, I'd rather not negotiate against myself before you've even seen it written down. Let me get it on paper first, properly, with the full numbers, and then once you and Laura have had a chance to look at it, we can have a real conversation about it instead of me throwing percentages around on a call.
+Laura Chen: Can I just check what paid up front means exactly? Is that one payment at the beginning, for the whole year?
+Anna Smith: Yes, exactly. One payment, at the start, for the year.
+Laura Chen: Okay. Look, I'm not going to do that math live on a call and get it wrong, I'd rather see what the twelve percent actually does to the total before I react to it. So what I'd really need, Anna, is the new proposal in writing, with the annual amount clearly on it as one figure, because that's what I'll be taking to our CFO, and a single number for the year is the first thing they'll look for.
+Anna Smith: Absolutely. That's easy.
+Tom Reed: And the clearer it is, the better, to be honest, because it will end up sitting next to the other vendor's offer.
+Anna Smith: Understood, I'll keep it simple and clear.
+Ben Carter: Anna, if it helps, I can add an implementation plan to the— sorry, can you hear me? My headset just did something weird.
+Tom Reed: We can hear you now.
+Ben Carter: Okay, good. What I was saying is I can add an implementation plan to the proposal. Laura, from what I've seen, finance people tend to be a lot more comfortable signing off on a number when they can also see how the rollout is actually going to work, who does what and what's expected from your side, so it doesn't just look like a price on a page.
+Laura Chen: Yes, that would actually help a lot.
+Tom Reed: Agreed, that would make it much easier to explain internally.
+Anna Smith: Great, then let's do that. Ben, you put the plan together and I'll pull everything into one document for Acme.
+Ben Carter: Sure, will do.
+Anna Smith: So, to sum up, just so we're all on the same page. You stay at 40 seats, you'd move from monthly to annual billing paid up front, and on that basis I can do twelve percent off the list price, which I know is not the fifteen you were hoping for. I'll send you the new proposal by Friday, with the annual total as one figure for your CFO and Ben's implementation plan attached, and then I'll set up a short call to go through any questions.
+Tom Reed: By Friday. As in tomorrow?
+Anna Smith: As in tomorrow, yes. It's mostly putting together what we just discussed, so it's very doable.
+Laura Chen: That works for me. Just so you know, Anna, I'll probably have a few questions once I've seen it written down, nothing dramatic, mostly about how the annual payment compares to what Acme pays monthly at the moment, so I'd much rather we have that short call than go back and forth over email for days.
+Anna Smith: That's exactly why I'd like the call. I'll send an invite once you've had a chance to read it.
+Tom Reed: Sounds good.
+Ben Carter: And Laura, if anything in the implementation plan isn't clear, or your CFO has questions about the rollout, just send them my way.
+Laura Chen: Will do, thanks Ben.
+Anna Smith: Is there anything else on your side that we should know before I put this together? I'd rather hear about it now than find out later that I've missed something important.
+Tom Reed: No, I think that's it from me. Honestly, the price was the main thing, and the volume discount. If the written version looks like what you just described, I think we're in a much better place than we were on Monday.
+Laura Chen: Same. Nothing else for now.
+Anna Smith: Perfect.
+Ben Carter: Thanks, both of you, I really appreciate you being so direct with us today.
+Tom Reed: Thank you, Anna, thanks Ben. And good luck with the weather.
+Ben Carter: You too, Tom. Maybe it'll stop raining by the weekend.
+Tom Reed: I'm not holding my breath.
+Laura Chen: Okay, I have to run to my next one. Thanks, Anna, I'll keep an eye out for the proposal.
+Anna Smith: Thanks, Laura. Have a good afternoon.
+Laura Chen: Bye, everyone.
+Anna Smith: Bye Tom, bye Laura. Talk soon.
+Meeting ended after 00:31:29

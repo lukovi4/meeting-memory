@@ -1,0 +1,47 @@
+{
+  "driveFileId": "1tq6tTetLG0sO5gOJithaFnnsO0G2cQNs",
+  "documentTitle": "Sales weekly - 2024/05/06 09:00 CEST - Transcript",
+  "meetingCode": "moy-svjc-jjx",
+  "organizer": {
+    "displayName": "Paul Meyer",
+    "email": "paul.meyer@lumen.example"
+  },
+  "title": "Sales weekly",
+  "startTime": "2024-05-06T07:00:00Z",
+  "endTime": "2024-05-06T07:40:41Z",
+  "languageCode": "en-US",
+  "attendees": [
+    {
+      "First name": "Paul",
+      "Last name": "Meyer",
+      "Email": "paul.meyer@lumen.example",
+      "Duration": "40 min",
+      "Time joined": "9:00 AM",
+      "Time exited": "9:40 AM"
+    },
+    {
+      "First name": "Anna",
+      "Last name": "Smith",
+      "Email": "anna.smith@lumen.example",
+      "Duration": "39 min",
+      "Time joined": "9:00 AM",
+      "Time exited": "9:40 AM"
+    },
+    {
+      "First name": "Leo",
+      "Last name": "Brandt",
+      "Email": "leo.brandt@lumen.example",
+      "Duration": "39 min",
+      "Time joined": "9:01 AM",
+      "Time exited": "9:40 AM"
+    },
+    {
+      "First name": "Julia",
+      "Last name": "Weber",
+      "Email": "julia.weber@lumen.example",
+      "Duration": "40 min",
+      "Time joined": "9:00 AM",
+      "Time exited": "9:40 AM"
+    }
+  ]
+}

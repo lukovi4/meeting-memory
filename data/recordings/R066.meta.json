@@ -1,0 +1,62 @@
+{
+  "id": "MSorr1yrgGNeaxcwbA83Lk2gPR9xbhR+w7fTSS/H+6M7dVlClr0NqHnpS/Liic0jylQNmJ1bUDTlMdR",
+  "subject": "Launch plan: Harbor reports",
+  "organizer": {
+    "upn": "chris.doyle@lumen.example",
+    "identity": {
+      "user": {
+        "displayName": "Chris Doyle"
+      }
+    }
+  },
+  "startDateTime": "2025-09-09T09:00:00Z",
+  "endDateTime": "2025-09-09T09:40:42Z",
+  "spokenLanguage": "en-US",
+  "attendanceRecords": [
+    {
+      "identity": {
+        "displayName": "Chris Doyle"
+      },
+      "emailAddress": "chris.doyle@lumen.example",
+      "role": "Organizer",
+      "totalAttendanceInSeconds": 2437,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2025-09-09T09:00:01Z",
+          "leaveDateTime": "2025-09-09T09:40:38Z",
+          "durationInSeconds": 2437
+        }
+      ]
+    },
+    {
+      "identity": {
+        "displayName": "Hannah Klein"
+      },
+      "emailAddress": "hannah.klein@lumen.example",
+      "role": "Presenter",
+      "totalAttendanceInSeconds": 2372,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2025-09-09T09:00:53Z",
+          "leaveDateTime": "2025-09-09T09:40:25Z",
+          "durationInSeconds": 2372
+        }
+      ]
+    },
+    {
+      "identity": {
+        "displayName": "Paul Meyer"
+      },
+      "emailAddress": "paul.meyer@lumen.example",
+      "role": "Presenter",
+      "totalAttendanceInSeconds": 2413,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2025-09-09T09:00:16Z",
+          "leaveDateTime": "2025-09-09T09:40:28Z",
+          "durationInSeconds": 2413
+        }
+      ]
+    }
+  ]
+}

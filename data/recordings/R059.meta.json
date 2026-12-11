@@ -1,0 +1,47 @@
+{
+  "id": "MSobxayKU9jldYPEXTOpF7fqqiyonJKv7uMpm/ovfGhiR1Z5L3EccxYgzVad5NfbU0sYkeJJufPRMkp",
+  "subject": "Exit interview — Leo Brandt",
+  "organizer": {
+    "upn": "grace.liu@lumen.example",
+    "identity": {
+      "user": {
+        "displayName": "Grace Liu"
+      }
+    }
+  },
+  "startDateTime": "2025-06-26T09:00:00Z",
+  "endDateTime": "2025-06-26T09:30:45Z",
+  "spokenLanguage": "en-US",
+  "attendanceRecords": [
+    {
+      "identity": {
+        "displayName": "Grace Liu"
+      },
+      "emailAddress": "grace.liu@lumen.example",
+      "role": "Organizer",
+      "totalAttendanceInSeconds": 1827,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2025-06-26T09:00:02Z",
+          "leaveDateTime": "2025-06-26T09:30:29Z",
+          "durationInSeconds": 1827
+        }
+      ]
+    },
+    {
+      "identity": {
+        "displayName": "Leo Brandt"
+      },
+      "emailAddress": "leo.brandt@lumen.example",
+      "role": "Presenter",
+      "totalAttendanceInSeconds": 1805,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2025-06-26T09:00:37Z",
+          "leaveDateTime": "2025-06-26T09:30:42Z",
+          "durationInSeconds": 1805
+        }
+      ]
+    }
+  ]
+}

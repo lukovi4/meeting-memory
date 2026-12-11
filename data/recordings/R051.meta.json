@@ -1,0 +1,31 @@
+{
+  "driveFileId": "1gTpGht30mQNOBfpkdcBC0ZoUuPVKjTP0",
+  "documentTitle": "Globex : point sur les tarifs - 2025/05/20 16:00 CEST - Transcript",
+  "meetingCode": "kpk-kphx-tlp",
+  "organizer": {
+    "displayName": "Julia Weber",
+    "email": "julia.weber@lumen.example"
+  },
+  "title": "Globex : point sur les tarifs",
+  "startTime": "2025-05-20T14:00:00Z",
+  "endTime": "2025-05-20T14:30:43Z",
+  "languageCode": "fr-FR",
+  "attendees": [
+    {
+      "First name": "Julia",
+      "Last name": "Weber",
+      "Email": "julia.weber@lumen.example",
+      "Duration": "30 min",
+      "Time joined": "4:00 PM",
+      "Time exited": "4:30 PM"
+    },
+    {
+      "First name": "Pierre",
+      "Last name": "Dumont",
+      "Email": "pierre.dumont@globex.example",
+      "Duration": "30 min",
+      "Time joined": "4:00 PM",
+      "Time exited": "4:30 PM"
+    }
+  ]
+}

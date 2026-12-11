@@ -1,0 +1,44 @@
+{
+  "uuid": "lwN5gXBV4f2pQN4KB8kwXA==",
+  "id": 82653002260,
+  "host_email": "olga.petrova@lumen.example",
+  "topic": "Стендап платформы",
+  "start_time": "2025-06-30T22:00:00Z",
+  "duration": 16,
+  "timezone": "Europe/Berlin",
+  "transcript_language": "Russian",
+  "participants": [
+    {
+      "Name (Original Name)": "Olga Petrova",
+      "User Email": "olga.petrova@lumen.example",
+      "Join Time": "07/01/2025 12:00:02 AM",
+      "Leave Time": "07/01/2025 12:15:13 AM",
+      "Duration (Minutes)": "16",
+      "Guest": "No"
+    },
+    {
+      "Name (Original Name)": "Ivan Sokolov",
+      "User Email": "ivan.sokolov@lumen.example",
+      "Join Time": "07/01/2025 12:00:06 AM",
+      "Leave Time": "07/01/2025 12:15:22 AM",
+      "Duration (Minutes)": "16",
+      "Guest": "No"
+    },
+    {
+      "Name (Original Name)": "Elena Popova",
+      "User Email": "elena.popova@lumen.example",
+      "Join Time": "07/01/2025 12:00:32 AM",
+      "Leave Time": "07/01/2025 12:15:22 AM",
+      "Duration (Minutes)": "15",
+      "Guest": "No"
+    },
+    {
+      "Name (Original Name)": "Sergei Volkov",
+      "User Email": "sergei.volkov@lumen.example",
+      "Join Time": "07/01/2025 12:00:27 AM",
+      "Leave Time": "07/01/2025 12:15:20 AM",
+      "Duration (Minutes)": "15",
+      "Guest": "No"
+    }
+  ]
+}

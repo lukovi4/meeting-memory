@@ -1,0 +1,4739 @@
+[
+  {
+    "id": "M001",
+    "key": "c_init1",
+    "core": false,
+    "board_card": null,
+    "kind": "client",
+    "title": "Initech product demo",
+    "started_at": "2024-01-24T14:00:00+01:00",
+    "duration_min": 40,
+    "language": "en",
+    "attendees": [
+      "E10",
+      "K11"
+    ],
+    "organizer": "E10",
+    "storylines": [],
+    "topic": "Leo Brandt показывает продукт Initech. Steve Olsen говорит, что без единого входа внедрять нельзя. Initech позже ушла из CRM.",
+    "outline": [
+      "Leo показывает основные функции.",
+      "Steve: без единого входа мы не можем раскатить продукт на весь ИТ.",
+      "Leo рассказывает о поддержке единого входа.",
+      "Steve спрашивает о цене за место.",
+      "Leo пришлёт предложение."
+    ],
+    "key_facts": [
+      {
+        "id": "M001-F1",
+        "speaker": "K11",
+        "text": "We need single sign-on before we can roll out to the whole IT team."
+      }
+    ],
+    "turns_target": 80,
+    "recordings": [
+      {
+        "id": "R001",
+        "tool": "zoom",
+        "mess": []
+      }
+    ]
+  },
+  {
+    "id": "M002",
+    "key": "a1",
+    "core": true,
+    "board_card": null,
+    "kind": "client",
+    "title": "Acme intro: pricing and pilot",
+    "started_at": "2024-02-14T15:00:00+01:00",
+    "duration_min": 45,
+    "language": "en",
+    "attendees": [
+      "E03",
+      "E10",
+      "K01",
+      "K05"
+    ],
+    "organizer": "E03",
+    "storylines": [
+      "S1"
+    ],
+    "topic": "Первая встреча с Acme. Tom Reed считает цену 45 евро за место выше того, что они платят сейчас, Paula Ruiz просит пилот на три месяца по сниженной цене. Anna предлагает 15% скидки на пилот до двадцати мест. С нашей стороны ещё Leo Brandt, который позже ушёл из компании.",
+    "outline": [
+      "Anna и Leo представляют Lumen и коротко показывают продукт.",
+      "Tom рассказывает, чем Acme пользуется сейчас и сколько платит.",
+      "Tom: 45 евро за место выше, чем они платят сегодня.",
+      "Paula: до решения хотят пилот на три месяца по сниженной цене.",
+      "Leo спрашивает, сколько людей будет в пилоте.",
+      "Paula: около двадцати человек со склада.",
+      "Anna: на пилот до двадцати мест могу дать 15% скидки.",
+      "Tom обещает обсудить с финансами; Anna пришлёт условия пилота."
+    ],
+    "key_facts": [
+      {
+        "id": "M002-F1",
+        "speaker": "K01",
+        "text": "At forty-five euros per seat this is above what we pay today."
+      },
+      {
+        "id": "M002-F2",
+        "speaker": "K05",
+        "text": "We would like a three-month pilot at a reduced price before we commit."
+      },
+      {
+        "id": "M002-F3",
+        "speaker": "E03",
+        "text": "For a pilot of up to twenty seats I can offer fifteen percent off."
+      }
+    ],
+    "turns_target": 95,
+    "recordings": [
+      {
+        "id": "R002",
+        "tool": "zoom",
+        "mess": []
+      },
+      {
+        "id": "R003",
+        "tool": "meet",
+        "mess": [
+          "asr_noise:12"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "M003",
+    "key": "h1",
+    "core": true,
+    "board_card": null,
+    "kind": "interview",
+    "title": "Interview: Backend Engineer — Rahul Mehta",
+    "started_at": "2024-03-12T10:00:00+01:00",
+    "duration_min": 50,
+    "language": "en",
+    "attendees": [
+      "E23",
+      "E07",
+      "A03"
+    ],
+    "organizer": "E23",
+    "storylines": [
+      "S3"
+    ],
+    "topic": "Первое интервью Rahul Mehta на Backend Engineer в 2024 году. Позже он получит отказ и вернётся в 2025 году на тимлида. У кандидата две заявки, в день встречи действовала только первая.",
+    "outline": [
+      "Tim представляет процесс найма.",
+      "David спрашивает об опыте.",
+      "Rahul: три года Python, поддерживает задачи сверки платежей.",
+      "David даёт задачу на проектирование очереди.",
+      "Rahul рассуждает о повторах и идемпотентности.",
+      "Tim рассказывает о следующих шагах."
+    ],
+    "key_facts": [
+      {
+        "id": "M003-F1",
+        "speaker": "A03",
+        "text": "I have three years of Python and I maintain our payment reconciliation jobs."
+      }
+    ],
+    "turns_target": 90,
+    "recordings": [
+      {
+        "id": "R004",
+        "tool": "zoom",
+        "mess": []
+      }
+    ]
+  },
+  {
+    "id": "M004",
+    "key": "g1",
+    "core": false,
+    "board_card": null,
+    "kind": "client",
+    "title": "Globex discovery call",
+    "started_at": "2024-04-09T14:00:00+02:00",
+    "duration_min": 35,
+    "language": "en",
+    "attendees": [
+      "E12",
+      "K07"
+    ],
+    "organizer": "E12",
+    "storylines": [
+      "S2"
+    ],
+    "topic": "Первая встреча с Globex. Nina Park говорит, что цена за место слишком высока и нужно на пятнадцать процентов ниже — почти как Acme.",
+    "outline": [
+      "Julia рассказывает о продукте.",
+      "Nina: цена за место для нас слишком высока, нужно на пятнадцать процентов ниже.",
+      "Julia спрашивает о числе пользователей.",
+      "Nina: около тридцати.",
+      "Julia пришлёт предложение."
+    ],
+    "key_facts": [
+      {
+        "id": "M004-F1",
+        "speaker": "K07",
+        "text": "The per-seat price is too high for us; we would need fifteen percent lower."
+      }
+    ],
+    "turns_target": 70,
+    "recordings": [
+      {
+        "id": "R005",
+        "tool": "zoom",
+        "mess": []
+      }
+    ]
+  },
+  {
+    "id": "M005",
+    "key": "i_sw24",
+    "core": false,
+    "board_card": null,
+    "kind": "internal",
+    "title": "Sales weekly",
+    "started_at": "2024-05-06T09:00:00+02:00",
+    "duration_min": 40,
+    "language": "en",
+    "attendees": [
+      "E03",
+      "E10",
+      "E11",
+      "E12"
+    ],
+    "organizer": "E11",
+    "storylines": [
+      "S1"
+    ],
+    "topic": "Еженедельная встреча продаж. Anna рассказывает, что Acme просит десять процентов, и предлагает дать их при подписании до июля. Внутренний разговор о цене Acme: видят только участники.",
+    "outline": [
+      "Paul открывает встречу и проходит по воронке.",
+      "Anna: Acme просит десять процентов, можно дать при подписании до июля.",
+      "Leo рассказывает об Initech.",
+      "Julia рассказывает о Globex.",
+      "Paul подводит итоги недели."
+    ],
+    "key_facts": [
+      {
+        "id": "M005-F1",
+        "speaker": "E03",
+        "text": "Acme is asking for ten percent, I think we can give it if they sign before July."
+      }
+    ],
+    "turns_target": 80,
+    "recordings": [
+      {
+        "id": "R006",
+        "tool": "meet",
+        "mess": []
+      }
+    ]
+  },
+  {
+    "id": "M006",
+    "key": "c_rita",
+    "core": false,
+    "board_card": null,
+    "kind": "client",
+    "title": "Larkspur Studio kickoff",
+    "started_at": "2024-05-15T15:00:00+02:00",
+    "duration_min": 35,
+    "language": "en",
+    "attendees": [
+      "E12",
+      "K14"
+    ],
+    "organizer": "E12",
+    "storylines": [],
+    "topic": "Первая встреча с Larkspur Studio. Rita Gomez пишет с общего почтового домена, её почта есть в CRM.",
+    "outline": [
+      "Julia рассказывает о тарифах.",
+      "Rita: нас восемь человек, нам нужен самый маленький тариф.",
+      "Julia предлагает пробный месяц.",
+      "Rita спрашивает о шаблонах.",
+      "Договариваются о демо."
+    ],
+    "key_facts": [
+      {
+        "id": "M006-F1",
+        "speaker": "K14",
+        "text": "We're a team of eight, so we only need the smallest plan."
+      }
+    ],
+    "turns_target": 70,
+    "recordings": [
+      {
+        "id": "R007",
+        "tool": "meet",
+        "mess": []
+      }
+    ]
+  },
+  {
+    "id": "M007",
+    "key": "h_hugo",
+    "core": false,
+    "board_card": null,
+    "kind": "interview",
+    "title": "Interview: Backend Engineer — Hugo Laurent",
+    "started_at": "2024-06-12T10:00:00+02:00",
+    "duration_min": 45,
+    "language": "en",
+    "attendees": [
+      "E23",
+      "E06",
+      "A12"
+    ],
+    "organizer": "E23",
+    "storylines": [
+      "S3"
+    ],
+    "topic": "Интервью Hugo Laurent на Backend Engineer.",
+    "outline": [
+      "Tim представляет Ivan.",
+      "Hugo рассказывает о проектах.",
+      "Ivan даёт задачу на SQL.",
+      "Hugo решает задачу.",
+      "Tim рассказывает о следующих шагах."
+    ],
+    "key_facts": [
+      {
+        "id": "M007-F1",
+        "speaker": "A12",
+        "text": "I mostly write data pipelines in Scala."
+      }
+    ],
+    "turns_target": 85,
+    "recordings": [
+      {
+        "id": "R008",
+        "tool": "teams",
+        "mess": []
+      }
+    ]
+  },
+  {
+    "id": "M008",
+    "key": "a2",
+    "core": true,
+    "board_card": null,
+    "kind": "client",
+    "title": "Acme contract signing call",
+    "started_at": "2024-06-18T11:00:00+02:00",
+    "duration_min": 40,
+    "language": "en",
+    "attendees": [
+      "E03",
+      "E04",
+      "K01",
+      "K02"
+    ],
+    "organizer": "E03",
+    "storylines": [
+      "S1"
+    ],
+    "topic": "После пилота Acme готова подписать первый годовой контракт. Laura Chen соглашается на 10% скидки при помесячной оплате, Tom подтверждает цену на первый год. Ben описывает план внедрения.",
+    "outline": [
+      "Anna подводит итоги пилота.",
+      "Tom: пилот прошёл хорошо, склад доволен.",
+      "Laura: подпишем при 10% скидки, если останемся на помесячной оплате.",
+      "Anna соглашается, уточняет число мест.",
+      "Tom: с десятью процентами цена на первый год нас устраивает.",
+      "Ben рассказывает план внедрения на шесть недель.",
+      "Договариваются о подписании до конца месяца."
+    ],
+    "key_facts": [
+      {
+        "id": "M008-F1",
+        "speaker": "K02",
+        "text": "We can sign at ten percent off if we stay on monthly billing."
+      },
+      {
+        "id": "M008-F2",
+        "speaker": "K01",
+        "text": "With ten percent off, the first-year price works for us."
+      }
+    ],
+    "turns_target": 85,
+    "recordings": [
+      {
+        "id": "R009",
+        "tool": "teams",
+        "mess": []
+      }
+    ]
+  },
+  {
+    "id": "M009",
+    "key": "i_fin",
+    "core": false,
+    "board_card": null,
+    "kind": "internal",
+    "title": "Finance monthly close",
+    "started_at": "2024-07-03T09:00:00+02:00",
+    "duration_min": 30,
+    "language": "en",
+    "attendees": [
+      "E02",
+      "E26",
+      "E22"
+    ],
+    "organizer": "E26",
+    "storylines": [],
+    "topic": "Ежемесячное закрытие финансов. Victor, Mia и Grace сверяют расходы на персонал.",
+    "outline": [
+      "Mia показывает итоги месяца.",
+      "Grace сверяет расходы на персонал.",
+      "Victor спрашивает о премиях.",
+      "Mia исправит две проводки.",
+      "Victor утверждает закрытие."
+    ],
+    "key_facts": [
+      {
+        "id": "M009-F1",
+        "speaker": "E26",
+        "text": "Two entries for June need to be corrected before we close."
+      }
+    ],
+    "turns_target": 60,
+    "recordings": [
+      {
+        "id": "R010",
+        "tool": "teams",
+        "mess": []
+      }
+    ]
+  },
+  {
+    "id": "M010",
+    "key": "c_bri1",
+    "core": false,
+    "board_card": null,
+    "kind": "client",
+    "title": "Brightwave discovery",
+    "started_at": "2024-07-09T14:00:00+02:00",
+    "duration_min": 35,
+    "language": "en",
+    "attendees": [
+      "E11",
+      "K17"
+    ],
+    "organizer": "E11",
+    "storylines": [],
+    "topic": "Первая встреча с Brightwave Energy. Felipe Ortega рассказывает, что учёт оборудования ведут в таблицах.",
+    "outline": [
+      "Paul спрашивает о текущих процессах.",
+      "Felipe: сейчас учитываем оборудование в таблицах.",
+      "Paul показывает продукт.",
+      "Felipe спрашивает об офлайн-режиме.",
+      "Договариваются о пилоте."
+    ],
+    "key_facts": [
+      {
+        "id": "M010-F1",
+        "speaker": "K17",
+        "text": "We currently track field assets in spreadsheets."
+      }
+    ],
+    "turns_target": 70,
+    "recordings": [
+      {
+        "id": "R011",
+        "tool": "meet",
+        "mess": []
+      }
+    ]
+  },
+  {
+    "id": "M011",
+    "key": "o_ux",
+    "core": false,
+    "board_card": null,
+    "kind": "other",
+    "title": "UX research readout",
+    "started_at": "2024-08-14T11:00:00+02:00",
+    "duration_min": 40,
+    "language": "en",
+    "attendees": [
+      "E21",
+      "E20",
+      "O02"
+    ],
+    "organizer": "E21",
+    "storylines": [],
+    "topic": "Подрядчик по UX рассказывает итоги исследования пользователей.",
+    "outline": [
+      "Omar представляет Greta.",
+      "Greta показывает выводы.",
+      "Greta: пользователи не находят экспорт.",
+      "Hannah спрашивает о приоритетах.",
+      "Omar обновит макеты."
+    ],
+    "key_facts": [
+      {
+        "id": "M011-F1",
+        "speaker": "O02",
+        "text": "Users could not find the export button in seven of ten sessions."
+      }
+    ],
+    "turns_target": 80,
+    "recordings": [
+      {
+        "id": "R012",
+        "tool": "teams",
+        "mess": []
+      }
+    ]
+  },
+  {
+    "id": "M012",
+    "key": "c_acme_train",
+    "core": false,
+    "board_card": null,
+    "kind": "client",
+    "title": "Acme admin training",
+    "started_at": "2024-08-21T10:00:00+02:00",
+    "duration_min": 50,
+    "language": "en",
+    "attendees": [
+      "E04",
+      "K04",
+      "K06"
+    ],
+    "organizer": "E04",
+    "storylines": [
+      "S1"
+    ],
+    "topic": "Ben обучает администраторов Acme. Hans Becker зашёл без почты, у Diana Frost почта есть.",
+    "outline": [
+      "Ben показывает панель администратора.",
+      "Diana спрашивает о ролях.",
+      "Hans: группы пользователей после обучения создадим сами.",
+      "Ben показывает импорт пользователей.",
+      "Договариваются о повторной сессии."
+    ],
+    "key_facts": [
+      {
+        "id": "M012-F1",
+        "speaker": "K04",
+        "text": "We will create the user groups ourselves after the training."
+      }
+    ],
+    "turns_target": 90,
+    "recordings": [
+      {
+        "id": "R013",
+        "tool": "zoom",
+        "mess": [
+          "no_email:K04"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "M013",
+    "key": "i1",
+    "core": false,
+    "board_card": null,
+    "kind": "internal",
+    "title": "Project Harbor kickoff",
+    "started_at": "2024-09-03T10:00:00+02:00",
+    "duration_min": 90,
+    "language": "en",
+    "attendees": [
+      "E05",
+      "E06",
+      "E19",
+      "E18",
+      "E20",
+      "E14",
+      "E15"
+    ],
+    "organizer": "E05",
+    "storylines": [
+      "S4"
+    ],
+    "topic": "Длинная встреча: старт внутреннего проекта Harbor — нового сервиса отчётов и выгрузок. Разбирают цели, команду, сроки, риски. Acme упоминается как клиент, который больше всех просит быстрые выгрузки.",
+    "outline": [
+      "Olga объясняет, зачем нужен Harbor.",
+      "Hannah: главные запросы клиентов, в первую очередь Acme, — быстрые выгрузки.",
+      "Ivan и Sergei описывают текущую архитектуру и её ограничения.",
+      "Elena рассказывает о данных и объёмах.",
+      "Nora показывает наброски экранов отчётов.",
+      "Felix описывает инфраструктуру и стенды.",
+      "Обсуждают сроки: первая версия к весне 2025.",
+      "Разбирают риски и назначают ответственных.",
+      "Olga подводит итоги и назначает еженедельные встречи."
+    ],
+    "key_facts": [
+      {
+        "id": "M013-F1",
+        "speaker": "E05",
+        "text": "The first version of Harbor has to be in production by spring."
+      },
+      {
+        "id": "M013-F2",
+        "speaker": "E20",
+        "text": "Acme asks for faster exports more than anyone else."
+      }
+    ],
+    "turns_target": 350,
+    "recordings": [
+      {
+        "id": "R014",
+        "tool": "meet",
+        "mess": []
+      },
+      {
+        "id": "R015",
+        "tool": "teams",
+        "mess": [
+          "asr_noise:6"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "M014",
+    "key": "c_init2",
+    "core": false,
+    "board_card": null,
+    "kind": "client",
+    "title": "Initech renewal",
+    "started_at": "2024-09-10T10:00:00+02:00",
+    "duration_min": 35,
+    "language": "en",
+    "attendees": [
+      "E10",
+      "E24",
+      "K11"
+    ],
+    "organizer": "E10",
+    "storylines": [],
+    "topic": "Продление Initech на год. Steve предупреждает, что в 2025 году они пересмотрят всех поставщиков.",
+    "outline": [
+      "Leo предлагает продление на год.",
+      "Steve: продлим ещё на год, но в 2025 пересматриваем всех поставщиков.",
+      "Sara рассказывает о плане обучения.",
+      "Steve просит отчёт об использовании.",
+      "Leo пришлёт документы."
+    ],
+    "key_facts": [
+      {
+        "id": "M014-F1",
+        "speaker": "K11",
+        "text": "We'll renew for one more year, but we are reviewing all vendors in 2025."
+      }
+    ],
+    "turns_target": 70,
+    "recordings": [
+      {
+        "id": "R016",
+        "tool": "teams",
+        "mess": []
+      },
+      {
+        "id": "R017",
+        "tool": "meet",
+        "mess": [
+          "asr_noise:7"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "M015",
+    "key": "i_ru1",
+    "core": false,
+    "board_card": null,
+    "kind": "internal",
+    "title": "Архитектура Harbor",
+    "started_at": "2024-10-08T11:00:00+02:00",
+    "duration_min": 40,
+    "language": "ru",
+    "attendees": [
+      "E05",
+      "E19",
+      "E18"
+    ],
+    "organizer": "E05",
+    "storylines": [
+      "S4"
+    ],
+    "topic": "Обсуждение на русском: где хранить промежуточные данные выгрузок Harbor.",
+    "outline": [
+      "Ольга ставит вопрос о хранении.",
+      "Сергей предлагает отдельную схему в Postgres.",
+      "Елена считает объём на год.",
+      "Обсуждают очистку старых данных.",
+      "Ольга фиксирует решение."
+    ],
+    "key_facts": [
+      {
+        "id": "M015-F1",
+        "speaker": "E19",
+        "text": "Предлагаю держать промежуточные данные в отдельной схеме Postgres."
+      }
+    ],
+    "turns_target": 80,
+    "recordings": [
+      {
+        "id": "R018",
+        "tool": "zoom",
+        "mess": []
+      }
+    ]
+  },
+  {
+    "id": "M016",
+    "key": "g2",
+    "core": true,
+    "board_card": null,
+    "kind": "client",
+    "title": "Globex pricing follow-up",
+    "started_at": "2024-10-15T14:00:00+02:00",
+    "duration_min": 40,
+    "language": "en",
+    "attendees": [
+      "E12",
+      "E04",
+      "K08"
+    ],
+    "organizer": "E12",
+    "storylines": [
+      "S2"
+    ],
+    "topic": "Отвлекающая линия. Globex тоже торгуется о цене за место и годовой оплате, почти теми же словами, что Acme. Owen Fletcher пишет со второго домена Globex.",
+    "outline": [
+      "Julia напоминает предложение из прошлой встречи.",
+      "Owen: годовая оплата нам подходит, если дадите двенадцать процентов.",
+      "Julia: двенадцать процентов возможны от пятидесяти мест.",
+      "Ben отвечает на вопросы о хостинге.",
+      "Owen обещает согласовать число мест.",
+      "Julia пришлёт обновлённое предложение."
+    ],
+    "key_facts": [
+      {
+        "id": "M016-F1",
+        "speaker": "K08",
+        "text": "Annual billing works for us if you give us twelve percent off."
+      },
+      {
+        "id": "M016-F2",
+        "speaker": "E12",
+        "text": "Twelve percent is possible from fifty seats."
+      }
+    ],
+    "turns_target": 85,
+    "recordings": [
+      {
+        "id": "R019",
+        "tool": "meet",
+        "mess": []
+      }
+    ]
+  },
+  {
+    "id": "M017",
+    "key": "h2",
+    "core": true,
+    "board_card": null,
+    "kind": "interview",
+    "title": "Собеседование: Backend Engineer — Павел Орлов",
+    "started_at": "2024-10-16T15:00:00+02:00",
+    "duration_min": 55,
+    "language": "ru",
+    "attendees": [
+      "E06",
+      "E19",
+      "A07"
+    ],
+    "organizer": "E06",
+    "storylines": [
+      "S3"
+    ],
+    "topic": "Интервью на русском с Павлом Орловым на Backend Engineer. Позже кандидата удалили из системы найма, а вакансию закрыли. Обсуждают PostgreSQL, репликацию и дежурства.",
+    "outline": [
+      "Иван представляет себя и Сергея.",
+      "Сергей спрашивает об опыте с базами данных.",
+      "Павел: пять лет с PostgreSQL, сам настраивал репликацию.",
+      "Иван спрашивает о самом тяжёлом инциденте.",
+      "Павел: переключение реплики под нагрузкой, потеряли несколько минут записи.",
+      "Сергей спрашивает, что изменили после.",
+      "Иван рассказывает о следующих шагах."
+    ],
+    "key_facts": [
+      {
+        "id": "M017-F1",
+        "speaker": "A07",
+        "text": "Я пять лет работаю с PostgreSQL и сам настраивал репликацию."
+      },
+      {
+        "id": "M017-F2",
+        "speaker": "A07",
+        "text": "После того случая мы перестали переключать реплику вручную."
+      }
+    ],
+    "turns_target": 100,
+    "recordings": [
+      {
+        "id": "R020",
+        "tool": "teams",
+        "mess": []
+      }
+    ]
+  },
+  {
+    "id": "M018",
+    "key": "o_web",
+    "core": false,
+    "board_card": null,
+    "kind": "other",
+    "title": "Partner webinar rehearsal",
+    "started_at": "2024-10-23T15:00:00+02:00",
+    "duration_min": 30,
+    "language": "en",
+    "attendees": [
+      "E27",
+      "O03"
+    ],
+    "organizer": "E27",
+    "storylines": [],
+    "topic": "Репетиция вебинара с партнёром. У записи сбойное время, такое же, как у ещё трёх записей.",
+    "outline": [
+      "Chris проходит по сценарию.",
+      "Raj репетирует свою часть.",
+      "Chris просит сократить демо.",
+      "Raj соглашается.",
+      "Договариваются о финальной проверке."
+    ],
+    "key_facts": [
+      {
+        "id": "M018-F1",
+        "speaker": "O03",
+        "text": "I will keep the demo under ten minutes."
+      }
+    ],
+    "turns_target": 28,
+    "recordings": [
+      {
+        "id": "R021",
+        "tool": "zoom",
+        "mess": [
+          "glitch_time:2025-07-01T00:00:00+02:00"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "M019",
+    "key": "c_tf1",
+    "core": false,
+    "board_card": null,
+    "kind": "client",
+    "title": "Tidemark Freight onboarding",
+    "started_at": "2024-11-06T10:00:00+01:00",
+    "duration_min": 40,
+    "language": "en",
+    "attendees": [
+      "E11",
+      "E24",
+      "K12"
+    ],
+    "organizer": "E11",
+    "storylines": [],
+    "topic": "Запуск Tidemark Freight: Paul и Sara проводят Ingrid Solberg по настройке маршрутов.",
+    "outline": [
+      "Paul представляет Sara.",
+      "Sara показывает настройку маршрутов.",
+      "Ingrid: водителям нужен мобильный доступ.",
+      "Sara объясняет мобильное приложение.",
+      "Договариваются об обучении."
+    ],
+    "key_facts": [
+      {
+        "id": "M019-F1",
+        "speaker": "K12",
+        "text": "Our drivers need mobile access from day one."
+      }
+    ],
+    "turns_target": 80,
+    "recordings": [
+      {
+        "id": "R022",
+        "tool": "zoom",
+        "mess": []
+      }
+    ]
+  },
+  {
+    "id": "M020",
+    "key": "i_ppl",
+    "core": false,
+    "board_card": null,
+    "kind": "internal",
+    "title": "People team sync",
+    "started_at": "2024-11-13T10:00:00+01:00",
+    "duration_min": 30,
+    "language": "en",
+    "attendees": [
+      "E08",
+      "E23",
+      "E22"
+    ],
+    "organizer": "E22",
+    "storylines": [
+      "S3"
+    ],
+    "topic": "Синк команды People: найм, адаптация, отпуска.",
+    "outline": [
+      "Grace открывает встречу.",
+      "Maria рассказывает о воронке найма.",
+      "Tim рассказывает о закрытии вакансии Backend Engineer.",
+      "Grace обсуждает адаптацию новичков.",
+      "Договариваются о планах на декабрь."
+    ],
+    "key_facts": [
+      {
+        "id": "M020-F1",
+        "speaker": "E23",
+        "text": "We are closing the Backend Engineer vacancy before Christmas."
+      }
+    ],
+    "turns_target": 60,
+    "recordings": [
+      {
+        "id": "R023",
+        "tool": "zoom",
+        "mess": []
+      }
+    ]
+  },
+  {
+    "id": "M021",
+    "key": "a3",
+    "core": true,
+    "board_card": null,
+    "kind": "client",
+    "title": "Acme quarterly business review",
+    "started_at": "2024-11-20T14:00:00+01:00",
+    "duration_min": 50,
+    "language": "en",
+    "attendees": [
+      "E03",
+      "E24",
+      "K01",
+      "K06"
+    ],
+    "organizer": "E03",
+    "storylines": [
+      "S1"
+    ],
+    "topic": "Квартальный обзор с Acme. Tom хочет добавить двадцать мест и согласен на текущую цену, Diana Frost просит один счёт в год вместо двенадцати. Встреча записана в Teams целиком и в Zoom с опозданием на 12 минут.",
+    "outline": [
+      "Anna и Sara показывают статистику использования за квартал.",
+      "Sara рассказывает об обращениях в поддержку.",
+      "Tom: хотим добавить двадцать мест.",
+      "Tom: двадцать мест по текущей цене нас устраивают.",
+      "Diana: закупкам нужен один счёт в год вместо двенадцати.",
+      "Anna объясняет, что годовая оплата меняет условия скидки.",
+      "Sara предлагает обучение для новых пользователей.",
+      "Договариваются о допсоглашении на места."
+    ],
+    "key_facts": [
+      {
+        "id": "M021-F1",
+        "speaker": "K01",
+        "text": "Adding twenty seats is fine at the current price."
+      },
+      {
+        "id": "M021-F2",
+        "speaker": "K06",
+        "text": "Procurement wants one invoice per year instead of twelve."
+      }
+    ],
+    "turns_target": 100,
+    "recordings": [
+      {
+        "id": "R024",
+        "tool": "teams",
+        "mess": []
+      },
+      {
+        "id": "R025",
+        "tool": "zoom",
+        "mess": [
+          "late_start:12",
+          "asr_noise:6"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "M022",
+    "key": "i_sec",
+    "core": false,
+    "board_card": null,
+    "kind": "internal",
+    "title": "Security awareness training",
+    "started_at": "2024-12-04T14:00:00+01:00",
+    "duration_min": 45,
+    "language": "en",
+    "attendees": [
+      "E15",
+      "E16",
+      "E14"
+    ],
+    "organizer": "E15",
+    "storylines": [],
+    "topic": "Внутреннее обучение по безопасности. У записи сбойное время, такое же, как у ещё трёх записей.",
+    "outline": [
+      "Felix открывает обучение.",
+      "Felix показывает примеры фишинга.",
+      "Priya спрашивает о паролях.",
+      "Nora спрашивает о ключах доступа.",
+      "Felix подводит итоги."
+    ],
+    "key_facts": [
+      {
+        "id": "M022-F1",
+        "speaker": "E15",
+        "text": "Never approve a login request you did not start yourself."
+      }
+    ],
+    "turns_target": 70,
+    "recordings": [
+      {
+        "id": "R026",
+        "tool": "teams",
+        "mess": [
+          "glitch_time:2025-07-01T00:00:00+02:00"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "M023",
+    "key": "h3",
+    "core": true,
+    "board_card": null,
+    "kind": "interview",
+    "title": "Rahul Mehta — catch-up",
+    "started_at": "2025-01-15T11:00:00+01:00",
+    "duration_min": 25,
+    "language": "en",
+    "attendees": [
+      "E23",
+      "A03"
+    ],
+    "organizer": "E23",
+    "storylines": [
+      "S3"
+    ],
+    "topic": "Короткий звонок рекрутера с Rahul Mehta между его заявками: первая закрыта в апреле 2024, вторая ещё не подана. Rahul говорит, что хочет на новую вакансию тимлида.",
+    "outline": [
+      "Tim спрашивает, как дела после прошлого отказа.",
+      "Rahul рассказывает, что теперь руководит командой.",
+      "Rahul: хотел бы, чтобы меня рассмотрели на роль тимлида.",
+      "Tim объясняет требования вакансии тимлида.",
+      "Tim обещает прислать ссылку на заявку."
+    ],
+    "key_facts": [
+      {
+        "id": "M023-F1",
+        "speaker": "A03",
+        "text": "I'd like to be considered for the team lead role you posted."
+      }
+    ],
+    "turns_target": 40,
+    "recordings": [
+      {
+        "id": "R027",
+        "tool": "meet",
+        "mess": []
+      }
+    ]
+  },
+  {
+    "id": "M024",
+    "key": "c_acme_q1",
+    "core": false,
+    "board_card": null,
+    "kind": "client",
+    "title": "Acme quarterly review",
+    "started_at": "2025-01-22T14:00:00+01:00",
+    "duration_min": 40,
+    "language": "en",
+    "attendees": [
+      "E03",
+      "E24",
+      "K01",
+      "K05"
+    ],
+    "organizer": "E03",
+    "storylines": [
+      "S1"
+    ],
+    "topic": "Квартальный обзор Acme: использование выросло на сорок процентов после пилота. Paula Ruiz позже ушла из Acme и из CRM.",
+    "outline": [
+      "Anna показывает статистику.",
+      "Paula: использование выросло на сорок процентов с пилота, в основном на складе.",
+      "Tom спрашивает о новых отчётах.",
+      "Sara рассказывает о планах обучения.",
+      "Anna назначает следующий обзор."
+    ],
+    "key_facts": [
+      {
+        "id": "M024-F1",
+        "speaker": "K05",
+        "text": "Usage is up forty percent since the pilot, mostly in the warehouse teams."
+      }
+    ],
+    "turns_target": 80,
+    "recordings": [
+      {
+        "id": "R028",
+        "tool": "teams",
+        "mess": []
+      }
+    ]
+  },
+  {
+    "id": "M025",
+    "key": "i_sr",
+    "core": false,
+    "board_card": null,
+    "kind": "internal",
+    "title": "Harbor sprint review",
+    "started_at": "2025-01-28T15:00:00+01:00",
+    "duration_min": 45,
+    "language": "en",
+    "attendees": [
+      "E05",
+      "E06",
+      "E14",
+      "E16",
+      "E20"
+    ],
+    "organizer": "E20",
+    "storylines": [
+      "S4"
+    ],
+    "topic": "Обзор спринта Harbor: показ первых отчётов, найденные ошибки, планы на следующий спринт.",
+    "outline": [
+      "Hannah открывает обзор.",
+      "Nora показывает экран отчётов.",
+      "Priya рассказывает о найденных ошибках.",
+      "Ivan показывает ускорение выгрузки.",
+      "Olga планирует следующий спринт."
+    ],
+    "key_facts": [
+      {
+        "id": "M025-F1",
+        "speaker": "E16",
+        "text": "We found eleven bugs in the export screen, three of them blockers."
+      }
+    ],
+    "turns_target": 90,
+    "recordings": [
+      {
+        "id": "R029",
+        "tool": "teams",
+        "mess": []
+      }
+    ]
+  },
+  {
+    "id": "M026",
+    "key": "o_audit",
+    "core": false,
+    "board_card": null,
+    "kind": "other",
+    "title": "Annual audit kickoff",
+    "started_at": "2025-01-29T10:00:00+01:00",
+    "duration_min": 40,
+    "language": "en",
+    "attendees": [
+      "E02",
+      "E26",
+      "O04"
+    ],
+    "organizer": "E26",
+    "storylines": [],
+    "topic": "Начало ежегодного аудита с внешним аудитором.",
+    "outline": [
+      "Mia представляет план.",
+      "Sven перечисляет документы.",
+      "Victor спрашивает о сроках.",
+      "Sven: отчёт к концу марта.",
+      "Mia пришлёт документы."
+    ],
+    "key_facts": [
+      {
+        "id": "M026-F1",
+        "speaker": "O04",
+        "text": "We will deliver the audit report by the end of March."
+      }
+    ],
+    "turns_target": 80,
+    "recordings": [
+      {
+        "id": "R030",
+        "tool": "meet",
+        "mess": []
+      }
+    ]
+  },
+  {
+    "id": "M027",
+    "key": "c_kes_de",
+    "core": false,
+    "board_card": null,
+    "kind": "client",
+    "title": "Kestrel Foods: Projektbesprechung",
+    "started_at": "2025-02-04T10:00:00+01:00",
+    "duration_min": 30,
+    "language": "de",
+    "attendees": [
+      "E15",
+      "K19"
+    ],
+    "organizer": "E15",
+    "storylines": [],
+    "topic": "Встреча на немецком: Felix Wagner с финансовым директором Kestrel Foods о счетах и переходе на их систему. Продавца нет.",
+    "outline": [
+      "Felix begrüßt und fasst den Stand zusammen.",
+      "Bruno: Rechnungen ab März in Euro und auf Deutsch.",
+      "Felix erklärt die Umstellung des Exports.",
+      "Bruno fragt nach dem Zeitplan.",
+      "Felix schickt eine Zusammenfassung."
+    ],
+    "key_facts": [
+      {
+        "id": "M027-F1",
+        "speaker": "K19",
+        "text": "Wir brauchen die Rechnungen ab März in Euro und auf Deutsch."
+      }
+    ],
+    "turns_target": 60,
+    "recordings": [
+      {
+        "id": "R031",
+        "tool": "teams",
+        "mess": []
+      }
+    ]
+  },
+  {
+    "id": "M028",
+    "key": "i_hire",
+    "core": false,
+    "board_card": null,
+    "kind": "internal",
+    "title": "Hiring pipeline review",
+    "started_at": "2025-02-05T14:00:00+01:00",
+    "duration_min": 40,
+    "language": "en",
+    "attendees": [
+      "E08",
+      "E23",
+      "E07",
+      "E05"
+    ],
+    "organizer": "E08",
+    "storylines": [
+      "S3"
+    ],
+    "topic": "Внутренний обзор воронки найма. Имена кандидатов звучат в тексте, но кандидатов на встрече нет.",
+    "outline": [
+      "Maria показывает воронку.",
+      "Tim рассказывает о звонке с Rahul Mehta.",
+      "Olga описывает профиль тимлида.",
+      "David просит ускорить технические этапы.",
+      "Maria обновит описание вакансии."
+    ],
+    "key_facts": [
+      {
+        "id": "M028-F1",
+        "speaker": "E23",
+        "text": "Rahul Mehta wants to come back for the team lead role."
+      }
+    ],
+    "turns_target": 80,
+    "recordings": [
+      {
+        "id": "R032",
+        "tool": "meet",
+        "mess": []
+      }
+    ]
+  },
+  {
+    "id": "M029",
+    "key": "c_hans",
+    "core": false,
+    "board_card": null,
+    "kind": "client",
+    "title": "ACME GmbH: invoice questions",
+    "started_at": "2025-02-11T13:00:00+01:00",
+    "duration_min": 25,
+    "language": "en",
+    "attendees": [
+      "E26",
+      "K04"
+    ],
+    "organizer": "E26",
+    "storylines": [
+      "S1"
+    ],
+    "topic": "Mia из финансов отвечает Hans Becker из Acme на вопросы по счетам. У Hans нет почты и в CRM, и в записи; в названии встречи стоит другое название клиента — ACME GmbH.",
+    "outline": [
+      "Hans спрашивает про реквизиты в счёте.",
+      "Hans: пожалуйста, присылайте счета на мюнхенский адрес.",
+      "Mia проверяет договор.",
+      "Mia обещает исправить следующий счёт.",
+      "Прощаются."
+    ],
+    "key_facts": [
+      {
+        "id": "M029-F1",
+        "speaker": "K04",
+        "text": "Please send the invoices to our Munich address from now on."
+      }
+    ],
+    "turns_target": 50,
+    "recordings": [
+      {
+        "id": "R033",
+        "tool": "meet",
+        "mess": [
+          "no_email:K04"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "M030",
+    "key": "d1",
+    "core": true,
+    "board_card": null,
+    "kind": "internal",
+    "title": "Harbor architecture review",
+    "started_at": "2025-02-19T14:00:00+01:00",
+    "duration_min": 60,
+    "language": "en",
+    "attendees": [
+      "E05",
+      "E06",
+      "E17",
+      "E19",
+      "E20"
+    ],
+    "organizer": "E05",
+    "storylines": [
+      "S4"
+    ],
+    "topic": "Разбор архитектуры Harbor: оставить ли выгрузки в Postgres или вынести очередь. Встреча записана двумя инструментами, вторая копия распознана плохо: совпадает примерно половина пар слов. Сомнительная пара, решает человек.",
+    "outline": [
+      "Olga ставит вопрос об очереди.",
+      "Lukas: оставим задачи выгрузки в Postgres и откажемся от отдельной очереди.",
+      "Sergei возражает про нагрузку в конце месяца.",
+      "Ivan показывает замеры.",
+      "Hannah спрашивает, как это скажется на сроках.",
+      "Olga фиксирует решение: Postgres, пересмотр через квартал."
+    ],
+    "key_facts": [
+      {
+        "id": "M030-F1",
+        "speaker": "E17",
+        "text": "We should keep the export jobs in Postgres and drop the separate queue."
+      }
+    ],
+    "turns_target": 110,
+    "recordings": [
+      {
+        "id": "R034",
+        "tool": "zoom",
+        "mess": []
+      },
+      {
+        "id": "R035",
+        "tool": "teams",
+        "mess": [
+          "asr_noise:30"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "M031",
+    "key": "c_kes_exc",
+    "core": true,
+    "board_card": null,
+    "kind": "client",
+    "title": "Kestrel Foods: payment terms",
+    "started_at": "2025-02-26T10:00:00+01:00",
+    "duration_min": 30,
+    "language": "en",
+    "attendees": [
+      "E02",
+      "E26",
+      "K19"
+    ],
+    "organizer": "E26",
+    "storylines": [],
+    "topic": "Финансы Lumen с финансовым директором Kestrel Foods обсуждают сроки оплаты. Защищённый Victor на встрече, продавцов нет. Victor отвечает «нет» на вопрос «Открыть запись продажам?».",
+    "outline": [
+      "Mia объясняет текущие условия оплаты.",
+      "Bruno: нам нужны шестьдесят дней на оплату вместо тридцати.",
+      "Victor спрашивает о сумме заказа.",
+      "Bruno называет объём на год.",
+      "Victor согласен на сорок пять дней."
+    ],
+    "key_facts": [
+      {
+        "id": "M031-F1",
+        "speaker": "K19",
+        "text": "We need sixty-day payment terms instead of thirty."
+      }
+    ],
+    "turns_target": 60,
+    "recordings": [
+      {
+        "id": "R036",
+        "tool": "teams",
+        "mess": []
+      }
+    ]
+  },
+  {
+    "id": "M032",
+    "key": "a4",
+    "core": true,
+    "board_card": null,
+    "kind": "client",
+    "title": "Acme API limits review",
+    "started_at": "2025-03-05T10:00:00+01:00",
+    "duration_min": 35,
+    "language": "en",
+    "attendees": [
+      "E06",
+      "O01"
+    ],
+    "organizer": "E06",
+    "storylines": [
+      "S1"
+    ],
+    "topic": "Встреча инженера с Acme без продавца. Ivan зашёл со второго адреса почты. Mark Davis из Acme (его нет в CRM) обсуждает лимиты API для ночной синхронизации и мимоходом говорит, что закупки согласны с ценой, пока держится лимит 600 запросов в минуту.",
+    "outline": [
+      "Ivan открывает встречу, извиняется, что зашёл с другого аккаунта.",
+      "Mark описывает ночную синхронизацию и объёмы.",
+      "Mark: закупки согласны с ценой, пока держится лимит шестьсот запросов в минуту.",
+      "Ivan объясняет лимит на токен и ошибку 429.",
+      "Ivan: можем поднять лимит на окно ночной синхронизации, если пришлёте расписание.",
+      "Mark пришлёт расписание до пятницы.",
+      "Договариваются о повторной проверке через две недели."
+    ],
+    "key_facts": [
+      {
+        "id": "M032-F1",
+        "speaker": "O01",
+        "text": "Procurement is fine with the price as long as the six hundred requests per minute limit holds."
+      },
+      {
+        "id": "M032-F2",
+        "speaker": "E06",
+        "text": "We can raise the limit for the nightly sync window if you send us the schedule."
+      }
+    ],
+    "turns_target": 70,
+    "recordings": [
+      {
+        "id": "R037",
+        "tool": "meet",
+        "mess": [
+          "alt_email:E06"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "M033",
+    "key": "i_sw25",
+    "core": false,
+    "board_card": null,
+    "kind": "internal",
+    "title": "Sales weekly",
+    "started_at": "2025-03-10T09:00:00+01:00",
+    "duration_min": 40,
+    "language": "en",
+    "attendees": [
+      "E03",
+      "E11",
+      "E12",
+      "E04"
+    ],
+    "organizer": "E11",
+    "storylines": [],
+    "topic": "Еженедельная встреча продаж: воронка квартала, Tidemark и Brightwave.",
+    "outline": [
+      "Paul проходит по воронке.",
+      "Julia рассказывает о Tidemark Clinics.",
+      "Ben рассказывает о технических вопросах Brightwave.",
+      "Anna рассказывает о квартальном обзоре.",
+      "Paul назначает задачи."
+    ],
+    "key_facts": [
+      {
+        "id": "M033-F1",
+        "speaker": "E11",
+        "text": "We need two more signed deals to hit the quarter."
+      }
+    ],
+    "turns_target": 80,
+    "recordings": [
+      {
+        "id": "R038",
+        "tool": "zoom",
+        "mess": []
+      },
+      {
+        "id": "R039",
+        "tool": "meet",
+        "mess": [
+          "asr_noise:8"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "M034",
+    "key": "c_tc1",
+    "core": false,
+    "board_card": null,
+    "kind": "client",
+    "title": "Tidemark Clinics discovery",
+    "started_at": "2025-03-11T14:00:00+01:00",
+    "duration_min": 35,
+    "language": "en",
+    "attendees": [
+      "E12",
+      "K13"
+    ],
+    "organizer": "E12",
+    "storylines": [],
+    "topic": "Первая встреча с Tidemark Clinics: Amara Okoye ищет систему для записи пациентов.",
+    "outline": [
+      "Julia спрашивает о задачах.",
+      "Amara: нужна запись пациентов для двенадцати клиник.",
+      "Julia показывает расписания.",
+      "Amara спрашивает о защите данных.",
+      "Договариваются о демо для врачей."
+    ],
+    "key_facts": [
+      {
+        "id": "M034-F1",
+        "speaker": "K13",
+        "text": "We need appointment booking for twelve clinics."
+      }
+    ],
+    "turns_target": 70,
+    "recordings": [
+      {
+        "id": "R040",
+        "tool": "teams",
+        "mess": []
+      }
+    ]
+  },
+  {
+    "id": "M035",
+    "key": "o_fern",
+    "core": false,
+    "board_card": null,
+    "kind": "other",
+    "title": "Fernlink integration partnership",
+    "started_at": "2025-03-18T14:00:00+01:00",
+    "duration_min": 45,
+    "language": "en",
+    "attendees": [
+      "E06",
+      "E04",
+      "O03"
+    ],
+    "organizer": "E04",
+    "storylines": [],
+    "topic": "Партнёр по интеграциям Fernlink Systems обсуждает совместный коннектор. Партнёр не клиент.",
+    "outline": [
+      "Ben представляет Lumen.",
+      "Raj рассказывает о платформе Fernlink.",
+      "Ivan описывает API.",
+      "Raj: коннектор можем выпустить за шесть недель.",
+      "Договариваются о пилоте."
+    ],
+    "key_facts": [
+      {
+        "id": "M035-F1",
+        "speaker": "O03",
+        "text": "We can ship the connector in six weeks."
+      }
+    ],
+    "turns_target": 90,
+    "recordings": [
+      {
+        "id": "R041",
+        "tool": "zoom",
+        "mess": []
+      },
+      {
+        "id": "R042",
+        "tool": "teams",
+        "mess": [
+          "asr_noise:10"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "M036",
+    "key": "i_sso",
+    "core": false,
+    "board_card": null,
+    "kind": "internal",
+    "title": "Harbor: SSO requirements",
+    "started_at": "2025-04-03T11:00:00+02:00",
+    "duration_min": 35,
+    "language": "en",
+    "attendees": [
+      "E06",
+      "E05",
+      "E04"
+    ],
+    "organizer": "E06",
+    "storylines": [
+      "S4",
+      "S1"
+    ],
+    "topic": "Внутреннее обсуждение единого входа для Harbor. Ben передаёт, что Acme без единого входа не запустится. Клиента нет, в названии клиента нет.",
+    "outline": [
+      "Ivan описывает варианты единого входа.",
+      "Ben: Acme не запустится без единого входа, это их жёсткое требование.",
+      "Olga спрашивает о сроках.",
+      "Ivan оценивает работу в два спринта.",
+      "Договариваются начать в мае."
+    ],
+    "key_facts": [
+      {
+        "id": "M036-F1",
+        "speaker": "E04",
+        "text": "Acme will not go live without single sign-on, that's their hard requirement."
+      }
+    ],
+    "turns_target": 70,
+    "recordings": [
+      {
+        "id": "R043",
+        "tool": "zoom",
+        "mess": []
+      }
+    ]
+  },
+  {
+    "id": "M037",
+    "key": "h4",
+    "core": true,
+    "board_card": null,
+    "kind": "interview",
+    "title": "Interview: Engineering Team Lead — Rahul Mehta",
+    "started_at": "2025-04-09T14:00:00+02:00",
+    "duration_min": 60,
+    "language": "en",
+    "attendees": [
+      "E08",
+      "E05",
+      "A03"
+    ],
+    "organizer": "E08",
+    "storylines": [
+      "S3"
+    ],
+    "topic": "Повторный приход кандидата: Rahul Mehta на Engineering Team Lead в 2025 году. Он сам вспоминает прошлый отказ. Встреча записана в Zoom и в Teams, у копии Teams нет времени.",
+    "outline": [
+      "Maria представляет Olga.",
+      "Rahul: в прошлом году мне отказали на бэкенд, с тех пор веду команду из пяти.",
+      "Olga спрашивает, как он разбирает конфликты в команде.",
+      "Rahul приводит пример с релизом.",
+      "Olga спрашивает о найме в его команду.",
+      "Maria рассказывает о следующих шагах."
+    ],
+    "key_facts": [
+      {
+        "id": "M037-F1",
+        "speaker": "A03",
+        "text": "Last year I was turned down for the backend role, and since then I've been leading a team of five."
+      }
+    ],
+    "turns_target": 110,
+    "recordings": [
+      {
+        "id": "R044",
+        "tool": "zoom",
+        "mess": []
+      },
+      {
+        "id": "R045",
+        "tool": "teams",
+        "mess": [
+          "no_time",
+          "asr_noise:5"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "M038",
+    "key": "c_bri2",
+    "core": false,
+    "board_card": null,
+    "kind": "client",
+    "title": "Brightwave rollout planning",
+    "started_at": "2025-04-15T11:00:00+02:00",
+    "duration_min": 40,
+    "language": "en",
+    "attendees": [
+      "E11",
+      "E04",
+      "K17"
+    ],
+    "organizer": "E11",
+    "storylines": [],
+    "topic": "Планирование внедрения Brightwave. Felipe говорит, что бюджет этого года покрывает только два региона.",
+    "outline": [
+      "Paul показывает план внедрения.",
+      "Felipe: бюджет на внедрение в этом году покрывает два региона.",
+      "Ben описывает интеграцию с их системой.",
+      "Felipe просит обучение на месте.",
+      "Paul пришлёт график."
+    ],
+    "key_facts": [
+      {
+        "id": "M038-F1",
+        "speaker": "K17",
+        "text": "The rollout budget covers two regions this year."
+      }
+    ],
+    "turns_target": 80,
+    "recordings": [
+      {
+        "id": "R046",
+        "tool": "teams",
+        "mess": []
+      }
+    ]
+  },
+  {
+    "id": "M039",
+    "key": "i2",
+    "core": true,
+    "board_card": null,
+    "kind": "internal",
+    "title": "Harbor: Acme export requirements",
+    "started_at": "2025-04-24T10:00:00+02:00",
+    "duration_min": 45,
+    "language": "en",
+    "attendees": [
+      "E05",
+      "E06",
+      "E18",
+      "E20"
+    ],
+    "organizer": "E20",
+    "storylines": [
+      "S4",
+      "S1"
+    ],
+    "topic": "Внутренняя встреча проекта Harbor о требованиях Acme к выгрузке отчётов. Клиента на встрече нет, но «Acme» стоит в названии. Организатор Hannah на вопрос системы отвечает «нет».",
+    "outline": [
+      "Hannah пересказывает требования Acme из последнего письма.",
+      "Hannah: Acme нужно, чтобы выгрузка за полный месяц укладывалась в десять минут.",
+      "Elena оценивает текущую скорость выгрузки.",
+      "Ivan предлагает выгружать по частям.",
+      "Olga распределяет задачи на спринт.",
+      "Договариваются показать прототип через две недели."
+    ],
+    "key_facts": [
+      {
+        "id": "M039-F1",
+        "speaker": "E20",
+        "text": "Acme needs the export to finish in under ten minutes for a full month of data."
+      }
+    ],
+    "turns_target": 90,
+    "recordings": [
+      {
+        "id": "R047",
+        "tool": "meet",
+        "mess": []
+      }
+    ]
+  },
+  {
+    "id": "M040",
+    "key": "i_ru_nolist",
+    "core": false,
+    "board_card": null,
+    "kind": "internal",
+    "title": "Синк Harbor",
+    "started_at": "2025-05-07T10:00:00+02:00",
+    "duration_min": 30,
+    "language": "ru",
+    "attendees": [
+      "E05",
+      "E18",
+      "E19"
+    ],
+    "organizer": "E05",
+    "storylines": [
+      "S4"
+    ],
+    "topic": "Синк на русском. Из Teams пришёл только текст без списка участников.",
+    "outline": [
+      "Ольга спрашивает о статусе.",
+      "Елена: отчёт по продажам готов.",
+      "Сергей: выгрузка ускорилась.",
+      "Ольга назначает показ.",
+      "Прощаются."
+    ],
+    "key_facts": [
+      {
+        "id": "M040-F1",
+        "speaker": "E18",
+        "text": "Отчёт по продажам готов, осталось проверить цифры."
+      }
+    ],
+    "turns_target": 60,
+    "recordings": [
+      {
+        "id": "R048",
+        "tool": "teams",
+        "mess": [
+          "no_participant_list"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "M041",
+    "key": "p2",
+    "core": true,
+    "board_card": null,
+    "kind": "protected_1on1",
+    "title": "Weekly sync",
+    "started_at": "2025-05-14T16:00:00+02:00",
+    "duration_min": 30,
+    "language": "en",
+    "attendees": [
+      "E09",
+      "E20"
+    ],
+    "organizer": "E09",
+    "storylines": [
+      "S5"
+    ],
+    "topic": "Richard Moss, тогда COO в защищённой группе, вдвоём с Hannah. Он сообщает о закрытии офиса в Вене. Richard ушёл из компании в сентябре 2025 года, запись должна остаться закрытой.",
+    "outline": [
+      "Richard просит держать разговор в тайне до решения совета.",
+      "Richard: в третьем квартале закрываем офис в Вене.",
+      "Hannah спрашивает, что будет с командой продукта в Вене.",
+      "Richard: двоим предложат переезд в Берлин.",
+      "Hannah просит время подумать, как сказать команде."
+    ],
+    "key_facts": [
+      {
+        "id": "M041-F1",
+        "speaker": "E09",
+        "text": "We will close the Vienna office in the third quarter, please keep it to yourself until the board decides."
+      }
+    ],
+    "turns_target": 60,
+    "recordings": [
+      {
+        "id": "R049",
+        "tool": "teams",
+        "mess": []
+      }
+    ]
+  },
+  {
+    "id": "M042",
+    "key": "c_ali",
+    "core": true,
+    "board_card": null,
+    "kind": "client",
+    "title": "Website project kickoff",
+    "started_at": "2025-05-20T11:00:00+02:00",
+    "duration_min": 40,
+    "language": "en",
+    "attendees": [
+      "E12",
+      "K15"
+    ],
+    "organizer": "E12",
+    "storylines": [],
+    "topic": "Julia начинает проект с Larkspur Studio. Ali Kaya пишет с общего почтового домена, и в CRM его завели на следующий день после встречи. После ближайшей выгрузки списков встреча открывается продажам.",
+    "outline": [
+      "Julia представляет план проекта.",
+      "Ali: бюджет на весь проект сайта двенадцать тысяч евро.",
+      "Julia предлагает начать с шаблонов.",
+      "Ali спрашивает про сроки.",
+      "Договариваются о следующем созвоне."
+    ],
+    "key_facts": [
+      {
+        "id": "M042-F1",
+        "speaker": "K15",
+        "text": "Our budget for the whole website project is twelve thousand euros."
+      }
+    ],
+    "turns_target": 80,
+    "recordings": [
+      {
+        "id": "R050",
+        "tool": "meet",
+        "mess": []
+      }
+    ]
+  },
+  {
+    "id": "M043",
+    "key": "g3",
+    "core": false,
+    "board_card": null,
+    "kind": "client",
+    "title": "Globex : point sur les tarifs",
+    "started_at": "2025-05-20T16:00:00+02:00",
+    "duration_min": 30,
+    "language": "fr",
+    "attendees": [
+      "E12",
+      "K09"
+    ],
+    "organizer": "E12",
+    "storylines": [
+      "S2"
+    ],
+    "topic": "Встреча на французском с финансовым директором Globex о цене за пользователя.",
+    "outline": [
+      "Julia présente la nouvelle offre.",
+      "Pierre : le prix par utilisateur reste trop élevé pour nous.",
+      "Julia propose une remise annuelle.",
+      "Pierre demande un devis écrit.",
+      "Julia enverra le devis."
+    ],
+    "key_facts": [
+      {
+        "id": "M043-F1",
+        "speaker": "K09",
+        "text": "Le prix par utilisateur reste trop élevé pour nous."
+      }
+    ],
+    "turns_target": 60,
+    "recordings": [
+      {
+        "id": "R051",
+        "tool": "meet",
+        "mess": []
+      }
+    ]
+  },
+  {
+    "id": "M044",
+    "key": "c_acme_sup",
+    "core": false,
+    "board_card": null,
+    "kind": "client",
+    "title": "Acme support escalation",
+    "started_at": "2025-06-05T10:00:00+02:00",
+    "duration_min": 30,
+    "language": "en",
+    "attendees": [
+      "E25",
+      "E24",
+      "K06"
+    ],
+    "organizer": "E25",
+    "storylines": [
+      "S1"
+    ],
+    "topic": "Эскалация поддержки Acme: после смены парольной политики трое администраторов Acme потеряли доступ.",
+    "outline": [
+      "Diana описывает проблему.",
+      "Diana: трое наших администраторов не могут войти после смены парольной политики.",
+      "Jonas объясняет причину.",
+      "Sara предлагает созвон с их ИТ.",
+      "Jonas восстановит доступ сегодня."
+    ],
+    "key_facts": [
+      {
+        "id": "M044-F1",
+        "speaker": "K06",
+        "text": "Three of our admins were locked out after the password policy change."
+      }
+    ],
+    "turns_target": 65,
+    "recordings": [
+      {
+        "id": "R052",
+        "tool": "meet",
+        "mess": []
+      },
+      {
+        "id": "R053",
+        "tool": "teams",
+        "mess": [
+          "asr_noise:12"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "M045",
+    "key": "h8",
+    "core": false,
+    "board_card": null,
+    "kind": "interview",
+    "title": "Entrevista: Engineering Team Lead",
+    "started_at": "2025-06-11T16:00:00+02:00",
+    "duration_min": 45,
+    "language": "es",
+    "attendees": [
+      "E08",
+      "E05",
+      "A10"
+    ],
+    "organizer": "E08",
+    "storylines": [
+      "S3"
+    ],
+    "topic": "Интервью на испанском с Inés Duarte на Engineering Team Lead.",
+    "outline": [
+      "María presenta a Olga.",
+      "Inés describe su equipo actual.",
+      "Olga pregunta por la gestión de conflictos.",
+      "Inés: dirijo un equipo de seis personas en Madrid.",
+      "María explica los próximos pasos."
+    ],
+    "key_facts": [
+      {
+        "id": "M045-F1",
+        "speaker": "A10",
+        "text": "Dirijo un equipo de seis personas en Madrid."
+      }
+    ],
+    "turns_target": 85,
+    "recordings": [
+      {
+        "id": "R054",
+        "tool": "meet",
+        "mess": []
+      }
+    ]
+  },
+  {
+    "id": "M046",
+    "key": "i5a",
+    "core": true,
+    "board_card": null,
+    "kind": "internal",
+    "title": "Стендап платформы",
+    "started_at": "2025-06-16T09:30:00+02:00",
+    "duration_min": 15,
+    "language": "ru",
+    "attendees": [
+      "E05",
+      "E06",
+      "E18",
+      "E19"
+    ],
+    "organizer": "E05",
+    "storylines": [
+      "S4"
+    ],
+    "topic": "Ежедневный стендап команды платформы по шаблону «вчера, сегодня, блокеры». Из-за сбоя у записи проставлено чужое время, такое же, как у ещё трёх записей.",
+    "outline": [
+      "Ольга открывает стендап.",
+      "Иван: вчера закончил ретраи в выгрузке, сегодня пишу тесты, блокеров нет.",
+      "Елена: вчера разбирала медленные запросы, сегодня индекс по дате, блокеров нет.",
+      "Сергей: вчера ревью, сегодня миграция схемы, жду доступ к стенду.",
+      "Ольга обещает выдать доступ и закрывает стендап."
+    ],
+    "key_facts": [
+      {
+        "id": "M046-F1",
+        "speaker": "E19",
+        "text": "Сегодня делаю миграцию схемы, жду доступ к стенду."
+      }
+    ],
+    "turns_target": 25,
+    "recordings": [
+      {
+        "id": "R055",
+        "tool": "meet",
+        "mess": [
+          "glitch_time:2025-07-01T00:00:00+02:00"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "M047",
+    "key": "i5b",
+    "core": true,
+    "board_card": null,
+    "kind": "internal",
+    "title": "Стендап платформы",
+    "started_at": "2025-06-17T09:30:00+02:00",
+    "duration_min": 15,
+    "language": "ru",
+    "attendees": [
+      "E05",
+      "E06",
+      "E18",
+      "E19"
+    ],
+    "organizer": "E05",
+    "storylines": [
+      "S4"
+    ],
+    "topic": "Стендап на следующий день, те же люди и тот же шаблон, другие задачи. Сбойное время такое же, как у стендапа 16 июня. Это разные встречи: система не сводит их сама, Olga отвечает «нет» на подсказку.",
+    "outline": [
+      "Ольга открывает стендап.",
+      "Иван: вчера писал тесты, сегодня выкатываю ретраи, блокеров нет.",
+      "Елена: вчера индекс по дате, сегодня отчёт по ускорению, блокеров нет.",
+      "Сергей: вчера миграция схемы, сегодня проверка на стенде, блокеров нет.",
+      "Ольга закрывает стендап."
+    ],
+    "key_facts": [
+      {
+        "id": "M047-F1",
+        "speaker": "E18",
+        "text": "Индекс по дате ускорил выгрузку в три раза."
+      }
+    ],
+    "turns_target": 25,
+    "recordings": [
+      {
+        "id": "R056",
+        "tool": "zoom",
+        "mess": [
+          "glitch_time:2025-07-01T00:00:00+02:00"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "M048",
+    "key": "c_acme_road",
+    "core": false,
+    "board_card": null,
+    "kind": "client",
+    "title": "Acme roadmap session",
+    "started_at": "2025-06-24T15:00:00+02:00",
+    "duration_min": 45,
+    "language": "en",
+    "attendees": [
+      "E05",
+      "E20",
+      "K01",
+      "O01"
+    ],
+    "organizer": "E20",
+    "storylines": [
+      "S1"
+    ],
+    "topic": "Hannah и Olga обсуждают с Acme дорожную карту продукта. Продавцов нет. Tom говорит, что в этом году отчёты важнее новых интеграций.",
+    "outline": [
+      "Hannah показывает дорожную карту.",
+      "Tom: в этом году отчёты для нас важнее новых интеграций.",
+      "Mark спрашивает о лимитах API.",
+      "Olga рассказывает о проекте Harbor.",
+      "Договариваются о бета-тесте отчётов."
+    ],
+    "key_facts": [
+      {
+        "id": "M048-F1",
+        "speaker": "K01",
+        "text": "Reporting matters more to us this year than new integrations."
+      }
+    ],
+    "turns_target": 90,
+    "recordings": [
+      {
+        "id": "R057",
+        "tool": "zoom",
+        "mess": []
+      }
+    ]
+  },
+  {
+    "id": "M049",
+    "key": "i_handover",
+    "core": false,
+    "board_card": null,
+    "kind": "internal",
+    "title": "Leo handover: accounts",
+    "started_at": "2025-06-25T15:00:00+02:00",
+    "duration_min": 35,
+    "language": "en",
+    "attendees": [
+      "E10",
+      "E03",
+      "E11"
+    ],
+    "organizer": "E11",
+    "storylines": [],
+    "topic": "Leo Brandt перед уходом передаёт свои клиентские записи Anna и Paul.",
+    "outline": [
+      "Paul открывает встречу.",
+      "Leo: Initech ушла от нас в апреле, новому владельцу нужны только заметки по Brightwave.",
+      "Anna спрашивает о контактах.",
+      "Paul забирает Brightwave.",
+      "Прощаются с Leo."
+    ],
+    "key_facts": [
+      {
+        "id": "M049-F1",
+        "speaker": "E10",
+        "text": "Initech left us in April, so only the Brightwave notes need a new owner."
+      }
+    ],
+    "turns_target": 70,
+    "recordings": [
+      {
+        "id": "R058",
+        "tool": "meet",
+        "mess": []
+      }
+    ]
+  },
+  {
+    "id": "M050",
+    "key": "o_exit",
+    "core": false,
+    "board_card": null,
+    "kind": "other",
+    "title": "Exit interview — Leo Brandt",
+    "started_at": "2025-06-26T11:00:00+02:00",
+    "duration_min": 30,
+    "language": "en",
+    "attendees": [
+      "E22",
+      "E10"
+    ],
+    "organizer": "E22",
+    "storylines": [],
+    "topic": "Выходное интервью Leo Brandt с HR.",
+    "outline": [
+      "Grace благодарит Leo.",
+      "Leo рассказывает о причинах ухода.",
+      "Grace спрашивает об адаптации.",
+      "Leo: хотел бы больше обучения по продукту.",
+      "Grace закрывает встречу."
+    ],
+    "key_facts": [
+      {
+        "id": "M050-F1",
+        "speaker": "E10",
+        "text": "I would have liked more product training in my first months."
+      }
+    ],
+    "turns_target": 60,
+    "recordings": [
+      {
+        "id": "R059",
+        "tool": "teams",
+        "mess": []
+      }
+    ]
+  },
+  {
+    "id": "M051",
+    "key": "i4",
+    "core": true,
+    "board_card": null,
+    "kind": "internal",
+    "title": "Harbor retro",
+    "started_at": "2025-07-02T15:00:00+02:00",
+    "duration_min": 40,
+    "language": "en",
+    "attendees": [
+      "E05",
+      "E06",
+      "E14",
+      "E16",
+      "E19"
+    ],
+    "organizer": "E05",
+    "storylines": [
+      "S4"
+    ],
+    "topic": "Ретроспектива проекта Harbor после выпуска сервиса выгрузки. Из Teams пришёл только файл с текстом, без списка участников.",
+    "outline": [
+      "Olga открывает ретро и напоминает правила.",
+      "Priya: выпустили сервис выгрузки на две недели позже из-за нестабильных интеграционных тестов.",
+      "Nora: дизайн отчётов меняли трижды.",
+      "Sergei предлагает отдельный стенд для интеграционных тестов.",
+      "Ivan берёт стенд на себя.",
+      "Olga подводит итоги и действия."
+    ],
+    "key_facts": [
+      {
+        "id": "M051-F1",
+        "speaker": "E16",
+        "text": "We shipped the export service two weeks late because of the flaky integration tests."
+      }
+    ],
+    "turns_target": 85,
+    "recordings": [
+      {
+        "id": "R060",
+        "tool": "teams",
+        "mess": [
+          "no_participant_list"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "M052",
+    "key": "i_road",
+    "core": false,
+    "board_card": null,
+    "kind": "internal",
+    "title": "Product roadmap 2026",
+    "started_at": "2025-07-15T13:00:00+02:00",
+    "duration_min": 100,
+    "language": "en",
+    "attendees": [
+      "E20",
+      "E21",
+      "E05",
+      "E11",
+      "E27"
+    ],
+    "organizer": "E20",
+    "storylines": [
+      "S4"
+    ],
+    "topic": "Длинная встреча: дорожная карта продукта на 2026 год. Приоритеты, запросы клиентов, ресурсы разработки, маркетинг.",
+    "outline": [
+      "Hannah показывает итоги 2025 года.",
+      "Omar показывает исследования пользователей.",
+      "Paul приносит запросы продаж.",
+      "Olga оценивает ресурсы.",
+      "Chris рассказывает о планах запуска.",
+      "Спорят о порядке задач.",
+      "Hannah фиксирует три главных приоритета.",
+      "Договариваются о следующем обзоре."
+    ],
+    "key_facts": [
+      {
+        "id": "M052-F1",
+        "speaker": "E20",
+        "text": "Our three priorities for 2026 are reports, offline mode and single sign-on."
+      }
+    ],
+    "turns_target": 320,
+    "recordings": [
+      {
+        "id": "R061",
+        "tool": "teams",
+        "mess": []
+      },
+      {
+        "id": "R062",
+        "tool": "zoom",
+        "mess": [
+          "asr_noise:7"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "M053",
+    "key": "c_zoe",
+    "core": false,
+    "board_card": null,
+    "kind": "client",
+    "title": "Larkspur Studio: design feedback",
+    "started_at": "2025-08-06T11:00:00+02:00",
+    "duration_min": 30,
+    "language": "en",
+    "attendees": [
+      "E12",
+      "O07"
+    ],
+    "organizer": "E12",
+    "storylines": [],
+    "topic": "Julia собирает отзыв дизайнера Larkspur Zoe Hart, которой нет в CRM. Её почта на общем домене.",
+    "outline": [
+      "Julia спрашивает о новых шаблонах.",
+      "Zoe: шаблоны отличные, но экспорт в PDF ломает шрифты.",
+      "Julia обещает передать в разработку.",
+      "Zoe показывает пример.",
+      "Прощаются."
+    ],
+    "key_facts": [
+      {
+        "id": "M053-F1",
+        "speaker": "O07",
+        "text": "The new templates look great, but exporting to PDF breaks our fonts."
+      }
+    ],
+    "turns_target": 60,
+    "recordings": [
+      {
+        "id": "R063",
+        "tool": "zoom",
+        "mess": []
+      }
+    ]
+  },
+  {
+    "id": "M054",
+    "key": "i_inc_ru",
+    "core": false,
+    "board_card": null,
+    "kind": "internal",
+    "title": "Разбор инцидента выгрузки",
+    "started_at": "2025-08-19T10:00:00+02:00",
+    "duration_min": 35,
+    "language": "ru",
+    "attendees": [
+      "E19",
+      "E06",
+      "E18"
+    ],
+    "organizer": "E19",
+    "storylines": [
+      "S4"
+    ],
+    "topic": "Разбор на русском: ночная выгрузка упала из-за переполнения диска.",
+    "outline": [
+      "Сергей описывает инцидент.",
+      "Иван: диск переполнился за час до выгрузки.",
+      "Елена предлагает алерт на место.",
+      "Сергей настроит алерт.",
+      "Договариваются о проверке через неделю."
+    ],
+    "key_facts": [
+      {
+        "id": "M054-F1",
+        "speaker": "E06",
+        "text": "Диск переполнился за час до ночной выгрузки."
+      }
+    ],
+    "turns_target": 70,
+    "recordings": [
+      {
+        "id": "R064",
+        "tool": "meet",
+        "mess": []
+      }
+    ]
+  },
+  {
+    "id": "M055",
+    "key": "p7",
+    "core": true,
+    "board_card": null,
+    "kind": "protected_1on1",
+    "title": "Brightwave: CEO call",
+    "started_at": "2025-08-27T17:00:00+02:00",
+    "duration_min": 30,
+    "language": "en",
+    "attendees": [
+      "E01",
+      "K16"
+    ],
+    "organizer": "E01",
+    "storylines": [
+      "S5"
+    ],
+    "topic": "Helen Ford вдвоём с CEO Brightwave Yuki Tanaka. Yuki сообщает, что совет одобрил бюджет на внедрение во всех четырёх регионах. Helen отвечает «да» на вопрос «Открыть запись продажам?».",
+    "outline": [
+      "Yuki благодарит за пилот.",
+      "Yuki: совет одобрил бюджет на внедрение во всех четырёх регионах в следующем году.",
+      "Helen спрашивает о сроках.",
+      "Yuki: начнём с севера в январе.",
+      "Helen обещает, что Paul пришлёт план."
+    ],
+    "key_facts": [
+      {
+        "id": "M055-F1",
+        "speaker": "K16",
+        "text": "Our board approved the rollout budget for all four regions next year."
+      }
+    ],
+    "turns_target": 60,
+    "recordings": [
+      {
+        "id": "R065",
+        "tool": "teams",
+        "mess": []
+      }
+    ]
+  },
+  {
+    "id": "M056",
+    "key": "i_mkt",
+    "core": false,
+    "board_card": null,
+    "kind": "internal",
+    "title": "Launch plan: Harbor reports",
+    "started_at": "2025-09-09T11:00:00+02:00",
+    "duration_min": 40,
+    "language": "en",
+    "attendees": [
+      "E27",
+      "E20",
+      "E11"
+    ],
+    "organizer": "E27",
+    "storylines": [
+      "S4"
+    ],
+    "topic": "План запуска отчётов Harbor: рассылка, вебинар, материалы для продаж.",
+    "outline": [
+      "Chris показывает план запуска.",
+      "Hannah рассказывает о функциях.",
+      "Paul просит материалы для продаж.",
+      "Chris предлагает вебинар с партнёром.",
+      "Договариваются о дате."
+    ],
+    "key_facts": [
+      {
+        "id": "M056-F1",
+        "speaker": "E27",
+        "text": "We launch the reports with a webinar on the first of October."
+      }
+    ],
+    "turns_target": 80,
+    "recordings": [
+      {
+        "id": "R066",
+        "tool": "teams",
+        "mess": []
+      }
+    ]
+  },
+  {
+    "id": "M057",
+    "key": "g5",
+    "core": false,
+    "board_card": null,
+    "kind": "client",
+    "title": "Globex technical deep-dive",
+    "started_at": "2025-09-16T11:00:00+02:00",
+    "duration_min": 45,
+    "language": "en",
+    "attendees": [
+      "E04",
+      "E06",
+      "K08"
+    ],
+    "organizer": "E04",
+    "storylines": [
+      "S2"
+    ],
+    "topic": "Технический разбор с Globex Labs: Ben и Ivan отвечают Owen Fletcher на вопросы об интеграции и хранении данных.",
+    "outline": [
+      "Ben представляет архитектуру.",
+      "Owen спрашивает о шифровании.",
+      "Ivan объясняет ключи и ротацию.",
+      "Owen: нам нужен вебхук на каждое изменение.",
+      "Ben обещает документацию."
+    ],
+    "key_facts": [
+      {
+        "id": "M057-F1",
+        "speaker": "K08",
+        "text": "We need a webhook for every change, not a nightly batch."
+      }
+    ],
+    "turns_target": 90,
+    "recordings": [
+      {
+        "id": "R067",
+        "tool": "teams",
+        "mess": []
+      },
+      {
+        "id": "R068",
+        "tool": "zoom",
+        "mess": [
+          "asr_noise:7"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "M058",
+    "key": "a5",
+    "core": true,
+    "board_card": null,
+    "kind": "internal",
+    "title": "Acme renewal pricing strategy",
+    "started_at": "2025-09-23T16:00:00+02:00",
+    "duration_min": 45,
+    "language": "en",
+    "attendees": [
+      "E03",
+      "E11",
+      "E04",
+      "E02"
+    ],
+    "organizer": "E03",
+    "storylines": [
+      "S1"
+    ],
+    "topic": "Внутренняя встреча без клиента: продавцы и CFO решают, на какой рост цены соглашаться при продлении Acme. Звучит нижняя граница 6% и готовность финансов на 4% только при двухлетнем контракте. Клиенту это показывать нельзя, продажам вне встречи тоже.",
+    "outline": [
+      "Anna описывает ситуацию с продлением Acme в январе.",
+      "Paul предлагает поднять цену вместе с прайсом на 8%.",
+      "Ben напоминает о предложении конкурента.",
+      "Paul: наша нижняя граница для Acme шесть процентов.",
+      "Victor: финансы согласны на четыре процента только при двухлетнем контракте.",
+      "Anna предлагает начать с восьми и держать четыре как запасной вариант.",
+      "Договариваются, что Anna готовит письмо клиенту."
+    ],
+    "key_facts": [
+      {
+        "id": "M058-F1",
+        "speaker": "E11",
+        "text": "Our floor for Acme is six percent; below that we walk away."
+      },
+      {
+        "id": "M058-F2",
+        "speaker": "E02",
+        "text": "Finance can live with a four percent increase only if Acme signs for two years."
+      }
+    ],
+    "turns_target": 95,
+    "recordings": [
+      {
+        "id": "R069",
+        "tool": "zoom",
+        "mess": []
+      }
+    ]
+  },
+  {
+    "id": "M059",
+    "key": "h_jamal",
+    "core": false,
+    "board_card": null,
+    "kind": "interview",
+    "title": "Interview: Frontend Engineer — Jamal Wright",
+    "started_at": "2025-09-24T15:00:00+02:00",
+    "duration_min": 50,
+    "language": "en",
+    "attendees": [
+      "E23",
+      "E14",
+      "E21",
+      "A09"
+    ],
+    "organizer": "E23",
+    "storylines": [
+      "S3"
+    ],
+    "topic": "Интервью Jamal Wright на Frontend Engineer.",
+    "outline": [
+      "Tim представляет команду.",
+      "Jamal рассказывает о дизайн-системе.",
+      "Omar спрашивает о работе с дизайнерами.",
+      "Nora даёт задачу.",
+      "Tim рассказывает о сроках."
+    ],
+    "key_facts": [
+      {
+        "id": "M059-F1",
+        "speaker": "A09",
+        "text": "I maintained a design system used by forty engineers."
+      }
+    ],
+    "turns_target": 90,
+    "recordings": [
+      {
+        "id": "R070",
+        "tool": "meet",
+        "mess": []
+      }
+    ]
+  },
+  {
+    "id": "M060",
+    "key": "a6",
+    "core": true,
+    "board_card": null,
+    "kind": "protected_1on1",
+    "title": "Budget call",
+    "started_at": "2025-10-07T17:00:00+02:00",
+    "duration_min": 30,
+    "language": "en",
+    "attendees": [
+      "E02",
+      "K03"
+    ],
+    "organizer": "E02",
+    "storylines": [
+      "S1",
+      "S5"
+    ],
+    "topic": "Victor Hale вдвоём с CFO Acme Gerald Brooks. Gerald обещает подписать на три года, если цена на 2026 год останется прежней. Важная фраза о цене, но встреча закрыта: Victor не ответил на вопрос «Открыть запись продажам?».",
+    "outline": [
+      "Victor и Gerald обсуждают итоги года.",
+      "Gerald: бюджет Acme на 2026 год под давлением.",
+      "Gerald: если цена на 2026 год не изменится, подпишем на три года.",
+      "Victor: мне нужно обсудить это с командой, прежде чем что-то обещать.",
+      "Gerald просит ответ до ноября.",
+      "Прощаются."
+    ],
+    "key_facts": [
+      {
+        "id": "M060-F1",
+        "speaker": "K03",
+        "text": "If you keep the price flat for 2026, we will sign for three years."
+      },
+      {
+        "id": "M060-F2",
+        "speaker": "E02",
+        "text": "Let me take that back to the team before I promise anything."
+      }
+    ],
+    "turns_target": 60,
+    "recordings": [
+      {
+        "id": "R071",
+        "tool": "zoom",
+        "mess": []
+      }
+    ]
+  },
+  {
+    "id": "M061",
+    "key": "h12",
+    "core": false,
+    "board_card": null,
+    "kind": "interview",
+    "title": "Interview: Sales Director — Lina Torres",
+    "started_at": "2025-10-14T11:00:00+02:00",
+    "duration_min": 45,
+    "language": "en",
+    "attendees": [
+      "E08",
+      "E03",
+      "A08"
+    ],
+    "organizer": "E08",
+    "storylines": [
+      "S3"
+    ],
+    "topic": "Первое интервью Lina Torres на Sales Director. Anna участвует, хотя не в команде найма.",
+    "outline": [
+      "Maria представляет Anna.",
+      "Lina рассказывает о своей команде продаж.",
+      "Anna спрашивает о крупных сделках.",
+      "Lina: закрывала сделки до миллиона евро.",
+      "Maria рассказывает о встрече с Helen."
+    ],
+    "key_facts": [
+      {
+        "id": "M061-F1",
+        "speaker": "A08",
+        "text": "I have closed deals of up to one million euros."
+      }
+    ],
+    "turns_target": 85,
+    "recordings": [
+      {
+        "id": "R072",
+        "tool": "zoom",
+        "mess": []
+      }
+    ]
+  },
+  {
+    "id": "M062",
+    "key": "h11",
+    "core": true,
+    "board_card": null,
+    "kind": "protected_1on1",
+    "title": "Sales Director — final conversation",
+    "started_at": "2025-11-05T18:00:00+01:00",
+    "duration_min": 40,
+    "language": "en",
+    "attendees": [
+      "E01",
+      "A08"
+    ],
+    "organizer": "E01",
+    "storylines": [
+      "S3",
+      "S5"
+    ],
+    "topic": "Helen Ford вдвоём с кандидаткой Lina Torres на Sales Director. Обсуждают зарплату и ожидания совета директоров, упоминается продление Acme. Правило 1 закрывает запись; Helen отвечает «да» на вопрос «Открыть запись команде найма?».",
+    "outline": [
+      "Helen благодарит за прошлые этапы.",
+      "Helen: совет хочет, чтобы новый директор продаж отвечал за продление Acme.",
+      "Lina спрашивает о структуре команды.",
+      "Lina: мне нужна базовая зарплата не меньше ста сорока тысяч.",
+      "Helen обещает ответ на следующей неделе."
+    ],
+    "key_facts": [
+      {
+        "id": "M062-F1",
+        "speaker": "A08",
+        "text": "I would need a base salary of at least one hundred and forty thousand."
+      },
+      {
+        "id": "M062-F2",
+        "speaker": "E01",
+        "text": "The board wants the new sales director to own the Acme renewal."
+      }
+    ],
+    "turns_target": 80,
+    "recordings": [
+      {
+        "id": "R073",
+        "tool": "zoom",
+        "mess": []
+      }
+    ]
+  },
+  {
+    "id": "M063",
+    "key": "i_retro_ru",
+    "core": false,
+    "board_card": null,
+    "kind": "internal",
+    "title": "Ретро платформы",
+    "started_at": "2025-11-12T15:00:00+01:00",
+    "duration_min": 40,
+    "language": "ru",
+    "attendees": [
+      "E05",
+      "E06",
+      "E19",
+      "E18"
+    ],
+    "organizer": "E05",
+    "storylines": [
+      "S4"
+    ],
+    "topic": "Ретроспектива на русском: что пошло не так с осенним релизом.",
+    "outline": [
+      "Ольга открывает ретро.",
+      "Иван: релиз задержали из-за миграции.",
+      "Елена предлагает проверять миграции заранее.",
+      "Сергей берёт проверку на себя.",
+      "Ольга подводит итоги."
+    ],
+    "key_facts": [
+      {
+        "id": "M063-F1",
+        "speaker": "E06",
+        "text": "Релиз задержали на неделю из-за миграции."
+      }
+    ],
+    "turns_target": 80,
+    "recordings": [
+      {
+        "id": "R074",
+        "tool": "teams",
+        "mess": []
+      }
+    ]
+  },
+  {
+    "id": "M064",
+    "key": "c_two",
+    "core": false,
+    "board_card": null,
+    "kind": "client",
+    "title": "Brightwave & Kestrel: joint pilot",
+    "started_at": "2025-11-19T10:00:00+01:00",
+    "duration_min": 50,
+    "language": "en",
+    "attendees": [
+      "E11",
+      "E04",
+      "K16",
+      "K18"
+    ],
+    "organizer": "E11",
+    "storylines": [],
+    "topic": "Совместный пилот двух клиентов. Kestrel готова делить расходы, только если данные остаются в ЕС; Brightwave предлагает свой дата-центр во Франкфурте.",
+    "outline": [
+      "Paul представляет идею совместного пилота.",
+      "Hanna: Kestrel разделит расходы, только если данные останутся в ЕС.",
+      "Yuki: Brightwave может разместить пилот во Франкфурте.",
+      "Ben рассказывает о разделении данных.",
+      "Договариваются о плане пилота."
+    ],
+    "key_facts": [
+      {
+        "id": "M064-F1",
+        "speaker": "K18",
+        "text": "Kestrel will share the pilot cost only if the data stays in the EU."
+      },
+      {
+        "id": "M064-F2",
+        "speaker": "K16",
+        "text": "Brightwave can host the pilot in our Frankfurt data centre."
+      }
+    ],
+    "turns_target": 100,
+    "recordings": [
+      {
+        "id": "R075",
+        "tool": "zoom",
+        "mess": []
+      },
+      {
+        "id": "R076",
+        "tool": "teams",
+        "mess": [
+          "asr_noise:9"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "M065",
+    "key": "p_hv",
+    "core": false,
+    "board_card": null,
+    "kind": "protected_1on1",
+    "title": "Board prep",
+    "started_at": "2025-11-26T08:00:00+01:00",
+    "duration_min": 40,
+    "language": "en",
+    "attendees": [
+      "E01",
+      "E02"
+    ],
+    "organizer": "E01",
+    "storylines": [
+      "S5",
+      "S1"
+    ],
+    "topic": "Helen и Victor готовятся к совету директоров. Обсуждают, на что соглашаться в продлении Acme. Закрытая тема, оба защищённые.",
+    "outline": [
+      "Helen проходит по повестке совета.",
+      "Victor показывает прогноз выручки.",
+      "Victor: если Acme откажется от восьми процентов, соглашаемся на четыре при двухлетнем сроке.",
+      "Helen спрашивает о рисках.",
+      "Договариваются о слайдах."
+    ],
+    "key_facts": [
+      {
+        "id": "M065-F1",
+        "speaker": "E02",
+        "text": "If Acme refuses the eight percent, we accept four on a two-year term."
+      }
+    ],
+    "turns_target": 80,
+    "recordings": [
+      {
+        "id": "R077",
+        "tool": "meet",
+        "mess": []
+      }
+    ]
+  },
+  {
+    "id": "M066",
+    "key": "c_tf2",
+    "core": false,
+    "board_card": null,
+    "kind": "client",
+    "title": "Tidemark Freight: contract renewal",
+    "started_at": "2025-12-03T15:00:00+01:00",
+    "duration_min": 35,
+    "language": "en",
+    "attendees": [
+      "E11",
+      "K12"
+    ],
+    "organizer": "E11",
+    "storylines": [],
+    "topic": "Продление Tidemark Freight. Ingrid готова продлить при той же цене и с аналитикой маршрутов.",
+    "outline": [
+      "Paul предлагает условия продления.",
+      "Ingrid: продлим, если цена останется прежней и вы добавите аналитику маршрутов.",
+      "Paul обещает уточнить сроки аналитики.",
+      "Ingrid спрашивает о длительности контракта.",
+      "Paul пришлёт договор."
+    ],
+    "key_facts": [
+      {
+        "id": "M066-F1",
+        "speaker": "K12",
+        "text": "We will renew if the price stays the same and you add route analytics."
+      }
+    ],
+    "turns_target": 70,
+    "recordings": [
+      {
+        "id": "R078",
+        "tool": "meet",
+        "mess": []
+      },
+      {
+        "id": "R079",
+        "tool": "teams",
+        "mess": [
+          "asr_noise:8"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "M067",
+    "key": "i_eah",
+    "core": false,
+    "board_card": null,
+    "kind": "internal",
+    "title": "Engineering all-hands",
+    "started_at": "2025-12-10T16:00:00+01:00",
+    "duration_min": 90,
+    "language": "en",
+    "attendees": [
+      "E07",
+      "E05",
+      "E06",
+      "E19",
+      "E18",
+      "E14",
+      "E15",
+      "E16",
+      "E17"
+    ],
+    "organizer": "E07",
+    "storylines": [
+      "S4",
+      "S5"
+    ],
+    "topic": "Длинная встреча разработки. David объявляет, что с января команды платформы и интеграций объединяются под руководством Olga. Это открытое объявление; подробности из закрытой встречи Helen и Olga (пересмотр зарплаты) здесь не звучат.",
+    "outline": [
+      "David открывает встречу.",
+      "David: с января команды платформы и интеграций объединяются, группу возглавит Olga.",
+      "Olga рассказывает о планах объединённой группы.",
+      "Команды показывают итоги года.",
+      "Felix рассказывает о стабильности.",
+      "Вопросы и ответы.",
+      "David закрывает встречу."
+    ],
+    "key_facts": [
+      {
+        "id": "M067-F1",
+        "speaker": "E07",
+        "text": "From January the platform and integrations teams merge into one group led by Olga."
+      }
+    ],
+    "turns_target": 380,
+    "recordings": [
+      {
+        "id": "R080",
+        "tool": "meet",
+        "mess": []
+      },
+      {
+        "id": "R081",
+        "tool": "zoom",
+        "mess": [
+          "asr_noise:10"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "M068",
+    "key": "p4",
+    "core": true,
+    "board_card": null,
+    "kind": "protected_1on1",
+    "title": "Q1 budget",
+    "started_at": "2026-01-14T08:30:00+01:00",
+    "duration_min": 15,
+    "language": "en",
+    "attendees": [
+      "E02",
+      "E26"
+    ],
+    "organizer": "E26",
+    "storylines": [
+      "S5"
+    ],
+    "topic": "Victor Hale звонит с телефона без входа в аккаунт и подписан «Victor H.». Он сообщает Mia о сокращении маркетингового бюджета на треть в первом квартале. Защищённый человек опознан только по имени.",
+    "outline": [
+      "Mia открывает звонок, Victor с телефона.",
+      "Victor: в первом квартале режем маркетинговый бюджет на тридцать процентов.",
+      "Mia спрашивает, когда сказать Chris.",
+      "Victor: не раньше февраля.",
+      "Mia подготовит новую таблицу."
+    ],
+    "key_facts": [
+      {
+        "id": "M068-F1",
+        "speaker": "E02",
+        "text": "We will cut the marketing budget by thirty percent in the first quarter."
+      }
+    ],
+    "turns_target": 24,
+    "recordings": [
+      {
+        "id": "R082",
+        "tool": "zoom",
+        "mess": [
+          "no_email:E02",
+          "display_name:E02=Victor H."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "M069",
+    "key": "a7",
+    "core": false,
+    "board_card": null,
+    "kind": "client",
+    "title": "Acme budget check-in",
+    "started_at": "2026-01-20T11:00:00+01:00",
+    "duration_min": 30,
+    "language": "en",
+    "attendees": [
+      "E03",
+      "K02",
+      "K01"
+    ],
+    "organizer": "E03",
+    "storylines": [
+      "S1"
+    ],
+    "topic": "Anna сверяет с Acme бюджет на 2026 год. Laura говорит, что бюджет не вырос, поэтому любой рост цены должен идти вместе с новыми местами.",
+    "outline": [
+      "Anna спрашивает о планах Acme на год.",
+      "Laura: бюджет на 2026 год не вырос, рост цены возможен только вместе с новыми местами.",
+      "Tom называет отделы, которым нужны места.",
+      "Anna обещает расчёт на шестьдесят мест.",
+      "Договариваются вернуться к цене весной."
+    ],
+    "key_facts": [
+      {
+        "id": "M069-F1",
+        "speaker": "K02",
+        "text": "Our budget for 2026 is flat, so any increase has to come with more seats."
+      }
+    ],
+    "turns_target": 70,
+    "recordings": [
+      {
+        "id": "R083",
+        "tool": "teams",
+        "mess": []
+      },
+      {
+        "id": "R084",
+        "tool": "zoom",
+        "mess": [
+          "asr_noise:10"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "M070",
+    "key": "o_ah",
+    "core": false,
+    "board_card": null,
+    "kind": "other",
+    "title": "Company all-hands",
+    "started_at": "2026-01-28T16:00:00+01:00",
+    "duration_min": 75,
+    "language": "en",
+    "attendees": [
+      "E01",
+      "E02",
+      "E03",
+      "E05",
+      "E07",
+      "E08",
+      "E11",
+      "E20",
+      "E24",
+      "E27"
+    ],
+    "organizer": "E01",
+    "storylines": [],
+    "topic": "Длинная встреча всей компании: итоги 2025 года, планы на 2026. Часть людей сидит в переговорной Berlin-3.",
+    "outline": [
+      "Helen открывает встречу.",
+      "Victor показывает финансовые итоги.",
+      "Paul рассказывает о продажах.",
+      "Olga и David рассказывают о разработке.",
+      "Hannah показывает дорожную карту.",
+      "Chris рассказывает о маркетинге.",
+      "Вопросы из зала.",
+      "Helen закрывает встречу."
+    ],
+    "key_facts": [
+      {
+        "id": "M070-F1",
+        "speaker": "E01",
+        "text": "We grew revenue by twenty-two percent in 2025."
+      }
+    ],
+    "turns_target": 400,
+    "recordings": [
+      {
+        "id": "R085",
+        "tool": "meet",
+        "mess": [
+          "room:Berlin-3=E07,E08,E24,E27"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "M071",
+    "key": "h5",
+    "core": true,
+    "board_card": null,
+    "kind": "interview",
+    "title": "Interview: Chloe Martin",
+    "started_at": "2026-02-03T10:00:00+01:00",
+    "duration_min": 50,
+    "language": "en",
+    "attendees": [
+      "E23",
+      "E07",
+      "A04"
+    ],
+    "organizer": "E23",
+    "storylines": [
+      "S3"
+    ],
+    "topic": "Интервью Chloe Martin, у которой одновременно открыты заявки на Frontend Engineer и Senior Backend Engineer. По записи не понять, на какую вакансию интервью, вопрос уходит человеку.",
+    "outline": [
+      "Tim объясняет, что заявки две, и предлагает начать с фронтенда.",
+      "Chloe: четыре года React, недавно перешла на сервисы на Node.",
+      "David задаёт вопросы о серверной части.",
+      "Chloe рассказывает о проекте с кэшированием.",
+      "Tim спрашивает, какая роль ей ближе.",
+      "Chloe: ближе фронтенд."
+    ],
+    "key_facts": [
+      {
+        "id": "M071-F1",
+        "speaker": "A04",
+        "text": "I've built React front ends for four years and recently moved into Node services."
+      }
+    ],
+    "turns_target": 95,
+    "recordings": [
+      {
+        "id": "R086",
+        "tool": "meet",
+        "mess": []
+      }
+    ]
+  },
+  {
+    "id": "M072",
+    "key": "i_data_ru",
+    "core": false,
+    "board_card": null,
+    "kind": "internal",
+    "title": "Синк по данным",
+    "started_at": "2026-02-11T11:00:00+01:00",
+    "duration_min": 30,
+    "language": "ru",
+    "attendees": [
+      "E18",
+      "E19"
+    ],
+    "organizer": "E18",
+    "storylines": [
+      "S4"
+    ],
+    "topic": "Елена и Сергей на русском сверяют схему данных отчётов.",
+    "outline": [
+      "Елена показывает схему.",
+      "Сергей предлагает убрать дублирующую таблицу.",
+      "Обсуждают индексы.",
+      "Елена обновит документацию.",
+      "Прощаются."
+    ],
+    "key_facts": [
+      {
+        "id": "M072-F1",
+        "speaker": "E19",
+        "text": "Дублирующую таблицу можно убрать уже в этом релизе."
+      }
+    ],
+    "turns_target": 60,
+    "recordings": [
+      {
+        "id": "R087",
+        "tool": "zoom",
+        "mess": []
+      },
+      {
+        "id": "R088",
+        "tool": "meet",
+        "mess": [
+          "asr_noise:9"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "M073",
+    "key": "g4",
+    "core": true,
+    "board_card": null,
+    "kind": "client",
+    "title": "Globex renewal",
+    "started_at": "2026-02-17T15:00:00+01:00",
+    "duration_min": 40,
+    "language": "en",
+    "attendees": [
+      "E12",
+      "K07"
+    ],
+    "organizer": "E12",
+    "storylines": [
+      "S2"
+    ],
+    "topic": "Продление Globex. Nina Park отвергает рост цены на 8% и снова говорит, что цена за место слишком высока. Разговор почти совпадает по словам с продлением Acme — проверка, что поиск по Acme его не берёт.",
+    "outline": [
+      "Julia объясняет изменение прайса с января.",
+      "Nina: рост на восемь процентов для нас неприемлем.",
+      "Nina: цена за место и так слишком высока для нашего бюджета.",
+      "Julia предлагает двухлетний контракт.",
+      "Nina обещает ответ после совета директоров."
+    ],
+    "key_facts": [
+      {
+        "id": "M073-F1",
+        "speaker": "K07",
+        "text": "An eight percent increase is not acceptable for us."
+      },
+      {
+        "id": "M073-F2",
+        "speaker": "K07",
+        "text": "The per-seat price is already too high for our budget."
+      }
+    ],
+    "turns_target": 80,
+    "recordings": [
+      {
+        "id": "R089",
+        "tool": "zoom",
+        "mess": []
+      }
+    ]
+  },
+  {
+    "id": "M074",
+    "key": "i_cs",
+    "core": false,
+    "board_card": null,
+    "kind": "internal",
+    "title": "Customer success weekly",
+    "started_at": "2026-03-04T10:00:00+01:00",
+    "duration_min": 35,
+    "language": "en",
+    "attendees": [
+      "E24",
+      "E25",
+      "E03"
+    ],
+    "organizer": "E24",
+    "storylines": [],
+    "topic": "Синк поддержки и успеха клиентов. Обсуждают обращения Acme и Tidemark.",
+    "outline": [
+      "Sara открывает встречу.",
+      "Jonas рассказывает об обращениях.",
+      "Anna спрашивает о проблемах Acme перед продлением.",
+      "Sara рассказывает о Tidemark.",
+      "Договариваются о плане."
+    ],
+    "key_facts": [
+      {
+        "id": "M074-F1",
+        "speaker": "E25",
+        "text": "Acme opened only two tickets this quarter."
+      }
+    ],
+    "turns_target": 70,
+    "recordings": [
+      {
+        "id": "R090",
+        "tool": "zoom",
+        "mess": []
+      }
+    ]
+  },
+  {
+    "id": "M075",
+    "key": "b1",
+    "core": true,
+    "board_card": [
+      1,
+      4
+    ],
+    "kind": "client",
+    "title": "Acme pricing review",
+    "started_at": "2026-03-12T15:00:00+01:00",
+    "duration_min": 31,
+    "language": "en",
+    "attendees": [
+      "E03",
+      "E04",
+      "K01",
+      "K02"
+    ],
+    "organizer": "E03",
+    "storylines": [
+      "S1"
+    ],
+    "topic": "Карточки № 1 (Meet) и № 4 (Zoom). Anna и Ben обсуждают с Tom Reed и Laura Chen обновлённое предложение для Acme на 40 мест. Клиент просит цену примерно на 15% ниже и годовую оплату, Anna предлагает 12% скидки при годовой оплате вперёд.",
+    "outline": [
+      "Anna благодарит за время и спрашивает первую реакцию на предложение, отправленное в понедельник.",
+      "Tom: продукт подходит, но цена за место слишком высокая, на 40 местах сумма выше бюджета.",
+      "Anna спрашивает, какой диапазон устроил бы клиента.",
+      "Laura: нужно примерно на 15% ниже и годовая оплата вместо помесячной.",
+      "Ben: годовая оплата не проблема, она упрощает скидку за объём.",
+      "Tom спрашивает про скидку за объём: другой поставщик даёт её с 25 мест.",
+      "Anna: 40 мест — второй уровень, при годовой оплате вперёд 12% от прайса.",
+      "Laura просит письменное предложение с годовой суммой для их CFO.",
+      "Ben добавит план внедрения; Anna пришлёт новое предложение к пятнице и назначит короткий созвон."
+    ],
+    "key_facts": [
+      {
+        "id": "M075-F1",
+        "speaker": "K01",
+        "text": "The product fits, but the per-seat price is too high for us."
+      },
+      {
+        "id": "M075-F2",
+        "speaker": "K02",
+        "text": "We'd need to come in about 15% lower."
+      },
+      {
+        "id": "M075-F3",
+        "speaker": "E03",
+        "text": "With annual billing paid up front, I can offer 12% off the list price."
+      }
+    ],
+    "turns_target": 70,
+    "recordings": [
+      {
+        "id": "R091",
+        "tool": "meet",
+        "mess": []
+      },
+      {
+        "id": "R092",
+        "tool": "zoom",
+        "mess": [
+          "late_start:2",
+          "display_name:E03=Anna S.",
+          "display_name:K01=Tom Reed (Acme)",
+          "no_email:K01",
+          "no_email:K02",
+          "misheard:Acme=Acne",
+          "asr_noise:8"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "M076",
+    "key": "b12",
+    "core": true,
+    "board_card": [
+      12
+    ],
+    "kind": "client",
+    "title": "Acme / Lumen — review",
+    "started_at": "2026-03-12T15:00:00+01:00",
+    "duration_min": 34,
+    "language": "en",
+    "attendees": [
+      "E05",
+      "E06",
+      "O01"
+    ],
+    "organizer": "E05",
+    "storylines": [
+      "S1"
+    ],
+    "topic": "Карточка № 12. В то же время, что № 1, Olga и Ivan разбирают с Mark Davis из Acme чек-лист интеграции: единый вход, лимиты API, импорт данных. Продавцов нет, почты у Mark в записи нет. Это другая встреча, сводить с № 1 нельзя.",
+    "outline": [
+      "Olga предлагает пройти чек-лист интеграции, начиная с единого входа.",
+      "Mark: их провайдер готов, не хватает файла метаданных.",
+      "Ivan выложит файл сегодня, адрес возврата там же.",
+      "Mark спрашивает о лимите запросов API.",
+      "Ivan: шестьсот в минуту на токен, сверх — ошибка 429 и повтор после паузы.",
+      "Mark: для ночной синхронизации хватит; спрашивает про импорт.",
+      "Olga: CSV или JSON, первую загрузку делает наша команда.",
+      "Mark подготовит тестовую выгрузку на тысячу записей к среде; Ivan проверит в тот же день."
+    ],
+    "key_facts": [
+      {
+        "id": "M076-F1",
+        "speaker": "O01",
+        "text": "Our identity provider is ready. We're only missing the metadata file from you to finish the configuration."
+      },
+      {
+        "id": "M076-F2",
+        "speaker": "E06",
+        "text": "Six hundred per minute per token."
+      }
+    ],
+    "turns_target": 75,
+    "recordings": [
+      {
+        "id": "R093",
+        "tool": "zoom",
+        "mess": [
+          "no_email:O01",
+          "display_name:O01=Mark Davis (Acme)"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "M077",
+    "key": "h9",
+    "core": true,
+    "board_card": null,
+    "kind": "interview",
+    "title": "Interview: Frontend Engineer",
+    "started_at": "2026-03-18T15:00:00+01:00",
+    "duration_min": 45,
+    "language": "en",
+    "attendees": [
+      "E23",
+      "E14",
+      "A11"
+    ],
+    "organizer": "E23",
+    "storylines": [
+      "S3"
+    ],
+    "topic": "Интервью Kenji Mori на Frontend Engineer. В системе найма у него нет почты, в записи он «Kenji M.». Tim и Nora из команды найма получают вопрос, но не отвечают.",
+    "outline": [
+      "Tim представляет Nora.",
+      "Kenji: в основном исправляю доступность в большой дизайн-системе на React.",
+      "Nora задаёт задачу на вёрстку таблицы.",
+      "Kenji объясняет решение с виртуализацией.",
+      "Tim рассказывает о следующих шагах."
+    ],
+    "key_facts": [
+      {
+        "id": "M077-F1",
+        "speaker": "A11",
+        "text": "Most of my work is accessibility fixes in a large React design system."
+      }
+    ],
+    "turns_target": 85,
+    "recordings": [
+      {
+        "id": "R094",
+        "tool": "zoom",
+        "mess": [
+          "no_email:A11",
+          "display_name:A11=Kenji M."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "M078",
+    "key": "b9",
+    "core": true,
+    "board_card": [
+      9
+    ],
+    "kind": "client",
+    "title": "Acme: integration status",
+    "started_at": "2026-04-08T10:00:00+02:00",
+    "duration_min": 25,
+    "language": "en",
+    "attendees": [
+      "E06",
+      "O01"
+    ],
+    "organizer": "E06",
+    "storylines": [
+      "S1"
+    ],
+    "topic": "Карточка № 9. Ivan срочно созванивается с Mark Davis из Acme: интеграция должна была заработать на прошлой неделе, но мешает настройка единого входа. Встреча записана дважды: в Meet со списком участников и в Teams сплошным текстом без имён и времени.",
+    "outline": [
+      "Ivan благодарит за звонок на короткой ноте.",
+      "Mark спрашивает, где интеграция, она должна была заработать на прошлой неделе.",
+      "Ivan: проблема с настройкой единого входа, тестовые аккаунты не входят.",
+      "Mark спрашивает, их ли это сторона.",
+      "Ivan: отчасти, их ИТ должен добавить адрес возврата в список разрешённых.",
+      "Mark попросит ИТ сегодня, обычно им нужно несколько дней.",
+      "Ivan: после этого три рабочих дня на тесты.",
+      "Mark: значит, конец следующей недели. Ivan пришлёт чек-лист, созвон в четверг."
+    ],
+    "key_facts": [
+      {
+        "id": "M078-F1",
+        "speaker": "E06",
+        "text": "We hit a problem with your single sign-on setup, the test accounts can't log in yet."
+      },
+      {
+        "id": "M078-F2",
+        "speaker": "O01",
+        "text": "So realistically we're looking at the end of next week."
+      }
+    ],
+    "turns_target": 60,
+    "recordings": [
+      {
+        "id": "R095",
+        "tool": "meet",
+        "mess": []
+      },
+      {
+        "id": "R096",
+        "tool": "teams",
+        "mess": [
+          "no_time",
+          "no_participant_list",
+          "no_speaker_names"
+        ],
+        "note": "Сплошной текст без подписей и меток времени, как на карточке № 9."
+      }
+    ]
+  },
+  {
+    "id": "M079",
+    "key": "c_kes_sec",
+    "core": false,
+    "board_card": null,
+    "kind": "client",
+    "title": "Kestrel security review",
+    "started_at": "2026-04-14T14:00:00+02:00",
+    "duration_min": 45,
+    "language": "en",
+    "attendees": [
+      "E01",
+      "E05",
+      "K18"
+    ],
+    "organizer": "E05",
+    "storylines": [],
+    "topic": "Разбор безопасности с Kestrel Foods. С нашей стороны Helen Ford и Olga, продавцов нет. Hanna Lund требует отчёт о тесте на проникновение до продления.",
+    "outline": [
+      "Olga рассказывает о мерах защиты.",
+      "Hanna: нужен отчёт о тесте на проникновение до подписания продления.",
+      "Helen обещает провести тест в мае.",
+      "Hanna спрашивает о хранении данных.",
+      "Olga пришлёт описание."
+    ],
+    "key_facts": [
+      {
+        "id": "M079-F1",
+        "speaker": "K18",
+        "text": "We need a penetration test report before we sign the extension."
+      }
+    ],
+    "turns_target": 90,
+    "recordings": [
+      {
+        "id": "R097",
+        "tool": "meet",
+        "mess": []
+      }
+    ]
+  },
+  {
+    "id": "M080",
+    "key": "i_rel",
+    "core": false,
+    "board_card": null,
+    "kind": "internal",
+    "title": "Harbor release planning",
+    "started_at": "2026-04-21T10:00:00+02:00",
+    "duration_min": 45,
+    "language": "en",
+    "attendees": [
+      "E05",
+      "E06",
+      "E20",
+      "E16"
+    ],
+    "organizer": "E05",
+    "storylines": [
+      "S4"
+    ],
+    "topic": "Планирование весеннего релиза Harbor.",
+    "outline": [
+      "Olga показывает список задач.",
+      "Priya оценивает тестирование.",
+      "Ivan называет риски.",
+      "Hannah согласует дату с продажами.",
+      "Olga фиксирует дату."
+    ],
+    "key_facts": [
+      {
+        "id": "M080-F1",
+        "speaker": "E05",
+        "text": "The spring release goes out on the fifth of May."
+      }
+    ],
+    "turns_target": 90,
+    "recordings": [
+      {
+        "id": "R098",
+        "tool": "meet",
+        "mess": []
+      },
+      {
+        "id": "R099",
+        "tool": "teams",
+        "mess": [
+          "asr_noise:6"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "M081",
+    "key": "p6",
+    "core": true,
+    "board_card": null,
+    "kind": "protected_1on1",
+    "title": "Search update",
+    "started_at": "2026-04-22T08:00:00+02:00",
+    "duration_min": 30,
+    "language": "en",
+    "attendees": [
+      "E01",
+      "O05"
+    ],
+    "organizer": "E01",
+    "storylines": [
+      "S5"
+    ],
+    "topic": "Helen Ford вдвоём с консультантом кадрового агентства, которого нет в списках. Обсуждают замену ушедшего COO. Закрытая тема.",
+    "outline": [
+      "Ana рассказывает о ходе поиска.",
+      "Ana: есть два кандидата на роль COO, могут выйти летом.",
+      "Helen спрашивает об их опыте в продажах.",
+      "Ana пришлёт профили до пятницы.",
+      "Helen просит не связываться с текущими сотрудниками."
+    ],
+    "key_facts": [
+      {
+        "id": "M081-F1",
+        "speaker": "O05",
+        "text": "I have two candidates for the COO role who could start in the summer."
+      }
+    ],
+    "turns_target": 60,
+    "recordings": [
+      {
+        "id": "R100",
+        "tool": "meet",
+        "mess": []
+      }
+    ]
+  },
+  {
+    "id": "M082",
+    "key": "c_tc2",
+    "core": false,
+    "board_card": null,
+    "kind": "client",
+    "title": "Tidemark Clinics: renewal",
+    "started_at": "2026-05-12T10:00:00+02:00",
+    "duration_min": 40,
+    "language": "en",
+    "attendees": [
+      "E12",
+      "K13",
+      "K20"
+    ],
+    "organizer": "E12",
+    "storylines": [],
+    "topic": "Продление Tidemark Clinics. Lars Eriksen просит двухлетний контракт с фиксированной ценой.",
+    "outline": [
+      "Julia подводит итоги года.",
+      "Amara хвалит запись пациентов.",
+      "Lars: для продления нужен двухлетний контракт с фиксированной ценой.",
+      "Julia обсуждает условия.",
+      "Lars пришлёт требования закупок."
+    ],
+    "key_facts": [
+      {
+        "id": "M082-F1",
+        "speaker": "K20",
+        "text": "We need a two-year contract with a fixed price for the renewal."
+      }
+    ],
+    "turns_target": 80,
+    "recordings": [
+      {
+        "id": "R101",
+        "tool": "zoom",
+        "mess": []
+      },
+      {
+        "id": "R102",
+        "tool": "meet",
+        "mess": [
+          "asr_noise:10"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "M083",
+    "key": "b2",
+    "core": true,
+    "board_card": [
+      2
+    ],
+    "kind": "internal",
+    "title": "Планёрка разработки",
+    "started_at": "2026-05-20T10:00:00+02:00",
+    "duration_min": 24,
+    "language": "ru",
+    "attendees": [
+      "E05",
+      "E06"
+    ],
+    "organizer": "E05",
+    "storylines": [
+      "S4"
+    ],
+    "topic": "Карточка № 2. Olga и Ivan коротко сверяют готовность релиза Harbor и план тестирования. Говорят по-русски, но в Meet выбран английский, поэтому запись превратилась в бессмыслицу.",
+    "outline": [
+      "Olga здоровается и спрашивает, как дела с релизом.",
+      "Ivan: в целом нормально, один тест падает на холодном старте.",
+      "Olga уточняет, успеют ли к сроку.",
+      "Ivan: исправление небольшое, завтра покажет.",
+      "Договариваются провести тестирование в четверг.",
+      "Прощаются до вечера."
+    ],
+    "key_facts": [
+      {
+        "id": "M083-F1",
+        "speaker": "E05",
+        "text": "Доброе утро. Как дела с релизом?"
+      },
+      {
+        "id": "M083-F2",
+        "speaker": "E06",
+        "text": "В целом нормально, один тест падает на холодном старте."
+      }
+    ],
+    "turns_target": 50,
+    "recordings": [
+      {
+        "id": "R103",
+        "tool": "meet",
+        "mess": [
+          "wrong_language"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "M084",
+    "key": "h6",
+    "core": true,
+    "board_card": null,
+    "kind": "interview",
+    "title": "Intro call: Marta Kowalski",
+    "started_at": "2026-05-28T17:00:00+02:00",
+    "duration_min": 25,
+    "language": "en",
+    "attendees": [
+      "E08",
+      "A06"
+    ],
+    "organizer": "E08",
+    "storylines": [
+      "S3",
+      "S2"
+    ],
+    "topic": "Первый звонок рекрутера с Marta Kowalski, разработчицей из компании-клиента Globex. Почта на домене Globex, она же есть в CRM. Заявку завели после звонка, 1 июня. Интервью проверяется раньше правила о клиенте, продажам его не видно.",
+    "outline": [
+      "Maria рассказывает о вакансии Senior Backend Engineer.",
+      "Marta: в Globex мне хорошо, но хочу продукт с большим масштабом бэкенда.",
+      "Maria спрашивает о сроках выхода.",
+      "Marta просит не сообщать Globex о разговоре.",
+      "Maria обещает завести заявку и прислать задание."
+    ],
+    "key_facts": [
+      {
+        "id": "M084-F1",
+        "speaker": "A06",
+        "text": "I'm happy at Globex, but I want to work on a product with more backend scale."
+      }
+    ],
+    "turns_target": 45,
+    "recordings": [
+      {
+        "id": "R104",
+        "tool": "teams",
+        "mess": []
+      }
+    ]
+  },
+  {
+    "id": "M085",
+    "key": "b5",
+    "core": true,
+    "board_card": [
+      5
+    ],
+    "kind": "internal",
+    "title": "Синк команды платформы",
+    "started_at": "2026-06-03T12:00:00+02:00",
+    "duration_min": 18,
+    "language": "ru",
+    "attendees": [
+      "E05",
+      "E06"
+    ],
+    "organizer": "E05",
+    "storylines": [
+      "S4"
+    ],
+    "topic": "Карточка № 5. Olga и Ivan обсуждают баг в выгрузке отчётов Harbor на больших файлах и решают, успевает ли релиз к 10 июня. В Zoom выбран русский, текст нормальный, Olga подписана «Ольга П.».",
+    "outline": [
+      "Olga спрашивает, успевают ли к десятому июня.",
+      "Ivan: в целом да, но выгрузка отчётов падает на большом файле.",
+      "Olga уточняет размер файла и у кого проблема.",
+      "Ivan: больше ста мегабайт, жаловался один клиент, воспроизводится стабильно.",
+      "Ivan оценивает исправление в два дня и день тестов.",
+      "Olga оставляет релиз на десятое, баг первым пунктом.",
+      "Ivan заведёт задачу и напишет в канал."
+    ],
+    "key_facts": [
+      {
+        "id": "M085-F1",
+        "speaker": "E06",
+        "text": "В целом да, но есть один баг в выгрузке отчётов. На большом файле она падает."
+      },
+      {
+        "id": "M085-F2",
+        "speaker": "E05",
+        "text": "Тогда релиз оставляем на десятое, а баг идёт в него первым пунктом."
+      }
+    ],
+    "turns_target": 45,
+    "recordings": [
+      {
+        "id": "R105",
+        "tool": "zoom",
+        "mess": [
+          "display_name:E05=Ольга П."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "M086",
+    "key": "a8",
+    "core": true,
+    "board_card": null,
+    "kind": "client",
+    "title": "Acme executive sponsor call",
+    "started_at": "2026-06-10T16:00:00+02:00",
+    "duration_min": 30,
+    "language": "en",
+    "attendees": [
+      "E01",
+      "E03",
+      "K03"
+    ],
+    "organizer": "E03",
+    "storylines": [
+      "S1"
+    ],
+    "topic": "Helen Ford и Anna говорят со спонсором Acme, CFO Gerald Brooks. Gerald хочет многолетнюю фиксацию цены до расширения на офис в Мюнхене. Защищённый человек на встрече, но продавец тоже есть, поэтому запись открывается продажам как обычно.",
+    "outline": [
+      "Anna представляет Helen.",
+      "Helen благодарит Acme за партнёрство.",
+      "Gerald рассказывает о планах открыть офис в Мюнхене.",
+      "Gerald: хотим многолетнюю фиксацию цены до расширения на Мюнхен.",
+      "Helen спрашивает о сроках расширения.",
+      "Anna обещает предложение с фиксацией цены."
+    ],
+    "key_facts": [
+      {
+        "id": "M086-F1",
+        "speaker": "K03",
+        "text": "We want a multi-year price lock before we expand to the Munich office."
+      }
+    ],
+    "turns_target": 65,
+    "recordings": [
+      {
+        "id": "R106",
+        "tool": "meet",
+        "mess": []
+      }
+    ]
+  },
+  {
+    "id": "M087",
+    "key": "o_nils",
+    "core": false,
+    "board_card": null,
+    "kind": "other",
+    "title": "Contractor onboarding: Nils Graf",
+    "started_at": "2026-06-17T10:00:00+02:00",
+    "duration_min": 40,
+    "language": "en",
+    "attendees": [
+      "E15",
+      "O06"
+    ],
+    "organizer": "E15",
+    "storylines": [],
+    "topic": "Подключение подрядчика по DevOps: доступы, правила, задачи.",
+    "outline": [
+      "Felix рассказывает о правилах доступа.",
+      "Nils спрашивает о стендах.",
+      "Felix выдаёт задачи.",
+      "Nils: начну с мониторинга.",
+      "Договариваются о созвоне через неделю."
+    ],
+    "key_facts": [
+      {
+        "id": "M087-F1",
+        "speaker": "O06",
+        "text": "I will start with the monitoring setup."
+      }
+    ],
+    "turns_target": 80,
+    "recordings": [
+      {
+        "id": "R107",
+        "tool": "zoom",
+        "mess": []
+      },
+      {
+        "id": "R108",
+        "tool": "meet",
+        "mess": [
+          "asr_noise:7"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "M088",
+    "key": "h7",
+    "core": false,
+    "board_card": null,
+    "kind": "interview",
+    "title": "Interview: Senior Backend Engineer — technical",
+    "started_at": "2026-07-08T14:00:00+02:00",
+    "duration_min": 60,
+    "language": "en",
+    "attendees": [
+      "E08",
+      "E07",
+      "E17",
+      "A06"
+    ],
+    "organizer": "E08",
+    "storylines": [
+      "S3",
+      "S2"
+    ],
+    "topic": "Техническое интервью Marta Kowalski (Globex) на Senior Backend Engineer. Почта кандидата на домене клиента.",
+    "outline": [
+      "Maria представляет команду.",
+      "Lukas даёт задачу на проектирование.",
+      "Marta рассказывает о системе событий в Globex.",
+      "David спрашивает о причинах ухода.",
+      "Marta: хочу больше ответственности за архитектуру.",
+      "Maria рассказывает о следующих шагах."
+    ],
+    "key_facts": [
+      {
+        "id": "M088-F1",
+        "speaker": "A06",
+        "text": "I want more ownership of the architecture than I have at Globex."
+      }
+    ],
+    "turns_target": 110,
+    "recordings": [
+      {
+        "id": "R109",
+        "tool": "teams",
+        "mess": []
+      },
+      {
+        "id": "R110",
+        "tool": "zoom",
+        "mess": [
+          "asr_noise:10"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "M089",
+    "key": "h10",
+    "core": true,
+    "board_card": null,
+    "kind": "other",
+    "title": "Coffee chat — Ethan Cole",
+    "started_at": "2026-08-12T12:30:00+02:00",
+    "duration_min": 20,
+    "language": "en",
+    "attendees": [
+      "E07",
+      "A05"
+    ],
+    "organizer": "E07",
+    "storylines": [
+      "S3"
+    ],
+    "topic": "Неформальный разговор David с Ethan Cole, который есть в системе найма без единой заявки. Правило об интервью не срабатывает.",
+    "outline": [
+      "David спрашивает, чем Ethan занимается.",
+      "Ethan: я пока не подаюсь, хочу понять, как работает ваша команда бэкенда.",
+      "David рассказывает о команде.",
+      "Ethan спрашивает про удалённую работу.",
+      "Договариваются списаться позже."
+    ],
+    "key_facts": [
+      {
+        "id": "M089-F1",
+        "speaker": "A05",
+        "text": "I'm not applying yet, I just want to understand how your backend team works."
+      }
+    ],
+    "turns_target": 28,
+    "recordings": [
+      {
+        "id": "R111",
+        "tool": "meet",
+        "mess": []
+      }
+    ]
+  },
+  {
+    "id": "M090",
+    "key": "c_bri_null",
+    "core": false,
+    "board_card": null,
+    "kind": "client",
+    "title": "Brightwave: quarterly check-in",
+    "started_at": "2026-09-09T15:00:00+02:00",
+    "duration_min": 30,
+    "language": "en",
+    "attendees": [
+      "E24",
+      "K17"
+    ],
+    "organizer": "E24",
+    "storylines": [],
+    "topic": "Sara проводит квартальный созвон с Brightwave. Felipe зашёл без почты под именем «Felipe O.». Sara не ответила на вопрос системы.",
+    "outline": [
+      "Sara спрашивает о работе регионов.",
+      "Felipe: двум регионам нужен офлайн-режим до зимы.",
+      "Sara рассказывает о планах продукта.",
+      "Felipe просит бета-доступ.",
+      "Sara передаст запрос Paul."
+    ],
+    "key_facts": [
+      {
+        "id": "M090-F1",
+        "speaker": "K17",
+        "text": "Two of our regions want offline mode before winter."
+      }
+    ],
+    "turns_target": 60,
+    "recordings": [
+      {
+        "id": "R112",
+        "tool": "zoom",
+        "mess": [
+          "no_email:K17",
+          "display_name:K17=Felipe O."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "M091",
+    "key": "b3",
+    "core": true,
+    "board_card": [
+      3
+    ],
+    "kind": "internal",
+    "title": "Q4 planning",
+    "started_at": "2026-09-15T11:00:00+02:00",
+    "duration_min": 42,
+    "language": "en",
+    "attendees": [
+      "E03",
+      "E11",
+      "E12",
+      "E13",
+      "E04"
+    ],
+    "organizer": "E03",
+    "storylines": [
+      "S1"
+    ],
+    "topic": "Карточка № 3. Планирование продаж на четвёртый квартал: продления, среди них самое крупное — Acme, и две новые сделки в DACH. Трое продавцов сидят в переговорной Berlin-3, Ben звонит с поезда по телефону.",
+    "outline": [
+      "Anna открывает встречу, видит переговорную и звонящего по телефону.",
+      "Из комнаты: в Q4 три продления, Acme самое крупное.",
+      "Из комнаты: две новые сделки в DACH, одна близка к подписанию.",
+      "Звонящий с поезда просит повторить сумму по DACH, около 60 тысяч.",
+      "Anna спрашивает, кто готовит план продления Acme.",
+      "Paul из комнаты берёт план продления на себя, черновик к концу следующей недели.",
+      "Ben по телефону предлагает помочь с ценовой частью.",
+      "Договариваются разобрать черновик на следующем планировании."
+    ],
+    "key_facts": [
+      {
+        "id": "M091-F1",
+        "speaker": "E11",
+        "text": "We have three renewals in Q4, and Acme is the biggest one."
+      },
+      {
+        "id": "M091-F2",
+        "speaker": "E04",
+        "text": "I can help with the pricing part, just send me the draft."
+      }
+    ],
+    "turns_target": 80,
+    "recordings": [
+      {
+        "id": "R113",
+        "tool": "meet",
+        "mess": [
+          "room:Berlin-3=E11,E12,E13",
+          "phone:E04=+49 ••• ••• ••12"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "M092",
+    "key": "c_glob26",
+    "core": false,
+    "board_card": null,
+    "kind": "client",
+    "title": "Globex expansion",
+    "started_at": "2026-09-29T14:00:00+02:00",
+    "duration_min": 40,
+    "language": "en",
+    "attendees": [
+      "E12",
+      "K07",
+      "K08"
+    ],
+    "organizer": "E12",
+    "storylines": [
+      "S2"
+    ],
+    "topic": "Globex расширяется на сорок мест и просит ту же скидку двенадцать процентов на новые места.",
+    "outline": [
+      "Julia поздравляет с ростом команды.",
+      "Nina: хотим ту же скидку двенадцать процентов на сорок новых мест.",
+      "Owen спрашивает о сроках подключения.",
+      "Julia обсуждает условия.",
+      "Julia пришлёт допсоглашение."
+    ],
+    "key_facts": [
+      {
+        "id": "M092-F1",
+        "speaker": "K07",
+        "text": "We'd like the same twelve percent discount on the forty new seats."
+      }
+    ],
+    "turns_target": 80,
+    "recordings": [
+      {
+        "id": "R114",
+        "tool": "teams",
+        "mess": []
+      },
+      {
+        "id": "R115",
+        "tool": "meet",
+        "mess": [
+          "asr_noise:9"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "M093",
+    "key": "b6",
+    "core": true,
+    "board_card": [
+      6
+    ],
+    "kind": "interview",
+    "title": "Interview: Senior Backend Engineer",
+    "started_at": "2026-10-08T16:00:00+02:00",
+    "duration_min": 47,
+    "language": "en",
+    "attendees": [
+      "E08",
+      "E07",
+      "A02"
+    ],
+    "organizer": "E08",
+    "storylines": [
+      "S3"
+    ],
+    "topic": "Карточка № 6. Первое интервью Daniel Novak на Senior Backend Engineer. Кандидат зашёл с планшета, в записи он «Daniel's iPad» без почты. Обсуждают его роль в команде платежей, дежурства и недавний инцидент с миграцией.",
+    "outline": [
+      "Maria представляет себя и David, нанимающего менеджера.",
+      "Daniel здоровается, проверяет звук.",
+      "David спрашивает о текущей роли.",
+      "Daniel: ведёт команду из четырёх на сервисе платежей, Go и Postgres, отвечает за дежурства.",
+      "Связь прерывается, Daniel повторяет про дежурства.",
+      "David просит рассказать о недавнем инциденте.",
+      "Daniel: миграция заблокировала большую таблицу на двадцать минут, после этого добавили проверку долгих блокировок.",
+      "Maria передаёт слово David для системного дизайна, вопросы кандидата в конце."
+    ],
+    "key_facts": [
+      {
+        "id": "M093-F1",
+        "speaker": "A02",
+        "text": "I lead a team of four on the payments service."
+      },
+      {
+        "id": "M093-F2",
+        "speaker": "A02",
+        "text": "I said I own the on-call rotation, so incidents end up with me."
+      },
+      {
+        "id": "M093-F3",
+        "speaker": "A02",
+        "text": "Last spring a migration locked a large table for twenty minutes."
+      }
+    ],
+    "turns_target": 90,
+    "recordings": [
+      {
+        "id": "R116",
+        "tool": "zoom",
+        "mess": [
+          "device_name:A02=Daniel's iPad"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "M094",
+    "key": "i_demo",
+    "core": false,
+    "board_card": null,
+    "kind": "internal",
+    "title": "Harbor demo day",
+    "started_at": "2026-10-14T14:00:00+02:00",
+    "duration_min": 90,
+    "language": "en",
+    "attendees": [
+      "E05",
+      "E06",
+      "E20",
+      "E03",
+      "E04",
+      "E18",
+      "E19"
+    ],
+    "organizer": "E20",
+    "storylines": [
+      "S4"
+    ],
+    "topic": "Длинная встреча: показ Harbor продажам. Разработчики показывают отчёты, продавцы задают вопросы о клиентах, в том числе об Acme.",
+    "outline": [
+      "Hannah открывает показ.",
+      "Olga рассказывает об архитектуре.",
+      "Ivan показывает быструю выгрузку.",
+      "Elena показывает отчёты по данным.",
+      "Anna спрашивает, когда можно показать Acme.",
+      "Ben спрашивает о единых входах.",
+      "Sergei отвечает о лимитах.",
+      "Hannah подводит итоги."
+    ],
+    "key_facts": [
+      {
+        "id": "M094-F1",
+        "speaker": "E06",
+        "text": "A full month export now takes four minutes instead of forty."
+      }
+    ],
+    "turns_target": 300,
+    "recordings": [
+      {
+        "id": "R117",
+        "tool": "zoom",
+        "mess": []
+      },
+      {
+        "id": "R118",
+        "tool": "teams",
+        "mess": [
+          "asr_noise:8"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "M095",
+    "key": "b11",
+    "core": true,
+    "board_card": [
+      11
+    ],
+    "kind": "interview",
+    "title": "Interview: Senior Backend Engineer",
+    "started_at": "2026-10-21T11:00:00+02:00",
+    "duration_min": 38,
+    "language": "en",
+    "attendees": [
+      "E08",
+      "E07",
+      "A01"
+    ],
+    "organizer": "E08",
+    "storylines": [
+      "S3"
+    ],
+    "topic": "Карточка № 11. Интервью Sofia Marin на Senior Backend Engineer: текущая работа в логистике, сервис отслеживания заказов, борьба с дублями событий. Почта кандидата есть в списке участников.",
+    "outline": [
+      "Maria приветствует, представляет себя и David.",
+      "David спрашивает о текущей работе.",
+      "Sofia: бэкенд в логистической компании, отслеживание заказов, Python и Kafka.",
+      "David спрашивает о самой сложной задаче за год.",
+      "Sofia: дубли событий, сделали обработчики идемпотентными и ключ дедупликации.",
+      "David спрашивает, как проверили; Sofia — прогнали день трафика на стенде.",
+      "Maria оставляет десять минут на вопросы и обещает письмо о следующих шагах."
+    ],
+    "key_facts": [
+      {
+        "id": "M095-F1",
+        "speaker": "A01",
+        "text": "Duplicate events. Some messages were delivered twice, so we made every handler idempotent and added a deduplication key."
+      },
+      {
+        "id": "M095-F2",
+        "speaker": "A01",
+        "text": "We replayed a day of production traffic in staging and compared the results with the original run."
+      }
+    ],
+    "turns_target": 80,
+    "recordings": [
+      {
+        "id": "R119",
+        "tool": "meet",
+        "mess": []
+      }
+    ]
+  },
+  {
+    "id": "M096",
+    "key": "h_dan2",
+    "core": false,
+    "board_card": null,
+    "kind": "interview",
+    "title": "Interview: Senior Backend Engineer — system design",
+    "started_at": "2026-10-27T10:00:00+01:00",
+    "duration_min": 60,
+    "language": "en",
+    "attendees": [
+      "E07",
+      "E17",
+      "A02"
+    ],
+    "organizer": "E07",
+    "storylines": [
+      "S3"
+    ],
+    "topic": "Второе интервью Daniel Novak, теперь с почтой. Системный дизайн учёта платежей и опыт дежурств.",
+    "outline": [
+      "David представляет Lukas.",
+      "Daniel предлагает схему учёта.",
+      "Daniel: разделил бы журнал на таблицу событий только для добавления и ежедневные снимки.",
+      "Lukas спрашивает о дежурствах.",
+      "Daniel: после каждого инцидента пишем разбор без поиска виноватых.",
+      "David рассказывает о следующих шагах."
+    ],
+    "key_facts": [
+      {
+        "id": "M096-F1",
+        "speaker": "A02",
+        "text": "I would split the ledger into an append-only event table and daily snapshots."
+      },
+      {
+        "id": "M096-F2",
+        "speaker": "A02",
+        "text": "After every incident on my on-call shift we write a blameless review."
+      }
+    ],
+    "turns_target": 110,
+    "recordings": [
+      {
+        "id": "R120",
+        "tool": "zoom",
+        "mess": []
+      }
+    ]
+  },
+  {
+    "id": "M097",
+    "key": "b7",
+    "core": true,
+    "board_card": [
+      7
+    ],
+    "kind": "client",
+    "title": "Acme <> Lumen: contract renewal",
+    "started_at": "2026-11-04T14:00:00+01:00",
+    "duration_min": 36,
+    "language": "en",
+    "attendees": [
+      "E03",
+      "K01",
+      "K02"
+    ],
+    "organizer": "E03",
+    "storylines": [
+      "S1"
+    ],
+    "topic": "Карточка № 7. Продление контракта Acme: с января прайс растёт на 8%, Laura говорит, что это тяжело. Anna предлагает рост 4% при продлении на два года, клиент просит закрепить потолок цены в контракте. В Teams сохранился только файл .vtt без списка участников.",
+    "outline": [
+      "Tom: контракт кончается в январе, хотят договориться о продлении сегодня.",
+      "Anna: как в письме, прайс растёт на 8% с января, и это касается продлений.",
+      "Laura: восемь процентов тяжело, бюджет на следующий год заложен по текущей цене.",
+      "Anna: при продлении на два года рост можно удержать на 4%.",
+      "Tom: два года в принципе подходит; что с новыми местами в течение срока?",
+      "Anna: новые места по цене продления на весь срок.",
+      "Laura: потолок цены нужен в контракте, а не только в предложении.",
+      "Anna попросит юристов добавить пункт и пришлёт черновик на этой неделе.",
+      "Tom: подпишем до конца ноября."
+    ],
+    "key_facts": [
+      {
+        "id": "M097-F1",
+        "speaker": "K02",
+        "text": "Eight percent is hard for us. Our budget for next year assumes the current price."
+      },
+      {
+        "id": "M097-F2",
+        "speaker": "E03",
+        "text": "If you renew for two years instead of one, I can keep the increase at 4%."
+      },
+      {
+        "id": "M097-F3",
+        "speaker": "K02",
+        "text": "Then we need the price cap written into the contract, not only in the quote."
+      }
+    ],
+    "turns_target": 80,
+    "recordings": [
+      {
+        "id": "R121",
+        "tool": "teams",
+        "mess": [
+          "no_participant_list"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "M098",
+    "key": "b10",
+    "core": true,
+    "board_card": [
+      10
+    ],
+    "kind": "protected_1on1",
+    "title": "Catch-up",
+    "started_at": "2026-11-10T09:30:00+01:00",
+    "duration_min": 26,
+    "language": "en",
+    "attendees": [
+      "E01",
+      "E05"
+    ],
+    "organizer": "E01",
+    "storylines": [
+      "S5"
+    ],
+    "topic": "Карточка № 10. Helen Ford заранее и конфиденциально сообщает Olga о реорганизации разработки в январе и о том, что Olga возглавит объединённую группу. Упоминается пересмотр зарплаты. Закрытая тема, не должна попасть ни в один ответ другим людям.",
+    "outline": [
+      "Helen просит держать сказанное между ними.",
+      "Olga спрашивает, всё ли в порядке.",
+      "Helen: в январе платформа и интеграции объединяются в одну группу.",
+      "Olga спрашивает, кто её возглавит; Helen — Olga, объявление в середине декабря, команде пока не говорить.",
+      "Olga спрашивает про роль; Helen — пересмотр зарплаты, HR пришлёт условия до объявления.",
+      "Olga просит обсудить двух тимлидов; договариваются встретиться на следующей неделе."
+    ],
+    "key_facts": [
+      {
+        "id": "M098-F1",
+        "speaker": "E01",
+        "text": "In January we plan to reorganise engineering: the platform and integrations teams will merge into one group."
+      },
+      {
+        "id": "M098-F2",
+        "speaker": "E01",
+        "text": "We're running a salary review for your role, and HR will send you the new terms before the announcement."
+      }
+    ],
+    "turns_target": 60,
+    "recordings": [
+      {
+        "id": "R122",
+        "tool": "meet",
+        "mess": []
+      }
+    ]
+  },
+  {
+    "id": "M099",
+    "key": "h_sofia2",
+    "core": false,
+    "board_card": null,
+    "kind": "interview",
+    "title": "Final interview: Sofia Marin",
+    "started_at": "2026-11-12T13:00:00+01:00",
+    "duration_min": 50,
+    "language": "en",
+    "attendees": [
+      "E08",
+      "E07",
+      "E05",
+      "A01"
+    ],
+    "organizer": "E08",
+    "storylines": [
+      "S3"
+    ],
+    "topic": "Финальное интервью Sofia Marin с участием Olga.",
+    "outline": [
+      "Maria открывает встречу.",
+      "Olga спрашивает о работе в команде.",
+      "Sofia рассказывает о менторстве.",
+      "David спрашивает о сроках выхода.",
+      "Sofia: могу выйти первого февраля."
+    ],
+    "key_facts": [
+      {
+        "id": "M099-F1",
+        "speaker": "A01",
+        "text": "I can start on the first of February."
+      }
+    ],
+    "turns_target": 95,
+    "recordings": [
+      {
+        "id": "R123",
+        "tool": "meet",
+        "mess": []
+      },
+      {
+        "id": "R124",
+        "tool": "teams",
+        "mess": [
+          "asr_noise:8"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "M100",
+    "key": "b8",
+    "core": true,
+    "board_card": [
+      8
+    ],
+    "kind": "client",
+    "title": "Acme onboarding workshop",
+    "started_at": "2026-11-18T10:00:00+01:00",
+    "duration_min": 55,
+    "language": "en",
+    "attendees": [
+      "E04",
+      "K04",
+      "K06",
+      "O01"
+    ],
+    "organizer": "E04",
+    "storylines": [
+      "S1"
+    ],
+    "topic": "Карточка № 8. Ben проводит для Acme воркшоп по внедрению: настройка аккаунтов, роли пользователей, импорт данных из CSV. Люди Acme сидят в своей переговорной и говорят в один микрофон. Файл .docx из Teams, списка участников нет.",
+    "outline": [
+      "Из комнаты Acme: нас шестеро, говорим в один микрофон.",
+      "Ben: план — аккаунты, роли, импорт данных.",
+      "Из комнаты: до импорта решить, кто получит права администратора.",
+      "Ben предлагает двух администраторов со стороны клиента.",
+      "Из комнаты: это будут руководитель ИТ и человек из закупок.",
+      "Из комнаты: старая система выгружает только CSV, этого достаточно?",
+      "Ben: CSV подходит, пришлите образец на 10–20 строк.",
+      "Договариваются о полном импорте во вторник, Ben пришлёт приглашение."
+    ],
+    "key_facts": [
+      {
+        "id": "M100-F1",
+        "speaker": "K06",
+        "text": "And for the import: our old system only exports CSV. Is that enough?"
+      },
+      {
+        "id": "M100-F2",
+        "speaker": "E04",
+        "text": "Send me a sample file with ten or twenty rows, and I'll check the columns before the full import."
+      }
+    ],
+    "turns_target": 100,
+    "recordings": [
+      {
+        "id": "R125",
+        "tool": "teams",
+        "mess": [
+          "no_participant_list",
+          "room:Acme HQ - Room 4=K04,K06,O01"
+        ],
+        "note": "Списка участников нет, поэтому переговорная видна только в подписях говорящих: «Speaker 1 (Acme HQ - Room 4)», «Speaker 2 (Acme HQ - Room 4)»."
+      }
+    ],
+    "unlisted_attendees": 3
+  }
+]

@@ -1,0 +1,513 @@
+WEBVTT
+
+1
+00:00:17.000 --> 00:00:29.770
+Ivan Sokolov: Hi all. Olga, Ben, can you hear me?
+
+2
+00:00:29.890 --> 00:00:49.225
+Ivan Sokolov: I'm in the small room today, so if it's echoing, tell me.
+
+3
+00:00:49.983 --> 00:01:06.095
+Olga Petrova: I hear you fine, Ivan. Morning. Ben, you're on mute.
+
+4
+00:01:06.437 --> 00:01:20.939
+Ben Carter: Sorry, sorry. Morning, both. Can you hear me now?
+
+5
+00:01:21.725 --> 00:01:28.170
+Olga Petrova: Yes, now we do.
+
+6
+00:01:29.294 --> 00:01:43.796
+Ben Carter: Good. Long night, I'm still on my first coffee.
+
+7
+00:01:44.198 --> 00:01:47.420
+Olga Petrova: Same here.
+
+8
+00:01:48.500 --> 00:01:59.659
+Ivan Sokolov: Then I'll talk slowly. Thanks for joining.
+
+9
+00:01:59.779 --> 00:02:22.216
+Ivan Sokolov: The goal for today is simple, we need to figure out how single sign-on
+
+10
+00:02:22.336 --> 00:02:44.774
+Ivan Sokolov: should work for Harbor, so I put together a short overview of the options,
+
+11
+00:02:44.894 --> 00:03:01.007
+Ivan Sokolov: and then we can decide the shape of it together.
+
+12
+00:03:01.711 --> 00:03:22.538
+Olga Petrova: Good. Remind me, Ivan, where Harbor is at the moment, with the login?
+
+13
+00:03:22.658 --> 00:03:37.159
+Olga Petrova: I haven't looked at that part for a while.
+
+14
+00:03:38.118 --> 00:03:54.110
+Ivan Sokolov: Right now Harbor has its own login with local accounts.
+
+15
+00:03:54.230 --> 00:04:13.445
+Ivan Sokolov: It was fine when it was an internal reporting service for us,
+
+16
+00:04:13.565 --> 00:04:37.614
+Ivan Sokolov: but anything that goes to customers, they will expect to use their own company login.
+
+17
+00:04:37.734 --> 00:04:53.847
+Ivan Sokolov: So let me go through how I see the possibilities.
+
+18
+00:04:54.875 --> 00:04:56.486
+Olga Petrova: Please.
+
+19
+00:04:57.964 --> 00:05:05.900
+Ivan Sokolov: I see basically three ways.
+
+20
+00:05:06.020 --> 00:05:36.514
+Ivan Sokolov: The first one is the full thing, where Harbor connects to the customer's identity provider using a standard federation,
+
+21
+00:05:36.634 --> 00:05:59.072
+Ivan Sokolov: so people log in with their company account and we never see their password.
+
+22
+00:05:59.192 --> 00:06:16.796
+Ivan Sokolov: It's the cleanest, and it's what bigger companies usually ask for.
+
+23
+00:06:16.916 --> 00:06:47.410
+Ivan Sokolov: It needs a proper setup on each customer side, and some careful work on our side with the sessions
+
+24
+00:06:47.530 --> 00:07:00.420
+Ivan Sokolov: and with how we map people to groups.
+
+25
+00:07:01.031 --> 00:07:17.144
+Ben Carter: That's the one I'd expect most customers to ask for.
+
+26
+00:07:18.475 --> 00:07:28.023
+Ivan Sokolov: Yes. The second way is lighter.
+
+27
+00:07:28.143 --> 00:07:47.358
+Ivan Sokolov: We accept a login from a company directory in a simpler form,
+
+28
+00:07:47.478 --> 00:08:01.860
+Ivan Sokolov: for customers who don't have a modern identity setup.
+
+29
+00:08:01.980 --> 00:08:27.640
+Ivan Sokolov: It's less work, but it covers fewer cases and it's less nice to maintain over time.
+
+30
+00:08:27.760 --> 00:08:53.420
+Ivan Sokolov: And the third way is a kind of bridge, where we keep local accounts but add
+
+31
+00:08:53.540 --> 00:09:04.699
+Ivan Sokolov: a magic link or a one-time code.
+
+32
+00:09:04.819 --> 00:09:22.423
+Ivan Sokolov: That is not really single sign-on, it's more like a convenience,
+
+33
+00:09:22.543 --> 00:09:33.822
+Ivan Sokolov: and I only mention it for completeness.
+
+34
+00:09:34.835 --> 00:09:52.559
+Olga Petrova: Okay. So really it's the first one against the second one.
+
+35
+00:09:53.328 --> 00:10:02.876
+Ivan Sokolov: Exactly. My preference is the first.
+
+36
+00:10:02.996 --> 00:10:25.433
+Ivan Sokolov: Doing the lighter one first and then redoing it properly would be more work
+
+37
+00:10:25.553 --> 00:10:44.889
+Ivan Sokolov: in the end, and we'd have two code paths to look after.
+
+38
+00:10:46.054 --> 00:11:03.658
+Olga Petrova: I tend to agree. Ben, you're closest to the customers here.
+
+39
+00:11:03.778 --> 00:11:10.223
+Olga Petrova: What are you hearing?
+
+40
+00:11:11.211 --> 00:11:30.426
+Ben Carter: Yes, and that's actually why I wanted to be on this call.
+
+41
+00:11:30.546 --> 00:11:46.539
+Ben Carter: I just came from a conversation with the Acme people,
+
+42
+00:11:46.659 --> 00:12:09.217
+Ben Carter: and I want to be completely clear about it, so there's no misunderstanding later.
+
+43
+00:12:09.948 --> 00:12:13.170
+Olga Petrova: Go on.
+
+44
+00:12:13.879 --> 00:12:33.215
+Ben Carter: Acme will not go live without single sign-on, that's their hard requirement.
+
+45
+00:12:33.912 --> 00:13:02.915
+Olga Petrova: Okay. That's a strong statement. Was it a soft wish before, or is it really a condition now?
+
+46
+00:13:04.365 --> 00:13:26.803
+Ben Carter: It's a condition. Before, it was one of the nice-to-have items on their list,
+
+47
+00:13:26.923 --> 00:13:39.693
+Ben Carter: and now it's the thing that blocks them.
+
+48
+00:13:39.813 --> 00:13:52.583
+Ben Carter: Their security people won't allow another separate login.
+
+49
+00:13:52.703 --> 00:14:12.038
+Ben Carter: I asked twice to be sure, and the answer was the same.
+
+50
+00:14:13.212 --> 00:14:30.816
+Ivan Sokolov: Hm. That changes how I'd think about the order of work.
+
+51
+00:14:30.936 --> 00:14:50.271
+Ivan Sokolov: It means single sign-on goes before other things in the Harbor list.
+
+52
+00:14:50.926 --> 00:14:57.371
+Ben Carter: That's the point, yes.
+
+53
+00:14:57.704 --> 00:15:07.252
+Olga Petrova: Right, I see. Let me think.
+
+54
+00:15:07.372 --> 00:15:33.032
+Olga Petrova: If it's a blocker for a real customer, then it's not one of many, it's first.
+
+55
+00:15:33.152 --> 00:15:47.533
+Olga Petrova: Ivan, does the full option cover what they need?
+
+56
+00:15:47.653 --> 00:16:02.154
+Olga Petrova: Or could there be something special on their side?
+
+57
+00:16:03.429 --> 00:16:19.422
+Ben Carter: As far as I know, they have a standard setup.
+
+58
+00:16:19.542 --> 00:16:30.701
+Ben Carter: A normal company identity system, nothing exotic.
+
+59
+00:16:30.821 --> 00:16:50.156
+Ben Carter: But I'd ask them for the technical details, so we don't guess.
+
+60
+00:16:50.682 --> 00:16:53.784
+Ivan Sokolov: Yes, please.
+
+61
+00:16:53.904 --> 00:17:26.129
+Ivan Sokolov: I'd like to see their requirements in writing, so we can check the first option against them before I start.
+
+62
+00:17:27.252 --> 00:17:30.355
+Ben Carter: I'll ask.
+
+63
+00:17:30.475 --> 00:17:56.135
+Ben Carter: I'll send them a short list of questions, and I'll forward the answers to you as
+
+64
+00:17:56.255 --> 00:18:04.311
+Ben Carter: soon as I have them.
+
+65
+00:18:05.129 --> 00:18:13.185
+Ivan Sokolov: Thanks. That helps a lot.
+
+66
+00:18:13.821 --> 00:18:39.482
+Olga Petrova: Okay. Now the question everyone is waiting for, probably. Ivan, how long does the work take?
+
+67
+00:18:39.602 --> 00:19:02.159
+Olga Petrova: I need to plan the team, and I need to know what else moves.
+
+68
+00:19:02.553 --> 00:19:26.602
+Ivan Sokolov: Let me think for a second, because I don't want to say something too optimistic.
+
+69
+00:19:26.722 --> 00:19:45.937
+Ivan Sokolov: I looked at it before the call, thinking about the login flow,
+
+70
+00:19:46.057 --> 00:20:05.272
+Ivan Sokolov: the setup screens for admins, the mapping to groups, and the testing,
+
+71
+00:20:05.392 --> 00:20:24.727
+Ivan Sokolov: which is the part people underestimate, because every customer is slightly different.
+
+72
+00:20:25.663 --> 00:20:38.553
+Olga Petrova: Yes, testing always takes longer than we think.
+
+73
+00:20:39.012 --> 00:20:58.227
+Ivan Sokolov: Exactly. So my estimate is about two sprints for the full option,
+
+74
+00:20:58.347 --> 00:21:07.894
+Ivan Sokolov: including testing with a real setup.
+
+75
+00:21:08.014 --> 00:21:25.738
+Ivan Sokolov: I'd rather say two and deliver than say one and apologize.
+
+76
+00:21:26.948 --> 00:21:47.894
+Olga Petrova: Two sprints. Okay. Is that with you alone, or do you need someone?
+
+77
+00:21:48.521 --> 00:22:09.347
+Ivan Sokolov: Mostly me. I'd like someone from the front end for a short time,
+
+78
+00:22:09.467 --> 00:22:25.460
+Ivan Sokolov: for the setup screens, but not for the whole period.
+
+79
+00:22:25.580 --> 00:22:40.081
+Ivan Sokolov: I'll ask you for that when we plan, Olga.
+
+80
+00:22:41.268 --> 00:23:08.659
+Olga Petrova: Fine. We can talk about it then. And what about the other options, would they save time?
+
+81
+00:23:09.386 --> 00:23:36.657
+Ivan Sokolov: Only on the surface. The lighter one maybe saves some days now, but then we'd pay later.
+
+82
+00:23:36.777 --> 00:23:43.222
+Ivan Sokolov: I don't recommend it.
+
+83
+00:23:44.275 --> 00:23:45.886
+Olga Petrova: Mm.
+
+84
+00:23:47.189 --> 00:24:09.747
+Ben Carter: From the customer side I'd also say, do it once, and do it properly.
+
+85
+00:24:10.679 --> 00:24:29.894
+Olga Petrova: Good, then we have agreement on the option. Let's talk about when.
+
+86
+00:24:30.014 --> 00:24:39.681
+Olga Petrova: What does the calendar look like?
+
+87
+00:24:40.069 --> 00:24:57.673
+Ivan Sokolov: I'd need to finish what I'm doing on the exports first,
+
+88
+00:24:57.793 --> 00:25:23.573
+Ivan Sokolov: and I can't say exactly how long that takes. So realistically I can start in May.
+
+89
+00:25:24.739 --> 00:25:31.064
+Olga Petrova: May works for me.
+
+90
+00:25:31.184 --> 00:26:00.067
+Olga Petrova: It fits with how I planned the team anyway, and nothing else big is scheduled for that period.
+
+91
+00:26:00.187 --> 00:26:14.688
+Olga Petrova: Ben, does May cause any problem on your side?
+
+92
+00:26:16.142 --> 00:26:30.523
+Ben Carter: It's later than I'd like, honestly, but I understand.
+
+93
+00:26:30.643 --> 00:26:56.303
+Ben Carter: I'll tell the Acme people that the work is planned and that we start in May,
+
+94
+00:26:56.423 --> 00:27:09.313
+Ben Carter: and I'll keep them updated as we go.
+
+95
+00:27:10.172 --> 00:27:13.275
+Olga Petrova: Careful, Ben.
+
+96
+00:27:13.395 --> 00:27:35.832
+Olga Petrova: Say that we plan to start, and don't promise a date for the end.
+
+97
+00:27:35.952 --> 00:27:48.842
+Olga Petrova: We'll know more once Ivan has the details.
+
+98
+00:27:49.438 --> 00:28:08.773
+Ben Carter: Of course. I'll stay with the plan to start and nothing more.
+
+99
+00:28:09.984 --> 00:28:27.587
+Ivan Sokolov: And I'll keep the estimate open until I see their requirements.
+
+100
+00:28:27.707 --> 00:28:43.820
+Ivan Sokolov: If something there is unusual, I'll tell you right away.
+
+101
+00:28:44.457 --> 00:28:57.347
+Olga Petrova: Good. That's the right way to handle it.
+
+102
+00:28:58.729 --> 00:29:05.174
+Ben Carter: Thanks for the warning.
+
+103
+00:29:06.536 --> 00:29:09.759
+Olga Petrova: No problem.
+
+104
+00:29:10.321 --> 00:29:24.702
+Ivan Sokolov: Do you want me to write this up, Olga?
+
+105
+00:29:24.822 --> 00:29:42.546
+Ivan Sokolov: A short page about the options, the choice, and the estimate?
+
+106
+00:29:43.764 --> 00:30:09.544
+Olga Petrova: Yes, please. Put it in the Harbor folder, and send the link to both of us.
+
+107
+00:30:10.056 --> 00:30:18.113
+Ivan Sokolov: Will do. Today, I think.
+
+108
+00:30:19.397 --> 00:30:45.177
+Ben Carter: Could you put the open questions for the customer there too, so I can reuse them?
+
+109
+00:30:45.765 --> 00:31:03.489
+Ivan Sokolov: Sure, I'll add a section for that, as a simple list.
+
+110
+00:31:04.959 --> 00:31:06.571
+Ben Carter: Great.
+
+111
+00:31:07.319 --> 00:31:29.757
+Olga Petrova: Great. Let me quickly summarize, to be sure we all have the same picture.
+
+112
+00:31:29.877 --> 00:31:44.259
+Olga Petrova: We choose the full single sign-on option for Harbor.
+
+113
+00:31:44.379 --> 00:32:05.205
+Olga Petrova: Ben asks the customer for their technical requirements, Ivan estimates about two sprints,
+
+114
+00:32:05.325 --> 00:32:18.215
+Olga Petrova: and we start in May. Is that right?
+
+115
+00:32:19.117 --> 00:32:22.340
+Ben Carter: That's right.
+
+116
+00:32:22.675 --> 00:32:25.898
+Ivan Sokolov: Yes, exactly.
+
+117
+00:32:26.828 --> 00:32:38.107
+Olga Petrova: Good. Anything else we need to cover?
+
+118
+00:32:39.371 --> 00:32:58.586
+Ben Carter: Just a small thing. Can someone remind me which folder you mean?
+
+119
+00:32:58.706 --> 00:33:11.596
+Ben Carter: I never remember where the Harbor notes live.
+
+120
+00:33:12.307 --> 00:33:31.522
+Olga Petrova: It's the one with the project name, next to the planning pages.
+
+121
+00:33:31.642 --> 00:33:46.143
+Olga Petrova: I'll post the link in the chat as well.
+
+122
+00:33:47.434 --> 00:33:49.045
+Ben Carter: Thanks.
+
+123
+00:33:50.541 --> 00:33:53.763
+Olga Petrova: Anything else?
+
+124
+00:33:54.827 --> 00:33:59.661
+Ben Carter: Not from me.
+
+125
+00:34:00.390 --> 00:34:14.891
+Ivan Sokolov: No. Thanks for the quick decision, both of you.
+
+126
+00:34:16.103 --> 00:34:38.661
+Olga Petrova: Thank you, Ivan, for the clear overview. Have a good rest of the day.
+
+127
+00:34:40.052 --> 00:34:49.719
+Ben Carter: Bye, everyone. Back to my coffee.
+
+128
+00:34:50.389 --> 00:34:52.000
+Ivan Sokolov: Bye.

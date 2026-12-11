@@ -1,0 +1,77 @@
+{
+  "id": "MSoc2t5pLfGnNY2S+12p4lTMr73ZVX6LCw0jS3RzAD5p5fxKzxdtE/zDs2b7QRG+pyaqG3F8Sr+BPOI",
+  "subject": "Harbor release planning",
+  "organizer": {
+    "upn": "olga.petrova@lumen.example",
+    "identity": {
+      "user": {
+        "displayName": "Olga Petrova"
+      }
+    }
+  },
+  "startDateTime": "2026-04-21T08:00:05Z",
+  "endDateTime": "2026-04-21T08:45:30Z",
+  "spokenLanguage": "en-US",
+  "attendanceRecords": [
+    {
+      "identity": {
+        "displayName": "Olga Petrova"
+      },
+      "emailAddress": "olga.petrova@lumen.example",
+      "role": "Organizer",
+      "totalAttendanceInSeconds": 2721,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2026-04-21T08:00:08Z",
+          "leaveDateTime": "2026-04-21T08:45:29Z",
+          "durationInSeconds": 2721
+        }
+      ]
+    },
+    {
+      "identity": {
+        "displayName": "Ivan Sokolov"
+      },
+      "emailAddress": "ivan.sokolov@lumen.example",
+      "role": "Presenter",
+      "totalAttendanceInSeconds": 2660,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2026-04-21T08:00:53Z",
+          "leaveDateTime": "2026-04-21T08:45:13Z",
+          "durationInSeconds": 2660
+        }
+      ]
+    },
+    {
+      "identity": {
+        "displayName": "Hannah Klein"
+      },
+      "emailAddress": "hannah.klein@lumen.example",
+      "role": "Presenter",
+      "totalAttendanceInSeconds": 2697,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2026-04-21T08:00:24Z",
+          "leaveDateTime": "2026-04-21T08:45:21Z",
+          "durationInSeconds": 2697
+        }
+      ]
+    },
+    {
+      "identity": {
+        "displayName": "Priya Raman"
+      },
+      "emailAddress": "priya.raman@lumen.example",
+      "role": "Presenter",
+      "totalAttendanceInSeconds": 2673,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2026-04-21T08:00:55Z",
+          "leaveDateTime": "2026-04-21T08:45:28Z",
+          "durationInSeconds": 2673
+        }
+      ]
+    }
+  ]
+}

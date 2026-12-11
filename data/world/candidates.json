@@ -1,0 +1,94 @@
+[
+  {
+    "id": "A01",
+    "external_id": "ATS-CAN-5001",
+    "email": "sofia.marin@mail.example",
+    "full_name": "Sofia Marin",
+    "removed_on": null,
+    "note": "С доски (L3)."
+  },
+  {
+    "id": "A02",
+    "external_id": "ATS-CAN-5002",
+    "email": "daniel.novak@mail.example",
+    "full_name": "Daniel Novak",
+    "removed_on": null,
+    "note": "С доски (L3). В № 6 зашёл с планшета «Daniel's iPad»."
+  },
+  {
+    "id": "A03",
+    "external_id": "ATS-CAN-5003",
+    "email": "rahul.mehta@inbox.example",
+    "full_name": "Rahul Mehta",
+    "removed_on": null,
+    "note": "Две заявки в разные годы: 2024 Backend Engineer, 2025 Engineering Team Lead."
+  },
+  {
+    "id": "A04",
+    "external_id": "ATS-CAN-5004",
+    "email": "chloe.martin@mail.example",
+    "full_name": "Chloe Martin",
+    "removed_on": null,
+    "note": "Две заявки одновременно."
+  },
+  {
+    "id": "A05",
+    "external_id": "ATS-CAN-5005",
+    "email": "ethan.cole@mail.example",
+    "full_name": "Ethan Cole",
+    "removed_on": null,
+    "note": "Кандидат без заявок: правило об интервью не срабатывает."
+  },
+  {
+    "id": "A06",
+    "external_id": "ATS-CAN-5006",
+    "email": "marta.kowalski@globex.example",
+    "full_name": "Marta Kowalski",
+    "removed_on": null,
+    "note": "Работает в компании-клиенте Globex, почта на домене клиента; есть и в CRM (K10)."
+  },
+  {
+    "id": "A07",
+    "external_id": "ATS-CAN-5007",
+    "email": "pavel.orlov@mail.example",
+    "full_name": "Pavel Orlov",
+    "removed_on": "2025-11-30",
+    "note": "Удалён из системы найма."
+  },
+  {
+    "id": "A08",
+    "external_id": "ATS-CAN-5008",
+    "email": "lina.torres@inbox.example",
+    "full_name": "Lina Torres",
+    "removed_on": null
+  },
+  {
+    "id": "A09",
+    "external_id": "ATS-CAN-5009",
+    "email": "jamal.wright@mail.example",
+    "full_name": "Jamal Wright",
+    "removed_on": null
+  },
+  {
+    "id": "A10",
+    "external_id": "ATS-CAN-5010",
+    "email": "ines.duarte@mail.example",
+    "full_name": "Inés Duarte",
+    "removed_on": null
+  },
+  {
+    "id": "A11",
+    "external_id": "ATS-CAN-5011",
+    "email": null,
+    "full_name": "Kenji Mori",
+    "removed_on": null,
+    "note": "Кандидат без почты в системе найма."
+  },
+  {
+    "id": "A12",
+    "external_id": "ATS-CAN-5012",
+    "email": "hugo.laurent@mail.example",
+    "full_name": "Hugo Laurent",
+    "removed_on": null
+  }
+]

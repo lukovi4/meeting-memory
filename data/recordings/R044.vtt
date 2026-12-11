@@ -1,0 +1,1033 @@
+WEBVTT
+
+1
+00:00:12.000 --> 00:00:25.330
+Maria Lopez: Hi Rahul, good afternoon! Can you hear me okay?
+
+2
+00:00:26.704 --> 00:00:37.072
+Rahul Mehta: Yes, I can hear you. Hi Maria.
+
+3
+00:00:38.248 --> 00:00:49.977
+Maria Lopez: Great. And the video works on your side?
+
+4
+00:00:50.097 --> 00:01:13.675
+Maria Lopez: Sometimes the link opens in some strange browser tab and people end up sitting there with
+
+5
+00:01:13.795 --> 00:01:19.719
+Maria Lopez: no camera at all.
+
+6
+00:01:20.928 --> 00:01:26.733
+Rahul Mehta: No, it's all working.
+
+7
+00:01:26.853 --> 00:01:44.626
+Rahul Mehta: I tested it this morning, just to be on the safe side.
+
+8
+00:01:45.636 --> 00:01:46.997
+Maria Lopez: Smart.
+
+9
+00:01:47.117 --> 00:02:03.290
+Maria Lopez: Olga should be joining any second, she just messaged me that
+
+10
+00:02:03.410 --> 00:02:12.296
+Maria Lopez: her previous call is wrapping up.
+
+11
+00:02:12.807 --> 00:02:18.732
+Rahul Mehta: No problem at all.
+
+12
+00:02:20.031 --> 00:02:28.798
+Maria Lopez: How's your week going so far?
+
+13
+00:02:28.918 --> 00:02:46.691
+Maria Lopez: Wednesday is always the busiest day for me, I don't know why.
+
+14
+00:02:47.339 --> 00:02:51.662
+Rahul Mehta: Pretty full, yeah.
+
+15
+00:02:51.782 --> 00:03:21.404
+Rahul Mehta: Wednesdays are usually when everything lands at once, so blocking an hour in the afternoon felt almost like a break.
+
+16
+00:03:21.992 --> 00:03:39.765
+Maria Lopez: I'll take that as a compliment. Oh, here she is. Hi Olga!
+
+17
+00:03:40.209 --> 00:03:55.020
+Olga Petrova: Hi, sorry, sorry. The call before ran over. Hello Rahul.
+
+18
+00:03:56.111 --> 00:04:04.998
+Rahul Mehta: Hi Olga, nice to meet you.
+
+19
+00:04:05.710 --> 00:04:12.996
+Olga Petrova: Nice to meet you too.
+
+20
+00:04:13.116 --> 00:04:33.732
+Olga Petrova: Give me one second, I'm just closing all my tabs from the last call.
+
+21
+00:04:33.852 --> 00:04:36.814
+Olga Petrova: Okay. Ready.
+
+22
+00:04:38.195 --> 00:04:48.443
+Maria Lopez: So, quick introductions before we dive in.
+
+23
+00:04:48.563 --> 00:05:01.773
+Maria Lopez: Rahul, this is Olga Petrova, she's our Engineering Lead,
+
+24
+00:05:01.893 --> 00:05:19.546
+Maria Lopez: and today she'll be leading most of the questions on the engineering
+
+25
+00:05:19.666 --> 00:05:37.320
+Maria Lopez: side, so how you work with people, how you run a team,
+
+26
+00:05:37.440 --> 00:05:43.244
+Maria Lopez: that kind of thing.
+
+27
+00:05:43.364 --> 00:05:56.574
+Maria Lopez: I'm Maria, as you know from all my emails,
+
+28
+00:05:56.694 --> 00:06:14.348
+Maria Lopez: and I'll keep an eye on the time and walk you through
+
+29
+00:06:14.468 --> 00:06:23.354
+Maria Lopez: the next steps at the end.
+
+30
+00:06:23.729 --> 00:06:25.210
+Rahul Mehta: Perfect.
+
+31
+00:06:26.109 --> 00:06:43.762
+Olga Petrova: Yes, and just so you know, I like these to be a
+
+32
+00:06:43.882 --> 00:07:01.536
+Olga Petrova: conversation rather than an exam, so if a question doesn't make sense,
+
+33
+00:07:01.656 --> 00:07:10.542
+Olga Petrova: just stop me and say so.
+
+34
+00:07:11.213 --> 00:07:17.138
+Rahul Mehta: Sounds good, thank you.
+
+35
+00:07:18.607 --> 00:07:25.892
+Olga Petrova: Maybe we start with you.
+
+36
+00:07:26.012 --> 00:07:43.666
+Olga Petrova: Give us the short version of where you are now and what
+
+37
+00:07:43.786 --> 00:07:52.672
+Olga Petrova: you actually do day to day.
+
+38
+00:07:53.833 --> 00:08:07.043
+Rahul Mehta: Sure. So, I should probably say this up front,
+
+39
+00:08:07.163 --> 00:08:21.854
+Rahul Mehta: because I'm sure you've seen it in your system anyway.
+
+40
+00:08:21.974 --> 00:08:30.740
+Rahul Mehta: I've actually interviewed with Lumen before.
+
+41
+00:08:30.860 --> 00:09:00.363
+Rahul Mehta: Last year I was turned down for the backend role, and since then I've been leading a team of five.
+
+42
+00:09:00.483 --> 00:09:13.693
+Rahul Mehta: So it's been quite a different year for me,
+
+43
+00:09:13.813 --> 00:09:33.067
+Rahul Mehta: a lot less heads-down coding and a lot more of everything around it.
+
+44
+00:09:33.696 --> 00:09:52.950
+Maria Lopez: Yes, we did see that, and thank you for bringing it up yourself.
+
+45
+00:09:54.086 --> 00:10:10.258
+Olga Petrova: And it's not something we need to go back over today.
+
+46
+00:10:10.378 --> 00:10:31.114
+Olga Petrova: I'm much more interested in the second part, the team. How did that happen?
+
+47
+00:10:31.582 --> 00:10:41.829
+Rahul Mehta: It happened faster than I expected, honestly.
+
+48
+00:10:41.949 --> 00:10:58.122
+Rahul Mehta: For a while I'd been the person the others came to
+
+49
+00:10:58.242 --> 00:11:11.452
+Rahul Mehta: with questions, doing a lot of the code reviews,
+
+50
+00:11:11.572 --> 00:11:17.376
+Rahul Mehta: helping people get unstuck.
+
+51
+00:11:17.496 --> 00:11:33.669
+Rahul Mehta: When the lead role opened up, I was asked if I
+
+52
+00:11:33.789 --> 00:11:54.404
+Rahul Mehta: wanted to try it, and I said yes before I'd really thought it through.
+
+53
+00:11:54.524 --> 00:12:07.734
+Rahul Mehta: The first months were basically learning on the job,
+
+54
+00:12:07.854 --> 00:12:18.222
+Rahul Mehta: and making most of the classic mistakes.
+
+55
+00:12:18.829 --> 00:12:21.791
+Olga Petrova: Which ones?
+
+56
+00:12:22.750 --> 00:12:31.517
+Rahul Mehta: Trying to do everything myself, mainly.
+
+57
+00:12:31.637 --> 00:12:50.891
+Rahul Mehta: Answering every question, reviewing every pull request, staying on all the hard tasks.
+
+58
+00:12:51.706 --> 00:12:54.668
+Olga Petrova: Classic, yes.
+
+59
+00:12:54.990 --> 00:12:57.952
+Rahul Mehta: Painfully classic.
+
+60
+00:12:59.267 --> 00:13:12.597
+Olga Petrova: And now? Are you still hands-on, or mostly managing?
+
+61
+00:13:13.868 --> 00:13:34.484
+Rahul Mehta: A mix. I still review most of the code and pick up smaller tasks,
+
+62
+00:13:34.604 --> 00:13:50.776
+Rahul Mehta: but I try not to sit on the critical path anymore,
+
+63
+00:13:50.896 --> 00:14:05.707
+Rahul Mehta: because when I did, I became the bottleneck for everyone.
+
+64
+00:14:06.033 --> 00:14:13.438
+Olga Petrova: Mm, that's a common one.
+
+65
+00:14:14.853 --> 00:14:25.221
+Rahul Mehta: Yeah. I learned it the hard way.
+
+66
+00:14:25.734 --> 00:14:40.425
+Olga Petrova: Sorry, if you hear typing, that's just me taking notes,
+
+67
+00:14:40.545 --> 00:14:49.432
+Olga Petrova: I'm not answering emails, I promise.
+
+68
+00:14:50.615 --> 00:14:53.577
+Rahul Mehta: No worries.
+
+69
+00:14:54.207 --> 00:15:11.860
+Olga Petrova: Okay, let me move to something more specific. Conflicts inside a team.
+
+70
+00:15:11.980 --> 00:15:29.634
+Olga Petrova: When two people on your team disagree, and I mean really disagree,
+
+71
+00:15:29.754 --> 00:15:50.489
+Olga Petrova: how do you handle it? What does that look like in practice for you?
+
+72
+00:15:51.873 --> 00:16:06.685
+Rahul Mehta: Good question. Can I think out loud for a second?
+
+73
+00:16:07.152 --> 00:16:08.633
+Olga Petrova: Please.
+
+74
+00:16:09.501 --> 00:16:31.598
+Rahul Mehta: So, my general view is that most conflicts on an engineering team aren't really personal.
+
+75
+00:16:31.718 --> 00:16:46.409
+Rahul Mehta: They're about different priorities that nobody has said out loud.
+
+76
+00:16:46.529 --> 00:17:01.220
+Rahul Mehta: One person cares about speed, another one cares about quality,
+
+77
+00:17:01.340 --> 00:17:11.588
+Rahul Mehta: and usually both of them are right.
+
+78
+00:17:11.708 --> 00:17:30.842
+Rahul Mehta: So the first thing I do is talk to each of them separately,
+
+79
+00:17:30.962 --> 00:17:42.691
+Rahul Mehta: just to understand what they're actually worried about,
+
+80
+00:17:42.811 --> 00:17:54.660
+Rahul Mehta: before I put them in a room together.
+
+81
+00:17:55.161 --> 00:18:15.896
+Olga Petrova: Separately first. Why not just get everyone together straight away and sort it out?
+
+82
+00:18:16.798 --> 00:18:28.527
+Rahul Mehta: Because in a group, people defend their position.
+
+83
+00:18:28.647 --> 00:18:44.820
+Rahul Mehta: One on one, they tell you what they're actually afraid of,
+
+84
+00:18:44.940 --> 00:18:53.826
+Rahul Mehta: and that's usually the useful part.
+
+85
+00:18:54.276 --> 00:19:15.012
+Olga Petrova: Do you have a concrete example? Something that really happened, not the textbook version.
+
+86
+00:19:15.586 --> 00:19:36.322
+Rahul Mehta: Yes, there's one I think about quite a lot. It was around a release.
+
+87
+00:19:37.814 --> 00:19:40.776
+Olga Petrova: Go ahead.
+
+88
+00:19:41.932 --> 00:20:01.067
+Rahul Mehta: So we were close to a release, a fairly big one for us,
+
+89
+00:20:01.187 --> 00:20:17.359
+Rahul Mehta: and two engineers on my team ended up on opposite sides.
+
+90
+00:20:17.479 --> 00:20:42.538
+Rahul Mehta: One of them had found some edge cases in the part she was reviewing and wanted to
+
+91
+00:20:42.658 --> 00:20:54.387
+Rahul Mehta: hold the release until they were fixed properly.
+
+92
+00:20:54.507 --> 00:21:19.566
+Rahul Mehta: The other one had built most of the feature, felt we'd made a promise to the people
+
+93
+00:21:19.686 --> 00:21:43.384
+Rahul Mehta: waiting for it, and thought the edge cases were rare enough to ship and fix afterwards.
+
+94
+00:21:44.505 --> 00:22:00.678
+Maria Lopez: Sorry to jump in, Rahul, you froze for a moment there.
+
+95
+00:22:00.798 --> 00:22:15.609
+Maria Lopez: The last thing I heard was ship and fix afterwards.
+
+96
+00:22:16.782 --> 00:22:25.668
+Rahul Mehta: Ah, sorry. Is it better now?
+
+97
+00:22:26.343 --> 00:22:30.786
+Maria Lopez: Yes, you're back.
+
+98
+00:22:31.532 --> 00:22:41.780
+Rahul Mehta: Okay, good. So that was the situation.
+
+99
+00:22:41.900 --> 00:22:59.553
+Rahul Mehta: And it got tense, because by then it had been going back
+
+100
+00:22:59.673 --> 00:23:17.327
+Rahul Mehta: and forth in the team chat for a while and people had
+
+101
+00:23:17.447 --> 00:23:23.371
+Rahul Mehta: started quietly picking sides.
+
+102
+00:23:23.684 --> 00:23:29.609
+Olga Petrova: What did you do?
+
+103
+00:23:29.949 --> 00:23:41.678
+Rahul Mehta: First, I took it out of the chat.
+
+104
+00:23:41.798 --> 00:23:55.008
+Rahul Mehta: I spoke to each of them that same day,
+
+105
+00:23:55.128 --> 00:24:00.932
+Rahul Mehta: separately, like I said.
+
+106
+00:24:01.052 --> 00:24:18.706
+Rahul Mehta: And it turned out the real issue for the first engineer wasn't
+
+107
+00:24:18.826 --> 00:24:36.479
+Rahul Mehta: the edge cases as such, it was that she didn't believe we'd
+
+108
+00:24:36.599 --> 00:24:52.771
+Rahul Mehta: ever come back and fix them, because that had happened before.
+
+109
+00:24:52.891 --> 00:25:10.545
+Rahul Mehta: The other one was mostly worried about looking unreliable to the people
+
+110
+00:25:10.665 --> 00:25:19.551
+Rahul Mehta: who were waiting for the feature.
+
+111
+00:25:20.418 --> 00:25:26.342
+Olga Petrova: So two different fears.
+
+112
+00:25:27.652 --> 00:25:42.464
+Rahul Mehta: Exactly. And neither of them was really about the code.
+
+113
+00:25:43.071 --> 00:25:46.034
+Olga Petrova: And then?
+
+114
+00:25:46.452 --> 00:26:08.549
+Rahul Mehta: Then I got them together with one very simple question: what would have to be
+
+115
+00:26:08.669 --> 00:26:21.879
+Rahul Mehta: true for both of you to be comfortable shipping?
+
+116
+00:26:21.999 --> 00:26:35.209
+Rahul Mehta: We went through the edge cases one by one.
+
+117
+00:26:35.329 --> 00:27:00.388
+Rahul Mehta: Some of them were genuinely risky, and we agreed those had to be fixed before the release.
+
+118
+00:27:00.508 --> 00:27:16.680
+Rahul Mehta: The rest we wrote down as tickets with a clear owner,
+
+119
+00:27:16.800 --> 00:27:34.453
+Rahul Mehta: and I put them at the top of the next sprint myself,
+
+120
+00:27:34.573 --> 00:27:43.460
+Rahul Mehta: so it wasn't just another promise.
+
+121
+00:27:44.529 --> 00:27:54.897
+Olga Petrova: Did the release go out as planned?
+
+122
+00:27:55.859 --> 00:28:12.031
+Rahul Mehta: A bit later than the original plan, but not by much.
+
+123
+00:28:12.151 --> 00:28:32.767
+Rahul Mehta: And the bigger result for me was that the next time those two disagreed,
+
+124
+00:28:32.887 --> 00:28:41.773
+Rahul Mehta: they sorted it out without me.
+
+125
+00:28:42.997 --> 00:29:02.251
+Olga Petrova: How did you explain the delay to the people waiting on the feature?
+
+126
+00:29:03.084 --> 00:29:19.257
+Rahul Mehta: I did that myself rather than leaving it to the engineers.
+
+127
+00:29:19.377 --> 00:29:41.473
+Rahul Mehta: I just told them plainly what we'd found, what we were fixing first and what
+
+128
+00:29:41.593 --> 00:29:47.398
+Rahul Mehta: would come right after.
+
+129
+00:29:47.518 --> 00:30:05.171
+Rahul Mehta: People are usually fine with a small delay if they understand why.
+
+130
+00:30:05.291 --> 00:30:21.583
+Rahul Mehta: What they don't like is finding out at the last minute.
+
+131
+00:30:22.557 --> 00:30:34.406
+Olga Petrova: Mm-hm. What would you do differently, looking back?
+
+132
+00:30:34.966 --> 00:30:40.771
+Rahul Mehta: I'd step in earlier.
+
+133
+00:30:40.891 --> 00:30:57.063
+Rahul Mehta: I let it run in the chat for too long because
+
+134
+00:30:57.183 --> 00:31:07.431
+Rahul Mehta: I hoped they'd work it out themselves,
+
+135
+00:31:07.551 --> 00:31:17.798
+Rahul Mehta: and by the time I got involved,
+
+136
+00:31:17.918 --> 00:31:32.730
+Rahul Mehta: it had turned into a question of who was right.
+
+137
+00:31:33.489 --> 00:31:36.332
+Olga Petrova: Fair enough.
+
+138
+00:31:36.452 --> 00:31:58.548
+Olga Petrova: And how do you know when to step in and when to let people work
+
+139
+00:31:58.668 --> 00:32:14.961
+Olga Petrova: it out on their own? That's the tricky part, I think.
+
+140
+00:32:16.186 --> 00:32:23.472
+Rahul Mehta: It is the tricky part.
+
+141
+00:32:23.592 --> 00:32:48.651
+Rahul Mehta: My rule of thumb now is that people can argue about the solution as long as they
+
+142
+00:32:48.771 --> 00:33:01.981
+Rahul Mehta: want, that's healthy, that's how you get good solutions.
+
+143
+00:33:02.101 --> 00:33:27.160
+Rahul Mehta: But once it starts being about the person, or once other people on the team start choosing
+
+144
+00:33:27.280 --> 00:33:33.084
+Rahul Mehta: sides, that's my signal.
+
+145
+00:33:33.204 --> 00:33:58.383
+Rahul Mehta: At that point it's not a technical disagreement anymore, it's a team problem, and that's my job.
+
+146
+00:33:58.860 --> 00:34:06.265
+Olga Petrova: Okay. Thank you, that's clear.
+
+147
+00:34:06.787 --> 00:34:09.749
+Rahul Mehta: Thank you.
+
+148
+00:34:10.846 --> 00:34:30.101
+Maria Lopez: Quick time check from me, we're about halfway through, so we're doing fine.
+
+149
+00:34:31.149 --> 00:34:42.997
+Olga Petrova: Good. Then I'd like to talk about hiring.
+
+150
+00:34:43.499 --> 00:34:44.981
+Rahul Mehta: Sure.
+
+151
+00:34:45.935 --> 00:35:00.626
+Olga Petrova: When you need to bring someone new into your team,
+
+152
+00:35:00.746 --> 00:35:09.513
+Olga Petrova: how do you go about it?
+
+153
+00:35:09.633 --> 00:35:19.881
+Olga Petrova: I'm interested in the whole thing, really.
+
+154
+00:35:20.001 --> 00:35:30.249
+Olga Petrova: How you decide what you're looking for,
+
+155
+00:35:30.369 --> 00:35:40.616
+Olga Petrova: how you run the interviews, who's involved,
+
+156
+00:35:40.736 --> 00:35:53.946
+Olga Petrova: and how you make the call at the end.
+
+157
+00:35:54.066 --> 00:36:04.314
+Olga Petrova: And if you've ever got it wrong,
+
+158
+00:36:04.434 --> 00:36:16.283
+Olga Petrova: I'd like to hear about that as well.
+
+159
+00:36:16.616 --> 00:36:23.902
+Rahul Mehta: Okay, so, from the start.
+
+160
+00:36:24.022 --> 00:36:43.156
+Rahul Mehta: The first thing I do is write down what the team is actually
+
+161
+00:36:43.276 --> 00:36:56.486
+Rahul Mehta: missing, instead of just copying the old job description.
+
+162
+00:36:56.606 --> 00:37:12.779
+Rahul Mehta: Sometimes what we need is another strong person on the backend,
+
+163
+00:37:12.899 --> 00:37:32.033
+Rahul Mehta: sometimes it's someone who's good at untangling messy requirements with the product side.
+
+164
+00:37:32.153 --> 00:37:51.288
+Rahul Mehta: I try to agree on that with my manager and with the team
+
+165
+00:37:51.408 --> 00:38:12.143
+Rahul Mehta: before we even open the role, so everyone is looking for the same person.
+
+166
+00:38:13.392 --> 00:38:31.166
+Olga Petrova: When you say the team, do your engineers actually have a say?
+
+167
+00:38:31.598 --> 00:38:35.921
+Rahul Mehta: They do, yes.
+
+168
+00:38:36.041 --> 00:38:59.739
+Rahul Mehta: I think that's important, they're the ones who'll work with this person every day, not me.
+
+169
+00:39:00.622 --> 00:39:09.509
+Olga Petrova: How does that work in practice?
+
+170
+00:39:10.719 --> 00:39:23.929
+Rahul Mehta: Usually two people from the team join the process.
+
+171
+00:39:24.049 --> 00:39:47.627
+Rahul Mehta: One does a technical conversation together with me, and the other does a more practical session,
+
+172
+00:39:47.747 --> 00:40:05.401
+Rahul Mehta: like pairing on a small problem that looks like our real work.
+
+173
+00:40:05.521 --> 00:40:32.181
+Rahul Mehta: Afterwards everyone writes their feedback down separately before we talk, so nobody gets influenced by whoever speaks first.
+
+174
+00:40:33.079 --> 00:40:55.296
+Maria Lopez: Sorry, Rahul, just so I have it right: two people from the team, plus you?
+
+175
+00:40:55.920 --> 00:41:00.363
+Rahul Mehta: Yes, plus me.
+
+176
+00:41:01.013 --> 00:41:09.780
+Olga Petrova: Writing it down before the discussion.
+
+177
+00:41:09.900 --> 00:41:21.748
+Olga Petrova: Why does that matter so much to you?
+
+178
+00:41:22.286 --> 00:41:36.977
+Rahul Mehta: Because otherwise the most confident person in the room decides,
+
+179
+00:41:37.097 --> 00:41:44.383
+Rahul Mehta: and everyone else just agrees.
+
+180
+00:41:44.503 --> 00:41:56.232
+Rahul Mehta: I've seen it happen, and to be fair,
+
+181
+00:41:56.352 --> 00:42:03.757
+Rahul Mehta: I've been that person too.
+
+182
+00:42:05.040 --> 00:42:18.370
+Olga Petrova: What do you look for in the practical part?
+
+183
+00:42:19.489 --> 00:42:31.218
+Rahul Mehta: Less whether they get to the right answer,
+
+184
+00:42:31.338 --> 00:42:38.624
+Rahul Mehta: more how they get there.
+
+185
+00:42:38.744 --> 00:42:50.473
+Rahul Mehta: Do they ask questions before they start typing?
+
+186
+00:42:50.593 --> 00:43:12.689
+Rahul Mehta: Do they say when they're stuck, or do they go quiet and hope nobody notices?
+
+187
+00:43:12.809 --> 00:43:27.500
+Rahul Mehta: For a small team that last one matters a lot,
+
+188
+00:43:27.620 --> 00:43:48.356
+Rahul Mehta: because one person sitting on a problem without telling anyone can slow everybody down.
+
+189
+00:43:49.087 --> 00:44:00.936
+Olga Petrova: And the part where you got it wrong?
+
+190
+00:44:01.998 --> 00:44:15.328
+Rahul Mehta: Right, yes. I was hoping you'd forget that one.
+
+191
+00:44:16.602 --> 00:44:24.008
+Maria Lopez: She doesn't forget things, unfortunately.
+
+192
+00:44:24.845 --> 00:44:29.288
+Olga Petrova: Not a chance.
+
+193
+00:44:30.067 --> 00:44:31.428
+Rahul Mehta: Okay.
+
+194
+00:44:31.548 --> 00:44:49.201
+Rahul Mehta: Early on I hired someone mostly because the technical interview was excellent.
+
+195
+00:44:49.321 --> 00:44:52.163
+Rahul Mehta: Really strong.
+
+196
+00:44:52.283 --> 00:45:08.456
+Rahul Mehta: But I didn't pay enough attention to how they talked about
+
+197
+00:45:08.576 --> 00:45:24.748
+Rahul Mehta: their previous teams, and it turned out they really struggled with
+
+198
+00:45:24.868 --> 00:45:36.597
+Rahul Mehta: code review, both giving it and receiving it.
+
+199
+00:45:36.717 --> 00:45:54.370
+Rahul Mehta: It took us quite a while to get to a good place.
+
+200
+00:45:54.490 --> 00:46:10.663
+Rahul Mehta: Since then I always ask about a difficult piece of feedback
+
+201
+00:46:10.783 --> 00:46:22.632
+Rahul Mehta: someone got, and what they did with it.
+
+202
+00:46:23.603 --> 00:46:39.895
+Olga Petrova: How did you get to a good place in the end?
+
+203
+00:46:40.551 --> 00:47:01.167
+Rahul Mehta: Lots of honest conversations, and pairing them with the most patient person on the
+
+204
+00:47:01.287 --> 00:47:16.098
+Rahul Mehta: team for a while. It wasn't quick, but it worked.
+
+205
+00:47:16.505 --> 00:47:22.310
+Olga Petrova: One more on hiring.
+
+206
+00:47:22.430 --> 00:47:44.526
+Olga Petrova: How do you choose between someone who is strong right now and someone who would
+
+207
+00:47:44.646 --> 00:47:50.571
+Olga Petrova: grow into the role?
+
+208
+00:47:51.351 --> 00:48:07.523
+Rahul Mehta: It depends on what the team looks like at that moment.
+
+209
+00:48:07.643 --> 00:48:29.740
+Rahul Mehta: If everyone is fairly junior, I need someone who can carry things from day one,
+
+210
+00:48:29.860 --> 00:48:37.145
+Rahul Mehta: and growth is a bonus.
+
+211
+00:48:37.265 --> 00:48:57.881
+Rahul Mehta: If the team is already solid, I'd rather take someone hungry who'll learn fast,
+
+212
+00:48:58.001 --> 00:49:08.249
+Rahul Mehta: because the team can absorb the ramp-up.
+
+213
+00:49:08.369 --> 00:49:27.623
+Rahul Mehta: In a small team you really can't afford to get that balance wrong.
+
+214
+00:49:28.360 --> 00:49:40.089
+Olga Petrova: And when the team disagrees about a candidate?
+
+215
+00:49:40.209 --> 00:49:55.020
+Olga Petrova: Say one person loves them and the other one doesn't.
+
+216
+00:49:56.335 --> 00:50:12.508
+Rahul Mehta: Then I treat it a bit like the release story, actually.
+
+217
+00:50:12.628 --> 00:50:34.725
+Rahul Mehta: I ask each of them what exactly they saw, not how they felt about it.
+
+218
+00:50:34.845 --> 00:50:55.460
+Rahul Mehta: Often one of them noticed something the other didn't have a chance to see,
+
+219
+00:50:55.580 --> 00:51:13.354
+Rahul Mehta: and once that's on the table, the decision gets a lot easier.
+
+220
+00:51:13.868 --> 00:51:22.755
+Olga Petrova: And if it doesn't get easier?
+
+221
+00:51:23.108 --> 00:51:34.836
+Rahul Mehta: Then it's my call, and I make it.
+
+222
+00:51:34.956 --> 00:51:58.654
+Rahul Mehta: But I explain why to both of them, especially to the person I didn't agree with.
+
+223
+00:51:59.062 --> 00:52:18.316
+Olga Petrova: Okay. Once someone joins, what do their first weeks look like with you?
+
+224
+00:52:19.441 --> 00:52:35.614
+Rahul Mehta: I give them a small real task in the first days,
+
+225
+00:52:35.734 --> 00:52:57.830
+Rahul Mehta: something that goes all the way to production, so they see the whole process early.
+
+226
+00:52:57.950 --> 00:53:11.160
+Rahul Mehta: And I pair them with someone who isn't me,
+
+227
+00:53:11.280 --> 00:53:27.573
+Rahul Mehta: so they have a person to ask the silly questions to.
+
+228
+00:53:28.949 --> 00:53:33.393
+Olga Petrova: Why not you?
+
+229
+00:53:34.415 --> 00:53:49.106
+Rahul Mehta: Because people don't like asking their manager the silly questions.
+
+230
+00:53:49.226 --> 00:54:02.556
+Rahul Mehta: And the silly questions are usually the important ones.
+
+231
+00:54:03.724 --> 00:54:20.017
+Olga Petrova: Fair. Okay, that's everything from my side. Maria, over to you.
+
+232
+00:54:20.319 --> 00:54:36.491
+Maria Lopez: Thank you, Olga. Rahul, before I tell you about next steps,
+
+233
+00:54:36.611 --> 00:54:48.460
+Maria Lopez: is there anything you'd like to ask us?
+
+234
+00:54:49.301 --> 00:55:02.631
+Rahul Mehta: Mostly about the process, actually. What happens after today?
+
+235
+00:55:03.199 --> 00:55:16.409
+Maria Lopez: Good, that's exactly what I was going to cover.
+
+236
+00:55:16.529 --> 00:55:35.663
+Maria Lopez: So after this, Olga and I will sit down and compare our notes.
+
+237
+00:55:35.783 --> 00:55:59.361
+Maria Lopez: That usually takes us a little while, because we like to do it properly rather than
+
+238
+00:55:59.481 --> 00:56:23.059
+Maria Lopez: in a rush between two meetings. Then I'll get back to you by email either way,
+
+239
+00:56:23.179 --> 00:56:42.314
+Maria Lopez: and if we move forward, I'll explain the next stage in that email,
+
+240
+00:56:42.434 --> 00:56:58.726
+Maria Lopez: who it's with, what it covers, and how long it takes.
+
+241
+00:56:59.842 --> 00:57:16.134
+Rahul Mehta: Okay, that's helpful. And the email will come from you directly?
+
+242
+00:57:17.363 --> 00:57:21.807
+Maria Lopez: Yes, from me.
+
+243
+00:57:22.509 --> 00:57:25.471
+Rahul Mehta: Got it.
+
+244
+00:57:25.927 --> 00:57:40.618
+Maria Lopez: And if anything changes on your side in the meantime,
+
+245
+00:57:40.738 --> 00:57:52.467
+Maria Lopez: or you have questions that come up later,
+
+246
+00:57:52.587 --> 00:57:59.872
+Maria Lopez: just reply to my email.
+
+247
+00:57:59.992 --> 00:58:16.284
+Maria Lopez: I'd rather hear from you than have you sitting there wondering.
+
+248
+00:58:16.979 --> 00:58:31.670
+Rahul Mehta: Is there anything I should prepare for the next stage,
+
+249
+00:58:31.790 --> 00:58:39.196
+Rahul Mehta: in case there is one?
+
+250
+00:58:40.221 --> 00:59:00.836
+Maria Lopez: Nothing at this point. If there's anything to prepare, it'll be in the email,
+
+251
+00:59:00.956 --> 00:59:09.843
+Maria Lopez: so you won't have to guess.
+
+252
+00:59:10.565 --> 00:59:17.851
+Rahul Mehta: Great. Thank you both, really.
+
+253
+00:59:17.971 --> 00:59:31.301
+Rahul Mehta: I enjoyed this, it didn't feel like an exam.
+
+254
+00:59:31.797 --> 00:59:48.089
+Olga Petrova: Good, that was the idea. Thanks, Rahul, I enjoyed it too.
+
+255
+00:59:49.391 --> 01:00:04.202
+Maria Lopez: Thank you, Rahul. Have a good rest of your Wednesday.
+
+256
+01:00:05.331 --> 01:00:09.774
+Rahul Mehta: You too. Bye!
+
+257
+01:00:10.546 --> 01:00:14.990
+Olga Petrova: Bye, take care.
+
+258
+01:00:15.795 --> 01:00:17.276
+Maria Lopez: Bye-bye.

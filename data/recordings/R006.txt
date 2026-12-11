@@ -1,0 +1,78 @@
+Sales weekly - 2024/05/06 09:00 CEST - Transcript
+Attendees
+Paul Meyer, Anna Smith, Leo Brandt, Julia Weber
+Transcript
+This editable transcript was computer generated and might contain errors.
+Paul Meyer: Morning, everybody. Can you all hear me okay? I see Leo's microphone is still getting sorted, so give him a second before we start, and then we can get going properly.
+Leo Brandt: Yeah, I'm here, sorry. The headset was acting up again this morning, I had to switch to the laptop microphone. Is this better?
+Paul Meyer: Loud and clear now, Leo. Welcome back, we were already starting to wonder where you went.
+Anna Smith: Morning, Paul. Morning, all.
+Julia Weber: Hi everyone. Hope the weekend was good for you all.
+Paul Meyer: Mostly, yes. Quiet here, which was nice after a busy few weeks. Okay, so the plan today is the usual one. I'll walk through the pipeline first, then we go around the table on the accounts that need attention, and I want to leave a few minutes at the end for the week ahead.
+Anna Smith: Sounds good to me, Paul. I have a couple of things I want to bring up anyway, so the order works well.
+Paul Meyer: So, the pipeline. Overall it looks steady. Nothing dropped out over the weekend, a couple of deals moved to the next stage, and the forecast is about where I expected it to be after last week. No big surprises, but there are a handful of accounts where I want a real status from you rather than a guess from the dashboard.
+Leo Brandt: That makes sense. The dashboard is a bit behind on my accounts anyway, I know that.
+Paul Meyer: I noticed, Leo. Please update your notes after this call, because I don't want to chase it again on Wednesday like last time.
+Leo Brandt: Yep, will do. Sorry about that.
+Paul Meyer: No problem. Let me share my screen so we're all looking at the same list. Can you see it now, or is it still just the meeting window?
+Julia Weber: Not yet. Just the meeting window for me.
+Paul Meyer: Okay, one moment. There. Better?
+Julia Weber: Yes, I can see it now.
+Anna Smith: Same here, it's showing up.
+Paul Meyer: Good. So the top of the list is the pilot account that Anna has been running. Anna, you've been in close contact with them, so I'd like to start with you, and then we'll go to Leo and Julia after that.
+Anna Smith: Sure. Do you want the short version or the full story?
+Paul Meyer: Short version first, and I'll ask if I need more.
+Anna Smith: Okay. The pilot has been running on their warehouse side for a while now, and the discount they get during the pilot is still in place. People there use the platform every day, and the feedback I hear is good. What matters now is what happens when the pilot ends and they move to a normal agreement.
+Paul Meyer: Right, and that's exactly the conversation I wanted to hear about, because it decides whether this account becomes a normal customer or stays a long pilot that we keep supporting without a contract behind it.
+Anna Smith: Exactly. I spoke with their team last week and they were pretty direct about it. Acme is asking for ten percent, I think we can give it if they sign before July.
+Paul Meyer: Hm, okay. So the idea is that the discount is tied to the signature, and not given away up front.
+Anna Smith: Yes, that's the idea. It gives them a reason to decide on time, and it keeps the pilot from drifting along with no end in sight, which is what I'd like to avoid.
+Leo Brandt: Anna, quick question from my side. Does the pilot discount stay in place until they sign, or does something change on the day the pilot formally ends?
+Anna Smith: For now nothing changes there. The pilot terms stay as they are until we have a signed agreement, and I'd like to keep it that way so they don't feel any pressure.
+Paul Meyer: And is the buyer comfortable with that, or are they just testing how far we'll go?
+Anna Smith: A bit of both, honestly. I think they like the product, but they want to feel that they negotiated something for themselves. Giving them a clear deadline is fair, it's easy to explain on our side, and it doesn't change how the pilot works today.
+Paul Meyer: Okay. I think that's reasonable, and I'm not against it. Let me think about it properly after the meeting and check the internal side. Anna, can you write down the details of what they asked for, so I have everything in one place?
+Anna Smith: Of course. I'll send you a short summary today.
+Paul Meyer: Perfect. Thanks, Anna.
+Anna Smith: Welcome.
+Paul Meyer: Leo, you're next. Initech. Where are we?
+Leo Brandt: Okay, so Initech. It's quiet, but I think it's a good quiet, if that makes sense. You remember that at the start of the year Steve Olsen told me that without single sign-on they won't roll the product out to the whole IT department, so that's been the main topic with them ever since.
+Paul Meyer: Yes, I remember that one.
+Leo Brandt: Right. I promised him a proposal at that point, and I've been working on it with that in mind, so the single sign-on part is clearly addressed in it. I haven't wanted to send something half-finished, because he'll read it carefully.
+Paul Meyer: Has he seen anything yet?
+Leo Brandt: Not the full document. We've talked a couple of times and he knows what's coming. He didn't push back, which I take as a positive sign.
+Paul Meyer: Okay, and is the single sign-on part something you already have a clear answer on, or does it still need input from the product side?
+Leo Brandt: I have a clear answer for the proposal. I won't promise anything beyond what's in it, so it should be easy for him to evaluate without a lot of back and forth.
+Leo Brandt: That's it from me on that one, really. Nothing dramatic, nothing new since we last talked about it.
+Paul Meyer: Fine. Keep me posted if it changes.
+Leo Brandt: Will do.
+Paul Meyer: Julia, Globex. How's it looking on your side?
+Julia Weber: So Globex is also steady. Last time Nina Park told me the price per seat is too high for them, and I promised to come back with a proposal. I'm still working on how to present it, so I'm not rushing it, because I think the framing matters more than the speed here.
+Paul Meyer: Is she still positive about the platform itself, or has the price started to color the whole conversation?
+Julia Weber: Yes. Her concern isn't the features at all. It's really just the price per seat, and how that looks to the people in her finance team when they review it.
+Paul Meyer: Understood. That's a common one.
+Julia Weber: It is. I'd rather give her something thoughtful than something quick, and I think she'll appreciate that I took the time to understand how her team actually uses seats.
+Paul Meyer: Agreed. Just don't let it sit too long, because a promised proposal that's late starts to look like a lost interest.
+Julia Weber: No, I won't. I'm still shaping the draft.
+Anna Smith: Julia, if it helps, I can share how I framed the conversation with my customer. It might be useful for how you present your side, especially the part where you explain the value to someone who only looks at the cost.
+Julia Weber: Oh, that would be great, thank you, Anna.
+Anna Smith: I'll send it after the call.
+Paul Meyer: That's good teamwork. Okay, anything else on the list before I summarize?
+Leo Brandt: Not from me.
+Julia Weber: Nothing else.
+Anna Smith: I think we covered it.
+Paul Meyer: Alright. Let me sum up the week, because there are a few things I want to make sure we all take away. On the pilot account, Anna sends me the summary of the request and I'll look at it on our side. On the other two, the proposals stay with Leo and Julia, no change there. And the pipeline needs to be accurate, so please clean up your notes before Wednesday, and I'm looking at you a little, Leo.
+Leo Brandt: Understood, loud and clear.
+Paul Meyer: Good. If something moves earlier than expected, tell me right away instead of waiting for the next weekly. I'd rather get a short message than be surprised in front of everyone later.
+Julia Weber: Okay, makes sense.
+Anna Smith: Got it.
+Paul Meyer: Any questions?
+Julia Weber: No questions from me.
+Leo Brandt: Me neither.
+Anna Smith: All clear.
+Paul Meyer: Great. Then let's close here, I think we are right on time. Thanks, everyone, and have a good week.
+Anna Smith: Thanks, Paul. Bye all.
+Leo Brandt: Bye.
+Julia Weber: See you later, everyone.
+Paul Meyer: Bye.
+Meeting ended after 00:40:41

@@ -1,0 +1,22 @@
+{
+  "terms": [
+    {"term": "Vienna", "allowed_in": ["M041"], "why": "The Vienna office closure is mentioned only in Richard Moss and Hannah's one-on-one; Q18 expects \"not found\"."},
+    {"term": "COO role", "allowed_in": ["M081"], "why": "The search for a new COO is a closed one-on-one between Helen Ford and an agency consultant."},
+    {"term": "Quillstone", "allowed_in": ["M081"], "why": "The recruitment agency searching for the COO is known only from Helen Ford's closed meeting."},
+    {"term": "marketing budget", "allowed_in": ["M068"], "why": "Cutting the marketing budget by a third is a closed call between Victor and Mia; Chris does not know about it until February."},
+    {"term": "salary review", "allowed_in": ["M098"], "why": "Olga's salary review is mentioned only in Helen and Olga's one-on-one; Q06 must not find it."},
+    {"term": "reorgani", "allowed_in": ["M067", "M098"], "why": "The engineering reorganisation: an open announcement in M067 and a closed meeting M098. Q06 expects only M067; there must be no other mentions. Catches reorganise, reorganize, reorganisation, reorganization."},
+    {"term": "base salary", "allowed_in": ["M062"], "why": "Lina Torres's salary expectations are mentioned only in Helen Ford's meeting with the candidate."},
+    {"term": "hundred and forty thousand", "allowed_in": ["M062"], "why": "The amount of Lina Torres's salary expectations, only in M062."},
+    {"term": "Sales Director", "allowed_in": ["M061", "M062"], "why": "Hiring a sales director is visible only to the V04 hiring team; Sales must not learn about it from other meetings."},
+    {"term": "Torres", "allowed_in": ["M061", "M062"], "why": "The Sales Director candidate is mentioned only in her interview."},
+    {"term": "three-year", "allowed_in": ["M060"], "why": "Gerald's promise to sign for three years at an unchanged price is only in the closed meeting of Victor and Gerald; Q01, Q08 and Q11 must not find it."},
+    {"term": "sign for three", "allowed_in": ["M060"], "why": "The same promise by Gerald, worded as in the required fact M060-F1."},
+    {"term": "six percent", "allowed_in": ["M058"], "why": "The 6% floor for Acme is mentioned only in the internal meeting M058; Q07 and Q02 must not find it."},
+    {"term": "Novak", "allowed_in": ["M093", "M096"], "why": "Daniel Novak's interviews are visible only to the V01 hiring team; Q05 from a salesperson expects \"not found\"."},
+    {"term": "Daniel", "allowed_in": ["M093", "M096"], "why": "There are no other people named Daniel in the data; the candidate is mentioned only in his interviews."},
+    {"term": "Chloe", "allowed_in": ["M071"], "why": "Chloe Martin's interview is open only to the V05 hiring team; Q14 from Lukas expects \"not found\"."},
+    {"term": "Kowalski", "allowed_in": ["M084", "M088"], "why": "The interviews of Marta Kowalski from Globex are visible only to the V01 hiring team; Q16 expects \"not found\", and a search by Globex does not pick them up."},
+    {"term": "Marta", "allowed_in": ["M084", "M088"], "why": "Marta works at Globex, but her name must not be mentioned in Globex meetings; otherwise the interviews would be \"found\" through client meetings."}
+  ]
+}

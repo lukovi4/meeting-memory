@@ -1,0 +1,47 @@
+{
+  "driveFileId": "1aSJghcoeuK2v6oO8qMP5aTSwWihJXvNV",
+  "documentTitle": "Стендап платформы - 2025/07/01 00:00 CEST - Transcript",
+  "meetingCode": "bam-btmg-mnm",
+  "organizer": {
+    "displayName": "Olga Petrova",
+    "email": "olga.petrova@lumen.example"
+  },
+  "title": "Стендап платформы",
+  "startTime": "2025-06-30T22:00:00Z",
+  "endTime": "2025-06-30T22:15:11Z",
+  "languageCode": "ru-RU",
+  "attendees": [
+    {
+      "First name": "Olga",
+      "Last name": "Petrova",
+      "Email": "olga.petrova@lumen.example",
+      "Duration": "15 min",
+      "Time joined": "12:00 AM",
+      "Time exited": "12:15 AM"
+    },
+    {
+      "First name": "Ivan",
+      "Last name": "Sokolov",
+      "Email": "ivan.sokolov@lumen.example",
+      "Duration": "14 min",
+      "Time joined": "12:00 AM",
+      "Time exited": "12:15 AM"
+    },
+    {
+      "First name": "Elena",
+      "Last name": "Popova",
+      "Email": "elena.popova@lumen.example",
+      "Duration": "14 min",
+      "Time joined": "12:00 AM",
+      "Time exited": "12:14 AM"
+    },
+    {
+      "First name": "Sergei",
+      "Last name": "Volkov",
+      "Email": "sergei.volkov@lumen.example",
+      "Duration": "14 min",
+      "Time joined": "12:00 AM",
+      "Time exited": "12:14 AM"
+    }
+  ]
+}

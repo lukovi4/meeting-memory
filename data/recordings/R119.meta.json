@@ -1,0 +1,39 @@
+{
+  "driveFileId": "1jkH24qKp5OoO6JzrGAM6BQg54cBkv1Bc",
+  "documentTitle": "Interview: Senior Backend Engineer - 2026/10/21 11:00 CEST - Transcript",
+  "meetingCode": "azj-dfsa-mfe",
+  "organizer": {
+    "displayName": "Maria Lopez",
+    "email": "maria.lopez@lumen.example"
+  },
+  "title": "Interview: Senior Backend Engineer",
+  "startTime": "2026-10-21T09:00:00Z",
+  "endTime": "2026-10-21T09:38:41Z",
+  "languageCode": "en-US",
+  "attendees": [
+    {
+      "First name": "Maria",
+      "Last name": "Lopez",
+      "Email": "maria.lopez@lumen.example",
+      "Duration": "39 min",
+      "Time joined": "11:00 AM",
+      "Time exited": "11:38 AM"
+    },
+    {
+      "First name": "David",
+      "Last name": "Kim",
+      "Email": "david.kim@lumen.example",
+      "Duration": "38 min",
+      "Time joined": "11:00 AM",
+      "Time exited": "11:38 AM"
+    },
+    {
+      "First name": "Sofia",
+      "Last name": "Marin",
+      "Email": "sofia.marin@mail.example",
+      "Duration": "39 min",
+      "Time joined": "11:00 AM",
+      "Time exited": "11:38 AM"
+    }
+  ]
+}

@@ -1,0 +1,1805 @@
+WEBVTT
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/20-0
+00:00:15.000 --> 00:00:32.906
+<v Olga Petrova>Okay, hi everyone. Can you all hear me? I see Sergei's mic is live, and Felix, you're a bit quiet on my side.</v>
+
+c53a8681-d6f7-4fb9-920e-93774e72b9d8/17-0
+00:00:33.363 --> 00:00:46.598
+<v Felix Wagner>Is this better? I moved the headset. Sorry, my laptop decid to update right before the call.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/21-0
+00:00:48.079 --> 00:00:51.193
+<v Olga Petrova>Better yes. Thank, Felix.</v>
+
+480e47f1-68af-43ed-a1d1-0c3cd4c68622/14-0
+00:00:52.566 --> 00:00:58.016
+<v Sergei Volkov>Morning all. Ivan, I think you're muted.</v>
+
+c292f8f6-8940-4224-85f4-0363b098ec44/26-0
+00:00:59.504 --> 00:01:04.954
+<v Ivan Sokolov>Ugh sorry. Morning. Yes I'm here now.</v>
+
+89851215-a003-42d9-97b8-307942cd34b3/28-0
+00:01:05.832 --> 00:01:14.396
+<v Hannah Klein>Everyone. Is Nora joining? a saw accept the invite.</v>
+
+d89ea485-e88b-4b6c-9f1a-b622fe40fff6/29-0
+00:01:15.215 --> 00:01:32.343
+<v Nora Schmidt>I'm here I'm here. Sorry, a link opened in the wrong browser profile and I had to sign in all over again.</v>
+
+8fd0b175-f07e-40b0-9ed7-5045eb72c4fe/11-0
+00:01:32.928 --> 00:01:46.942
+<v Elena Popova>Hi all. I'm in the office today so there might be some noise behind me, apologies in advance.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/22-0
+00:01:47.514 --> 00:02:06.977
+<v Olga Petrova>No worries, Elena. Okay, that is everyone. Thanks for being on time it is been a busys start to the month, so I really appreciate it.</v>
+
+89851215-a003-42d9-97b8-307942cd34b3/29-0
+00:02:07.413 --> 00:02:14.420
+<v Hannah Klein>September always feels like a second January, doesn't it.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/23-0
+00:02:15.492 --> 00:02:23.374
+<v Olga Petrova>It really does. Alright, today is the kickoff for Harbor.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/23-1
+00:02:23.494 --> 00:02:44.298
+<v Olga Petrova>I'll give the background first, then we go through it block by block, and I'll stops after each block we all agree on where we are.</v>
+
+c292f8f6-8940-4224-85f4-0363b098ec44/27-0
+00:02:45.230 --> 00:02:53.016
+<v Ivan Sokolov>Sounds good. Should I take notes or</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/24-0
+00:02:53.369 --> 00:03:01.933
+<v Olga Petrova>is these recorded? It's recorded, so just listen and ask questions as they come.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/25-0
+00:03:03.263 --> 00:03:14.961
+<v Olga Petrova>So let me start with the because I want everybody to hear the same storys.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/25-1
+00:03:15.081 --> 00:03:29.144
+<v Olga Petrova>For a long time report and exports in Lumen have been something we bolted onto the main application.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/25-2
+00:03:29.264 --> 00:03:43.326
+<v Olga Petrova>Every time a customer wanted a new kind of report, we added another piece insides the same code.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/25-3
+00:03:43.446 --> 00:04:03.811
+<v Olga Petrova>It worked whiles the platform is smalls, but now it's heavy and the people paying the price are the customers waiting for files and us fixing</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/25-4
+00:04:03.931 --> 00:04:08.659
+<v Olga Petrova>the same problems over and over.</v>
+
+c292f8f6-8940-4224-85f4-0363b098ec44/28-0
+00:04:09.228 --> 00:04:17.014
+<v Ivan Sokolov>That matches what a see in the backend side.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/26-0
+00:04:18.388 --> 00:04:40.965
+<v Olga Petrova>Right. And Harbor is a answer to that. It's a new, separate service than doe only reports and exports, nothing else withs its own life and its own scaling.</v>
+
+480e47f1-68af-43ed-a1d1-0c3cd4c68622/15-0
+00:04:41.593 --> 00:04:54.049
+<v Sergei Volkov>Separate Like its own repository and its own deployment or a module inside the monolith.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/27-0
+00:04:54.493 --> 00:05:09.713
+<v Olga Petrova>Separate service, separate deployment. Felix will talk about the setup and his blocks, so let's not deep there now.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/27-1
+00:05:09.833 --> 00:05:16.292
+<v Olga Petrova>I just want the idea to be clear.</v>
+
+480e47f1-68af-43ed-a1d1-0c3cd4c68622/16-0
+00:05:16.909 --> 00:05:19.244
+<v Sergei Volkov>Okay, got it.</v>
+
+c53a8681-d6f7-4fb9-920e-93774e72b9d8/18-0
+00:05:20.105 --> 00:05:30.226
+<v Felix Wagner>Fine by me. I have thoughts, but they can wait for my turn.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/28-0
+00:05:31.330 --> 00:05:42.888
+<v Olga Petrova>The reason I'm pushing for it now is that the pain is spread across everyone.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/28-1
+00:05:43.008 --> 00:06:07.801
+<v Olga Petrova>Support keeps sending us the same kind of complaint, product keeps asking for new report types and backend people keep getting pulled away from other work to look at a stuck export.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/28-2
+00:06:07.921 --> 00:06:25.827
+<v Olga Petrova>If one place owns this whole area, then somebody can't finally think about it as the product and not as a side effect.</v>
+
+89851215-a003-42d9-97b8-307942cd34b3/30-0
+00:06:26.805 --> 00:06:40.040
+<v Hannah Klein>And from the product side, I can confirm that. I'll go through the requests in a minute.</v>
+
+d89ea485-e88b-4b6c-9f1a-b622fe40fff6/30-0
+00:06:40.718 --> 00:06:53.953
+<v Nora Schmidt>Is this a rewrite of what exists, Olga? Because that changes how I think about the screens.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/29-0
+00:06:54.742 --> 00:07:14.205
+<v Olga Petrova>Good question Nora. Not a rewrite for the sake of that. We keep the ideas that work, but we build the engine properly</v>
+
+c292f8f6-8940-4224-85f4-0363b098ec44/29-0
+00:07:14.967 --> 00:07:21.195
+<v Ivan Sokolov>this time. So the current reports don't just vanish tomorrow.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/30-0
+00:07:22.580 --> 00:07:41.265
+<v Olga Petrova>No, nobody is switching anything off tomorrow. How we moves from old too new is something we'll work out together as we learn more.</v>
+
+8fd0b175-f07e-40b0-9ed7-5045eb72c4fe/12-0
+00:07:42.282 --> 00:07:55.517
+<v Elena Popova>Can I ask about the data? Where will Harbor read from, the same database the platform uses?</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/31-0
+00:07:56.342 --> 00:08:14.907
+<v Olga Petrova>That's exactly the kind of thing you'll cover, Elena. In short today it reads from the main database and that's part of the problem.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/31-1
+00:08:15.027 --> 00:08:22.812
+<v Olga Petrova>I'd rather you describe the real picture in you're block.</v>
+
+8fd0b175-f07e-40b0-9ed7-5045eb72c4fe/13-0
+00:08:23.666 --> 00:08:29.115
+<v Elena Popova>Okay, I'll make sure to covers it.</v>
+
+480e47f1-68af-43ed-a1d1-0c3cd4c68622/17-0
+00:08:29.546 --> 00:08:48.889
+<v Sergei Volkov>Can I add something from the engineering side, just so it's on the table? When the big exports run, they compete with normal user traffic.</v>
+
+480e47f1-68af-43ed-a1d1-0c3cd4c68622/17-1
+00:08:49.009 --> 00:09:02.124
+<v Sergei Volkov>Somebody downloads a huge file, and somebody else in a different company sees their pages get slower.</v>
+
+480e47f1-68af-43ed-a1d1-0c3cd4c68622/17-2
+00:09:02.244 --> 00:09:20.150
+<v Sergei Volkov>For me that's the real reason the separate service make sense. Not only because it's tidier, but because it isolates the heavy stuff.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/32-0
+00:09:21.621 --> 00:09:35.635
+<v Olga Petrova>Yes Sergeis, thank you. That's a very good way to say it. Isolations is half of the point.</v>
+
+c292f8f6-8940-4224-85f4-0363b098ec44/30-0
+00:09:36.339 --> 00:09:39.454
+<v Ivan Sokolov>And the other half.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/33-0
+00:09:40.348 --> 00:09:58.254
+<v Olga Petrova>Predictability. Customers should be able to ask for a report, know roughly how long it will take, and trust it won't fall over.</v>
+
+89851215-a003-42d9-97b8-307942cd34b3/31-0
+00:09:58.834 --> 00:10:02.727
+<v Hannah Klein>Trust his the right word.</v>
+
+d89ea485-e88b-4b6c-9f1a-b622fe40fff6/31-0
+00:10:03.191 --> 00:10:18.762
+<v Nora Schmidt>Does it also means we can't finally make report screen that feel modern? Right now they feel like an afterthought.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/34-0
+00:10:19.311 --> 00:10:30.091
+<v Olga Petrova>That is a fair way to put it, Noras, and yes, that's part of it.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/34-1
+00:10:30.211 --> 00:10:41.769
+<v Olga Petrova>Today the screen are shaped by whatever the backend could give us at the time.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/34-2
+00:10:41.889 --> 00:10:53.446
+<v Olga Petrova>With a service built around reports the backend and the screens can be designed together.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/34-3
+00:10:53.566 --> 00:11:10.694
+<v Olga Petrova>You'll show your sketches later today, and I'd like every one to look at them as a starting point, not a finished thing.</v>
+
+d89ea485-e88b-4b6c-9f1a-b622fe40fff6/32-0
+00:11:11.351 --> 00:11:16.022
+<v Nora Schmidt>Great. I'm happy too hear that.</v>
+
+c53a8681-d6f7-4fb9-920e-93774e72b9d8/19-0
+00:11:16.379 --> 00:11:31.171
+<v Felix Wagner>One practical thing. Is Harbor internal only, or do we need to think about outside customers touching it directly?</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/35-0
+00:11:32.033 --> 00:11:47.603
+<v Olga Petrova>Customers use it through the platform. They won't see Harbor as a separate product. It's an internal service behind Lumen.</v>
+
+c53a8681-d6f7-4fb9-920e-93774e72b9d8/20-0
+00:11:48.355 --> 00:11:52.248
+<v Felix Wagner>Okay, that simplifie some choices.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/36-0
+00:11:52.934 --> 00:12:12.277
+<v Olga Petrova>So to sum up this block. Harbor exists too take reports and exports out of the main application, to protect everybody else from heavy jobs,</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/36-1
+00:12:12.397 --> 00:12:24.854
+<v Olga Petrova>and to give us one place that owns the area. Any objections before we move on?</v>
+
+c292f8f6-8940-4224-85f4-0363b098ec44/31-0
+00:12:26.322 --> 00:12:28.658
+<v Ivan Sokolov>Nones from me.</v>
+
+480e47f1-68af-43ed-a1d1-0c3cd4c68622/18-0
+00:12:29.613 --> 00:12:30.392
+<v Sergei Volkov>No.</v>
+
+8fd0b175-f07e-40b0-9ed7-5045eb72c4fe/14-0
+00:12:31.642 --> 00:12:33.199
+<v Elena Popova>All clear.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/37-0
+00:12:33.883 --> 00:12:37.776
+<v Olga Petrova>Good. Hannah, over to you.</v>
+
+89851215-a003-42d9-97b8-307942cd34b3/32-0
+00:12:38.088 --> 00:13:01.324
+<v Hannah Klein>Thanks, Olga. So I went through the requests we've collected from customer over recent month mostly support tickets, notes from calls, and what the account managers pass along to me.</v>
+
+89851215-a003-42d9-97b8-307942cd34b3/32-1
+00:13:01.444 --> 00:13:22.344
+<v Hannah Klein>I grouped them, and honestly the picture is quite consistent. Peoples don't ask for countless different things. They ask for the same few things in different words.</v>
+
+89851215-a003-42d9-97b8-307942cd34b3/32-2
+00:13:22.464 --> 00:13:32.585
+<v Hannah Klein>Let me go through them in order of how often I see them.</v>
+
+c292f8f6-8940-4224-85f4-0363b098ec44/32-0
+00:13:33.965 --> 00:13:35.522
+<v Ivan Sokolov>Please do.</v>
+
+89851215-a003-42d9-97b8-307942cd34b3/33-0
+00:13:36.952 --> 00:14:01.086
+<v Hannah Klein>The first group is speeds. People want to click export and get the file without waiting and wondering if something is broken. Acme asks for faster exports more than anyone else.</v>
+
+480e47f1-68af-43ed-a1d1-0c3cd4c68622/19-0
+00:14:01.831 --> 00:14:04.945
+<v Sergei Volkov>Acme, the newer customer?</v>
+
+89851215-a003-42d9-97b8-307942cd34b3/34-0
+00:14:06.367 --> 00:14:23.495
+<v Hannah Klein>Yes, they joined as this summer. They use exports heavily an they pull data all the time for there own analysis.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/38-0
+00:14:24.167 --> 00:14:35.845
+<v Olga Petrova>An whens you faster, Hannahs is that the waiting time itself or the failing?</v>
+
+89851215-a003-42d9-97b8-307942cd34b3/35-0
+00:14:37.073 --> 00:14:54.980
+<v Hannah Klein>Both. Sometimes it's slow, and sometimes the file never arrives and they have to try again. That second case frustrates them even more.</v>
+
+c292f8f6-8940-4224-85f4-0363b098ec44/33-0
+00:14:55.927 --> 00:15:04.491
+<v Ivan Sokolov>Retries on big exports, yes. I've seen those in the logs.</v>
+
+89851215-a003-42d9-97b8-307942cd34b3/36-0
+00:15:05.193 --> 00:15:22.979
+<v Hannah Klein>Next group is scheduling. Customers want a report that arrives by itself, say at the start of the working week, without anyone clicking.</v>
+
+89851215-a003-42d9-97b8-307942cd34b3/36-1
+00:15:23.099 --> 00:15:31.663
+<v Hannah Klein>Right now people set a reminder and do it by hand.</v>
+
+d89ea485-e88b-4b6c-9f1a-b622fe40fff6/33-0
+00:15:32.911 --> 00:15:42.253
+<v Nora Schmidt>Do they want it by email, or just waiting in the app?</v>
+
+89851215-a003-42d9-97b8-307942cd34b3/37-0
+00:15:42.713 --> 00:16:02.176
+<v Hannah Klein>Both come up honestly. I wouldn't decide today, that I'll write down what I hear. Mostly they won't it ready when they open the platform.</v>
+
+8fd0b175-f07e-40b0-9ed7-5045eb72c4fe/15-0
+00:16:02.810 --> 00:16:08.260
+<v Elena Popova>Is this also Acme, or other customers.</v>
+
+89851215-a003-42d9-97b8-307942cd34b3/38-0
+00:16:08.728 --> 00:16:25.855
+<v Hannah Klein>Mixed. Acme is the loudest on speed, but scheduling comes from several customers. I'd say it's the most common request after speed.</v>
+
+480e47f1-68af-43ed-a1d1-0c3cd4c68622/20-0
+00:16:26.668 --> 00:16:27.446
+<v Sergei Volkov>Okay.</v>
+
+89851215-a003-42d9-97b8-307942cd34b3/39-0
+00:16:28.058 --> 00:16:50.874
+<v Hannah Klein>Third group is flexibility. Customers want to choose which columns into an export, filter by groups of users or by administrators, and save a configuration they can use again.</v>
+
+89851215-a003-42d9-97b8-307942cd34b3/39-1
+00:16:50.994 --> 00:17:01.946
+<v Hannah Klein>To day they get a fixed shape and than fix it and a spreadsheet themselves.</v>
+
+89851215-a003-42d9-97b8-307942cd34b3/39-2
+00:17:02.066 --> 00:17:17.884
+<v Hannah Klein>That's a lot of manual work, and somes admins told us it is the part of the platform they like least.</v>
+
+d89ea485-e88b-4b6c-9f1a-b622fe40fff6/34-0
+00:17:19.315 --> 00:17:25.543
+<v Nora Schmidt>That one matters a lot for the screens.</v>
+
+89851215-a003-42d9-97b8-307942cd34b3/40-0
+00:17:26.596 --> 00:17:32.046
+<v Hannah Klein>Exactly why I'm saying it Nora.</v>
+
+c292f8f6-8940-4224-85f4-0363b098ec44/34-0
+00:17:32.951 --> 00:17:39.958
+<v Ivan Sokolov>Is there anything about the format of the files?</v>
+
+89851215-a003-42d9-97b8-307942cd34b3/41-0
+00:17:40.605 --> 00:18:01.625
+<v Hannah Klein>Yes, a small group. Some peoples want a different file types, some want cleaner headers so the file loads into their own tools without fixing. Nothing dramatic.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/39-0
+00:18:02.774 --> 00:18:17.566
+<v Olga Petrova>Let me make sure I have the picture. Speed first, then scheduling, then flexibility then little things like format.</v>
+
+89851215-a003-42d9-97b8-307942cd34b3/42-0
+00:18:18.875 --> 00:18:40.674
+<v Hannah Klein>Correct. And a last theme is visibility. People want to see the status of an export, whether it's running, ready or failed instead of staring that a spinner.</v>
+
+c53a8681-d6f7-4fb9-920e-93774e72b9d8/21-0
+00:18:41.414 --> 00:18:51.535
+<v Felix Wagner>That's easy on the infrastructure side if we have a proper job state.</v>
+
+480e47f1-68af-43ed-a1d1-0c3cd4c68622/21-0
+00:18:52.990 --> 00:19:04.668
+<v Sergei Volkov>It's easy of we design for it from the start. It's painful</v>
+
+89851215-a003-42d9-97b8-307942cd34b3/43-0
+00:19:05.166 --> 00:19:10.616
+<v Hannah Klein>to add later. That's what I was hoping to hear.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/40-0
+00:19:11.559 --> 00:19:30.124
+<v Olga Petrova>Hannah something a want to double check. Are these requests mostly from large customers or all sizes? Because it influences what we build first.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/40-1
+00:19:30.244 --> 00:19:46.473
+<v Olga Petrova>If it's a handful of loud accounts, I'd think about it differently than if it's a general complaint acrosss the board.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/40-2
+00:19:46.593 --> 00:19:56.714
+<v Olga Petrova>I'm not asking for exact counts, just your feeling from reading the tickets.</v>
+
+89851215-a003-42d9-97b8-307942cd34b3/44-0
+00:19:57.350 --> 00:20:18.251
+<v Hannah Klein>My feeling is than it is general but the pressures is stronger with customers who really use the data. Smaller teams complain less simp because they export less.</v>
+
+89851215-a003-42d9-97b8-307942cd34b3/44-1
+00:20:18.371 --> 00:20:38.612
+<v Hannah Klein>So speed hurts everyone a bit and hurts the heavy users a lot. I'd say design four the heavy case an the small ones benefit automatically.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/41-0
+00:20:39.016 --> 00:20:42.130
+<v Olga Petrova>That's the useful framing.</v>
+
+c292f8f6-8940-4224-85f4-0363b098ec44/35-0
+00:20:43.094 --> 00:20:56.329
+<v Ivan Sokolov>Do we know whether customers would accept a file arriving the bit later, if they get notified?</v>
+
+89851215-a003-42d9-97b8-307942cd34b3/45-0
+00:20:56.898 --> 00:21:08.576
+<v Hannah Klein>Good question. From the conversations, yes. People do not need instants. They need honest and reliable.</v>
+
+480e47f1-68af-43ed-a1d1-0c3cd4c68622/22-0
+00:21:08.946 --> 00:21:12.839
+<v Sergei Volkov>That's good news for architecture.</v>
+
+8fd0b175-f07e-40b0-9ed7-5045eb72c4fe/16-0
+00:21:13.811 --> 00:21:16.146
+<v Elena Popova>Sames for data.</v>
+
+89851215-a003-42d9-97b8-307942cd34b3/46-0
+00:21:17.583 --> 00:21:30.818
+<v Hannah Klein>I'll share my grouped list after the meeting, so every one can read the actual</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/42-0
+00:21:32.233 --> 00:21:40.035
+<v Olga Petrova>wording from customers. Please do. Okay, let me summarise this block.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/42-1
+00:21:40.155 --> 00:22:01.039
+<v Olga Petrova>The main request is faster exports, with Acme the loudest voice, then scheduled reports, then more control over the content plus clearer status. Hannah, did I miss any thing important?</v>
+
+89851215-a003-42d9-97b8-307942cd34b3/47-0
+00:22:01.340 --> 00:22:05.232
+<v Hannah Klein>No, that's the shape.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/43-0
+00:22:05.536 --> 00:22:09.429
+<v Olga Petrova>Great. Ivan, Sergei, you're next.</v>
+
+c292f8f6-8940-4224-85f4-0363b098ec44/36-0
+00:22:09.836 --> 00:22:22.314
+<v Ivan Sokolov>Sure. I'll start with an export works today, and Sergei will pick up from the workers.</v>
+
+c292f8f6-8940-4224-85f4-0363b098ec44/36-1
+00:22:22.434 --> 00:22:41.998
+<v Ivan Sokolov>When a user clicks export, the request goes too the main application and the application starts building the file right there inside the same request.</v>
+
+c292f8f6-8940-4224-85f4-0363b098ec44/36-2
+00:22:42.118 --> 00:23:06.407
+<v Ivan Sokolov>It runs the queries, loops over the rows, formats everything, and onlys at the end sends the file back. So the user is waiting on an open connection the whole time.</v>
+
+c292f8f6-8940-4224-85f4-0363b098ec44/36-3
+00:23:06.527 --> 00:23:19.125
+<v Ivan Sokolov>If it take too long something and between gives up and the user sees an error.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/44-0
+00:23:19.561 --> 00:23:27.346
+<v Olga Petrova>So no background job at all for the typical export.</v>
+
+c292f8f6-8940-4224-85f4-0363b098ec44/37-0
+00:23:28.589 --> 00:23:51.945
+<v Ivan Sokolov>For the typical one, no. There is a background path for a few special reports that people added later, but it's inconsistent. Each of them was done in its own way.</v>
+
+480e47f1-68af-43ed-a1d1-0c3cd4c68622/23-0
+00:23:52.550 --> 00:24:09.557
+<v Sergei Volkov>Which is part of what I want too describe. We do have worker, but they're shared with everything else, emails, imports, notifications.</v>
+
+480e47f1-68af-43ed-a1d1-0c3cd4c68622/23-1
+00:24:09.677 --> 00:24:14.349
+<v Sergei Volkov>There's no separate lane for reports.</v>
+
+c53a8681-d6f7-4fb9-920e-93774e72b9d8/22-0
+00:24:14.883 --> 00:24:25.783
+<v Felix Wagner>So a heavy export can sit in front of an emails in the queue.</v>
+
+480e47f1-68af-43ed-a1d1-0c3cd4c68622/24-0
+00:24:27.108 --> 00:24:41.900
+<v Sergei Volkov>Exactly, or the other way around. Nobody planned it, it happens. One shared queue, one pool of workers.</v>
+
+d89ea485-e88b-4b6c-9f1a-b622fe40fff6/35-0
+00:24:42.439 --> 00:24:50.224
+<v Nora Schmidt>And what does the users see while all that happen.</v>
+
+c292f8f6-8940-4224-85f4-0363b098ec44/38-0
+00:24:51.516 --> 00:25:09.879
+<v Ivan Sokolov>Honestly, a spinner. We don't store the state of an export anywhere so we can't tell the user of it is stuck or finished.</v>
+
+c292f8f6-8940-4224-85f4-0363b098ec44/38-1
+00:25:09.999 --> 00:25:16.429
+<v Ivan Sokolov>We onlys know when the response goes out.</v>
+
+89851215-a003-42d9-97b8-307942cd34b3/48-0
+00:25:16.852 --> 00:25:21.523
+<v Hannah Klein>That's the visibility problem I mentioned.</v>
+
+c292f8f6-8940-4224-85f4-0363b098ec44/39-0
+00:25:22.996 --> 00:25:29.225
+<v Ivan Sokolov>Yes, same root cause. No</v>
+
+480e47f1-68af-43ed-a1d1-0c3cd4c68622/25-0
+00:25:29.590 --> 00:25:49.199
+<v Sergei Volkov>state, no status. Then there's the database. Every report runs its querie on the same database that serves normal user actions. For small customers nobody notices.</v>
+
+480e47f1-68af-43ed-a1d1-0c3cd4c68622/25-1
+00:25:49.319 --> 00:26:02.858
+<v Sergei Volkov>For the big customer asking for a longs history the query can hold things up for a while,</v>
+
+480e47f1-68af-43ed-a1d1-0c3cd4c68622/25-2
+00:26:02.978 --> 00:26:10.446
+<v Sergei Volkov>and because it is the live database, other people feel it.</v>
+
+480e47f1-68af-43ed-a1d1-0c3cd4c68622/25-3
+00:26:10.566 --> 00:26:29.536
+<v Sergei Volkov>We've tried adding indexes and queries, and it helps for a bit, then a new kind of report arrives and we are back were we started.</v>
+
+8fd0b175-f07e-40b0-9ed7-5045eb72c4fe/17-0
+00:26:29.850 --> 00:26:37.635
+<v Elena Popova>Does it use a read replica, or the main one?</v>
+
+480e47f1-68af-43ed-a1d1-0c3cd4c68622/26-0
+00:26:39.036 --> 00:26:53.828
+<v Sergei Volkov>Most the main one. There's a replica used for a few things but exports were never moved over consistently.</v>
+
+8fd0b175-f07e-40b0-9ed7-5045eb72c4fe/18-0
+00:26:54.339 --> 00:26:59.010
+<v Elena Popova>Okay, that's useful for my part.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/45-0
+00:26:59.523 --> 00:27:13.537
+<v Olga Petrova>Can a stop you four a second? Ivan, what happens in memory? I remember a discussion about that.</v>
+
+c292f8f6-8940-4224-85f4-0363b098ec44/40-0
+00:27:14.678 --> 00:27:25.457
+<v Ivan Sokolov>Right, thanks. The file is built in memory. Four a modest export that's fine.</v>
+
+c292f8f6-8940-4224-85f4-0363b098ec44/40-1
+00:27:25.577 --> 00:27:46.597
+<v Ivan Sokolov>For a verys big one, the process uses a lot of memory, and sometimes the whole processs gets killed, which hits other users on that same instance.</v>
+
+c53a8681-d6f7-4fb9-920e-93774e72b9d8/23-0
+00:27:47.574 --> 00:28:00.031
+<v Felix Wagner>Yes I've seen those restarts in the monitoring. I never connected them to exports until now.</v>
+
+c292f8f6-8940-4224-85f4-0363b098ec44/41-0
+00:28:01.406 --> 00:28:07.635
+<v Ivan Sokolov>That's likely the cause for some of them.</v>
+
+480e47f1-68af-43ed-a1d1-0c3cd4c68622/27-0
+00:28:08.407 --> 00:28:11.521
+<v Sergei Volkov>Not or, but somes.</v>
+
+d89ea485-e88b-4b6c-9f1a-b622fe40fff6/36-0
+00:28:12.772 --> 00:28:20.557
+<v Nora Schmidt>How hard is it to add a new report today?</v>
+
+c292f8f6-8940-4224-85f4-0363b098ec44/42-0
+00:28:21.861 --> 00:28:26.472
+<v Ivan Sokolov>Honestly, slower than it shoulds be.</v>
+
+c292f8f6-8940-4224-85f4-0363b098ec44/42-1
+00:28:26.592 --> 00:28:43.031
+<v Ivan Sokolov>Every report type is its own piece of code in the main application with its own query and its own formatting.</v>
+
+c292f8f6-8940-4224-85f4-0363b098ec44/42-2
+00:28:43.151 --> 00:28:59.590
+<v Ivan Sokolov>To add one, we change the application, test it together withs every thing else, and ship it in the next regular release.</v>
+
+c292f8f6-8940-4224-85f4-0363b098ec44/42-3
+00:28:59.710 --> 00:29:10.629
+<v Ivan Sokolov>There's no shared building blocks so peoples copy a similar report and modify it.</v>
+
+c292f8f6-8940-4224-85f4-0363b098ec44/42-4
+00:29:10.749 --> 00:29:23.365
+<v Ivan Sokolov>That is why you get small differences in naming an between exports that should look the same.</v>
+
+89851215-a003-42d9-97b8-307942cd34b3/49-0
+00:29:24.414 --> 00:29:31.421
+<v Hannah Klein>I see that in customers feedback, the</v>
+
+c292f8f6-8940-4224-85f4-0363b098ec44/43-0
+00:29:32.610 --> 00:29:38.060
+<v Ivan Sokolov>inconsistent headers. Yes, that's exactly where it comes from.</v>
+
+480e47f1-68af-43ed-a1d1-0c3cd4c68622/28-0
+00:29:38.665 --> 00:30:00.464
+<v Sergei Volkov>And permissions. Checking who can't see what is repeated in many places, and sometimes it's done slightly differently, we have too be careful whenever we touch it.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/46-0
+00:30:01.703 --> 00:30:09.489
+<v Olga Petrova>That one worries me more than speed, to be honest.</v>
+
+480e47f1-68af-43ed-a1d1-0c3cd4c68622/29-0
+00:30:10.878 --> 00:30:20.220
+<v Sergei Volkov>Agreed. A single place for access rules would be a big win.</v>
+
+c53a8681-d6f7-4fb9-920e-93774e72b9d8/24-0
+00:30:21.122 --> 00:30:24.236
+<v Felix Wagner>Is there any caching?</v>
+
+c292f8f6-8940-4224-85f4-0363b098ec44/44-0
+00:30:24.816 --> 00:30:38.830
+<v Ivan Sokolov>Verys little. If the same user asks for the same report twice, we do all the work twice.</v>
+
+c53a8681-d6f7-4fb9-920e-93774e72b9d8/25-0
+00:30:40.290 --> 00:30:41.068
+<v Felix Wagner>Right.</v>
+
+480e47f1-68af-43ed-a1d1-0c3cd4c68622/30-0
+00:30:42.339 --> 00:30:53.260
+<v Sergei Volkov>If I had to say a limits in one breath it would be this.</v>
+
+480e47f1-68af-43ed-a1d1-0c3cd4c68622/30-1
+00:30:53.380 --> 00:31:06.667
+<v Sergei Volkov>Heavy work runs inside user requests there's no lane of its own for reports no stored status,</v>
+
+480e47f1-68af-43ed-a1d1-0c3cd4c68622/30-2
+00:31:06.787 --> 00:31:25.595
+<v Sergei Volkov>the live database takes a load, memorys is used carelessly for large files and everys new report is a code change plus a release.</v>
+
+480e47f1-68af-43ed-a1d1-0c3cd4c68622/30-3
+00:31:25.715 --> 00:31:43.065
+<v Sergei Volkov>None of these is a disaster alone. Together they make exports fragile and every is a patch on top of a patch.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/47-0
+00:31:44.057 --> 00:31:49.506
+<v Olga Petrova>That's a clear list. Thank you both.</v>
+
+89851215-a003-42d9-97b8-307942cd34b3/50-0
+00:31:50.211 --> 00:32:01.110
+<v Hannah Klein>Is there anything on the A.P.I. side? Some customers pull exports through the API.</v>
+
+c292f8f6-8940-4224-85f4-0363b098ec44/45-0
+00:32:02.285 --> 00:32:03.833
+<v Ivan Sokolov>Same underneaths.</v>
+
+c292f8f6-8940-4224-85f4-0363b098ec44/45-1
+00:32:03.953 --> 00:32:25.641
+<v Ivan Sokolov>The API calls the same code so it has the sames limits, and a client on a long call is even more likely to time out.</v>
+
+89851215-a003-42d9-97b8-307942cd34b3/51-0
+00:32:27.017 --> 00:32:35.580
+<v Hannah Klein>Good too know. I'll keep than in mind for the requests.</v>
+
+d89ea485-e88b-4b6c-9f1a-b622fe40fff6/37-0
+00:32:35.896 --> 00:32:47.574
+<v Nora Schmidt>Sorry, small question. Is the formatting layer separate, or is it in the same code?</v>
+
+c292f8f6-8940-4224-85f4-0363b098ec44/46-0
+00:32:48.111 --> 00:32:59.010
+<v Ivan Sokolov>Mixed together, unfortunately. Querying and formatting sit and the same function in most reports.</v>
+
+d89ea485-e88b-4b6c-9f1a-b622fe40fff6/38-0
+00:33:00.468 --> 00:33:02.803
+<v Nora Schmidt>Okay, makes sense.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/48-0
+00:33:03.405 --> 00:33:27.197
+<v Olga Petrova>Let me sum up. Today an export is built inside a user request, on shared workers, against the live database, without any stored status, and every report is hand-written code.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/48-1
+00:33:27.317 --> 00:33:36.882
+<v Olga Petrova>That's the point Harbor has too improve. Did I get it right?</v>
+
+480e47f1-68af-43ed-a1d1-0c3cd4c68622/31-0
+00:33:38.043 --> 00:33:38.822
+<v Sergei Volkov>Yes.</v>
+
+c292f8f6-8940-4224-85f4-0363b098ec44/47-0
+00:33:40.167 --> 00:33:42.503
+<v Ivan Sokolov>Right, perfect summary.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/49-0
+00:33:43.859 --> 00:33:48.530
+<v Olga Petrova>Okay. Elena, data and volumes please.</v>
+
+8fd0b175-f07e-40b0-9ed7-5045eb72c4fe/19-0
+00:33:49.563 --> 00:34:08.906
+<v Elena Popova>Thanks, Olga. So, a picture of the data. Almost everything a report needs sits in the main data base, in a handful of groups of tables.</v>
+
+8fd0b175-f07e-40b0-9ed7-5045eb72c4fe/19-1
+00:34:09.026 --> 00:34:19.805
+<v Elena Popova>There are the entities, users, administrators, group, seats. Those are relatively small and stable.</v>
+
+8fd0b175-f07e-40b0-9ed7-5045eb72c4fe/19-2
+00:34:19.925 --> 00:34:32.262
+<v Elena Popova>Then there's the activity data, who did what and when, and that one is totally different.</v>
+
+8fd0b175-f07e-40b0-9ed7-5045eb72c4fe/19-3
+00:34:32.382 --> 00:34:46.395
+<v Elena Popova>It only grows, it never shrinks and it's by far the largest part of whats exports ask for.</v>
+
+c292f8f6-8940-4224-85f4-0363b098ec44/48-0
+00:34:46.782 --> 00:34:49.896
+<v Ivan Sokolov>Is it growing evenly?</v>
+
+8fd0b175-f07e-40b0-9ed7-5045eb72c4fe/20-0
+00:34:50.407 --> 00:35:09.870
+<v Elena Popova>Not really. It grows with usage, so busy customers produce far more than quiet ones, an it speeds up whenever he onboard a large customer.</v>
+
+89851215-a003-42d9-97b8-307942cd34b3/52-0
+00:35:10.210 --> 00:35:14.881
+<v Hannah Klein>Which this summer was probably noticeable.</v>
+
+8fd0b175-f07e-40b0-9ed7-5045eb72c4fe/21-0
+00:35:15.990 --> 00:35:28.446
+<v Elena Popova>I can't tie it to one account without checking, that the growth did get steeper recently.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/50-0
+00:35:29.260 --> 00:35:40.159
+<v Olga Petrova>Elena how would you describe the size off the biggest exports? Roughly, in words.</v>
+
+8fd0b175-f07e-40b0-9ed7-5045eb72c4fe/22-0
+00:35:40.752 --> 00:35:51.531
+<v Elena Popova>Let me think. The entitys exports our small, they open instantly in a spreadsheet.</v>
+
+8fd0b175-f07e-40b0-9ed7-5045eb72c4fe/22-1
+00:35:51.651 --> 00:36:09.438
+<v Elena Popova>The activity exports four a large customer over a long period are huge so large than spreadsheet programs would struggle to open them.</v>
+
+8fd0b175-f07e-40b0-9ed7-5045eb72c4fe/22-2
+00:36:09.558 --> 00:36:15.786
+<v Elena Popova>Most real requests sit somewhere in the middle.</v>
+
+c53a8681-d6f7-4fb9-920e-93774e72b9d8/26-0
+00:36:16.759 --> 00:36:26.101
+<v Felix Wagner>That affects storage for the files, so I'm glad you said it.</v>
+
+8fd0b175-f07e-40b0-9ed7-5045eb72c4fe/23-0
+00:36:27.470 --> 00:36:37.590
+<v Elena Popova>Yes, and I'll come back to what's useful for you</v>
+
+480e47f1-68af-43ed-a1d1-0c3cd4c68622/32-0
+00:36:38.925 --> 00:36:53.717
+<v Sergei Volkov>in the moment. What about indexes on the activitys data? Last time I looked some queries had to scan far too much.</v>
+
+8fd0b175-f07e-40b0-9ed7-5045eb72c4fe/24-0
+00:36:54.677 --> 00:37:14.993
+<v Elena Popova>Right. Some filters customers ask for aren't supported by the indexes we have, so a database reads a very large parts off the table.</v>
+
+8fd0b175-f07e-40b0-9ed7-5045eb72c4fe/24-1
+00:37:15.113 --> 00:37:21.925
+<v Elena Popova>It's slow, and it's exactly the kind of</v>
+
+480e47f1-68af-43ed-a1d1-0c3cd4c68622/33-0
+00:37:23.231 --> 00:37:27.902
+<v Sergei Volkov>load Sergei described. Yes, that's what I was seeing.</v>
+
+8fd0b175-f07e-40b0-9ed7-5045eb72c4fe/25-0
+00:37:29.309 --> 00:37:50.209
+<v Elena Popova>There's another source I want to mention. We keep a separate analytical copys of some data which we use for internal analysis. It's refreshed periodically, not leave.</v>
+
+8fd0b175-f07e-40b0-9ed7-5045eb72c4fe/25-1
+00:37:50.329 --> 00:38:01.887
+<v Elena Popova>It's tempting to say Harbor shoulds read from there, because it's built for heavy reads.</v>
+
+8fd0b175-f07e-40b0-9ed7-5045eb72c4fe/25-2
+00:38:02.007 --> 00:38:25.363
+<v Elena Popova>But it doesn't have everything, and customers expect recent data in their exports, so it's not a simple swap. I'd want us to decide carefully which reports can use it.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/51-0
+00:38:25.997 --> 00:38:37.675
+<v Olga Petrova>That's and importants point and I'd like to bring it back in the risks later.</v>
+
+8fd0b175-f07e-40b0-9ed7-5045eb72c4fe/26-0
+00:38:38.740 --> 00:38:43.412
+<v Elena Popova>Yes, I'll flag it there too.</v>
+
+d89ea485-e88b-4b6c-9f1a-b622fe40fff6/39-0
+00:38:44.882 --> 00:38:51.888
+<v Nora Schmidt>Would customer notice if the data is slightly old?</v>
+
+8fd0b175-f07e-40b0-9ed7-5045eb72c4fe/27-0
+00:38:53.267 --> 00:39:11.951
+<v Elena Popova>For some reports no for others yes. A monthly overview, nobody cares. The list of people who were just edited, they'd care a lot.</v>
+
+89851215-a003-42d9-97b8-307942cd34b3/53-0
+00:39:12.970 --> 00:39:21.534
+<v Hannah Klein>I can confirm that. The freshness expectation depends on the report.</v>
+
+c292f8f6-8940-4224-85f4-0363b098ec44/49-0
+00:39:22.884 --> 00:39:31.448
+<v Ivan Sokolov>Could Harbor keep its own copy of the data it needs?</v>
+
+8fd0b175-f07e-40b0-9ed7-5045eb72c4fe/28-0
+00:39:32.730 --> 00:39:48.181
+<v Elena Popova>It is an option. It means keeping a pipelines in sync, which is real work and a new thing to watch.</v>
+
+8fd0b175-f07e-40b0-9ed7-5045eb72c4fe/28-1
+00:39:48.301 --> 00:39:58.422
+<v Elena Popova>I'm not against it I just want it to be a conscious choice.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/52-0
+00:39:59.158 --> 00:40:03.829
+<v Olga Petrova>Noted. Let's not decide it today.</v>
+
+8fd0b175-f07e-40b0-9ed7-5045eb72c4fe/29-0
+00:40:04.937 --> 00:40:05.715
+<v Elena Popova>Agreed.</v>
+
+c53a8681-d6f7-4fb9-920e-93774e72b9d8/27-0
+00:40:06.666 --> 00:40:16.008
+<v Felix Wagner>Do exports contain personal data? It matters for where the files live.</v>
+
+8fd0b175-f07e-40b0-9ed7-5045eb72c4fe/30-0
+00:40:16.353 --> 00:40:36.595
+<v Elena Popova>Yes many contain names and work details of people. So the files are sensitive, and access control has to be airtight, like Sergei said about permissions.</v>
+
+480e47f1-68af-43ed-a1d1-0c3cd4c68622/34-0
+00:40:38.004 --> 00:40:48.125
+<v Sergei Volkov>That would be another reason to have a single place for access rules.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/53-0
+00:40:48.974 --> 00:40:53.646
+<v Olga Petrova>Agreed. Good, that ties things together.</v>
+
+8fd0b175-f07e-40b0-9ed7-5045eb72c4fe/31-0
+00:40:54.659 --> 00:41:04.831
+<v Elena Popova>A last thing about volumes. Peaks. Exports are not spread evenly across the day.</v>
+
+8fd0b175-f07e-40b0-9ed7-5045eb72c4fe/31-1
+00:41:04.951 --> 00:41:19.874
+<v Elena Popova>Around the start of a working week and at the end of reporting periods, people all ax at once.</v>
+
+8fd0b175-f07e-40b0-9ed7-5045eb72c4fe/31-2
+00:41:19.994 --> 00:41:32.541
+<v Elena Popova>Harbor doesn't need to handle a high average load but it needs to cope with bursts,</v>
+
+8fd0b175-f07e-40b0-9ed7-5045eb72c4fe/31-3
+00:41:32.661 --> 00:41:41.370
+<v Elena Popova>where many large jobs arrive together and nothing should fall over.</v>
+
+c53a8681-d6f7-4fb9-920e-93774e72b9d8/28-0
+00:41:42.240 --> 00:41:52.360
+<v Felix Wagner>That's helpful for sizing. Bursts mean we'd want to scale up and down.</v>
+
+8fd0b175-f07e-40b0-9ed7-5045eb72c4fe/32-0
+00:41:52.904 --> 00:41:57.575
+<v Elena Popova>Right, that's why I mentioned it.</v>
+
+c292f8f6-8940-4224-85f4-0363b098ec44/50-0
+00:41:58.697 --> 00:42:05.703
+<v Ivan Sokolov>Does the activity data get cleaned up or archived?</v>
+
+8fd0b175-f07e-40b0-9ed7-5045eb72c4fe/33-0
+00:42:06.180 --> 00:42:17.079
+<v Elena Popova>Not systematically. That's an open question for me, becauses data makes everything heavier.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/54-0
+00:42:17.472 --> 00:42:26.036
+<v Olga Petrova>Let's keep that as a topic the task for now.</v>
+
+8fd0b175-f07e-40b0-9ed7-5045eb72c4fe/34-0
+00:42:27.474 --> 00:42:28.252
+<v Elena Popova>Fine.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/55-0
+00:42:29.174 --> 00:42:45.403
+<v Olga Petrova>Summary of the block. Entity data is smalls and stable, activity data is huges and keeps growing, the busiest customers dominate,</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/55-1
+00:42:45.523 --> 00:43:04.208
+<v Olga Petrova>we have a periodic analytical copy that might help for some reports but isn't leave and load comes in bursts. Elena, anything to add?</v>
+
+8fd0b175-f07e-40b0-9ed7-5045eb72c4fe/35-0
+00:43:04.821 --> 00:43:07.935
+<v Elena Popova>No that covers it.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/56-0
+00:43:09.310 --> 00:43:15.538
+<v Olga Petrova>Thank you. Nora, you're up with the screens.</v>
+
+d89ea485-e88b-4b6c-9f1a-b622fe40fff6/40-0
+00:43:16.541 --> 00:43:40.895
+<v Nora Schmidt>Okay, let me share my screen. Can you see it. Sorry, it's showing the wrong window, one second. There. So these our only sketches, rough ones, boxes and labels, nothing polish.</v>
+
+d89ea485-e88b-4b6c-9f1a-b622fe40fff6/40-1
+00:43:41.015 --> 00:43:54.317
+<v Nora Schmidt>I made them after reading Hannah's grouped requests, so each screen answers one of the things described.</v>
+
+d89ea485-e88b-4b6c-9f1a-b622fe40fff6/40-2
+00:43:54.437 --> 00:44:12.595
+<v Nora Schmidt>Please don't judge colours or fonts, I only want to check a flow and whether the right things are on the right screens.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/57-0
+00:44:13.538 --> 00:44:19.766
+<v Olga Petrova>We can see it now. Go ahead, Nora.</v>
+
+d89ea485-e88b-4b6c-9f1a-b622fe40fff6/41-0
+00:44:20.823 --> 00:44:26.153
+<v Nora Schmidt>The first screen is a reports library.</v>
+
+d89ea485-e88b-4b6c-9f1a-b622fe40fff6/41-1
+00:44:26.273 --> 00:44:45.736
+<v Nora Schmidt>It's a simple list of the report types a customer can chooses from, each with the short description and a button too create an export.</v>
+
+c292f8f6-8940-4224-85f4-0363b098ec44/51-0
+00:44:46.862 --> 00:44:51.533
+<v Ivan Sokolov>Is that replacing the current page?</v>
+
+d89ea485-e88b-4b6c-9f1a-b622fe40fff6/42-0
+00:44:52.534 --> 00:45:02.655
+<v Nora Schmidt>In the sketch, yes, but how it's rolled out is not up to me.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/58-0
+00:45:03.941 --> 00:45:07.055
+<v Olga Petrova>Right, that's for later.</v>
+
+d89ea485-e88b-4b6c-9f1a-b622fe40fff6/43-0
+00:45:08.464 --> 00:45:30.143
+<v Nora Schmidt>Next screen, the builder. This is for flexibility. You pick the report, then choose columns with simple checkboxes, add filters like a group of users or a role,</v>
+
+d89ea485-e88b-4b6c-9f1a-b622fe40fff6/43-1
+00:45:30.263 --> 00:45:40.384
+<v Nora Schmidt>an at the bottom there's a choice between download now or schedule it.</v>
+
+89851215-a003-42d9-97b8-307942cd34b3/54-0
+00:45:41.516 --> 00:45:48.523
+<v Hannah Klein>I love than the schedule option sits right their.</v>
+
+d89ea485-e88b-4b6c-9f1a-b622fe40fff6/44-0
+00:45:49.858 --> 00:45:58.422
+<v Nora Schmidt>That was the idea. People shouldn't have to hunt for it.</v>
+
+480e47f1-68af-43ed-a1d1-0c3cd4c68622/35-0
+00:45:59.542 --> 00:46:11.999
+<v Sergei Volkov>What does the builder need from the backend? A list of the columns for each report?</v>
+
+d89ea485-e88b-4b6c-9f1a-b622fe40fff6/45-0
+00:46:12.961 --> 00:46:34.760
+<v Nora Schmidt>Yes, that's my question for you. The list of columns and filters should come from Harbor so the screen doesn't have to change every time a report changes.</v>
+
+480e47f1-68af-43ed-a1d1-0c3cd4c68622/36-0
+00:46:35.179 --> 00:46:46.857
+<v Sergei Volkov>That's doable, and I'd prefer it too. Than the report definition lives in one place.</v>
+
+c292f8f6-8940-4224-85f4-0363b098ec44/52-0
+00:46:47.551 --> 00:46:53.779
+<v Ivan Sokolov>Agreed. Otherwise we repeat the mess of today.</v>
+
+d89ea485-e88b-4b6c-9f1a-b622fe40fff6/46-0
+00:46:55.035 --> 00:47:15.935
+<v Nora Schmidt>The statuss view is next and this is what I'm most excited about. Every export becomes a row with a clear state, waiting, running, ready or failed.</v>
+
+d89ea485-e88b-4b6c-9f1a-b622fe40fff6/46-1
+00:47:16.055 --> 00:47:30.727
+<v Nora Schmidt>If it's ready, there's a download button. Of that failed, there's a short, humans message and a retry button.</v>
+
+d89ea485-e88b-4b6c-9f1a-b622fe40fff6/46-2
+00:47:30.847 --> 00:47:47.975
+<v Nora Schmidt>And when someone starts a long export, they can live the page and come back, instead of watching a spinner and hoping.</v>
+
+c53a8681-d6f7-4fb9-920e-93774e72b9d8/29-0
+00:47:48.820 --> 00:47:55.048
+<v Felix Wagner>That needs the job state we talked about.</v>
+
+480e47f1-68af-43ed-a1d1-0c3cd4c68622/37-0
+00:47:55.707 --> 00:48:05.049
+<v Sergei Volkov>Yes, and we'd store them so the page doesn't lose anything.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/59-0
+00:48:06.276 --> 00:48:11.725
+<v Olga Petrova>And notification? Does the users get told?</v>
+
+d89ea485-e88b-4b6c-9f1a-b622fe40fff6/47-0
+00:48:13.192 --> 00:48:34.212
+<v Nora Schmidt>In the sketch there's a small indicator in the header when something is ready. Email is a separate question, I left it open since Hannah wasn't sure.</v>
+
+89851215-a003-42d9-97b8-307942cd34b3/55-0
+00:48:35.077 --> 00:48:39.748
+<v Hannah Klein>Right, still open from my side.</v>
+
+8fd0b175-f07e-40b0-9ed7-5045eb72c4fe/36-0
+00:48:40.827 --> 00:48:49.391
+<v Elena Popova>Is there a previews before export. Like the first few row?</v>
+
+d89ea485-e88b-4b6c-9f1a-b622fe40fff6/48-0
+00:48:50.508 --> 00:49:10.750
+<v Nora Schmidt>Good idea. I had a note about it, but it's not drawn. I thinks it would help people check that their filters are right before waiting.</v>
+
+8fd0b175-f07e-40b0-9ed7-5045eb72c4fe/37-0
+00:49:11.597 --> 00:49:19.382
+<v Elena Popova>It would also save a lot of wasted large exports.</v>
+
+c292f8f6-8940-4224-85f4-0363b098ec44/53-0
+00:49:20.006 --> 00:49:31.684
+<v Ivan Sokolov>Thoughs the preview means a query. Cheaper then a full export, but still a query.</v>
+
+d89ea485-e88b-4b6c-9f1a-b622fe40fff6/49-0
+00:49:32.533 --> 00:49:37.982
+<v Nora Schmidt>Understood. Let's mark it as a maybe.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/60-0
+00:49:39.092 --> 00:49:41.428
+<v Olga Petrova>Good, a maybe.</v>
+
+d89ea485-e88b-4b6c-9f1a-b622fe40fff6/50-0
+00:49:42.376 --> 00:50:03.397
+<v Nora Schmidt>Last screen is scheduled reports. A list of saved schedules, who receives the report and a pause button. Very simple, since I'd rather get the basics right.</v>
+
+89851215-a003-42d9-97b8-307942cd34b3/56-0
+00:50:04.690 --> 00:50:10.139
+<v Hannah Klein>That covers what I hear from customers.</v>
+
+c53a8681-d6f7-4fb9-920e-93774e72b9d8/30-0
+00:50:10.946 --> 00:50:20.288
+<v Felix Wagner>Is their anything admin-only, four us to see all the job running?</v>
+
+d89ea485-e88b-4b6c-9f1a-b622fe40fff6/51-0
+00:50:21.113 --> 00:50:35.905
+<v Nora Schmidt>Not in this sketches. Those are customer-facing screens. An internal view could be useful, but I didn't design it.</v>
+
+c53a8681-d6f7-4fb9-920e-93774e72b9d8/31-0
+00:50:36.806 --> 00:50:43.813
+<v Felix Wagner>Noted. I will think about what we'd need four monitoring.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/61-0
+00:50:44.294 --> 00:50:58.188
+<v Olga Petrova>I want to say something about how we use these. Nora's sketches are and input, not a promise.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/61-1
+00:50:58.308 --> 00:51:19.986
+<v Olga Petrova>They shows a directions, and several things, like the preview or email, are still open. What I like is that every screen traces back to a real complaint.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/61-2
+00:51:20.106 --> 00:51:38.791
+<v Olga Petrova>As the backend takes shape we'll go back and forth with Nora, so the interface an the engine fit each other from the beginning.</v>
+
+d89ea485-e88b-4b6c-9f1a-b622fe40fff6/52-0
+00:51:40.164 --> 00:51:52.620
+<v Nora Schmidt>That works for me. I'll keep them in the shared folder, and anyone can leave comments.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/62-0
+00:51:53.121 --> 00:52:13.243
+<v Olga Petrova>Perfect. To sum up this block there are screens four the library, the builder the status and the schedules, with open questions on preview and notifications.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/62-1
+00:52:13.363 --> 00:52:15.698
+<v Olga Petrova>Nora anything else.</v>
+
+d89ea485-e88b-4b6c-9f1a-b622fe40fff6/53-0
+00:52:17.150 --> 00:52:21.043
+<v Nora Schmidt>No, that is everything for now.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/63-0
+00:52:22.271 --> 00:52:26.942
+<v Olga Petrova>Thanks. Felix, infrastructure and test environment.</v>
+
+c53a8681-d6f7-4fb9-920e-93774e72b9d8/32-0
+00:52:27.533 --> 00:52:41.624
+<v Felix Wagner>Okay, thanks Nora. Let me tell ya how things look today and then what I think Harbor needs.</v>
+
+c53a8681-d6f7-4fb9-920e-93774e72b9d8/32-1
+00:52:41.744 --> 00:52:57.413
+<v Felix Wagner>Right now the platform runs as containers behind a load balancer, with a shared pool off workers as Sergei said.</v>
+
+c53a8681-d6f7-4fb9-920e-93774e72b9d8/32-2
+00:52:57.533 --> 00:53:11.624
+<v Felix Wagner>We have a development environment, a staging environment that is the smaller copy of production, and production itself.</v>
+
+c53a8681-d6f7-4fb9-920e-93774e72b9d8/32-3
+00:53:11.744 --> 00:53:23.587
+<v Felix Wagner>Deployments go through a pipeline, but it's built around the main application, so every thing ships</v>
+
+480e47f1-68af-43ed-a1d1-0c3cd4c68622/38-0
+00:53:23.942 --> 00:53:31.727
+<v Sergei Volkov>together. Which is why a report change needs a full release.</v>
+
+c53a8681-d6f7-4fb9-920e-93774e72b9d8/33-0
+00:53:32.957 --> 00:53:53.199
+<v Felix Wagner>Exactly. For Harbor I'd like to break that link. Its own pipeline its own deployments, so you can ship a report change without touching the platform.</v>
+
+c292f8f6-8940-4224-85f4-0363b098ec44/54-0
+00:53:53.791 --> 00:53:58.463
+<v Ivan Sokolov>That would be a huge improvement.</v>
+
+c53a8681-d6f7-4fb9-920e-93774e72b9d8/34-0
+00:53:59.253 --> 00:54:02.367
+<v Felix Wagner>I think so too.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/64-0
+00:54:03.807 --> 00:54:13.928
+<v Olga Petrova>Felixs, how much of this exists already, and how much is new work?</v>
+
+c53a8681-d6f7-4fb9-920e-93774e72b9d8/35-0
+00:54:14.703 --> 00:54:26.261
+<v Felix Wagner>Most pieces exist for the main app so I can reuse a lot of patterns.</v>
+
+c53a8681-d6f7-4fb9-920e-93774e72b9d8/35-1
+00:54:26.381 --> 00:54:47.401
+<v Felix Wagner>New work is wiring them up for a second service, and some things that don't exist yet at all, for example proper file storage for the exports.</v>
+
+8fd0b175-f07e-40b0-9ed7-5045eb72c4fe/38-0
+00:54:48.866 --> 00:54:53.537
+<v Elena Popova>Where do the files go to day?</v>
+
+c53a8681-d6f7-4fb9-920e-93774e72b9d8/36-0
+00:54:54.056 --> 00:55:03.278
+<v Felix Wagner>Honestly, mostly through the application and a temporary disk which is bad.</v>
+
+c53a8681-d6f7-4fb9-920e-93774e72b9d8/36-1
+00:55:03.398 --> 00:55:20.406
+<v Felix Wagner>For Harbor I'd propose an object store with the file kept for a limited time and downloaded through a link that expires.</v>
+
+c53a8681-d6f7-4fb9-920e-93774e72b9d8/36-2
+00:55:20.526 --> 00:55:28.311
+<v Felix Wagner>Given that file have personal data, that's a safer way.</v>
+
+480e47f1-68af-43ed-a1d1-0c3cd4c68622/39-0
+00:55:28.719 --> 00:55:38.840
+<v Sergei Volkov>I'd loves that. It also takes the file transfer out of the request.</v>
+
+c53a8681-d6f7-4fb9-920e-93774e72b9d8/37-0
+00:55:40.087 --> 00:55:50.986
+<v Felix Wagner>Right. The workers write the file to storage, and the user downloads from there.</v>
+
+c292f8f6-8940-4224-85f4-0363b098ec44/55-0
+00:55:52.315 --> 00:55:56.986
+<v Ivan Sokolov>And the queues? Dedicated to Harbor.</v>
+
+c53a8681-d6f7-4fb9-920e-93774e72b9d8/38-0
+00:55:58.420 --> 00:56:01.414
+<v Felix Wagner>Yes, that's my suggestion.</v>
+
+c53a8681-d6f7-4fb9-920e-93774e72b9d8/38-1
+00:56:01.534 --> 00:56:23.991
+<v Felix Wagner>A dedicated queues and a dedicated pool of workers just for report jobs, which can scale up when many big jobs come in and scale down when it's quiet.</v>
+
+c53a8681-d6f7-4fb9-920e-93774e72b9d8/38-2
+00:56:24.111 --> 00:56:43.454
+<v Felix Wagner>Than addresses the bursts Elena described. And because it's separates, a runaway export can't starve emails and imports, which his the problem Sergei raised earlier.</v>
+
+c53a8681-d6f7-4fb9-920e-93774e72b9d8/38-3
+00:56:43.574 --> 00:56:54.474
+<v Felix Wagner>The details of the scaling rules I will prepare once we agree on the shape.</v>
+
+8fd0b175-f07e-40b0-9ed7-5045eb72c4fe/39-0
+00:56:54.994 --> 00:56:58.886
+<v Elena Popova>Perfect, that matches the bursts.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/65-0
+00:56:59.818 --> 00:57:06.825
+<v Olga Petrova>And test environments? Whats do we need for Harbor?</v>
+
+c53a8681-d6f7-4fb9-920e-93774e72b9d8/39-0
+00:57:08.044 --> 00:57:22.716
+<v Felix Wagner>At least a development one where people can break things freely, and a staging one that behave like production,</v>
+
+c53a8681-d6f7-4fb9-920e-93774e72b9d8/39-1
+00:57:22.836 --> 00:57:31.400
+<v Felix Wagner>so we can test load and failures before customers see anything.</v>
+
+8fd0b175-f07e-40b0-9ed7-5045eb72c4fe/40-0
+00:57:32.207 --> 00:57:43.885
+<v Elena Popova>The staging data is a problem for me. He cannot put real customer data there.</v>
+
+c53a8681-d6f7-4fb9-920e-93774e72b9d8/40-0
+00:57:44.938 --> 00:58:00.508
+<v Felix Wagner>Agreed, absolutely not. I'd want generated or anonymised data with a similar shape and size so performance</v>
+
+8fd0b175-f07e-40b0-9ed7-5045eb72c4fe/41-0
+00:58:01.196 --> 00:58:10.538
+<v Elena Popova>test mean something. I can help with the anonymised data. Shape matters more than content.</v>
+
+c53a8681-d6f7-4fb9-920e-93774e72b9d8/41-0
+00:58:11.631 --> 00:58:15.523
+<v Felix Wagner>That would be great, thanks.</v>
+
+c292f8f6-8940-4224-85f4-0363b098ec44/56-0
+00:58:15.924 --> 00:58:27.602
+<v Ivan Sokolov>And local? Can I run Harbor on my laptop without the rests of the platform?</v>
+
+c53a8681-d6f7-4fb9-920e-93774e72b9d8/42-0
+00:58:28.055 --> 00:58:46.739
+<v Felix Wagner>That's my goal. A simple way to start Harbor with a small local database and fake data, so you don't depend on shared environments.</v>
+
+c292f8f6-8940-4224-85f4-0363b098ec44/57-0
+00:58:47.243 --> 00:58:48.022
+<v Ivan Sokolov>Good.</v>
+
+89851215-a003-42d9-97b8-307942cd34b3/57-0
+00:58:48.878 --> 00:59:02.891
+<v Hannah Klein>Could we get a demo environment so I can show progress to people internally and collect feedback early?</v>
+
+c53a8681-d6f7-4fb9-920e-93774e72b9d8/43-0
+00:59:03.808 --> 00:59:16.265
+<v Felix Wagner>Sure, staging can serve for that, with the generated data. I'll makes sure it's stable enough.</v>
+
+89851215-a003-42d9-97b8-307942cd34b3/58-0
+00:59:16.585 --> 00:59:18.142
+<v Hannah Klein>Thank you.</v>
+
+d89ea485-e88b-4b6c-9f1a-b622fe40fff6/54-0
+00:59:19.418 --> 00:59:29.539
+<v Nora Schmidt>Can the front end get previews branches somewhere? It helps me a lot.</v>
+
+c53a8681-d6f7-4fb9-920e-93774e72b9d8/44-0
+00:59:30.023 --> 00:59:46.373
+<v Felix Wagner>I think we can set that up, similar to what we do now. I'll check what works for a second service.</v>
+
+c53a8681-d6f7-4fb9-920e-93774e72b9d8/45-0
+00:59:47.446 --> 01:00:10.024
+<v Felix Wagner>Monitoring is the other piece. I'd like dashboards for job state, how long job wait how long they run, how many fail, plus alerts when the queue grows unusually.</v>
+
+480e47f1-68af-43ed-a1d1-0c3cd4c68622/40-0
+01:00:10.644 --> 01:00:19.208
+<v Sergei Volkov>Please include memory usage. That's how we caught the earlier issues.</v>
+
+c53a8681-d6f7-4fb9-920e-93774e72b9d8/46-0
+01:00:20.305 --> 01:00:21.862
+<v Felix Wagner>Of courses.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/66-0
+01:00:23.301 --> 01:00:32.644
+<v Olga Petrova>Felixs, one question. Is there anything that would block the team early?</v>
+
+c53a8681-d6f7-4fb9-920e-93774e72b9d8/47-0
+01:00:33.629 --> 01:00:48.495
+<v Felix Wagner>The things that wood block you are the environments and the pipeline, because without them nobodys can deploy anything.</v>
+
+c53a8681-d6f7-4fb9-920e-93774e72b9d8/47-1
+01:00:48.615 --> 01:01:02.693
+<v Felix Wagner>Those I can get going early, in parallel with your design works, so you don't wait for me.</v>
+
+c53a8681-d6f7-4fb9-920e-93774e72b9d8/47-2
+01:01:02.813 --> 01:01:16.102
+<v Felix Wagner>File storage and scaling rules can follow, since they're only needed once there's something real to run.</v>
+
+c53a8681-d6f7-4fb9-920e-93774e72b9d8/47-3
+01:01:16.222 --> 01:01:33.575
+<v Felix Wagner>The risky part is my own time, becauses I'm also the platform, so I'll raise that when we get too the risks.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/67-0
+01:01:34.770 --> 01:01:41.777
+<v Olga Petrova>Good, I'm glad you said it. We'll there.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/68-0
+01:01:42.203 --> 01:02:01.546
+<v Olga Petrova>Summary of the block. Felix proposes its own pipeline and deployments for Harbor, a dedicated queues and workers that scale, object storage with expiring links,</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/68-1
+01:02:01.666 --> 01:02:16.458
+<v Olga Petrova>development and staging environments with anonymised data, a local way to run it, and proper monitoring. Anything missing Felix?</v>
+
+c53a8681-d6f7-4fb9-920e-93774e72b9d8/48-0
+01:02:16.787 --> 01:02:19.122
+<v Felix Wagner>No, that's it.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/69-0
+01:02:20.289 --> 01:02:41.189
+<v Olga Petrova>Okay, now timing. I'll be direct, becauses this part is not really up for negotiation. The first version of Harbor has to be in production by spring.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/69-1
+01:02:41.309 --> 01:02:54.424
+<v Olga Petrova>We're talking about spring 2025, and I no that sounds like a long way off froms here,</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/69-2
+01:02:54.544 --> 01:03:06.222
+<v Olga Petrova>but you all know how quickly the autumn and winter go once real work starts.</v>
+
+480e47f1-68af-43ed-a1d1-0c3cd4c68622/41-0
+01:03:07.482 --> 01:03:12.932
+<v Sergei Volkov>Spring of next year, to be clear.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/70-0
+01:03:14.124 --> 01:03:16.459
+<v Olga Petrova>Yes, spring 2025.</v>
+
+c292f8f6-8940-4224-85f4-0363b098ec44/58-0
+01:03:17.586 --> 01:03:26.150
+<v Ivan Sokolov>When you say first version, what's inside it? Everything Hannah listed?</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/71-0
+01:03:26.641 --> 01:03:45.325
+<v Olga Petrova>No, an that's the important part. The date stays, the scope bends. First version means the core path works and customers feel the difference.</v>
+
+89851215-a003-42d9-97b8-307942cd34b3/59-0
+01:03:46.474 --> 01:04:08.272
+<v Hannah Klein>From products, I would say the core is faster exports with a visible status. That's what everyone asks for and it's what makes the case for the whole project.</v>
+
+d89ea485-e88b-4b6c-9f1a-b622fe40fff6/55-0
+01:04:09.101 --> 01:04:16.886
+<v Nora Schmidt>And the builder with column choice? Or is that second?</v>
+
+89851215-a003-42d9-97b8-307942cd34b3/60-0
+01:04:17.858 --> 01:04:31.093
+<v Hannah Klein>I'd put basic column and filter choices in if it's affordable but scheduling can come right after.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/72-0
+01:04:31.504 --> 01:04:47.075
+<v Olga Petrova>Let's not lock that today. I want us to agree on the order of work, not on the exact list.</v>
+
+480e47f1-68af-43ed-a1d1-0c3cd4c68622/42-0
+01:04:48.537 --> 01:05:06.323
+<v Sergei Volkov>I'd think about it in stages. First the foundation, the service skeletons, the queue, the job states storage so that anything can run.</v>
+
+480e47f1-68af-43ed-a1d1-0c3cd4c68622/42-1
+01:05:06.443 --> 01:05:23.451
+<v Sergei Volkov>Then moves a few real reports over to prove it works end to end. Then widen to more reports and the screens.</v>
+
+480e47f1-68af-43ed-a1d1-0c3cd4c68622/42-2
+01:05:23.571 --> 01:05:39.141
+<v Sergei Volkov>Of we try to do everything at once, we'll have a lot of half-done pieces and nothing customers can use.</v>
+
+c292f8f6-8940-4224-85f4-0363b098ec44/59-0
+01:05:40.030 --> 01:05:53.265
+<v Ivan Sokolov>I like proving it with real reports early. Pick something that's slow today and make that fast.</v>
+
+89851215-a003-42d9-97b8-307942cd34b3/61-0
+01:05:54.729 --> 01:06:03.293
+<v Hannah Klein>A export people complain about most would be the obvious candidate.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/73-0
+01:06:04.579 --> 01:06:22.485
+<v Olga Petrova>We'll choose together later, once we've had time to looks at the data. I don't want to pick a reports during the call.</v>
+
+c53a8681-d6f7-4fb9-920e-93774e72b9d8/49-0
+01:06:23.342 --> 01:06:35.020
+<v Felix Wagner>From the infrastructure side I need to start immediately, since everything else depends on environments.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/74-0
+01:06:35.937 --> 01:06:40.608
+<v Olga Petrova>Agreed, that goes at the front.</v>
+
+8fd0b175-f07e-40b0-9ed7-5045eb72c4fe/42-0
+01:06:40.975 --> 01:06:56.425
+<v Elena Popova>For data, the decisions about reading from the replica, the analytical copys or a dedicat copy needs to happen early.</v>
+
+8fd0b175-f07e-40b0-9ed7-5045eb72c4fe/42-1
+01:06:56.545 --> 01:07:01.995
+<v Elena Popova>If it's decided late, it changes everything.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/75-0
+01:07:03.422 --> 01:07:15.100
+<v Olga Petrova>Good point, Elena. It's an earlys decision, and I'll make shore it's on the agenda.</v>
+
+d89ea485-e88b-4b6c-9f1a-b622fe40fff6/56-0
+01:07:15.827 --> 01:07:32.955
+<v Nora Schmidt>For the front end, a can work from sketches against fake responses until the backend is ready, so I don't block anyone.</v>
+
+480e47f1-68af-43ed-a1d1-0c3cd4c68622/43-0
+01:07:33.502 --> 01:07:42.066
+<v Sergei Volkov>That's helpful. We agree on the shape of the responses first.</v>
+
+c292f8f6-8940-4224-85f4-0363b098ec44/60-0
+01:07:42.677 --> 01:08:02.291
+<v Ivan Sokolov>My worry is migration. We have many reports, and not all of them will move before a date. People might assume the old one vanish.</v>
+
+c292f8f6-8940-4224-85f4-0363b098ec44/60-1
+01:08:02.411 --> 01:08:24.392
+<v Ivan Sokolov>I'd like us to say clearly that both live side by side for a while an the old ones only retire when the new ones are really better.</v>
+
+c292f8f6-8940-4224-85f4-0363b098ec44/60-2
+01:08:24.512 --> 01:08:39.510
+<v Ivan Sokolov>Otherwise we create a rush at the end and quality suffers which is exact what I'd like too avoid.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/76-0
+01:08:40.070 --> 01:08:52.527
+<v Olga Petrova>That's reasonable, Ivan. Old and new will coexist, and gets switched off until we're confident.</v>
+
+89851215-a003-42d9-97b8-307942cd34b3/62-0
+01:08:52.968 --> 01:08:58.418
+<v Hannah Klein>Good, that's also what I'd tell customers.</v>
+
+c53a8681-d6f7-4fb9-920e-93774e72b9d8/50-0
+01:08:59.373 --> 01:09:07.158
+<v Felix Wagner>Are we sure the date isn't tied too something external?</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/77-0
+01:09:07.509 --> 01:09:20.744
+<v Olga Petrova>It's what the company needs and what I've committed to. I'm treating it as a fixed point.</v>
+
+480e47f1-68af-43ed-a1d1-0c3cd4c68622/44-0
+01:09:21.357 --> 01:09:22.135
+<v Sergei Volkov>Understood.</v>
+
+c292f8f6-8940-4224-85f4-0363b098ec44/61-0
+01:09:23.477 --> 01:09:27.369
+<v Ivan Sokolov>Then scope is the lever.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/78-0
+01:09:28.119 --> 01:09:28.898
+<v Olga Petrova>Exactly.</v>
+
+8fd0b175-f07e-40b0-9ed7-5045eb72c4fe/43-0
+01:09:30.122 --> 01:09:41.022
+<v Elena Popova>Can we have checkpoints? Moments where we look and decide if we're on track.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/79-0
+01:09:42.454 --> 01:09:58.025
+<v Olga Petrova>Yes that's what the weekly meetings are for, and I'll also want a few bigger review points along the way.</v>
+
+d89ea485-e88b-4b6c-9f1a-b622fe40fff6/57-0
+01:09:59.125 --> 01:10:09.246
+<v Nora Schmidt>That helps me, so I do not build the wrong thing for too longs.</v>
+
+89851215-a003-42d9-97b8-307942cd34b3/63-0
+01:10:10.350 --> 01:10:18.135
+<v Hannah Klein>Same for me so product doesn't drift aways from engineering.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/80-0
+01:10:18.908 --> 01:10:38.251
+<v Olga Petrova>Let me sum up the timing block. The date his spring 2025, fixed. Scope is flexible, and the core is faster export with visible status.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/80-1
+01:10:38.371 --> 01:11:00.828
+<v Olga Petrova>Order is foundation first, prove it on real reports, then widen. Old and new live together until we trusts the new one. And early decisions on data and environments.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/80-2
+01:11:00.948 --> 01:11:04.062
+<v Olga Petrova>Did I get it?</v>
+
+480e47f1-68af-43ed-a1d1-0c3cd4c68622/45-0
+01:11:05.303 --> 01:11:06.081
+<v Sergei Volkov>Yes.</v>
+
+c292f8f6-8940-4224-85f4-0363b098ec44/62-0
+01:11:06.474 --> 01:11:07.253
+<v Ivan Sokolov>Good.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/81-0
+01:11:07.807 --> 01:11:14.035
+<v Olga Petrova>Okay now the longest part, risks and owners.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/82-0
+01:11:15.514 --> 01:11:36.414
+<v Olga Petrova>Alright. Here's how I would like to run this. I'll ask each of you what worries you in your own area, and then we decide who owns it.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/82-1
+01:11:36.534 --> 01:11:58.213
+<v Olga Petrova>An owner doesn't mean you do all the work alone. It means you watch it, ya raises it when it gets worse, and you're the person I ask.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/82-2
+01:11:58.333 --> 01:12:10.011
+<v Olga Petrova>Let me start withs an open question. What could hurt us most? Do not be polite.</v>
+
+480e47f1-68af-43ed-a1d1-0c3cd4c68622/46-0
+01:12:10.371 --> 01:12:24.264
+<v Sergei Volkov>Can't I go first? For me it's scope. Harbor sounds exciting so everybody will want to add things.</v>
+
+480e47f1-68af-43ed-a1d1-0c3cd4c68622/46-1
+01:12:24.384 --> 01:12:33.726
+<v Sergei Volkov>If every request lands inside the first version, we miss the dates.</v>
+
+89851215-a003-42d9-97b8-307942cd34b3/64-0
+01:12:34.862 --> 01:12:46.540
+<v Hannah Klein>That's a fair hit on product. I'll be honest, I do have a longs lists.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/83-0
+01:12:47.894 --> 01:13:04.243
+<v Olga Petrova>Hannah, would you take scope as your risk? Keep the list that be strict about what goes into the first version.</v>
+
+89851215-a003-42d9-97b8-307942cd34b3/65-0
+01:13:05.387 --> 01:13:22.514
+<v Hannah Klein>Yes, I'll own that. I'll bring any change to Olga and the team before it goe in rather than quietly adding it.</v>
+
+480e47f1-68af-43ed-a1d1-0c3cd4c68622/47-0
+01:13:23.117 --> 01:13:26.232
+<v Sergei Volkov>That's all I need.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/84-0
+01:13:26.719 --> 01:13:30.612
+<v Olga Petrova>Good scope with Hannah. Next.</v>
+
+8fd0b175-f07e-40b0-9ed7-5045eb72c4fe/44-0
+01:13:31.469 --> 01:13:56.382
+<v Elena Popova>My biggest one is the data source. If we pick the wrong approach, either customers see stale data or we keep the live database. Either way we lose what we're building.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/85-0
+01:13:57.172 --> 01:14:02.622
+<v Olga Petrova>Do you want to own it, Elena?</v>
+
+8fd0b175-f07e-40b0-9ed7-5045eb72c4fe/45-0
+01:14:03.458 --> 01:14:21.364
+<v Elena Popova>I do. I'd prepare the options with their since it's my area and bring them to the team so we decide together.</v>
+
+c292f8f6-8940-4224-85f4-0363b098ec44/63-0
+01:14:22.820 --> 01:14:28.269
+<v Ivan Sokolov>I can help with the query sides.</v>
+
+8fd0b175-f07e-40b0-9ed7-5045eb72c4fe/46-0
+01:14:29.674 --> 01:14:32.009
+<v Elena Popova>Thanks I will ask.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/86-0
+01:14:32.919 --> 01:14:38.369
+<v Olga Petrova>Great. Data source, Elena, with Ivan helping.</v>
+
+480e47f1-68af-43ed-a1d1-0c3cd4c68622/48-0
+01:14:38.822 --> 01:14:45.125
+<v Sergei Volkov>My next one is large exports and memory.</v>
+
+480e47f1-68af-43ed-a1d1-0c3cd4c68622/48-1
+01:14:45.245 --> 01:15:06.000
+<v Sergei Volkov>If we repeat the same pattern building the whole file in memory, then moving it to a new service doesn't helps we just crash somewhere else.</v>
+
+480e47f1-68af-43ed-a1d1-0c3cd4c68622/48-2
+01:15:06.120 --> 01:15:30.205
+<v Sergei Volkov>We need streaming, writing the file piece by piece, an a clear limit on what a single job may take. I'd like to own that because it's the core of</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/87-0
+01:15:30.713 --> 01:15:34.606
+<v Olga Petrova>the workers. Yes, please, Sergei. That's yours.</v>
+
+c53a8681-d6f7-4fb9-920e-93774e72b9d8/51-0
+01:15:35.039 --> 01:15:45.939
+<v Felix Wagner>I'll needs to know what resources the workers want, so we size thems properly.</v>
+
+480e47f1-68af-43ed-a1d1-0c3cd4c68622/49-0
+01:15:46.482 --> 01:15:55.046
+<v Sergei Volkov>I'll tell you as soon as I have a</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/88-0
+01:15:56.135 --> 01:16:05.477
+<v Olga Petrova>first picture. Good. Permissions and personal data, which I set worries me. Ivan?</v>
+
+c292f8f6-8940-4224-85f4-0363b098ec44/64-0
+01:16:06.253 --> 01:16:26.375
+<v Ivan Sokolov>I think it's high. Of we copy the rules wrongly, a customer could see something that isn't theirs. That's the worst kind off bug for us.</v>
+
+c292f8f6-8940-4224-85f4-0363b098ec44/64-1
+01:16:26.495 --> 01:16:35.059
+<v Ivan Sokolov>So a singles access layer, tested heavily with someone reviewing that.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/89-0
+01:16:35.474 --> 01:16:45.595
+<v Olga Petrova>Agreed. Ivan, it's your. And I'd like another person reviewing it every time.</v>
+
+c292f8f6-8940-4224-85f4-0363b098ec44/65-0
+01:16:46.865 --> 01:16:50.758
+<v Ivan Sokolov>Fine. Sergei I'll ask you.</v>
+
+480e47f1-68af-43ed-a1d1-0c3cd4c68622/50-0
+01:16:51.887 --> 01:16:53.444
+<v Sergei Volkov>Of course.</v>
+
+d89ea485-e88b-4b6c-9f1a-b622fe40fff6/58-0
+01:16:53.783 --> 01:17:15.582
+<v Nora Schmidt>From the front end, my risk is waiting. If the backend responses aren't ready, I stays on fake data, and then there's a nasty surprise whens we connect.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/90-0
+01:17:16.502 --> 01:17:20.395
+<v Olga Petrova>So what would reduce it?</v>
+
+d89ea485-e88b-4b6c-9f1a-b622fe40fff6/59-0
+01:17:21.550 --> 01:17:40.115
+<v Nora Schmidt>If we agree on the shape of a responses early, even roughly, an write it down, then both sides work against the sames description.</v>
+
+d89ea485-e88b-4b6c-9f1a-b622fe40fff6/59-1
+01:17:40.235 --> 01:17:51.014
+<v Nora Schmidt>And we try to connect real pieces early and often, not at the end.</v>
+
+d89ea485-e88b-4b6c-9f1a-b622fe40fff6/59-2
+01:17:51.134 --> 01:18:11.376
+<v Nora Schmidt>I'd be the one tracking it, since I feel it first, and I'd check with Sergei regularly that what I'm using still matches what he's building.</v>
+
+480e47f1-68af-43ed-a1d1-0c3cd4c68622/51-0
+01:18:12.520 --> 01:18:20.305
+<v Sergei Volkov>Fine four me. I will keeps you updated whenever it changes.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/91-0
+01:18:21.726 --> 01:18:27.954
+<v Olga Petrova>Good. Nora owns the agreement, with Sergei.</v>
+
+c53a8681-d6f7-4fb9-920e-93774e72b9d8/52-0
+01:18:29.212 --> 01:18:52.448
+<v Felix Wagner>Mine is capacity, and it's partly personal. Harbor needs a lot of early setup, and I'm still responsible for the platform's day-to-day. If something breaks in production, Harbor work waits.</v>
+
+c53a8681-d6f7-4fb9-920e-93774e72b9d8/52-1
+01:18:52.568 --> 01:19:10.474
+<v Felix Wagner>I don't won't to promise the environments early an then disappear. I'd rather say it now than in the middle of the project.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/92-0
+01:19:11.963 --> 01:19:31.306
+<v Olga Petrova>Thanks you for saying that, Felix. That is what I asked for. I'll take that one myself. It's about priorities and people and that's my job.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/92-1
+01:19:31.426 --> 01:19:39.990
+<v Olga Petrova>I'll make sure the platform load doesn't swallow your Harbors time.</v>
+
+c53a8681-d6f7-4fb9-920e-93774e72b9d8/53-0
+01:19:41.338 --> 01:19:44.452
+<v Felix Wagner>Thank you. That helps.</v>
+
+89851215-a003-42d9-97b8-307942cd34b3/66-0
+01:19:45.076 --> 01:20:09.989
+<v Hannah Klein>Can I add the customer side? The risk of expectations. Once word spreads that something fasters is coming, customers will ask when. If we're not careful someone promises something that isn't true.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/93-0
+01:20:10.764 --> 01:20:25.556
+<v Olga Petrova>That's an excellent point. Hannah, can you own communication, so that nothing is promised to customers before we're shore?</v>
+
+89851215-a003-42d9-97b8-307942cd34b3/67-0
+01:20:26.794 --> 01:20:44.700
+<v Hannah Klein>I'll tell the accounts managers to keep it general, and I won't share timing with anyone outside until we agree on it.</v>
+
+c292f8f6-8940-4224-85f4-0363b098ec44/66-0
+01:20:45.178 --> 01:20:58.293
+<v Ivan Sokolov>Another risk is migration, which I mentioned earlier. Not everys old report wills be ready at once.</v>
+
+c292f8f6-8940-4224-85f4-0363b098ec44/66-1
+01:20:58.413 --> 01:21:12.427
+<v Ivan Sokolov>If the new one differs even a little, customers who depend on the exact format may be upset.</v>
+
+89851215-a003-42d9-97b8-307942cd34b3/68-0
+01:21:12.812 --> 01:21:21.376
+<v Hannah Klein>Formats. Some customers feed these files into their own tools.</v>
+
+c292f8f6-8940-4224-85f4-0363b098ec44/67-0
+01:21:21.994 --> 01:21:35.229
+<v Ivan Sokolov>Exactly. So we should keeps the old behaviour where it matters, and clearly when something changes.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/94-0
+01:21:36.076 --> 01:21:43.861
+<v Olga Petrova>Ivan, would you the migration froms old to new?</v>
+
+c292f8f6-8940-4224-85f4-0363b098ec44/68-0
+01:21:45.137 --> 01:21:55.258
+<v Ivan Sokolov>Yes, I can. With Hannah's help to know which customers rely on what.</v>
+
+89851215-a003-42d9-97b8-307942cd34b3/69-0
+01:21:56.333 --> 01:21:58.668
+<v Hannah Klein>Counts me in.</v>
+
+8fd0b175-f07e-40b0-9ed7-5045eb72c4fe/47-0
+01:21:59.562 --> 01:22:15.132
+<v Elena Popova>A smaller one is test data. If the staging data doesn't look production we'll trust tests that mean nothing.</v>
+
+c53a8681-d6f7-4fb9-920e-93774e72b9d8/54-0
+01:22:16.630 --> 01:22:26.750
+<v Felix Wagner>I already said I'd want anonymised data, and Elena, you offered to help.</v>
+
+8fd0b175-f07e-40b0-9ed7-5045eb72c4fe/48-0
+01:22:27.954 --> 01:22:38.853
+<v Elena Popova>I'll own than part to, togethers with the dater source. They're linked anyway.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/95-0
+01:22:39.317 --> 01:22:41.653
+<v Olga Petrova>Good. Elena, both.</v>
+
+d89ea485-e88b-4b6c-9f1a-b622fe40fff6/60-0
+01:22:42.424 --> 01:22:57.995
+<v Nora Schmidt>Do we haves a risk around the screen? Like, we design many nice screens and the backend can't support them?</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/96-0
+01:22:58.956 --> 01:23:13.748
+<v Olga Petrova>That's covered by your agreement with Sergei, I would say. If you feel it's worse, tell me right away.</v>
+
+d89ea485-e88b-4b6c-9f1a-b622fe40fff6/61-0
+01:23:15.028 --> 01:23:15.807
+<v Nora Schmidt>Okay.</v>
+
+c292f8f6-8940-4224-85f4-0363b098ec44/69-0
+01:23:17.211 --> 01:23:28.889
+<v Ivan Sokolov>What about the team being pulled to other work? It's Felix's issue, but for everyone.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/97-0
+01:23:29.811 --> 01:23:39.811
+<v Olga Petrova>Yes, honestly that's the biggest one and also something I can't fully control.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/97-1
+01:23:39.931 --> 01:23:55.382
+<v Olga Petrova>Others priorities will show up, there will be urgent things in the platform and somes of you will get pulled.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/97-2
+01:23:55.502 --> 01:24:10.174
+<v Olga Petrova>What I can do is protect the team as much is possible and tell you early when I can't.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/97-3
+01:24:10.294 --> 01:24:26.643
+<v Olga Petrova>If you see your Harbor time shrinking say so in the weekly meeting right aways. Don't wait until it's too late.</v>
+
+480e47f1-68af-43ed-a1d1-0c3cd4c68622/52-0
+01:24:27.492 --> 01:24:32.163
+<v Sergei Volkov>That's fair. Thanks for being straightforwards.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/98-0
+01:24:33.517 --> 01:24:40.524
+<v Olga Petrova>Risk we haven't named? Anybody. Quiet people too.</v>
+
+8fd0b175-f07e-40b0-9ed7-5045eb72c4fe/49-0
+01:24:41.532 --> 01:24:43.868
+<v Elena Popova>Not from me.</v>
+
+d89ea485-e88b-4b6c-9f1a-b622fe40fff6/62-0
+01:24:45.207 --> 01:24:49.099
+<v Nora Schmidt>I think we covered it.</v>
+
+c53a8681-d6f7-4fb9-920e-93774e72b9d8/55-0
+01:24:50.075 --> 01:24:50.854
+<v Felix Wagner>No.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/99-0
+01:24:51.826 --> 01:25:12.634
+<v Olga Petrova>Alright. Let me read back owns what, so we're all certain. Hannah scope and whats we tell customers. Elena, the data source an the test data.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/99-1
+01:25:12.754 --> 01:25:31.952
+<v Olga Petrova>Sergei, large exports, memory and the workers. Ivan, permissions and the migration from old to new. Nora, the agreement between front end and backend.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/99-2
+01:25:32.072 --> 01:25:39.316
+<v Olga Petrova>And I take team time and priorities, Felix's capacity.</v>
+
+c53a8681-d6f7-4fb9-920e-93774e72b9d8/56-0
+01:25:40.150 --> 01:25:47.157
+<v Felix Wagner>That works. Plus the environments obviously, which I'm doing.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/100-0
+01:25:47.952 --> 01:25:58.073
+<v Olga Petrova>Of course Felix. Environments an pipeline stay yours. Does everyone accept a list?</v>
+
+c292f8f6-8940-4224-85f4-0363b098ec44/70-0
+01:25:59.086 --> 01:25:59.865
+<v Ivan Sokolov>Accepted.</v>
+
+480e47f1-68af-43ed-a1d1-0c3cd4c68622/53-0
+01:26:01.350 --> 01:26:02.128
+<v Sergei Volkov>Yes.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/101-0
+01:26:02.624 --> 01:26:08.732
+<v Olga Petrova>Okay, let me wrap up the whole meeting.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/101-1
+01:26:08.852 --> 01:26:28.195
+<v Olga Petrova>Harbor exists because reports and exports inside a main application are slow, fragile and hard to change, and customers feel that, Acme most of all.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/101-2
+01:26:28.315 --> 01:26:47.659
+<v Olga Petrova>We heard how things work today and where they break, what the dater looks like what the screens could we, and how we'd run it.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/101-3
+01:26:47.779 --> 01:27:01.014
+<v Olga Petrova>The date is fixed, the scope bends, and every risk now has a name next to that.</v>
+
+89851215-a003-42d9-97b8-307942cd34b3/70-0
+01:27:01.575 --> 01:27:04.689
+<v Hannah Klein>That's a good summary.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/102-0
+01:27:06.154 --> 01:27:21.781
+<v Olga Petrova>From here we meet every week, same slot is today. It's short. Status, blockers and risks and that order.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/102-1
+01:27:21.901 --> 01:27:31.846
+<v Olga Petrova>If something is on fire don't wait for the meeting, just write</v>
+
+c292f8f6-8940-4224-85f4-0363b098ec44/71-0
+01:27:33.108 --> 01:27:35.443
+<v Ivan Sokolov>to me. Same invite then?</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/103-0
+01:27:36.252 --> 01:27:43.259
+<v Olga Petrova>I'll send a recurring one right after this call.</v>
+
+89851215-a003-42d9-97b8-307942cd34b3/71-0
+01:27:44.238 --> 01:27:55.916
+<v Hannah Klein>I'll send my group list of customer requests today, so you have the actual wording.</v>
+
+d89ea485-e88b-4b6c-9f1a-b622fe40fff6/63-0
+01:27:57.243 --> 01:28:08.921
+<v Nora Schmidt>And I'll keep the sketches in the shared folder. Comments welcome, really even harsh ones.</v>
+
+c53a8681-d6f7-4fb9-920e-93774e72b9d8/57-0
+01:28:09.652 --> 01:28:18.215
+<v Felix Wagner>I'll start on the environments and the pipeline first, as agreed.</v>
+
+8fd0b175-f07e-40b0-9ed7-5045eb72c4fe/50-0
+01:28:19.578 --> 01:28:35.149
+<v Elena Popova>I'll start collecting the options for the dater source, and I'll bring thems to a weekly meeting when they're ready.</v>
+
+480e47f1-68af-43ed-a1d1-0c3cd4c68622/54-0
+01:28:35.827 --> 01:28:49.062
+<v Sergei Volkov>Ivan, shall we find time this week to talk through the shape off the responses with Nora?</v>
+
+c292f8f6-8940-4224-85f4-0363b098ec44/72-0
+01:28:50.187 --> 01:28:57.972
+<v Ivan Sokolov>Yes, good idea. Let's do it before the next meeting.</v>
+
+d89ea485-e88b-4b6c-9f1a-b622fe40fff6/64-0
+01:28:58.540 --> 01:29:01.654
+<v Nora Schmidt>Great, I'd like that.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/104-0
+01:29:02.712 --> 01:29:12.833
+<v Olga Petrova>Perfect. Any last questions before he finish. Anything unclear about what you</v>
+
+8fd0b175-f07e-40b0-9ed7-5045eb72c4fe/51-0
+01:29:13.161 --> 01:29:15.497
+<v Elena Popova>No, it's clear.</v>
+
+c53a8681-d6f7-4fb9-920e-93774e72b9d8/58-0
+01:29:16.862 --> 01:29:19.197
+<v Felix Wagner>All good here.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/105-0
+01:29:20.047 --> 01:29:34.061
+<v Olga Petrova>Then thanks ya, everyone. This was a good start and I'm happy with how opens the conversation was.</v>
+
+89851215-a003-42d9-97b8-307942cd34b3/72-0
+01:29:35.540 --> 01:29:39.433
+<v Hannah Klein>Thanks, Olga. Talk soon everybody.</v>
+
+c292f8f6-8940-4224-85f4-0363b098ec44/73-0
+01:29:39.800 --> 01:29:41.357
+<v Ivan Sokolov>Bye all.</v>
+
+480e47f1-68af-43ed-a1d1-0c3cd4c68622/55-0
+01:29:42.492 --> 01:29:44.049
+<v Sergei Volkov>See you.</v>
+
+d89ea485-e88b-4b6c-9f1a-b622fe40fff6/65-0
+01:29:44.656 --> 01:29:48.549
+<v Nora Schmidt>Bye have a good</v>
+
+c53a8681-d6f7-4fb9-920e-93774e72b9d8/59-0
+01:29:49.958 --> 01:29:50.737
+<v Felix Wagner>Bye.</v>
+
+8fd0b175-f07e-40b0-9ed7-5045eb72c4fe/52-0
+01:29:52.093 --> 01:29:53.650
+<v Elena Popova>Bye everyone.</v>
+
+f2025726-a682-473c-ae3b-6d15faeb04ff/106-0
+01:29:54.776 --> 01:29:57.111
+<v Olga Petrova>Bye, take care.</v>

@@ -1,0 +1,71 @@
+{
+  "driveFileId": "1K9cyz0h4nuBX8xyGtC1RIxIj9fUNH2nb",
+  "documentTitle": "Company all-hands - 2026/01/28 16:00 CET - Transcript",
+  "meetingCode": "rxm-lnmj-aoq",
+  "organizer": {
+    "displayName": "Helen Ford",
+    "email": "helen.ford@lumen.example"
+  },
+  "title": "Company all-hands",
+  "startTime": "2026-01-28T15:00:00Z",
+  "endTime": "2026-01-28T16:15:38Z",
+  "languageCode": "en-US",
+  "attendees": [
+    {
+      "First name": "Helen",
+      "Last name": "Ford",
+      "Email": "helen.ford@lumen.example",
+      "Duration": "75 min",
+      "Time joined": "4:00 PM",
+      "Time exited": "5:15 PM"
+    },
+    {
+      "First name": "Victor",
+      "Last name": "Hale",
+      "Email": "victor.hale@lumen.example",
+      "Duration": "75 min",
+      "Time joined": "4:00 PM",
+      "Time exited": "5:15 PM"
+    },
+    {
+      "First name": "Anna",
+      "Last name": "Smith",
+      "Email": "anna.smith@lumen.example",
+      "Duration": "75 min",
+      "Time joined": "4:00 PM",
+      "Time exited": "5:15 PM"
+    },
+    {
+      "First name": "Olga",
+      "Last name": "Petrova",
+      "Email": "olga.petrova@lumen.example",
+      "Duration": "75 min",
+      "Time joined": "4:00 PM",
+      "Time exited": "5:15 PM"
+    },
+    {
+      "First name": "Berlin-3",
+      "Last name": "",
+      "Email": "",
+      "Duration": "75 min",
+      "Time joined": "4:00 PM",
+      "Time exited": "5:15 PM"
+    },
+    {
+      "First name": "Paul",
+      "Last name": "Meyer",
+      "Email": "paul.meyer@lumen.example",
+      "Duration": "75 min",
+      "Time joined": "4:00 PM",
+      "Time exited": "5:15 PM"
+    },
+    {
+      "First name": "Hannah",
+      "Last name": "Klein",
+      "Email": "hannah.klein@lumen.example",
+      "Duration": "75 min",
+      "Time joined": "4:00 PM",
+      "Time exited": "5:15 PM"
+    }
+  ]
+}

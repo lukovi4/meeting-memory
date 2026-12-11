@@ -1,0 +1,86 @@
+Interview: Senior Backend Engineer - 2026/10/21 11:00 CEST - Transcript
+Attendees
+Maria Lopez, David Kim, Sofia Marin
+Transcript
+This editable transcript was computer generated and might contain errors.
+Maria Lopez: Hi Sofia, good morning. Can you hear me okay?
+Sofia Marin: Hi, yes, I can hear you fine. Good morning.
+Maria Lopez: Great, and I can see you too, perfect. Did the link work all right? Sometimes people end up stuck in the browser version and it gets a bit confusing.
+Sofia Marin: It worked, I just had to allow the microphone first.
+Maria Lopez: Good. So, let me introduce us both. I'm Maria Lopez, I'm a recruiter here at Lumen, and I'll be your point of contact through the whole process. And with me is David Kim, he's the engineering manager for our backend team and the hiring manager for this role.
+David Kim: Hi Sofia, nice to meet you.
+Sofia Marin: Nice to meet you too, David.
+David Kim: Sorry, my camera is taking its time this morning... there we go.
+Sofia Marin: Now I can see you.
+Maria Lopez: Is it as grey where you are as it is here? It's been one of those weeks where the sun just doesn't bother.
+Sofia Marin: Grey and windy. Very much October.
+Maria Lopez: Perfect interview weather, then, nothing to distract us. So today is really just a conversation, nothing formal. David will ask you about your work and some of the things you've built, and if anything is unclear, just stop us at any point.
+Sofia Marin: Sounds good. Thank you.
+Maria Lopez: David, over to you.
+David Kim: Thanks, Maria. So, Sofia, let's start simple. Can you tell me what you're working on right now, what the job actually looks like day to day?
+Sofia Marin: Sure. So I'm a backend developer at a logistics company. I work on the order tracking service, which is basically the part of the system that knows where every order is at any given moment. A parcel gets picked up, scanned at a warehouse, loaded onto a truck, delivered, and each of those is an event. Our service consumes those events and keeps an up-to-date status that customers and the support team can see. Most of it is written in Python, and everything between services goes through Kafka.
+David Kim: Okay. And what's your part in that, specifically?
+Sofia Marin: I'm on the tracking service itself. So the consumers that read the events, the logic that decides what each event means for an order, and the storage where the current state of each order lives.
+David Kim: So the core of it, really.
+Sofia Marin: Yes, more or less.
+David Kim: And when you say customers see the status, is that your service as well, or is there something in between?
+Sofia Marin: There's something in between. We expose the status through an internal API, and the customer-facing parts belong to other teams. Our job is to make sure what they get is correct.
+David Kim: Make sure it's correct. Which I imagine is the hard part.
+Sofia Marin: It usually is, yes.
+David Kim: Okay, that leads nicely into my next question. What was the hardest problem you worked on in the past year? Something that really took effort to get right.
+Sofia Marin: Oh, that one's easy to pick. Duplicate events. Some messages were delivered twice, so we made every handler idempotent and added a deduplication key. It sounds like a short story when I put it in one sentence, but it took a while to get there, because at first it didn't even look like a duplicate problem. It looked like random bugs in order statuses.
+David Kim: What did it look like from the outside?
+Sofia Marin: An order would show as delivered, and then a bit later as out for delivery again, or a customer would get the same notification more than once. Support would report it, we'd look, and the code looked correct. It took us some time to see that the code was fine, it was just running on the same event more than once. Kafka gives you at-least-once delivery, so when a consumer restarts or there's a rebalance at the wrong moment, some events come through again.
+David Kim: Right. Classic.
+Sofia Marin: Classic, but painful.
+David Kim: How did you actually figure out it was duplicates and not a logic bug?
+Sofia Marin: We started logging the event identifiers next to every status change, and then it was obvious. The same event, processed again, a few seconds or a few minutes apart.
+David Kim: So walk me through the fix. What did idempotent mean in practice for your handlers?
+Sofia Marin: In practice it meant every handler had to give the same result whether it saw an event once or several times. For status updates, we stopped doing anything that depended on the previous call, like incrementing a counter or appending blindly, and moved to setting the state explicitly. And for the deduplication key, each event got a key built from what makes it unique, and we record which keys we've already processed. If a key has been seen before, the handler simply skips the event.
+David Kim: Where do you keep the processed keys?
+Sofia Marin: In the same database as the order state, and in the same transaction as the update. That part was important, otherwise you can update the order, crash before you record the key, and you're back where you started.
+David Kim: Makes sense.
+Sofia Marin: It's an easy thing to get wrong if you don't think about it up front.
+David Kim: Did you look at the exactly-once features in Kafka at all? Some people would say that's the obvious answer here.
+Sofia Marin: We did look at it. The problem is that it only covers part of the path. It helps inside Kafka, between reading and writing to other topics, but our handlers also write to a database and trigger notifications, and those sit outside of it. So we'd still need the handlers to be safe on their own. In the end, idempotent handlers felt like the simpler and more honest solution, because they protect us no matter where the duplicate comes from.
+David Kim: Okay. And how did you verify that it actually worked?
+Sofia Marin: We replayed a day of production traffic in staging and compared the results with the original run. The idea was that if the handlers were really idempotent, the end state of every order should match what production had, no matter how the events came in.
+David Kim: Why a whole day, rather than something smaller?
+Sofia Marin: Because a day gives you the full shape of the traffic. You get the quiet hours, the morning peak when warehouses start scanning, the evening when deliveries pile up, and all the strange edge cases that only happen now and then. With a small synthetic sample, we'd only have tested the cases we already thought of. With real traffic, we tested the ones we hadn't.
+David Kim: And what exactly did you compare?
+Sofia Marin: The final status of each order and the notifications that would have gone out. Those are the things customers actually see, so those were the things that had to match.
+David Kim: Would have gone out. So staging didn't send anything real?
+Sofia Marin: No, that was the first thing we made sure of. Everything outgoing in staging went to a fake destination, so we could see what would have been sent without anyone receiving it.
+David Kim: Good. That's the bit people forget.
+Sofia Marin: Sorry, I could talk about this one for a long time.
+David Kim: No, that's fine, that's why I asked. Okay, I think I have what I need from my side for now. Maria, do you want to take it from here?
+Maria Lopez: Thanks, David. So, Sofia, we have about ten minutes left, and I'd like to leave them for you. Anything you want to ask about the team, how we work, the process, anything at all.
+Sofia Marin: Great, thank you. I have a few.
+Maria Lopez: Go ahead.
+Sofia Marin: First, about the team. What does the backend team actually work on? I've read about the platform, but I'm curious what sits on your side of it.
+David Kim: Sure. Broadly, the backend team owns everything behind the platform. That means the API, the user and group management that administrators use, single sign-on, and the reports and exports that customers pull out of the system. People have areas they know best, but we try not to build silos, so it's normal to work across them.
+Sofia Marin: That sounds broad, in a good way.
+David Kim: It keeps things interesting.
+Sofia Marin: And how do you work day to day? How do you plan, how do things get reviewed and released?
+David Kim: We plan together as a team, in short cycles, and we try to keep each piece of work small. Everything goes through code review, no exceptions, including my own changes. We'd rather release small changes often than save everything up for one big release. And after anything significant, we sit down and talk honestly about what went well and what didn't.
+Sofia Marin: Okay. That sounds familiar, actually.
+David Kim: Good familiar, I hope.
+Sofia Marin: Yes, good familiar. And what about production? In my current job, the team that builds a service also looks after it when something breaks. Is it similar here?
+David Kim: Similar, yes. We build it, we run it. When something goes wrong, the people who know the code are the ones looking at it, and afterwards we write up what happened so it doesn't happen again.
+Sofia Marin: That's good to hear.
+Maria Lopez: Any other questions, Sofia? We still have a few minutes.
+Sofia Marin: Yes, maybe about the process from here. What happens after today?
+Maria Lopez: Good question. I'll send you an email about the next steps, so you have everything in writing and don't have to remember what I said on a call. I'd rather do that properly than give you half an answer now.
+Sofia Marin: That works, thank you. And maybe one last question for David, if that's okay?
+David Kim: Of course, go ahead.
+Sofia Marin: What do you enjoy most about the team? Not the official answer, just your own.
+David Kim: Honestly? How people talk to each other. Problems get raised early, nobody tries to hide them until they become a crisis, and people help each other without waiting to be asked. That sounds like a slogan, I know, but it's really what makes the difference on a bad day.
+Sofia Marin: Thank you, that's really helpful.
+Maria Lopez: Anything else, or are you all set?
+Sofia Marin: I think I'm all set.
+Maria Lopez: Wonderful. Then thank you so much for your time today, Sofia. As I said, you'll get an email from me about the next steps.
+Sofia Marin: Thank you both. I really enjoyed the conversation.
+David Kim: Thanks, Sofia. Nice talking to you.
+Maria Lopez: Have a good rest of your day.
+Sofia Marin: You too. Bye.
+Meeting ended after 00:38:41

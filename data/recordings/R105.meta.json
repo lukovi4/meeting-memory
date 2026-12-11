@@ -1,0 +1,28 @@
+{
+  "uuid": "EcotZhuwLF4+6dFEem37EQ==",
+  "id": 88524461997,
+  "host_email": "olga.petrova@lumen.example",
+  "topic": "Синк команды платформы",
+  "start_time": "2026-06-03T10:00:00Z",
+  "duration": 19,
+  "timezone": "Europe/Berlin",
+  "transcript_language": "Russian",
+  "participants": [
+    {
+      "Name (Original Name)": "Ольга П.",
+      "User Email": "olga.petrova@lumen.example",
+      "Join Time": "06/03/2026 12:00:02 PM",
+      "Leave Time": "06/03/2026 12:18:27 PM",
+      "Duration (Minutes)": "19",
+      "Guest": "No"
+    },
+    {
+      "Name (Original Name)": "Ivan Sokolov",
+      "User Email": "ivan.sokolov@lumen.example",
+      "Join Time": "06/03/2026 12:00:10 PM",
+      "Leave Time": "06/03/2026 12:18:29 PM",
+      "Duration (Minutes)": "19",
+      "Guest": "No"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "uuid": "hEzmlTfPosf7n8BxMbfSgw==",
+  "id": 84179056233,
+  "host_email": "julia.weber@lumen.example",
+  "topic": "Globex renewal",
+  "start_time": "2026-02-17T14:00:00Z",
+  "duration": 40,
+  "timezone": "Europe/Berlin",
+  "transcript_language": "English",
+  "participants": [
+    {
+      "Name (Original Name)": "Julia Weber",
+      "User Email": "julia.weber@lumen.example",
+      "Join Time": "02/17/2026 03:00:02 PM",
+      "Leave Time": "02/17/2026 03:39:51 PM",
+      "Duration (Minutes)": "40",
+      "Guest": "No"
+    },
+    {
+      "Name (Original Name)": "Nina Park",
+      "User Email": "nina.park@globex.example",
+      "Join Time": "02/17/2026 03:00:26 PM",
+      "Leave Time": "02/17/2026 03:39:44 PM",
+      "Duration (Minutes)": "40",
+      "Guest": "Yes"
+    }
+  ]
+}

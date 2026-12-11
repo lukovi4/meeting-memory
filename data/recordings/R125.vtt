@@ -1,0 +1,593 @@
+WEBVTT
+
+e4b5b105-da63-4e25-8be8-91cc99fc454d/2-0
+00:00:11.000 --> 00:00:26.470
+<v Ben Carter>Good morning, everyone! Can you hear me all right?</v>
+
+b59326a4-4b25-475c-864b-ed1d0d808f15/27-0
+00:00:27.100 --> 00:00:40.732
+<v Speaker 1 (Acme HQ - Room 4)>Good morning, Ben. Yes, we hear you fine.</v>
+
+b59326a4-4b25-475c-864b-ed1d0d808f15/27-1
+00:00:40.852 --> 00:01:09.953
+<v Speaker 1 (Acme HQ - Room 4)>Before we start, just so you know, there are six of us here in our meeting room,</v>
+
+b59326a4-4b25-475c-864b-ed1d0d808f15/27-2
+00:01:10.073 --> 00:01:35.857
+<v Speaker 1 (Acme HQ - Room 4)>and we're all talking into one microphone, so please be a little patient with us.</v>
+
+e4b5b105-da63-4e25-8be8-91cc99fc454d/3-0
+00:01:36.586 --> 00:02:05.808
+<v Ben Carter>No problem at all, thanks for the heads-up. And who will I mostly be hearing from today?</v>
+
+b59326a4-4b25-475c-864b-ed1d0d808f15/28-0
+00:02:07.178 --> 00:02:27.685
+<v Speaker 1 (Acme HQ - Room 4)>Mostly from us, I think. I'm Hans, I run IT operations here.</v>
+
+b59326a4-4b25-475c-864b-ed1d0d808f15/28-1
+00:02:27.805 --> 00:02:48.432
+<v Speaker 1 (Acme HQ - Room 4)>Next to me is Diana from procurement, and Mark, our integration engineer.</v>
+
+21548854-f72f-46ac-af45-917f7dde77b2/25-0
+00:02:49.035 --> 00:03:02.786
+<v Speaker 2 (Acme HQ - Room 4)>Hi Ben, Diana here. Nice to meet you.</v>
+
+0a9d29f3-52b3-4542-9da1-4f0d6fa5242c/16-0
+00:03:03.520 --> 00:03:06.958
+<v Speaker 3 (Acme HQ - Room 4)>Morning, Ben.</v>
+
+e4b5b105-da63-4e25-8be8-91cc99fc454d/4-0
+00:03:07.422 --> 00:03:40.082
+<v Ben Carter>Hi Diana, hi Mark, nice to meet you all. Is it as cold over there as it is here?</v>
+
+0a9d29f3-52b3-4542-9da1-4f0d6fa5242c/17-0
+00:03:40.504 --> 00:03:54.255
+<v Speaker 3 (Acme HQ - Room 4)>Cold, grey, and dark very early. Typical November.</v>
+
+e4b5b105-da63-4e25-8be8-91cc99fc454d/5-0
+00:03:55.706 --> 00:04:28.366
+<v Ben Carter>Same here. I've fully switched to winter mode, tea all day long. Hans, how's the week going so far?</v>
+
+b59326a4-4b25-475c-864b-ed1d0d808f15/29-0
+00:04:29.075 --> 00:04:44.425
+<v Speaker 1 (Acme HQ - Room 4)>Busy, as always before the end of the year.</v>
+
+b59326a4-4b25-475c-864b-ed1d0d808f15/29-1
+00:04:44.545 --> 00:05:25.799
+<v Speaker 1 (Acme HQ - Room 4)>But we blocked this time on purpose, because we want to get the move to Lumen right and not do it in a hurry.</v>
+
+e4b5b105-da63-4e25-8be8-91cc99fc454d/6-0
+00:05:26.464 --> 00:06:02.441
+<v Ben Carter>That's exactly the right attitude, and it makes my job a lot easier. Okay, so, a few words about me first.</v>
+
+e4b5b105-da63-4e25-8be8-91cc99fc454d/6-1
+00:06:02.561 --> 00:06:31.662
+<v Ben Carter>I'm Ben, I'm a sales engineer at Lumen, and I'm the one guiding you through the onboarding.</v>
+
+e4b5b105-da63-4e25-8be8-91cc99fc454d/6-2
+00:06:31.782 --> 00:06:45.413
+<v Ben Carter>Today is meant to be a practical session.</v>
+
+e4b5b105-da63-4e25-8be8-91cc99fc454d/6-3
+00:06:45.533 --> 00:07:19.791
+<v Ben Carter>The plan is to go through accounts first, then user roles, and then the data import from your old system.</v>
+
+e4b5b105-da63-4e25-8be8-91cc99fc454d/6-4
+00:07:19.911 --> 00:07:54.169
+<v Ben Carter>I'll share my screen in a moment, so you can see the admin side of the platform while we talk.</v>
+
+e4b5b105-da63-4e25-8be8-91cc99fc454d/6-5
+00:07:54.289 --> 00:08:04.603
+<v Ben Carter>Does that plan work for you?</v>
+
+b59326a4-4b25-475c-864b-ed1d0d808f15/30-0
+00:08:05.487 --> 00:08:10.644
+<v Speaker 1 (Acme HQ - Room 4)>Yes, that works.</v>
+
+21548854-f72f-46ac-af45-917f7dde77b2/26-0
+00:08:11.837 --> 00:08:15.275
+<v Speaker 2 (Acme HQ - Room 4)>Sounds good.</v>
+
+e4b5b105-da63-4e25-8be8-91cc99fc454d/7-0
+00:08:16.512 --> 00:08:35.420
+<v Ben Carter>Great. Let me share my screen. Can you see it now?</v>
+
+0a9d29f3-52b3-4542-9da1-4f0d6fa5242c/18-0
+00:08:36.364 --> 00:08:51.835
+<v Speaker 3 (Acme HQ - Room 4)>Not yet. We still see you, but no screen.</v>
+
+e4b5b105-da63-4e25-8be8-91cc99fc454d/8-0
+00:08:52.813 --> 00:09:16.878
+<v Ben Carter>Ah, I picked the wrong window, sorry. Give me a moment. How about now?</v>
+
+0a9d29f3-52b3-4542-9da1-4f0d6fa5242c/19-0
+00:09:17.994 --> 00:09:36.902
+<v Speaker 3 (Acme HQ - Room 4)>Yes, now we see it. Looks like a list of users.</v>
+
+e4b5b105-da63-4e25-8be8-91cc99fc454d/9-0
+00:09:37.842 --> 00:10:10.381
+<v Ben Carter>Exactly, that's the users page, this is what an administrator sees after logging in. So let's start with accounts.</v>
+
+e4b5b105-da63-4e25-8be8-91cc99fc454d/9-1
+00:10:10.501 --> 00:10:34.446
+<v Ben Carter>Every person who works in Lumen has their own account, with their own login.</v>
+
+e4b5b105-da63-4e25-8be8-91cc99fc454d/9-2
+00:10:34.566 --> 00:11:10.543
+<v Ben Carter>And accounts can be organized into user groups, for example by team or by department, whatever structure makes sense for you.</v>
+
+e4b5b105-da63-4e25-8be8-91cc99fc454d/9-3
+00:11:10.663 --> 00:11:43.202
+<v Ben Carter>When we do the import, the accounts are created from the data you bring over from your old system,</v>
+
+e4b5b105-da63-4e25-8be8-91cc99fc454d/9-4
+00:11:43.322 --> 00:11:58.792
+<v Ben Carter>so nobody has to type people in by hand.</v>
+
+21548854-f72f-46ac-af45-917f7dde77b2/27-0
+00:11:59.715 --> 00:12:18.623
+<v Speaker 2 (Acme HQ - Room 4)>So every person in the old system becomes an account here?</v>
+
+e4b5b105-da63-4e25-8be8-91cc99fc454d/10-0
+00:12:19.500 --> 00:12:59.034
+<v Ben Carter>Everyone who's in the data you import, yes. That's the idea of the import, really. Your people come over, and they get accounts.</v>
+
+21548854-f72f-46ac-af45-917f7dde77b2/28-0
+00:12:59.849 --> 00:13:01.568
+<v Speaker 2 (Acme HQ - Room 4)>Okay.</v>
+
+0a9d29f3-52b3-4542-9da1-4f0d6fa5242c/20-0
+00:13:03.064 --> 00:13:25.409
+<v Speaker 3 (Acme HQ - Room 4)>And the groups, are those created during the import as well, or separately?</v>
+
+e4b5b105-da63-4e25-8be8-91cc99fc454d/11-0
+00:13:26.529 --> 00:14:00.787
+<v Ben Carter>That depends on what your data looks like, and that's something we'll see when we get to the import part.</v>
+
+e4b5b105-da63-4e25-8be8-91cc99fc454d/11-1
+00:14:00.907 --> 00:14:28.410
+<v Ben Carter>For now, the main thing is just the concept: people have accounts, accounts sit in groups.</v>
+
+0a9d29f3-52b3-4542-9da1-4f0d6fa5242c/21-0
+00:14:29.899 --> 00:14:35.056
+<v Speaker 3 (Acme HQ - Room 4)>Got it, thanks.</v>
+
+b59326a4-4b25-475c-864b-ed1d0d808f15/31-0
+00:14:36.194 --> 00:14:55.102
+<v Speaker 1 (Acme HQ - Room 4)>Ben, sorry, can I jump in here before we go further?</v>
+
+e4b5b105-da63-4e25-8be8-91cc99fc454d/12-0
+00:14:55.502 --> 00:15:02.377
+<v Ben Carter>Of course, go ahead.</v>
+
+b59326a4-4b25-475c-864b-ed1d0d808f15/32-0
+00:15:03.805 --> 00:15:36.345
+<v Speaker 1 (Acme HQ - Room 4)>Before we get to the import itself, I'd like us to decide who gets administrator rights on our side.</v>
+
+b59326a4-4b25-475c-864b-ed1d0d808f15/32-1
+00:15:36.465 --> 00:16:12.442
+<v Speaker 1 (Acme HQ - Room 4)>I don't want a situation where we load all our people into the platform and then nobody here really knows who</v>
+
+b59326a4-4b25-475c-864b-ed1d0d808f15/32-2
+00:16:12.562 --> 00:16:45.221
+<v Speaker 1 (Acme HQ - Room 4)>is in charge of managing them. I'd rather settle that first, so the import goes into a clear structure.</v>
+
+e4b5b105-da63-4e25-8be8-91cc99fc454d/13-0
+00:16:46.641 --> 00:17:12.305
+<v Ben Carter>That's a very good point, and honestly, it's the right order to do it in.</v>
+
+e4b5b105-da63-4e25-8be8-91cc99fc454d/13-1
+00:17:12.425 --> 00:17:39.927
+<v Ben Carter>Let me quickly show you what an administrator can actually do, then the decision is easier.</v>
+
+b59326a4-4b25-475c-864b-ed1d0d808f15/33-0
+00:17:41.297 --> 00:17:44.735
+<v Speaker 1 (Acme HQ - Room 4)>Yes, please.</v>
+
+e4b5b105-da63-4e25-8be8-91cc99fc454d/14-0
+00:17:45.540 --> 00:18:02.609
+<v Ben Carter>So, here on the left you see the main areas.</v>
+
+e4b5b105-da63-4e25-8be8-91cc99fc454d/14-1
+00:18:02.729 --> 00:18:30.112
+<v Ben Carter>An administrator can add and remove users, put people into groups or move them between groups,</v>
+
+e4b5b105-da63-4e25-8be8-91cc99fc454d/14-2
+00:18:30.232 --> 00:19:06.209
+<v Ben Carter>change the settings for your whole company, and see the reports and exports. A regular user just works in the platform.</v>
+
+e4b5b105-da63-4e25-8be8-91cc99fc454d/14-3
+00:19:06.329 --> 00:19:25.237
+<v Ben Carter>They can't manage other people, and they can't change any settings.</v>
+
+21548854-f72f-46ac-af45-917f7dde77b2/29-0
+00:19:26.314 --> 00:19:45.222
+<v Speaker 2 (Acme HQ - Room 4)>So being an administrator is quite a lot of power, then.</v>
+
+e4b5b105-da63-4e25-8be8-91cc99fc454d/15-0
+00:19:46.575 --> 00:20:10.639
+<v Ben Carter>It is, yes. And that's exactly why I'd suggest two administrators on your side.</v>
+
+b59326a4-4b25-475c-864b-ed1d0d808f15/34-0
+00:20:12.130 --> 00:20:31.038
+<v Speaker 1 (Acme HQ - Room 4)>Why two and not just one? One person would be simpler.</v>
+
+e4b5b105-da63-4e25-8be8-91cc99fc454d/16-0
+00:20:31.447 --> 00:20:50.235
+<v Ben Carter>Simpler, yes, until that person goes on holiday or gets sick.</v>
+
+e4b5b105-da63-4e25-8be8-91cc99fc454d/16-1
+00:20:50.355 --> 00:21:22.894
+<v Ben Carter>Then suddenly nobody can add a new colleague, nobody can fix a group, and everything waits until they're back.</v>
+
+e4b5b105-da63-4e25-8be8-91cc99fc454d/16-2
+00:21:23.014 --> 00:21:55.554
+<v Ben Carter>On the other hand, if you give admin rights to a lot of people, it gets messy very quickly.</v>
+
+e4b5b105-da63-4e25-8be8-91cc99fc454d/16-3
+00:21:55.674 --> 00:22:35.089
+<v Ben Carter>Everybody changes things a little, and after a while nobody knows who did what or why. So two is usually the sweet spot.</v>
+
+e4b5b105-da63-4e25-8be8-91cc99fc454d/16-4
+00:22:35.209 --> 00:22:54.116
+<v Ben Carter>There's always a backup, but it's still very clear who's responsible.</v>
+
+0a9d29f3-52b3-4542-9da1-4f0d6fa5242c/22-0
+00:22:54.558 --> 00:23:20.341
+<v Speaker 3 (Acme HQ - Room 4)>Yeah, that makes sense. I've seen the one-admin situation go badly before, it's not fun.</v>
+
+21548854-f72f-46ac-af45-917f7dde77b2/30-0
+00:23:21.018 --> 00:23:39.925
+<v Speaker 2 (Acme HQ - Room 4)>And the other way round too, when everybody can change everything.</v>
+
+e4b5b105-da63-4e25-8be8-91cc99fc454d/17-0
+00:23:40.352 --> 00:23:47.228
+<v Ben Carter>Exactly, both extremes hurt.</v>
+
+b59326a4-4b25-475c-864b-ed1d0d808f15/35-0
+00:23:47.625 --> 00:23:59.658
+<v Speaker 1 (Acme HQ - Room 4)>Okay. Two, then. The question is who.</v>
+
+21548854-f72f-46ac-af45-917f7dde77b2/31-0
+00:24:00.195 --> 00:24:19.103
+<v Speaker 2 (Acme HQ - Room 4)>Hans, it should be you at least, no? You're running IT.</v>
+
+b59326a4-4b25-475c-864b-ed1d0d808f15/36-0
+00:24:20.292 --> 00:24:40.799
+<v Speaker 1 (Acme HQ - Room 4)>Yes, I think the IT lead should definitely be one of them.</v>
+
+b59326a4-4b25-475c-864b-ed1d0d808f15/36-1
+00:24:40.919 --> 00:25:18.735
+<v Speaker 1 (Acme HQ - Room 4)>And for the second one, I'd like it to be someone outside of IT, so not everything sits with the same team.</v>
+
+21548854-f72f-46ac-af45-917f7dde77b2/32-0
+00:25:19.362 --> 00:25:22.800
+<v Speaker 2 (Acme HQ - Room 4)>Procurement, then?</v>
+
+b59326a4-4b25-475c-864b-ed1d0d808f15/37-0
+00:25:23.643 --> 00:25:37.274
+<v Speaker 1 (Acme HQ - Room 4)>I think that's the most natural choice, yes.</v>
+
+b59326a4-4b25-475c-864b-ed1d0d808f15/37-1
+00:25:37.394 --> 00:26:06.496
+<v Speaker 1 (Acme HQ - Room 4)>Procurement deals with our vendors anyway, so they're used to asking who really needs access to what.</v>
+
+b59326a4-4b25-475c-864b-ed1d0d808f15/37-2
+00:26:06.616 --> 00:26:39.155
+<v Speaker 1 (Acme HQ - Room 4)>And if I'm away, I'd like the backup to be someone who isn't in the same team as me,</v>
+
+b59326a4-4b25-475c-864b-ed1d0d808f15/37-3
+00:26:39.275 --> 00:27:01.621
+<v Speaker 1 (Acme HQ - Room 4)>so we don't both disappear at the same moment during some IT emergency.</v>
+
+21548854-f72f-46ac-af45-917f7dde77b2/33-0
+00:27:02.020 --> 00:27:12.333
+<v Speaker 2 (Acme HQ - Room 4)>Fair enough, I can see that.</v>
+
+b59326a4-4b25-475c-864b-ed1d0d808f15/38-0
+00:27:13.182 --> 00:27:42.404
+<v Speaker 1 (Acme HQ - Room 4)>So, to say it clearly: it'll be the IT lead, so me, and one person from procurement.</v>
+
+21548854-f72f-46ac-af45-917f7dde77b2/34-0
+00:27:43.270 --> 00:27:50.146
+<v Speaker 2 (Acme HQ - Room 4)>That works for us.</v>
+
+0a9d29f3-52b3-4542-9da1-4f0d6fa5242c/23-0
+00:27:50.701 --> 00:28:14.765
+<v Speaker 3 (Acme HQ - Room 4)>And I'm honestly happy not to be an admin. Fewer buttons I can break.</v>
+
+e4b5b105-da63-4e25-8be8-91cc99fc454d/18-0
+00:28:15.560 --> 00:28:42.943
+<v Ben Carter>Ha, that's a healthy attitude. Okay, so let me confirm, so I write it down correctly.</v>
+
+e4b5b105-da63-4e25-8be8-91cc99fc454d/18-1
+00:28:43.063 --> 00:29:08.846
+<v Ben Carter>Two administrators on your side: the IT lead, that's Hans, and one person from procurement.</v>
+
+b59326a4-4b25-475c-864b-ed1d0d808f15/39-0
+00:29:10.179 --> 00:29:11.898
+<v Speaker 1 (Acme HQ - Room 4)>Correct.</v>
+
+e4b5b105-da63-4e25-8be8-91cc99fc454d/19-0
+00:29:12.936 --> 00:29:35.282
+<v Ben Carter>Perfect. And everyone else from your side comes in as a regular user.</v>
+
+21548854-f72f-46ac-af45-917f7dde77b2/35-0
+00:29:36.205 --> 00:29:56.712
+<v Speaker 2 (Acme HQ - Room 4)>Can I ask something about that, just to be sure I understand?</v>
+
+21548854-f72f-46ac-af45-917f7dde77b2/35-1
+00:29:56.832 --> 00:30:31.210
+<v Speaker 2 (Acme HQ - Room 4)>The administrators, they're the ones who'd take care of it when someone new joins the company or when someone leaves?</v>
+
+e4b5b105-da63-4e25-8be8-91cc99fc454d/20-0
+00:30:32.456 --> 00:31:11.870
+<v Ben Carter>Exactly. They'd create the account for the new person, put them into the right group, and when someone leaves, they remove the access.</v>
+
+e4b5b105-da63-4e25-8be8-91cc99fc454d/20-1
+00:31:11.990 --> 00:31:48.087
+<v Ben Carter>That's the day to day part of being an administrator. The rest, settings and so on, you touch much less often.</v>
+
+21548854-f72f-46ac-af45-917f7dde77b2/36-0
+00:31:49.091 --> 00:31:57.686
+<v Speaker 2 (Acme HQ - Room 4)>Okay, that's clear, thank you.</v>
+
+b59326a4-4b25-475c-864b-ed1d0d808f15/40-0
+00:31:58.624 --> 00:32:12.375
+<v Speaker 1 (Acme HQ - Room 4)>Good. That was the important part for me.</v>
+
+e4b5b105-da63-4e25-8be8-91cc99fc454d/21-0
+00:32:13.591 --> 00:32:44.531
+<v Ben Carter>Glad we settled it first. Sorry, my screen just froze on my side. Can you still see it?</v>
+
+0a9d29f3-52b3-4542-9da1-4f0d6fa5242c/24-0
+00:32:45.445 --> 00:33:09.509
+<v Speaker 3 (Acme HQ - Room 4)>It looks frozen to us as well. We see the menu, but nothing's moving.</v>
+
+e4b5b105-da63-4e25-8be8-91cc99fc454d/22-0
+00:33:10.220 --> 00:33:29.128
+<v Ben Carter>Let me stop sharing and share again. Okay. Is it back?</v>
+
+0a9d29f3-52b3-4542-9da1-4f0d6fa5242c/25-0
+00:33:30.341 --> 00:33:37.217
+<v Speaker 3 (Acme HQ - Room 4)>Yes, it's back now.</v>
+
+e4b5b105-da63-4e25-8be8-91cc99fc454d/23-0
+00:33:37.720 --> 00:33:49.752
+<v Ben Carter>Great, thanks. So, then, the next part.</v>
+
+21548854-f72f-46ac-af45-917f7dde77b2/37-0
+00:33:50.898 --> 00:34:13.244
+<v Speaker 2 (Acme HQ - Room 4)>And for the import: our old system only exports CSV. Is that enough?</v>
+
+e4b5b105-da63-4e25-8be8-91cc99fc454d/24-0
+00:34:14.615 --> 00:34:35.241
+<v Ben Carter>Yes, CSV is completely fine for us, you don't need anything else.</v>
+
+21548854-f72f-46ac-af45-917f7dde77b2/38-0
+00:34:35.624 --> 00:34:59.689
+<v Speaker 2 (Acme HQ - Room 4)>Oh good. I was a bit worried we'd have to convert it into something.</v>
+
+e4b5b105-da63-4e25-8be8-91cc99fc454d/25-0
+00:35:00.338 --> 00:35:34.596
+<v Ben Carter>No, no conversion needed. But I'd like to see what your export looks like before we do the real thing.</v>
+
+e4b5b105-da63-4e25-8be8-91cc99fc454d/25-1
+00:35:34.716 --> 00:36:07.255
+<v Ben Carter>Send me a sample file with ten or twenty rows, and I'll check the columns before the full import.</v>
+
+e4b5b105-da63-4e25-8be8-91cc99fc454d/25-2
+00:36:07.375 --> 00:36:43.352
+<v Ben Carter>That way, if a column is named differently from what I expect, or the dates are written in some unusual way,</v>
+
+e4b5b105-da63-4e25-8be8-91cc99fc454d/25-3
+00:36:43.472 --> 00:37:29.882
+<v Ben Carter>or something is split across several columns, we find it now, on a small file, and not in the middle of the full import, with everyone waiting.</v>
+
+b59326a4-4b25-475c-864b-ed1d0d808f15/41-0
+00:37:30.540 --> 00:37:33.978
+<v Speaker 1 (Acme HQ - Room 4)>That's sensible.</v>
+
+21548854-f72f-46ac-af45-917f7dde77b2/39-0
+00:37:34.543 --> 00:37:48.295
+<v Speaker 2 (Acme HQ - Room 4)>Ten or twenty rows, okay, that's easy enough.</v>
+
+e4b5b105-da63-4e25-8be8-91cc99fc454d/26-0
+00:37:49.530 --> 00:38:18.751
+<v Ben Carter>Yes, it doesn't need to be big at all. It's only about the structure, not the amount.</v>
+
+0a9d29f3-52b3-4542-9da1-4f0d6fa5242c/26-0
+00:38:19.839 --> 00:38:49.060
+<v Speaker 3 (Acme HQ - Room 4)>Should the sample be exactly how the system exports it, or should we clean it up first?</v>
+
+e4b5b105-da63-4e25-8be8-91cc99fc454d/27-0
+00:38:49.702 --> 00:39:10.209
+<v Ben Carter>Exactly how the system gives it to you, please, headers and all.</v>
+
+e4b5b105-da63-4e25-8be8-91cc99fc454d/27-1
+00:39:10.329 --> 00:39:41.149
+<v Ben Carter>If you clean it up, I'm checking your cleaned version, and then the full export surprises us anyway.</v>
+
+e4b5b105-da63-4e25-8be8-91cc99fc454d/27-2
+00:39:41.269 --> 00:40:01.896
+<v Ben Carter>I'd much rather see the real thing, with all its little oddities.</v>
+
+0a9d29f3-52b3-4542-9da1-4f0d6fa5242c/27-0
+00:40:02.592 --> 00:40:26.537
+<v Speaker 3 (Acme HQ - Room 4)>Okay, raw it is. There will be some oddities, I can promise you that.</v>
+
+0a9d29f3-52b3-4542-9da1-4f0d6fa5242c/27-1
+00:40:26.657 --> 00:40:59.316
+<v Speaker 3 (Acme HQ - Room 4)>We have names with umlauts and accents, and some fields that people have been filling in creatively for years.</v>
+
+e4b5b105-da63-4e25-8be8-91cc99fc454d/28-0
+00:40:59.886 --> 00:41:16.955
+<v Ben Carter>That's normal, and that's exactly why I want the sample.</v>
+
+e4b5b105-da63-4e25-8be8-91cc99fc454d/28-1
+00:41:17.075 --> 00:41:47.895
+<v Ben Carter>Special characters in names are among the first things I look at, because if the encoding is off,</v>
+
+e4b5b105-da63-4e25-8be8-91cc99fc454d/28-2
+00:41:48.015 --> 00:42:15.518
+<v Ben Carter>people's names come out broken, and that's the first thing everyone notices when they log in.</v>
+
+21548854-f72f-46ac-af45-917f7dde77b2/40-0
+00:42:16.967 --> 00:42:28.999
+<v Speaker 2 (Acme HQ - Room 4)>Nobody likes seeing their own name broken.</v>
+
+e4b5b105-da63-4e25-8be8-91cc99fc454d/29-0
+00:42:30.462 --> 00:42:52.688
+<v Ben Carter>No, it's the fastest way to lose people's trust in a new system.</v>
+
+e4b5b105-da63-4e25-8be8-91cc99fc454d/29-1
+00:42:52.808 --> 00:43:34.061
+<v Ben Carter>And if anything in the export looks strange, just leave it as it is. Please don't try to fix it, I'd rather see it.</v>
+
+0a9d29f3-52b3-4542-9da1-4f0d6fa5242c/28-0
+00:43:34.390 --> 00:44:05.330
+<v Speaker 3 (Acme HQ - Room 4)>Understood. We'll resist the urge to tidy up. And we just send it to you directly, by email?</v>
+
+e4b5b105-da63-4e25-8be8-91cc99fc454d/30-0
+00:44:06.685 --> 00:44:16.998
+<v Ben Carter>Yes, directly to me is perfect.</v>
+
+21548854-f72f-46ac-af45-917f7dde77b2/41-0
+00:44:17.429 --> 00:44:34.618
+<v Speaker 2 (Acme HQ - Room 4)>Does it matter which rows we pick for the sample?</v>
+
+e4b5b105-da63-4e25-8be8-91cc99fc454d/31-0
+00:44:35.272 --> 00:45:16.405
+<v Ben Carter>Not really. If they're a bit varied, even better, because then I see more of the real picture and not only the neatest entries.</v>
+
+e4b5b105-da63-4e25-8be8-91cc99fc454d/31-1
+00:45:16.525 --> 00:45:42.309
+<v Ben Carter>Sorry, if you hear barking in the background, that's my dog, the postman just arrived.</v>
+
+b59326a4-4b25-475c-864b-ed1d0d808f15/42-0
+00:45:43.751 --> 00:45:53.945
+<v Speaker 1 (Acme HQ - Room 4)>We don't hear anything, don't worry.</v>
+
+b59326a4-4b25-475c-864b-ed1d0d808f15/42-1
+00:45:54.065 --> 00:46:30.042
+<v Speaker 1 (Acme HQ - Room 4)>So if I understand the order correctly: first the administrators, which we just decided, then the sample, then the full import.</v>
+
+b59326a4-4b25-475c-864b-ed1d0d808f15/42-2
+00:46:30.162 --> 00:46:59.383
+<v Speaker 1 (Acme HQ - Room 4)>I like that, because every step is small, and if something looks wrong, we see it early.</v>
+
+e4b5b105-da63-4e25-8be8-91cc99fc454d/32-0
+00:47:00.785 --> 00:47:35.043
+<v Ben Carter>Exactly, small steps. And once I've checked the columns, we can do the full import. For that, I'd suggest Tuesday.</v>
+
+e4b5b105-da63-4e25-8be8-91cc99fc454d/32-1
+00:47:35.163 --> 00:47:45.477
+<v Ben Carter>Would Tuesday work on your side?</v>
+
+b59326a4-4b25-475c-864b-ed1d0d808f15/43-0
+00:47:46.341 --> 00:47:54.936
+<v Speaker 1 (Acme HQ - Room 4)>Tuesday is good for us.</v>
+
+21548854-f72f-46ac-af45-917f7dde77b2/42-0
+00:47:55.742 --> 00:48:00.899
+<v Speaker 2 (Acme HQ - Room 4)>Yes, Tuesday works.</v>
+
+0a9d29f3-52b3-4542-9da1-4f0d6fa5242c/29-0
+00:48:01.553 --> 00:48:04.991
+<v Speaker 3 (Acme HQ - Room 4)>Same here.</v>
+
+e4b5b105-da63-4e25-8be8-91cc99fc454d/33-0
+00:48:05.741 --> 00:48:28.087
+<v Ben Carter>Perfect, then the full import is on Tuesday. I'll send you the invite.</v>
+
+b59326a4-4b25-475c-864b-ed1d0d808f15/44-0
+00:48:29.287 --> 00:48:32.725
+<v Speaker 1 (Acme HQ - Room 4)>Thank you.</v>
+
+21548854-f72f-46ac-af45-917f7dde77b2/43-0
+00:48:33.186 --> 00:49:02.287
+<v Speaker 2 (Acme HQ - Room 4)>Ben, sorry, just a last thing, so I'm sure I explain it properly to my team afterwards.</v>
+
+21548854-f72f-46ac-af45-917f7dde77b2/43-1
+00:49:02.407 --> 00:49:28.071
+<v Speaker 2 (Acme HQ - Room 4)>The CSV is fine, we send you a small sample first, you check the columns,</v>
+
+21548854-f72f-46ac-af45-917f7dde77b2/43-2
+00:49:28.191 --> 00:49:48.817
+<v Speaker 2 (Acme HQ - Room 4)>and then on Tuesday everything goes over at once. Is that right?</v>
+
+e4b5b105-da63-4e25-8be8-91cc99fc454d/34-0
+00:49:49.129 --> 00:49:54.286
+<v Ben Carter>That's exactly right.</v>
+
+21548854-f72f-46ac-af45-917f7dde77b2/44-0
+00:49:54.663 --> 00:50:03.258
+<v Speaker 2 (Acme HQ - Room 4)>Good, then I've got it.</v>
+
+e4b5b105-da63-4e25-8be8-91cc99fc454d/35-0
+00:50:03.611 --> 00:50:36.150
+<v Ben Carter>Okay, let me do a quick summary of everything, and then you can tell me if I missed something.</v>
+
+e4b5b105-da63-4e25-8be8-91cc99fc454d/35-1
+00:50:36.270 --> 00:50:58.496
+<v Ben Carter>Accounts: every person in your data gets their own account, organized into groups.</v>
+
+e4b5b105-da63-4e25-8be8-91cc99fc454d/35-2
+00:50:58.616 --> 00:51:36.312
+<v Ben Carter>Roles: two administrators on your side, the IT lead, Hans, and one person from procurement, and everyone else is a regular user.</v>
+
+e4b5b105-da63-4e25-8be8-91cc99fc454d/35-3
+00:51:36.432 --> 00:51:51.782
+<v Ben Carter>Import: your old system exports CSV, and that's enough.</v>
+
+e4b5b105-da63-4e25-8be8-91cc99fc454d/35-4
+00:51:51.902 --> 00:52:26.160
+<v Ben Carter>You send me a sample of ten or twenty rows, raw, straight from the system, and I check the columns.</v>
+
+e4b5b105-da63-4e25-8be8-91cc99fc454d/35-5
+00:52:26.280 --> 00:52:53.783
+<v Ben Carter>Then we do the full import on Tuesday, and I'll send the invite. Anything I missed?</v>
+
+b59326a4-4b25-475c-864b-ed1d0d808f15/45-0
+00:52:55.124 --> 00:53:05.438
+<v Speaker 1 (Acme HQ - Room 4)>No, that's everything from our side.</v>
+
+0a9d29f3-52b3-4542-9da1-4f0d6fa5242c/30-0
+00:53:06.720 --> 00:53:11.877
+<v Speaker 3 (Acme HQ - Room 4)>Nothing from me.</v>
+
+21548854-f72f-46ac-af45-917f7dde77b2/45-0
+00:53:13.207 --> 00:53:23.520
+<v Speaker 2 (Acme HQ - Room 4)>All clear for me as well.</v>
+
+e4b5b105-da63-4e25-8be8-91cc99fc454d/36-0
+00:53:24.986 --> 00:53:37.019
+<v Ben Carter>Great. Any other questions before we finish?</v>
+
+b59326a4-4b25-475c-864b-ed1d0d808f15/46-0
+00:53:38.117 --> 00:53:55.306
+<v Speaker 1 (Acme HQ - Room 4)>No, I think we're fine. You answered what we had.</v>
+
+e4b5b105-da63-4e25-8be8-91cc99fc454d/37-0
+00:53:55.997 --> 00:54:21.781
+<v Ben Carter>Good. Thank you all for the time this morning, this was a really productive session.</v>
+
+b59326a4-4b25-475c-864b-ed1d0d808f15/47-0
+00:54:22.556 --> 00:54:31.150
+<v Speaker 1 (Acme HQ - Room 4)>Thank you, Ben. Very clear.</v>
+
+21548854-f72f-46ac-af45-917f7dde77b2/46-0
+00:54:32.183 --> 00:54:42.497
+<v Speaker 2 (Acme HQ - Room 4)>Thanks, Ben, have a good day.</v>
+
+0a9d29f3-52b3-4542-9da1-4f0d6fa5242c/31-0
+00:54:43.983 --> 00:54:50.859
+<v Speaker 3 (Acme HQ - Room 4)>Thanks, Ben. Talk soon.</v>
+
+e4b5b105-da63-4e25-8be8-91cc99fc454d/38-0
+00:54:51.289 --> 00:55:05.041
+<v Ben Carter>Thank you, have a great day, everyone. Bye!</v>
+
+b59326a4-4b25-475c-864b-ed1d0d808f15/48-0
+00:55:05.608 --> 00:55:07.327
+<v Speaker 1 (Acme HQ - Room 4)>Bye.</v>

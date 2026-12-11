@@ -1,0 +1,77 @@
+Brightwave discovery - 2024/07/09 14:00 CEST - Transcript
+Attendees
+Paul Meyer, Felipe Ortega
+Transcript
+This editable transcript was computer generated and might contain errors.
+Paul Meyer: Hi Felipe, good afternoon. Can you hear me okay? I think my microphone was muted for a second there.
+Felipe Ortega: Yeah, I hear you fine. Good afternoon, Paul. Nice to finally meet you, even if it's only on a screen.
+Paul Meyer: Same here. Thanks for making the time. I know Tuesday afternoons are usually packed, so I'll try to keep this useful for you.
+Felipe Ortega: No problem at all. I actually cleared the hour, so we're fine.
+Paul Meyer: Great. So this is our first conversation with Brightwave Energy, and I'd rather listen first than start with a presentation.
+Felipe Ortega: Sure, that works for me.
+Paul Meyer: Let me start simple. Could you walk me through how things work on your side today? Who handles what, and what does a normal week look like for your team?
+Felipe Ortega: Okay, so I'm the IT manager, which means that anything with a login or a laptop ends up on my desk, and lately also anything with an asset tag on it.
+Paul Meyer: Ha, right, that always happens. And when you say asset tag, what kind of equipment are we talking about?
+Felipe Ortega: Mostly field equipment. Meters, testers, tablets, protective gear, vehicles' tools, that kind of thing. It's spread across several sites and a lot of it travels with crews.
+Paul Meyer: Got it. So it moves around constantly.
+Felipe Ortega: Constantly. And that's exactly where our trouble starts, honestly.
+Paul Meyer: I can imagine.
+Paul Meyer: Okay, tell me about that. How do you keep track of where everything is right now?
+Felipe Ortega: We currently track field assets in spreadsheets.
+Paul Meyer: Spreadsheets, okay. One big file, or several?
+Felipe Ortega: Several, unfortunately. Each site grew its own file over the years, with its own columns and its own habits, and then somebody made a master one to put everything together, but it never quite matches the others, so we argue about which one is right.
+Paul Meyer: Yeah, I hear that a lot. And who updates them?
+Felipe Ortega: Whoever remembers. The crew leads, the warehouse people, sometimes me when I notice something is off.
+Paul Meyer: Right.
+Felipe Ortega: The problem is that nobody trusts the numbers fully. So before every audit we spend days walking around the sites, opening cabinets, checking things by hand, and then correcting the files afterwards. It eats a lot of time that people would rather spend on actual work.
+Paul Meyer: That sounds painful. And I'm guessing the crews in the field aren't opening a spreadsheet on a tablet in the rain.
+Felipe Ortega: No, definitely not. They send a message or a photo, and then somebody types it in later, if they get to it.
+Paul Meyer: Okay, that helps me a lot, Felipe. So the main pain is the lack of one reliable place, and the delay between what happens in the field and what ends up in the record.
+Felipe Ortega: Exactly. You said it better than I did.
+Paul Meyer: Well, you gave me the material. Let me show you what we have, and you tell me where it fits and where it doesn't. Is that okay?
+Felipe Ortega: Please. Go ahead.
+Paul Meyer: Give me a second to share my screen. Okay, can you see it? It should be the main page of the platform.
+Felipe Ortega: Not yet. Just a grey window with a spinner.
+Paul Meyer: Ah, sorry. Let me stop and start the sharing again.
+Felipe Ortega: Now I see it. Yes, it's there.
+Paul Meyer: Good. So this is Lumen. What you see first is the list of items, and every item belongs to a group, and every group has people who are allowed to see and change it.
+Felipe Ortega: Okay. So the groups could be the sites, for example?
+Paul Meyer: Yes, that's one way to do it. Some customers organize by site, some by team, some by type of equipment. It's flexible, and you can change it later without losing anything.
+Felipe Ortega: Good, because our structure isn't very stable. Every year or so somebody decides to change how the sites and teams are split up, and then half of what we built stops making sense.
+Paul Meyer: Understood. Now if I open one item here, you see its history, who changed it, when, and what the status was before. That's the thing people usually care about for audits.
+Felipe Ortega: Oh, that's nice. So the history is just there, I don't have to build it.
+Paul Meyer: Right, it's recorded automatically, nobody has to remember to do it. And on the reporting side, you can pull a list for a site, or for a group, and export it, so whoever needs a file for an audit can get one in a few clicks instead of walking around with a clipboard like you described.
+Felipe Ortega: Okay.
+Paul Meyer: One more thing I wanted to show. Here's the part for administrators, where you decide who sees what, and the single sign-on settings so people use the logins they already have.
+Felipe Ortega: That one matters for me, to be honest. I don't want another set of passwords to manage, my users already complain about the ones they have.
+Paul Meyer: Yes, that's the idea. And there's an API too, in case you later want your other systems talking to this one, but we can leave that for another day.
+Felipe Ortega: Good to know. Let me ask about something that's really important for us, though. A lot of our crews work where there's no signal at all, so what happens when someone is offline?
+Paul Meyer: That's a fair question, and I want to be careful here, because I don't want to promise something I can't stand behind in this call. What I can say is that I understand why it matters so much for your crews, and I'd rather check the details with our product people than give you a quick yes.
+Felipe Ortega: Okay. I appreciate that you're not just saying yes. So it's not something you can confirm today.
+Paul Meyer: Not today, no. I'll take it as a firm question from you, and I'll come back with a proper answer instead of a guess.
+Felipe Ortega: Fine. It's honestly the first thing my colleagues will ask me afterwards, so it would be good to have something clear.
+Paul Meyer: Of course. Let's keep that as the open item.
+Felipe Ortega: Yes.
+Paul Meyer: Okay.
+Felipe Ortega: Right.
+Paul Meyer: Everything else I showed, did it look reasonable to you? Anything that felt off, or too complicated for your people?
+Felipe Ortega: No, it looked pretty straightforward. I think the crew leads could learn it quickly. The real test will be whether the field people actually use it.
+Paul Meyer: That's the right test, and that's why I'd suggest we don't try to decide anything big from slides. Would you be open to a pilot, a small and focused one, where a part of your team uses it on real equipment?
+Felipe Ortega: A pilot sounds sensible. I'd have to talk to my manager first, but I think they'd agree, since it wouldn't commit us to anything big.
+Paul Meyer: Exactly, that's the point of it. You try it on real work, with real equipment and real people, and you see whether it actually helps or just looks nice in a demo. Then you decide based on your own experience rather than on my promises, and that's a much more honest way to buy anything.
+Felipe Ortega: Okay, and what would you need from us for that?
+Paul Meyer: Mostly a person from your side who knows the equipment, and you, for the setup. We'd work out the details together after you've spoken with your colleagues, so I'm not going to throw out any specifics today.
+Felipe Ortega: That's fine. I'd rather agree on the shape first and the details later, because right now I don't even know how many of my people would want to be involved, and I don't want to guess in front of you and then have to take it back.
+Paul Meyer: Agreed. So the plan is that you talk to your manager and your crew leads, I come back to you about the offline question, and then we sit down again and define the pilot properly.
+Felipe Ortega: Yes, that sounds right.
+Paul Meyer: Perfect. I'll send you a short follow-up note after this call, with a summary of what we covered, what you told me about the spreadsheets, and the open question about working without a signal, so you have something to forward to your manager and your colleagues without rewriting it yourself.
+Felipe Ortega: That would help, thank you.
+Paul Meyer: And if you think of other questions in the meantime, just write to me. There's no need to wait for the next call.
+Felipe Ortega: Will do.
+Paul Meyer: Great.
+Paul Meyer: Anything else on your side before we wrap up?
+Felipe Ortega: No, I think we covered what I wanted. It was a good first conversation, and it was useful to see the product running instead of just reading a website, because on a website everything looks easy and I never know what is real.
+Paul Meyer: I'm glad. Thanks again, Felipe, I enjoyed it, and good luck with the rest of your week.
+Felipe Ortega: You too, Paul. Talk soon. Bye.
+Paul Meyer: Bye.
+Meeting ended after 00:35:45

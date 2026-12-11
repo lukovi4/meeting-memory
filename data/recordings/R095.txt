@@ -1,0 +1,65 @@
+Acme: integration status - 2026/04/08 10:00 CEST - Transcript
+Attendees
+Ivan Sokolov, Mark Davis
+Transcript
+This editable transcript was computer generated and might contain errors.
+Ivan Sokolov: Hi Mark. Thanks for jumping on a call at such short notice, I know I only sent the invite this morning.
+Mark Davis: Hi Ivan. No worries, I had a gap anyway. Can you hear me alright? I'm on the laptop mic today.
+Ivan Sokolov: Yes, you're fine. A little quiet, but fine.
+Mark Davis: Let me move closer... better?
+Ivan Sokolov: Much better, thanks.
+Mark Davis: Okay. So, I'll be honest, I was going to ping you today anyway. Where are we with the integration? The plan was that it would be up and running last week, and on our side people have started asking me when they can actually use it. I didn't have a good answer for them, so I'm hoping you've got one for me.
+Ivan Sokolov: Yeah, fair question. That's exactly why I wanted to talk instead of sending another email. Let me give you the short version first and then the details.
+Mark Davis: Go on.
+Ivan Sokolov: We hit a problem with your single sign-on setup, the test accounts can't log in yet. And until people can log in, we can't really test anything end to end, so that's what's holding everything up.
+Mark Davis: The test accounts can't log in at all?
+Ivan Sokolov: Not at the moment, no. What happens is, the user clicks sign in, gets sent over to your login page, enters their details, and that part works fine. But when your side tries to send them back to us after login, it refuses, because it doesn't recognise the address it's being asked to send them to. So instead of landing in the platform, they end up on an error page.
+Mark Davis: Huh. Okay.
+Ivan Sokolov: It's the same for every test account we tried, which is actually how we knew it's the setup and not something wrong with one particular user.
+Mark Davis: Right. So is that on our side, then? Be straight with me, I'd rather know.
+Ivan Sokolov: Partly, yes. To be fair, we should have flagged it sooner from our end, it's the kind of thing that only shows up once real test accounts go through the whole flow. But the fix itself sits with your IT. They need to add our return address to the list of allowed addresses in your single sign-on settings. Until that address is on the list, your side will keep refusing to send people back to us, whatever we do.
+Mark Davis: The return address. So, the address users get sent back to after they log in.
+Ivan Sokolov: Exactly that.
+Mark Davis: And that's not something you can change from your end?
+Ivan Sokolov: No, unfortunately not. It's a security setting on your side, which, honestly, is how it should be. If anyone outside could add addresses to that list, the list wouldn't be protecting anything.
+Mark Davis: Yeah, fair enough.
+Ivan Sokolov: So it really is a small change, it's just that only your IT can make it.
+Mark Davis: Okay. Do you have the exact address they need? I don't want to go to them with something vague and have them come back to me with a pile of questions.
+Ivan Sokolov: Yes, but I'd rather not read it out on a call. It's long, and it's very easy to get one character wrong, and then we're back where we started. I'll send it to you in writing so you can forward it as it is.
+Mark Davis: Makes sense. Sorry, you froze for a second, I lost the end of that. You'll send it in writing?
+Ivan Sokolov: Yes, in writing, so nobody has to type it from memory.
+Mark Davis: Great. Okay, so I'll ask our IT today. But I'll be upfront with you, they usually need a few days for anything like this. It goes into their queue, someone has to look at it and approve the change, and they're careful with anything that touches login. Which, to be fair, I can't really argue with, given what we just said about security.
+Ivan Sokolov: No, that's completely understandable.
+Mark Davis: I'll push for it, but I can't promise they'll jump on it the same day.
+Ivan Sokolov: Of course, I wouldn't expect that.
+Mark Davis: One thing that bothers me, though. When we went through the checklist last month, single sign-on was on it. How did this not come up then?
+Ivan Sokolov: It's a good question, and I've been asking myself the same thing. We did go through single sign-on, but at that point it was mostly about agreeing how it should work. This particular problem only shows up when a real test account goes all the way through, out to your login page and back to us. That's the step where it broke, and that's the step we've only just reached.
+Mark Davis: Okay. I guess that's what testing is for.
+Ivan Sokolov: Pretty much, yes.
+Mark Davis: And once IT has added the address, then what? Does everything just start working?
+Ivan Sokolov: Login should start working right away, yes. But I don't want to just switch it on and hope for the best. After that we need three working days for tests. We'd go through the test accounts properly, check that people land in the right groups with the right permissions, check what happens when someone's access is removed, and generally make sure nothing surprising happens before your people start using it for real.
+Mark Davis: Three working days. That's from when IT is done, not from today.
+Ivan Sokolov: Right, from the moment the address is on the list and login actually works.
+Mark Davis: Hmm. Okay, let me do the maths out loud. I ask IT today, they take a few days, and then you need three working days on top of that.
+Ivan Sokolov: Yes.
+Mark Davis: So realistically we're looking at the end of next week.
+Ivan Sokolov: That's how I see it too. I'd rather give you something we can actually hit than something that sounds nice today.
+Mark Davis: No, I agree. Honestly, I'd rather go back to people with the end of next week and have it hold, than give them something sooner and disappoint them again. Last week slipping was already uncomfortable for me internally, people had planned around it. So I'll tell them end of next week, and I'll explain that it's waiting on our own IT first, which, to be fair, it is.
+Ivan Sokolov: Thanks, Mark. And sorry again that it slipped. I know it puts you in an awkward spot.
+Mark Davis: These things happen. In my experience it's always login that bites.
+Ivan Sokolov: Always.
+Mark Davis: Is there anything else hiding behind this? I don't want us to fix login and then discover the next surprise.
+Ivan Sokolov: I can't promise there's nothing at all, that's exactly what the testing is for. But right now login is the only thing we know is blocking us. Once people can get in, we'll see everything else very quickly.
+Mark Davis: Okay. That's fair.
+Ivan Sokolov: So, from my side, I'll send you the checklist, with the return address in it, so your IT has everything in one place, and you can also see what we'll be testing once login works.
+Mark Davis: Perfect, that helps a lot. Send it to me and I'll forward it straight to IT.
+Ivan Sokolov: Will do. And shall we do a quick call on Thursday to see where things stand?
+Mark Davis: Thursday works. Same time?
+Ivan Sokolov: Same time works for me. I'll send an invite.
+Mark Davis: Great. And if IT moves faster than I expect, I'll let you know right away, so you're not waiting on me.
+Ivan Sokolov: Perfect. Same from my side, if anything changes, I'll write to you.
+Mark Davis: Okay. Thanks for being straight about it, Ivan. Better a short call now than another week of silence.
+Ivan Sokolov: Agreed. Thanks, Mark. Talk on Thursday.
+Mark Davis: Talk then. Bye.
+Ivan Sokolov: Bye.
+Meeting ended after 00:25:16

@@ -1,0 +1,87 @@
+Website project kickoff - 2025/05/20 11:00 CEST - Transcript
+Attendees
+Julia Weber, Ali Kaya
+Transcript
+This editable transcript was computer generated and might contain errors.
+Julia Weber: Hi, is that Ali? Can you hear me?
+Ali Kaya: Hi, yes! Julia, right? I can hear you fine. Can you hear me? My headphones were acting up this morning.
+Julia Weber: Loud and clear. Nice to finally meet you, Ali.
+Ali Kaya: Likewise. I've seen your name in a few emails, so it's good to put a face to it.
+Julia Weber: Same here. How's your week going so far?
+Ali Kaya: Hectic, honestly, but the good kind of hectic. And it's finally warm enough to keep the windows open in the studio, so everyone's in a much better mood.
+Julia Weber: Oh, lucky you. It's been grey and rainy here all week.
+Ali Kaya: Sorry to hear that.
+Julia Weber: It's fine, it's good weather for staying focused.
+Ali Kaya: Ha, fair enough.
+Julia Weber: So, Ali, since this is our first proper conversation, let me quickly say who I am. I'm an account executive at Lumen, and I look after Larkspur Studio on our side. Whenever something about the platform is unclear, or you need someone to push something internally, I'm the person to call. And today is about your website project. You're starting it, you want to run it in Lumen, and I'd like it set up in a way that helps you rather than gets in your way.
+Ali Kaya: Perfect. That's exactly what I was hoping for.
+Julia Weber: Great. And could you tell me a bit about your role? I know you're the studio manager, but every studio means something slightly different by that.
+Ali Kaya: Ha, true. In our case it means I do a bit of everything. I keep the projects on track, I talk to clients, I chase people for feedback, I watch the budget, and sometimes I'm also the one ordering coffee. We're a small studio, so there isn't a separate project management team, it's me plus whoever leads the design on a given project. That's also why I care so much about how this gets set up. If the tool is messy, I'm the one who pays for it.
+Julia Weber: That makes a lot of sense. Then you're exactly the right person to be talking to.
+Ali Kaya: I hope so.
+Julia Weber: Okay, let me share my screen. I put together a short plan. Give me a second. Can you see a slide that says "Website project" at the top?
+Ali Kaya: Hmm, I see your desktop. Lots of folders.
+Julia Weber: Oops. Sorry, wrong window. Now?
+Ali Kaya: Now I see it. "Website project plan".
+Julia Weber: Good. So, I'd split it into a few stages. First, we set up a space for the website project in Lumen, with your team as members and you as the administrator, so you control who sees what. Second, we create groups, for example design, development, and the people who only review and comment. Third, we agree how you want to track progress, which reports you'd like to look at regularly. Then the actual work happens inside, and we check in now and then to adjust.
+Ali Kaya: Okay. So the setup part all comes before any real work starts?
+Julia Weber: Mostly, yes. But it doesn't have to be heavy. Quite a bit of it you can adjust as you go.
+Ali Kaya: Good, because nobody on my team will be excited about a long setup phase. They want to design things.
+Julia Weber: Understood. And for the review group, is that mostly you, or more people?
+Ali Kaya: Mostly me and our creative lead. Maybe a few others later, depending on how it goes.
+Julia Weber: Got it. That keeps it simple.
+Ali Kaya: Sorry, can I say something before we go further? It probably affects everything else on your slide.
+Julia Weber: Of course, go ahead.
+Ali Kaya: I want to be upfront about money, because I'd rather say it now than have us plan something we can't afford. Our budget for the whole website project is twelve thousand euros. That's the whole thing, start to finish. So I need to be careful we don't burn a big part of it on setting things up before anyone has designed a single page.
+Julia Weber: Thank you, that's really helpful to know at the start.
+Ali Kaya: I'd rather you hear it from me now than find out halfway through.
+Julia Weber: Absolutely. And honestly, it changes how I'd approach this. When I put the plan together I didn't know what size of project we were talking about, so it's a bit generic. Knowing that, I'd want the setup to be as light as possible, so your time and your money go into the website, not into configuring a tool.
+Ali Kaya: Exactly. That's my worry.
+Julia Weber: So here's what I'd suggest. Instead of building the whole space from scratch, we start with templates. Lumen has ready-made setups for this kind of project, with the usual structure already in place, groups, a basic set of reports, the typical stages. You pick the one that's closest to how your studio works, we adjust a few things, and you're up and running. Building something fully custom only makes sense later, if the templates really don't fit.
+Ali Kaya: Templates. Okay. But how much can we change them? We're a design studio, we have strong opinions about how things should look.
+Julia Weber: Ha, I'd expect nothing less. You can change the groups, the stages, the names, which reports you see. A template is a starting point, not a cage.
+Ali Kaya: "Not a cage." I like that.
+Julia Weber: And the nice side effect is that it's much easier to learn. Your team opens something that already looks familiar, instead of an empty space they have to fill in themselves.
+Ali Kaya: That's a good point. My designers will want to start working, not read documentation. So basically, we don't start from a blank page.
+Julia Weber: Exactly. Do you want me to show you what one looks like? Just quickly, so it's not abstract.
+Ali Kaya: Yes, please.
+Julia Weber: Okay, switching. Here.
+Ali Kaya: Could you zoom in?
+Julia Weber: Sure. Better?
+Ali Kaya: Yes, much better.
+Julia Weber: So this is a typical project template. On the left you have the stages, at the top the groups, and here's where the reports live. Everything you see can be renamed or removed.
+Ali Kaya: Hm. That's cleaner than I expected, honestly.
+Julia Weber: I'll take that as a compliment.
+Ali Kaya: What's that column on the right?
+Julia Weber: That shows who's responsible for what. You can hide it if you don't need it.
+Ali Kaya: No, no, we need that. Chasing people is half my job.
+Julia Weber: Then you'll like it. Okay, let me go back to the plan.
+Ali Kaya: Sorry, Julia, one second, someone's at the door. Just a delivery. Okay, I'm back. Sorry about that.
+Julia Weber: No problem at all.
+Ali Kaya: Can I ask something about the administrator part? If I'm the admin, can I add and remove people myself, or does that go through you every time?
+Julia Weber: You do it yourself. That's the point of being the administrator. You don't need me for that.
+Ali Kaya: Good. Because people come and go on projects, and I don't want to write an email every time.
+Julia Weber: No, that would drive us both crazy. So, the adjusted plan. We pick a template, I help you set up the groups and the admin side, we look at the reports together, and then your team starts working. Much lighter than what I showed you at the start.
+Ali Kaya: Okay, that sounds doable. Now, the question everyone on my team will ask me the minute I hang up: how long does all this take? When can we actually start working in it? Because the website itself has its own schedule, and I really don't want the tool to be the reason we're late before we've even started.
+Julia Weber: Fair question. I'll be honest, I don't want to give you a date right now, because it really depends on a few things on your side. How quickly you can pick a template, who needs access, and whether you want changes before you start. With a template, the setup itself is the quick part. What usually takes longer is getting everyone to agree on the structure. So the sooner you come back with your choice, the sooner your team is working in it.
+Ali Kaya: So it's mostly on us.
+Julia Weber: Partly, yes. The faster the decisions, the faster it goes.
+Ali Kaya: Okay, that's fair. I just need something to tell my team.
+Julia Weber: You can tell them that with a template, the setup won't be the thing holding them back. That's honest.
+Ali Kaya: Good. I can work with that.
+Julia Weber: And if anything's unclear once you've looked at the templates, just write to me. Don't save it for the next call.
+Ali Kaya: Will do.
+Julia Weber: Speaking of the next call. I'd suggest we talk again once you've had a chance to go through the templates with your creative lead. Then we decide together which one fits, and I can help with the setup right there on the call, so you don't have to figure it out alone.
+Ali Kaya: Yes, that makes sense. When works for you?
+Julia Weber: I'm fairly flexible. Check with your creative lead first, then send me a couple of options and I'll send over an invite.
+Ali Kaya: Perfect. I'll do that and get back to you.
+Julia Weber: Great. Anything else on your mind before we finish?
+Ali Kaya: No, I think that's it. Honestly, I came into this expecting a long sales pitch, and it wasn't one.
+Julia Weber: Ha, good. That wasn't the plan anyway.
+Ali Kaya: Appreciated.
+Julia Weber: Okay, Ali, really nice to meet you. Enjoy the open windows.
+Ali Kaya: Thanks, Julia. And I hope the rain stops on your side soon.
+Julia Weber: Fingers crossed. Take care.
+Ali Kaya: Bye, talk soon!
+Julia Weber: Bye, Ali.
+Meeting ended after 00:40:15

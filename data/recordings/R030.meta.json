@@ -1,0 +1,39 @@
+{
+  "driveFileId": "1IVUafJLHBZloiLCQ1gCCTHJ14hViJNNa",
+  "documentTitle": "Annual audit kickoff - 2025/01/29 10:00 CET - Transcript",
+  "meetingCode": "tnd-fcdc-nbf",
+  "organizer": {
+    "displayName": "Mia Hoffmann",
+    "email": "mia.hoffmann@lumen.example"
+  },
+  "title": "Annual audit kickoff",
+  "startTime": "2025-01-29T09:00:00Z",
+  "endTime": "2025-01-29T09:40:14Z",
+  "languageCode": "en-US",
+  "attendees": [
+    {
+      "First name": "Mia",
+      "Last name": "Hoffmann",
+      "Email": "mia.hoffmann@lumen.example",
+      "Duration": "40 min",
+      "Time joined": "10:00 AM",
+      "Time exited": "10:39 AM"
+    },
+    {
+      "First name": "Victor",
+      "Last name": "Hale",
+      "Email": "victor.hale@lumen.example",
+      "Duration": "40 min",
+      "Time joined": "10:00 AM",
+      "Time exited": "10:40 AM"
+    },
+    {
+      "First name": "Sven",
+      "Last name": "Larsen",
+      "Email": "sven.larsen@larsen-audit.example",
+      "Duration": "39 min",
+      "Time joined": "10:00 AM",
+      "Time exited": "10:40 AM"
+    }
+  ]
+}

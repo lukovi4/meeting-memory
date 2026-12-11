@@ -1,0 +1,36 @@
+{
+  "uuid": "D9U6I0uM4V6PjNu7Y9CMMA==",
+  "id": 84903312913,
+  "host_email": "olga.petrova@lumen.example",
+  "topic": "Acme / Lumen — review",
+  "start_time": "2026-03-12T14:00:00Z",
+  "duration": 34,
+  "timezone": "Europe/Berlin",
+  "transcript_language": "English",
+  "participants": [
+    {
+      "Name (Original Name)": "Olga Petrova",
+      "User Email": "olga.petrova@lumen.example",
+      "Join Time": "03/12/2026 03:00:02 PM",
+      "Leave Time": "03/12/2026 03:34:02 PM",
+      "Duration (Minutes)": "35",
+      "Guest": "No"
+    },
+    {
+      "Name (Original Name)": "Ivan Sokolov",
+      "User Email": "ivan.sokolov@lumen.example",
+      "Join Time": "03/12/2026 03:00:40 PM",
+      "Leave Time": "03/12/2026 03:34:07 PM",
+      "Duration (Minutes)": "34",
+      "Guest": "No"
+    },
+    {
+      "Name (Original Name)": "Mark Davis (Acme)",
+      "User Email": "",
+      "Join Time": "03/12/2026 03:00:21 PM",
+      "Leave Time": "03/12/2026 03:34:08 PM",
+      "Duration (Minutes)": "34",
+      "Guest": "Yes"
+    }
+  ]
+}

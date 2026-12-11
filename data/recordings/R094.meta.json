@@ -1,0 +1,36 @@
+{
+  "uuid": "O14WdTXorPDufXRrhkauYA==",
+  "id": 83504974899,
+  "host_email": "tim.fischer@lumen.example",
+  "topic": "Interview: Frontend Engineer",
+  "start_time": "2026-03-18T14:00:00Z",
+  "duration": 45,
+  "timezone": "Europe/Berlin",
+  "transcript_language": "English",
+  "participants": [
+    {
+      "Name (Original Name)": "Tim Fischer",
+      "User Email": "tim.fischer@lumen.example",
+      "Join Time": "03/18/2026 03:00:03 PM",
+      "Leave Time": "03/18/2026 03:44:59 PM",
+      "Duration (Minutes)": "45",
+      "Guest": "No"
+    },
+    {
+      "Name (Original Name)": "Nora Schmidt",
+      "User Email": "nora.schmidt@lumen.example",
+      "Join Time": "03/18/2026 03:00:19 PM",
+      "Leave Time": "03/18/2026 03:44:50 PM",
+      "Duration (Minutes)": "45",
+      "Guest": "No"
+    },
+    {
+      "Name (Original Name)": "Kenji M.",
+      "User Email": "",
+      "Join Time": "03/18/2026 03:00:22 PM",
+      "Leave Time": "03/18/2026 03:45:02 PM",
+      "Duration (Minutes)": "45",
+      "Guest": "Yes"
+    }
+  ]
+}

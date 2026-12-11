@@ -1,0 +1,62 @@
+{
+  "id": "MSoSmIDVIvh+XVrcXie1eCYDGOU0fEyIK5XtZ9QNCH7kAvWd4l1O7kiB3OSzurDLbNbJQJsCpdZEL6Z",
+  "subject": "Finance monthly close",
+  "organizer": {
+    "upn": "mia.hoffmann@lumen.example",
+    "identity": {
+      "user": {
+        "displayName": "Mia Hoffmann"
+      }
+    }
+  },
+  "startDateTime": "2024-07-03T07:00:00Z",
+  "endDateTime": "2024-07-03T07:30:34Z",
+  "spokenLanguage": "en-US",
+  "attendanceRecords": [
+    {
+      "identity": {
+        "displayName": "Mia Hoffmann"
+      },
+      "emailAddress": "mia.hoffmann@lumen.example",
+      "role": "Organizer",
+      "totalAttendanceInSeconds": 1820,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2024-07-03T07:00:00Z",
+          "leaveDateTime": "2024-07-03T07:30:21Z",
+          "durationInSeconds": 1820
+        }
+      ]
+    },
+    {
+      "identity": {
+        "displayName": "Victor Hale"
+      },
+      "emailAddress": "victor.hale@lumen.example",
+      "role": "Presenter",
+      "totalAttendanceInSeconds": 1783,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2024-07-03T07:00:50Z",
+          "leaveDateTime": "2024-07-03T07:30:33Z",
+          "durationInSeconds": 1783
+        }
+      ]
+    },
+    {
+      "identity": {
+        "displayName": "Grace Liu"
+      },
+      "emailAddress": "grace.liu@lumen.example",
+      "role": "Presenter",
+      "totalAttendanceInSeconds": 1784,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2024-07-03T07:00:44Z",
+          "leaveDateTime": "2024-07-03T07:30:28Z",
+          "durationInSeconds": 1784
+        }
+      ]
+    }
+  ]
+}

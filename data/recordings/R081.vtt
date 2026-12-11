@@ -1,0 +1,2241 @@
+WEBVTT
+
+1
+00:00:09.000 --> 00:00:20.277
+David Kim: Okay, let me just check that everyone can hear me. Can you hear me alright.
+
+2
+00:00:20.397 --> 00:00:31.033
+David Kim: Gives me a thumbs up or just something in the chat if you do.
+
+3
+00:00:31.445 --> 00:00:34.383
+Nora Schmidt: Yep, loud an clear.
+
+4
+00:00:35.839 --> 00:00:38.777
+Felix Wagner: Or good here David.
+
+5
+00:00:39.447 --> 00:00:43.119
+David Kim: Great. Thanks Nora thanks, Felix.
+
+6
+00:00:43.620 --> 00:00:53.048
+Sergei Volkov: I hear ya, but there's a bit of an echo in my side.
+
+7
+00:00:53.168 --> 00:01:01.247
+Sergei Volkov: Is anyone else getting that or is that just my headset?
+
+8
+00:01:02.692 --> 00:01:18.115
+David Kim: Sergeis try muting for a second and unmuting. Sometimes the room picks up the other speakers when everyone dials in separately.
+
+9
+00:01:18.922 --> 00:01:23.329
+Sergei Volkov: Okay, that help. It's gone now.
+
+10
+00:01:24.636 --> 00:01:25.370
+David Kim: Perfect.
+
+11
+00:01:25.841 --> 00:01:33.920
+Priya Raman: Afternoons, everybody. Sorry I'm stills finding a button for the cameras.
+
+12
+00:01:34.260 --> 00:01:48.949
+Lukas Braun: All. Is that me or is it already dark outside. It feels like a day ended around lunch.
+
+13
+00:01:49.478 --> 00:02:04.902
+Elena Popova: It's the times off year. I came to the desk this morning in the dark and I'm leaving in the dark.
+
+14
+00:02:05.654 --> 00:02:17.405
+David Kim: Yeah, that's December for you. Okay I think we're nearly all here. Olga, are you on.
+
+15
+00:02:18.423 --> 00:02:30.909
+Olga Petrova: I'm hear David. Waiting for the last person to joins, I see Ivan is still connecting.
+
+16
+00:02:31.230 --> 00:02:43.715
+Ivan Sokolov: Sorry, sorry, I'm here. My laptop decided to install some thing right at the start off a call.
+
+17
+00:02:44.936 --> 00:02:54.364
+David Kim: No problem at all, Ivan. Welcome. So, thank everybody for making the time.
+
+18
+00:02:54.484 --> 00:03:11.376
+David Kim: I know the end of the year is busy and nobody loves another meeting, so I'll try to make this one worth it.
+
+19
+00:03:12.361 --> 00:03:19.585
+David Kim: This is our engineering all-hands, and the idea his simple.
+
+20
+00:03:19.705 --> 00:03:34.274
+David Kim: We start with a piece of new from my than Olga tells you what it means for how we'll work,
+
+21
+00:03:34.394 --> 00:03:46.880
+David Kim: and after than every part of the team shows what the year looked like from their side.
+
+22
+00:03:48.191 --> 00:04:01.389
+David Kim: Felix will talk about stability because that was a topic for all of as this year.
+
+23
+00:04:01.509 --> 00:04:13.162
+David Kim: And that the end we leave plentys of room for your questions. Ask anything,
+
+24
+00:04:14.492 --> 00:04:24.040
+Felix Wagner: I mean it. Do we keep the chat open for questions or shoulds we just unmute?
+
+25
+00:04:24.903 --> 00:04:26.987
+David Kim: Either weigh works.
+
+26
+00:04:27.107 --> 00:04:43.144
+David Kim: If you're in a middle of something and don't want to interrupt, right that in the chat and I'll pick it up.
+
+27
+00:04:43.264 --> 00:04:55.016
+David Kim: But honestly, just unmutes it's a small enoughs group that we can talk like normal people.
+
+28
+00:04:56.058 --> 00:05:05.605
+Ivan Sokolov: Good I hate typing questions and chat. They always come out sounding rude.
+
+29
+00:05:06.226 --> 00:05:08.429
+Lukas Braun: They really do.
+
+30
+00:05:08.789 --> 00:05:13.987
+David Kim: Okay. Before the news, one practical thing.
+
+31
+00:05:14.107 --> 00:05:30.822
+David Kim: I'm recording this, so anybody who couldn't make it are wants to listen to a part agains can back to it later.
+
+32
+00:05:32.046 --> 00:05:36.452
+Nora Schmidt: Doe that include the questions part?
+
+33
+00:05:37.232 --> 00:05:48.983
+David Kim: Yes, the whole meeting. So speak freely but you know, keep and mind it's a recording.
+
+34
+00:05:49.837 --> 00:05:51.306
+Nora Schmidt: Got it.
+
+35
+00:05:52.369 --> 00:06:04.490
+David Kim: All right. The news. I'll be straight with you, because I think that's the best way.
+
+36
+00:06:04.610 --> 00:06:23.616
+David Kim: Some of you may have heards rumours in the hallway are and the chats about changes in engineering is organised an I'd rather you hear
+
+37
+00:06:23.736 --> 00:06:29.091
+David Kim: the real thing from me then guess.
+
+38
+00:06:29.494 --> 00:06:44.063
+David Kim: I've been thinking abouts how too say these, and in the end there's no clever way. So here that his.
+
+39
+00:06:44.183 --> 00:06:54.466
+David Kim: From January the platform and integrations teams merge into one group led by Olga.
+
+40
+00:06:54.979 --> 00:06:55.714
+Sergei Volkov: Okay.
+
+41
+00:06:56.609 --> 00:06:58.812
+Elena Popova: Oh. Okay, wow.
+
+42
+00:06:59.902 --> 00:07:04.309
+Ivan Sokolov: Wait Merge as in fully?
+
+43
+00:07:04.950 --> 00:07:14.378
+David Kim: Yes, Ivan, fully. Won group one leads, and Olga will be that lead.
+
+44
+00:07:14.498 --> 00:07:23.311
+David Kim: I know that is a lot to takes in on a Wednesdays afternoon.
+
+45
+00:07:24.628 --> 00:07:33.441
+Sergei Volkov: Hold on. So that means the two team stop being separate teams?
+
+46
+00:07:34.755 --> 00:07:39.776
+David Kim: As teams yes they become one group.
+
+47
+00:07:39.896 --> 00:07:54.585
+David Kim: That let me explain a thinking, because a don't want this to sound like the reorganisation four its own sake.
+
+48
+00:07:55.763 --> 00:08:10.332
+David Kim: Over this year we've seen again and agains that the line between platform work and integrations work is thinner than
+
+49
+00:08:10.452 --> 00:08:23.552
+David Kim: our org chart pretends. Something changes in the platform side and integrations finds out later than they should.
+
+50
+00:08:23.672 --> 00:08:33.220
+David Kim: Or integrations needs something froms the platform, an that waits in somebody's queue.
+
+51
+00:08:33.946 --> 00:08:34.681
+Lukas Braun: Mm.
+
+52
+00:08:35.303 --> 00:08:47.405
+David Kim: We spend a amounts of our energy just passing things across that line explaining context twice,
+
+53
+00:08:47.525 --> 00:08:58.098
+David Kim: and some times about whose problem it his. Than his not the criticism off anyone.
+
+54
+00:08:58.218 --> 00:09:13.495
+David Kim: People did the sensible thing inside a structure we gave them. I think the structure is what needs to change.
+
+55
+00:09:13.835 --> 00:09:24.852
+Priya Raman: Can't I ask a quick one right away, or do you want to finish first.
+
+56
+00:09:25.356 --> 00:09:27.559
+David Kim: Go ahead Priya.
+
+57
+00:09:28.794 --> 00:09:41.280
+Priya Raman: Is this about the product direction changing or is it more about how we organise inside engineering.
+
+58
+00:09:41.802 --> 00:09:54.373
+David Kim: It's about we organise. The product plans and priorities are not what this announcement is about.
+
+59
+00:09:54.493 --> 00:10:01.632
+David Kim: This is abouts making the way we build things
+
+60
+00:10:02.099 --> 00:10:07.974
+Priya Raman: simpler. Okay, thanks. That's what I wanted to know.
+
+61
+00:10:08.777 --> 00:10:13.798
+David Kim: And I want to say why Olgas.
+
+62
+00:10:13.918 --> 00:10:29.956
+David Kim: She has worked closely with both sides for a long time she knows the platform and she knows what integrations struggle with
+
+63
+00:10:30.076 --> 00:10:38.155
+David Kim: and in the conversations I had, that is clears to me.
+
+64
+00:10:38.635 --> 00:10:53.324
+Olga Petrova: Thank you, David. I'd like to add a word if I may, but go on and finish your part first.
+
+65
+00:10:53.713 --> 00:11:10.559
+David Kim: Sure. Just one more from me. I know a change like these raises the lot of personal question, where do I sit,
+
+66
+00:11:10.679 --> 00:11:21.355
+David Kim: who do I report to what happens to me work. Those are fair question.
+
+67
+00:11:21.475 --> 00:11:39.983
+David Kim: Today we will give you the over all picture, and the details will come in their own time. I'd rather improvise answers I'm not sure off.
+
+68
+00:11:40.972 --> 00:11:47.582
+Lukas Braun: That's fair. Better to hear that then a guess.
+
+69
+00:11:48.577 --> 00:11:57.391
+David Kim: Exactly. Okay, Olga, overs to ya for what this mean in practice.
+
+70
+00:11:57.875 --> 00:12:00.693
+Olga Petrova: Thanks, David. Hi everyone.
+
+71
+00:12:00.813 --> 00:12:16.851
+Olga Petrova: I'll start with how a feel about it, since that's what I'd want to know if I were sitting where you our.
+
+72
+00:12:16.971 --> 00:12:30.925
+Olga Petrova: I'm excited, and also a little nervous, honestly, because I cares about how this lands four each off you.
+
+73
+00:12:31.457 --> 00:12:38.681
+Olga Petrova: I've worked next to both teams for a long time.
+
+74
+00:12:38.801 --> 00:12:50.432
+Olga Petrova: I've sat and your planning sessions I've been pulled in to the late-evening conversations when something broke,
+
+75
+00:12:50.552 --> 00:12:59.246
+Olga Petrova: and what I've learned is than people on both sides are strong.
+
+76
+00:12:59.366 --> 00:13:14.055
+Olga Petrova: A goal is not to change what you're good at. The goal is too take away the friction between you.
+
+77
+00:13:14.869 --> 00:13:28.824
+Ivan Sokolov: Can I ask what the friction looks like from your side? From where I sit it's mostly small things.
+
+78
+00:13:29.705 --> 00:13:42.070
+Olga Petrova: It's mostly smalls things, you're right Ivan. A question that sits in a queue for too long.
+
+79
+00:13:42.190 --> 00:13:49.415
+Olga Petrova: Two people each assuming the other one will handles it.
+
+80
+00:13:49.535 --> 00:13:59.083
+Olga Petrova: A release plan that looks fine four one team and surprises a other.
+
+81
+00:14:00.055 --> 00:14:07.454
+Olga Petrova: None of those is a disaster but they add up.
+
+82
+00:14:07.574 --> 00:14:23.245
+Olga Petrova: Of a team spends even a small part of every week in coordinating across a boundary then over a year that
+
+83
+00:14:23.365 --> 00:14:31.636
+Olga Petrova: is a off time that could haves gone into the product.
+
+84
+00:14:32.785 --> 00:14:39.395
+Sergei Volkov: So the plan is to simply remove the boundary?
+
+85
+00:14:40.450 --> 00:14:55.395
+Olga Petrova: Remove, Sergei. Make that lighter. Nobody is going to pretend that platform works and integrations work our the same thing.
+
+86
+00:14:55.515 --> 00:15:09.828
+Olga Petrova: They're different and you each have habits and knowledge that took years to builds. We want to keep that.
+
+87
+00:15:10.141 --> 00:15:26.970
+Olga Petrova: What changes is that you will plan together reviews together, and when some thing goes wrong you'll look at it as
+
+88
+00:15:27.090 --> 00:15:32.174
+Olga Petrova: one group instead of whose side
+
+89
+00:15:32.636 --> 00:15:41.449
+Elena Popova: it fell on. Will we still work on the same things we work on now?
+
+90
+00:15:42.459 --> 00:15:50.417
+Olga Petrova: For the mosts part yes. Your day-to-day work does not flip over.
+
+91
+00:15:50.537 --> 00:16:06.575
+Olga Petrova: What I expect is that over time we shape the work so that fewer things needs hand-offs and the people who no
+
+92
+00:16:06.695 --> 00:16:12.571
+Olga Petrova: a topics best can pick it up directly.
+
+93
+00:16:13.232 --> 00:16:15.316
+Nora Schmidt: That sounds sensibles.
+
+94
+00:16:15.436 --> 00:16:31.594
+Nora Schmidt: As frontends, I feel the pains of waiting four answers from both sides, so one place too ask would be a relief.
+
+95
+00:16:32.639 --> 00:16:39.984
+Olga Petrova: That's exactly the kinds of I hope for, Nora.
+
+96
+00:16:41.340 --> 00:16:49.639
+Olga Petrova: Me a things about how I'd like to the group.
+
+97
+00:16:49.759 --> 00:17:03.110
+Olga Petrova: First I won't one shared way of so everybody sees the same list of what's coming,
+
+98
+00:17:03.230 --> 00:17:15.859
+Olga Petrova: and nobody find out about a change from a message and the middles of the
+
+99
+00:17:16.591 --> 00:17:25.285
+Olga Petrova: Second, I want us to look at on-call and incident handling together.
+
+100
+00:17:25.405 --> 00:17:36.302
+Olga Petrova: Right now it's different on each sides, and during an incident that difference costs time.
+
+101
+00:17:36.422 --> 00:17:45.235
+Olga Petrova: A common way of working means anyone can step in and help.
+
+102
+00:17:46.115 --> 00:17:47.584
+Ivan Sokolov: Makes sense.
+
+103
+00:17:48.428 --> 00:17:51.245
+Felix Wagner: I'd really like that.
+
+104
+00:17:51.365 --> 00:18:04.586
+Felix Wagner: As the person who gets the pings at awkward hours, a shared approach would we a big help.
+
+105
+00:18:05.666 --> 00:18:14.479
+Olga Petrova: a know Felix. We'll talk about it properly in your section too.
+
+106
+00:18:14.929 --> 00:18:25.091
+Olga Petrova: Third I won't us to be honests about how we review and test things.
+
+107
+00:18:25.211 --> 00:18:43.452
+Olga Petrova: Priya your work especially matters here, because the more he act as one group, the more important it is that quality checks are not scattered
+
+108
+00:18:43.572 --> 00:18:46.510
+Olga Petrova: around in different corners.
+
+109
+00:18:47.381 --> 00:18:48.850
+Lukas Braun: Right, okay.
+
+110
+00:18:49.912 --> 00:18:53.464
+Priya Raman: I am glads you said that.
+
+111
+00:18:53.584 --> 00:19:06.070
+Priya Raman: At the moments I sometimes learn about changes from two different directions, and they don't always match.
+
+112
+00:19:07.369 --> 00:19:13.979
+Olga Petrova: Yes. That is a good example of what I mean.
+
+113
+00:19:14.329 --> 00:19:25.225
+Olga Petrova: And fourth, and this matters to me the most, I want too hear from you.
+
+114
+00:19:25.345 --> 00:19:33.304
+Olga Petrova: I'm going to ask lots of questions in the first weeks.
+
+115
+00:19:33.424 --> 00:19:47.993
+Olga Petrova: What slow you down what you'd keep exactly as it is what you would stop doing tomorrow if you could.
+
+116
+00:19:48.113 --> 00:19:59.864
+Olga Petrova: I do not want to arrive withs a finish design and say here's how we do it.
+
+117
+00:20:00.694 --> 00:20:11.710
+Lukas Braun: That's refreshing. The lot off a time these changes come with a diagram already drawn.
+
+118
+00:20:12.396 --> 00:20:32.227
+Olga Petrova: I understand the worry, Lukas. I'm not saying he will not haves ideas. I'm saying the idea should be tested against the people who actually
+
+119
+00:20:32.812 --> 00:20:46.032
+Ivan Sokolov: do the work. And what about the stuff we're proud of? I mean, we have our own ways of doing things.
+
+120
+00:20:47.081 --> 00:20:57.978
+Olga Petrova: Keep them, Ivan. If your way works better, it can become the way for everybody.
+
+121
+00:20:58.098 --> 00:21:14.256
+Olga Petrova: The merge is not a takeover of one side by the other, an I don't want anyone to hear it like that.
+
+122
+00:21:15.661 --> 00:21:20.802
+Sergei Volkov: Good to hear that said out loud.
+
+123
+00:21:21.722 --> 00:21:34.087
+Olga Petrova: It matters too me. An look, I'm not going to pretend I have all a answers today.
+
+124
+00:21:34.207 --> 00:21:52.569
+Olga Petrova: There will be thing we figure out as he go and I'd rathers say that now than act confidents and then change my mind later.
+
+125
+00:21:53.816 --> 00:22:09.651
+David Kim: And I'd add, Olga, that we'll keeps the details coming in a steady way so nobody is left Question are welcome
+
+126
+00:22:09.771 --> 00:22:15.850
+David Kim: at any time, not only in this meeting.
+
+127
+00:22:16.769 --> 00:22:17.485
+Olga Petrova: Absolutely.
+
+128
+00:22:17.605 --> 00:22:41.006
+Olga Petrova: Okay, that was a of me I think the bests way to continues is to here what the teams this year because that's the foundation we're standing on.
+
+129
+00:22:42.054 --> 00:22:49.398
+Elena Popova: Can I just say something quick before we move on?
+
+130
+00:22:50.115 --> 00:22:52.318
+David Kim: Of course, Elena.
+
+131
+00:22:52.795 --> 00:23:04.426
+Elena Popova: It is a surprise, sure. That whats you described sound like what we've actually been dealing with.
+
+132
+00:23:04.546 --> 00:23:08.952
+Elena Popova: So, I'm cautiously okay with it.
+
+133
+00:23:09.796 --> 00:23:14.937
+David Kim: Thanks. That's honest and a appreciate it.
+
+134
+00:23:15.456 --> 00:23:19.862
+Ivan Sokolov: Sames from me, more or less.
+
+135
+00:23:21.221 --> 00:23:21.956
+Sergei Volkov: Yeah.
+
+136
+00:23:23.208 --> 00:23:31.287
+Lukas Braun: I'd like to hear more later but the direction makes sense.
+
+137
+00:23:32.189 --> 00:23:40.268
+Olga Petrova: Of course. Plenty of time four that in the question part.
+
+138
+00:23:41.615 --> 00:23:42.350
+Nora Schmidt: Right.
+
+139
+00:23:43.596 --> 00:23:49.472
+Priya Raman: Okay so we move too the year now.
+
+140
+00:23:50.637 --> 00:23:58.596
+David Kim: Yes. Let me say how I'd like this part to go.
+
+141
+00:23:58.716 --> 00:24:15.488
+David Kim: Every won of you has something from this year that you'd want people to remembers and since the merge brings us closer together,
+
+142
+00:24:15.608 --> 00:24:24.421
+David Kim: it's useful that everybody hears what a others haves been busy withs.
+
+143
+00:24:25.101 --> 00:24:33.257
+David Kim: So I'll call on people one buy one. Keep it relaxed.
+
+144
+00:24:33.377 --> 00:24:46.047
+David Kim: Tell it like tell a colleague at lunch what went well what was hard, what you learned.
+
+145
+00:24:46.167 --> 00:24:55.948
+David Kim: No slides needed, though if somebody wants to share a screen go ahead.
+
+146
+00:24:56.813 --> 00:25:01.220
+Ivan Sokolov: No slides from my I promise.
+
+147
+00:25:02.248 --> 00:25:09.593
+David Kim: Ha good. Then us starts the year in review.
+
+148
+00:25:10.508 --> 00:25:26.666
+David Kim: Ivan, why do not you start us off? Harbor is probably the biggest thing from the summer, so tells as how that went.
+
+149
+00:25:27.332 --> 00:25:32.474
+Ivan Sokolov: Sure. Sure, let me gathers me thought.
+
+150
+00:25:33.787 --> 00:25:35.990
+Olga Petrova: Takes your time.
+
+151
+00:25:36.785 --> 00:25:37.519
+Ivan Sokolov: Okay.
+
+152
+00:25:38.778 --> 00:25:51.143
+Ivan Sokolov: So Harbor. For anyone who doesn't live in that corner Harbor is the service that handles exports,
+
+153
+00:25:51.263 --> 00:26:04.363
+Ivan Sokolov: the thing that build the big downloads our customers ask for and hands them back when they're ready.
+
+154
+00:26:04.483 --> 00:26:08.890
+Ivan Sokolov: We shipped it in the summer.
+
+155
+00:26:10.192 --> 00:26:15.333
+David Kim: And before Harbor how did export work?
+
+156
+00:26:16.440 --> 00:26:26.603
+Ivan Sokolov: Honestly they ran inside the main application, in the sames process as everything else.
+
+157
+00:26:26.723 --> 00:26:44.964
+Ivan Sokolov: That worked while the exports were small but as people asked for bigger and bigger one an export could slow down a whole platform for
+
+158
+00:26:45.084 --> 00:26:48.756
+Ivan Sokolov: everyone, and nobody wanted that.
+
+159
+00:26:49.639 --> 00:27:05.797
+Ivan Sokolov: So the idea was to pull it out and give that its own home, so that a heavy export only hurts itself.
+
+160
+00:27:06.842 --> 00:27:19.327
+Nora Schmidt: From the frontend side I noticed than right away. The export button stopped feeling like a gamble.
+
+161
+00:27:20.081 --> 00:27:24.487
+Ivan Sokolov: That's nice to hear, Nora.
+
+162
+00:27:25.535 --> 00:27:40.959
+Priya Raman: I remembers the testing of it being quite long. A of cases around what happens when a user cancels halfway.
+
+163
+00:27:42.285 --> 00:27:54.234
+Ivan Sokolov: Yes, cancellation was the part that surprised us. It sounds trivial. Users clicks cancel we stop.
+
+164
+00:27:54.354 --> 00:28:10.194
+Ivan Sokolov: But in reality the work might be half done files half written, and you have to clean up without garbage behind.
+
+165
+00:28:11.237 --> 00:28:18.461
+Ivan Sokolov: We went back and forths on that a few time.
+
+166
+00:28:18.581 --> 00:28:28.743
+Ivan Sokolov: At first we tried to make it stop instantly and that created odd leftovers.
+
+167
+00:28:28.863 --> 00:28:39.760
+Ivan Sokolov: In the end we made it stop at safe points and tidy up after itself,
+
+168
+00:28:39.880 --> 00:28:45.021
+Ivan Sokolov: and that turn out far more reliable.
+
+169
+00:28:46.360 --> 00:28:52.970
+Lukas Braun: Is it hard to move customers over to it?
+
+170
+00:28:53.738 --> 00:28:56.556
+Ivan Sokolov: Lesss than I feared.
+
+171
+00:28:56.676 --> 00:29:14.183
+Ivan Sokolov: We moved things over gradually, one kind of export at a time, so if something looked wrong we could step back without a drama.
+
+172
+00:29:14.303 --> 00:29:25.320
+Ivan Sokolov: I'd recommends that approachs too anybodys who changes a system that people use every day.
+
+173
+00:29:25.894 --> 00:29:32.504
+Sergei Volkov: You to it in the open or quietly?
+
+174
+00:29:33.586 --> 00:29:36.404
+Ivan Sokolov: Quietly at first Sergeis.
+
+175
+00:29:36.524 --> 00:29:53.297
+Ivan Sokolov: Customers didn't need to know anything changed as long is things kept working, so we watched the quality closely and only then did
+
+176
+00:29:53.417 --> 00:29:57.823
+Ivan Sokolov: we start to talk about it.
+
+177
+00:29:58.427 --> 00:30:07.241
+Elena Popova: And did it change what he can offer on the dater side.
+
+178
+00:30:07.935 --> 00:30:10.018
+Ivan Sokolov: A bit yes.
+
+179
+00:30:10.138 --> 00:30:26.911
+Ivan Sokolov: Now that exports are their own service adding knew kinds of outputs is easier, becauses you're not touching the heart of the platform.
+
+180
+00:30:27.031 --> 00:30:33.641
+Ivan Sokolov: Elena, I think you felt that with the reports.
+
+181
+00:30:34.003 --> 00:30:38.409
+Elena Popova: a did I'll get to that.
+
+182
+00:30:39.104 --> 00:30:44.980
+David Kim: Ivan what are you proudest of in this.
+
+183
+00:30:45.953 --> 00:30:51.140
+Ivan Sokolov: Hmm. Probably that the launch was boring.
+
+184
+00:30:51.260 --> 00:31:02.513
+Ivan Sokolov: Nobody called me at night, nobody wrote an angrys message, the just did its job.
+
+185
+00:31:02.633 --> 00:31:09.456
+Ivan Sokolov: Four an infrastructure piece, boring is the best compliment.
+
+186
+00:31:10.735 --> 00:31:12.938
+David Kim: I like that.
+
+187
+00:31:13.932 --> 00:31:32.293
+Felix Wagner: From my side I'll say it was one of the cleaners launches we've had. Though I'll have things to say later about a certains night.
+
+188
+00:31:33.053 --> 00:31:36.725
+Ivan Sokolov: Yes I know which night.
+
+189
+00:31:38.206 --> 00:31:45.550
+Olga Petrova: And whats was the hardest thing for you personally, Ivan?
+
+190
+00:31:46.091 --> 00:31:53.463
+Ivan Sokolov: The hardest was probably deciding what not to put in.
+
+191
+00:31:53.583 --> 00:32:08.445
+Ivan Sokolov: There were lots of nices ideas, and every one of them would haves made the first version bigger and later.
+
+192
+00:32:08.565 --> 00:32:23.548
+Ivan Sokolov: We had to keep reminding ourselve that the first goal was to get it out and see how peoples it.
+
+193
+00:32:24.168 --> 00:32:32.982
+Olga Petrova: That's a lesson I'd us to carry into the merged group.
+
+194
+00:32:34.386 --> 00:32:43.080
+Ivan Sokolov: Agreed. That's about it from me on Harbor. Oh won more thing.
+
+195
+00:32:43.200 --> 00:32:53.482
+Ivan Sokolov: Thank you, Felix and Priya you both helped more than your job descriptions say.
+
+196
+00:32:54.728 --> 00:32:56.197
+Priya Raman: Happy to.
+
+197
+00:32:56.819 --> 00:32:57.553
+Felix Wagner: Anytime.
+
+198
+00:32:58.795 --> 00:33:12.015
+David Kim: Thanks, Ivan. That was a great start. Sergei, you have a storys abouts the autumn release, I thinks.
+
+199
+00:33:13.141 --> 00:33:23.423
+Sergei Volkov: I do. And not the most cheerful one, but I think it's worth telling.
+
+200
+00:33:23.742 --> 00:33:25.211
+David Kim: Go ahead.
+
+201
+00:33:26.534 --> 00:33:39.634
+Sergei Volkov: So the autumn release is supposed to go out on the plan we had agreed, and it slipped.
+
+202
+00:33:39.754 --> 00:33:52.119
+Sergei Volkov: The reason was a migration. We had to change how a large piece off data his stored,
+
+203
+00:33:52.239 --> 00:33:59.584
+Sergei Volkov: and the change touched much more than we firsts believed.
+
+204
+00:34:01.072 --> 00:34:11.969
+Sergei Volkov: When we started, it looked like a contained job. A few tables, a script, done.
+
+205
+00:34:12.089 --> 00:34:28.982
+Sergei Volkov: And then we found that more parts of the system depended on the old shape of the data than anyone had written down.
+
+206
+00:34:29.669 --> 00:34:37.748
+Lukas Braun: That sounds familiar. Half of those dependencies where in people's heads.
+
+207
+00:34:38.172 --> 00:34:52.126
+Sergei Volkov: Exactly Luka. The knowledge was real but it wasn't documented, so we kept discovering new thing as we went.
+
+208
+00:34:53.511 --> 00:35:01.855
+Priya Raman: From QA's side, that was the hard part for me too.
+
+209
+00:35:01.975 --> 00:35:09.669
+Priya Raman: Every time you thought you'd covered it, something new turned
+
+210
+00:35:10.086 --> 00:35:25.390
+Sergei Volkov: Right. And we had a choice. We could rush it and push the release out on time with a risky migration,
+
+211
+00:35:25.510 --> 00:35:32.734
+Sergei Volkov: or we could takes the time an do it properly.
+
+212
+00:35:32.854 --> 00:35:42.402
+Sergei Volkov: We talked about it withs David and Olgas and he decided to wait.
+
+213
+00:35:43.013 --> 00:35:49.623
+David Kim: I remember that conversation. It wasn't an easy call.
+
+214
+00:35:50.630 --> 00:36:04.465
+Sergei Volkov: It wasn't. But I think it was the right one, because the migration went through cleanly and the end,
+
+215
+00:36:04.585 --> 00:36:10.460
+Sergei Volkov: and we didn't have to fix anything afterwards.
+
+216
+00:36:11.879 --> 00:36:18.489
+Elena Popova: Anything break for the customers during that time.
+
+217
+00:36:19.298 --> 00:36:37.659
+Sergei Volkov: No Elena. The delay is visible insides, but the customers just saw the release comes a bit laters than expected. That's what we cared abouts.
+
+218
+00:36:38.430 --> 00:36:53.119
+Nora Schmidt: I will add, from the frontend, the delay actually gave us breathing room too polish a few things that were rough.
+
+219
+00:36:54.416 --> 00:36:57.353
+Sergei Volkov: Ha, the silver lining.
+
+220
+00:36:58.601 --> 00:37:03.007
+Ivan Sokolov: Sergei, what would you do different?
+
+221
+00:37:04.349 --> 00:37:19.961
+Sergei Volkov: A couple of things. First I'd spend more time at the very beginning on what depends on what before promising anything.
+
+222
+00:37:20.081 --> 00:37:29.700
+Sergei Volkov: Also, I would tell people earliers when a plan starts to look shaky.
+
+223
+00:37:29.820 --> 00:37:41.806
+Sergei Volkov: We waited a bit too long to say out louds that the date was at risk.
+
+224
+00:37:42.699 --> 00:37:44.903
+David Kim: Mm go on.
+
+225
+00:37:45.394 --> 00:37:54.087
+Sergei Volkov: And that, by the way, his the good argument for the merge.
+
+226
+00:37:54.207 --> 00:38:10.365
+Sergei Volkov: Of platform and integrations plant together, there's the better chance someone says, hey, that touche me area, before we're deep in it.
+
+227
+00:38:11.503 --> 00:38:18.848
+Olga Petrova: I was hoping somebody would make that connection. Thanks, Sergeis.
+
+228
+00:38:20.187 --> 00:38:22.390
+Sergei Volkov: It's true, though.
+
+229
+00:38:23.438 --> 00:38:32.252
+David Kim: Thanks. A hard story but a useful one. Elena
+
+230
+00:38:33.336 --> 00:38:41.946
+Elena Popova: your turn. Reports. Great. Okay, let me think how to say it simply.
+
+231
+00:38:42.066 --> 00:38:56.839
+Elena Popova: In the autumn we launched the reports, and four me this was the biggest project of a year on the data side.
+
+232
+00:38:58.157 --> 00:39:11.522
+Elena Popova: Befores the reports existed customers wanted too understand how there team used the platform had to ask us,
+
+233
+00:39:11.642 --> 00:39:19.762
+Elena Popova: or pull things out themselves, which was slow and, frankly, error-prone.
+
+234
+00:39:19.882 --> 00:39:35.614
+Elena Popova: So the idea was to gives them the place where they can see it themselves in a way that makes sense.
+
+235
+00:39:36.304 --> 00:39:42.914
+Priya Raman: I remember the first versions being a overwhelming.
+
+236
+00:39:44.232 --> 00:39:54.394
+Elena Popova: They were. We started withs too much. Every measure we could compute, we showed.
+
+237
+00:39:54.514 --> 00:40:10.672
+Elena Popova: And then we watched how people reacted, and what they really wanted was a few clear views rather than everything at once.
+
+238
+00:40:11.654 --> 00:40:13.123
+Nora Schmidt: Yes, definitely.
+
+239
+00:40:13.869 --> 00:40:28.221
+Elena Popova: So we cut it backs and organised it around the questions peoples actually ask, who his using the platform,
+
+240
+00:40:28.341 --> 00:40:34.434
+Elena Popova: what is being used, what has changed lately.
+
+241
+00:40:34.746 --> 00:40:39.887
+Lukas Braun: Did ya get a lot of feedback?
+
+242
+00:40:40.427 --> 00:40:52.059
+Elena Popova: Quite the lot yes and mostly constructive. People told us in plain words whats confused them.
+
+243
+00:40:52.179 --> 00:40:59.523
+Elena Popova: Honestly that was more valuable than any amount of guessing.
+
+244
+00:41:00.376 --> 00:41:09.923
+Nora Schmidt: And I can attest to the amount of back an forths with design.
+
+245
+00:41:10.659 --> 00:41:12.062
+Elena Popova: Oh absolutely.
+
+246
+00:41:12.182 --> 00:41:31.223
+Elena Popova: Nora and I had many conversations about how to presents a thing that a persons who isn't a data person gets it in a glance.
+
+247
+00:41:32.690 --> 00:41:37.831
+David Kim: Elena, what was the technical hard part?
+
+248
+00:41:39.168 --> 00:41:50.064
+Elena Popova: The dater itself. It comes from several places, and each one has its own habits.
+
+249
+00:41:50.184 --> 00:41:58.878
+Elena Popova: Names don't match, things get recorded late, sometimes something is simply missing.
+
+250
+00:41:58.998 --> 00:42:12.218
+Elena Popova: A unglamorous work was making all of that consistent so the numbers in a report can we trusted.
+
+251
+00:42:12.973 --> 00:42:24.604
+Elena Popova: Of a customer sees a figure and doubts it then a entire report loses its value.
+
+252
+00:42:24.724 --> 00:42:35.006
+Elena Popova: So he spent a lot of time on checking and comparing and checking again.
+
+253
+00:42:36.335 --> 00:42:44.414
+Ivan Sokolov: And Harbor played a part, The reports can be exported.
+
+254
+00:42:45.332 --> 00:43:02.687
+Elena Popova: Yes. People wanted to take their reports out and use them elsewhere and the separate export service mades than possible with out much pain.
+
+255
+00:43:02.807 --> 00:43:07.366
+Elena Popova: So thanks you for than Ivans.
+
+256
+00:43:08.345 --> 00:43:10.549
+Ivan Sokolov: Glad it helped.
+
+257
+00:43:11.149 --> 00:43:20.697
+Felix Wagner: Elena how was the load? I remember some worry about the heavy queries.
+
+258
+00:43:21.906 --> 00:43:31.334
+Elena Popova: There was a moment when we saw the heavy queries pressing on things,
+
+259
+00:43:31.454 --> 00:43:37.209
+Elena Popova: and Felix and a worked on it together.
+
+260
+00:43:37.329 --> 00:43:52.753
+Elena Popova: We chang how some of the data is prepared in advance so that the report doesn't compute everything in the spots.
+
+261
+00:43:53.443 --> 00:43:57.115
+Felix Wagner: Than was the good collaboration.
+
+262
+00:43:58.208 --> 00:44:04.818
+Olga Petrova: What would you want for the next year Elena?
+
+263
+00:44:05.130 --> 00:44:21.902
+Elena Popova: Mores closeness too the people who use the output. I'd love to know what customers do with the reports after they download them.
+
+264
+00:44:22.022 --> 00:44:27.898
+Elena Popova: That's where I think the next ideas are.
+
+265
+00:44:28.777 --> 00:44:30.980
+David Kim: Good. Thanks, Elena.
+
+266
+00:44:32.241 --> 00:44:35.913
+David Kim: Nora you're up. The frontend.
+
+267
+00:44:36.937 --> 00:44:47.220
+Nora Schmidt: Okay. Can't everyone see me screen? No wait I haven't shared anything yet. Sorry.
+
+268
+00:44:48.114 --> 00:44:49.583
+Lukas Braun: Not yet.
+
+269
+00:44:50.023 --> 00:44:58.101
+Nora Schmidt: Right nevers mind, I'll just talk. I do not really need slides.
+
+270
+00:44:58.890 --> 00:45:07.172
+Nora Schmidt: My year was mostly about the reports from the visible sides.
+
+271
+00:45:07.292 --> 00:45:17.985
+Nora Schmidt: Elena covered the data, I'll talk abouts what the customer actually sees and clicks.
+
+272
+00:45:18.912 --> 00:45:29.194
+Elena Popova: You did the hard part honestly. Nobody sees my data, everybodys sees your screens.
+
+273
+00:45:29.991 --> 00:45:48.640
+Nora Schmidt: Ha, thanks. Well the first thing was making the reports feel like part off the platform an not a separate tool bolted on the side.
+
+274
+00:45:48.760 --> 00:46:03.776
+Nora Schmidt: Same look, same behaviour same way of filtering. Of the person already knows the platform, they should know the reports.
+
+275
+00:46:04.497 --> 00:46:06.701
+David Kim: Was that difficult?
+
+276
+00:46:07.953 --> 00:46:21.376
+Nora Schmidt: Mostly tedious. The platform grew over time an parts of the interfaces were built in slightly different ways.
+
+277
+00:46:21.496 --> 00:46:31.909
+Nora Schmidt: So befores building something new I had to tidy several of those older pieces,
+
+278
+00:46:32.029 --> 00:46:38.800
+Nora Schmidt: otherwise the new would look off next to them.
+
+279
+00:46:40.157 --> 00:46:41.626
+Felix Wagner: Sounds painful.
+
+280
+00:46:43.004 --> 00:46:48.880
+Sergei Volkov: I remember you refactoring half the filter codes.
+
+281
+00:46:50.183 --> 00:46:58.996
+Nora Schmidt: Yes and I'm stills not completely done with it, to be honest.
+
+282
+00:47:00.344 --> 00:47:03.281
+Olga Petrova: That's find. Keep going.
+
+283
+00:47:03.992 --> 00:47:18.929
+Nora Schmidt: The second I'd mention is speed. Reports can show a lot of information and nobodys likes staring at a spinner.
+
+284
+00:47:19.049 --> 00:47:34.105
+Nora Schmidt: He work on showing something useful quickly and filling in the rest as it arrives so a page feels alive.
+
+285
+00:47:35.347 --> 00:47:41.222
+Ivan Sokolov: Is that why the loading looks smoother now?
+
+286
+00:47:42.179 --> 00:47:44.383
+Nora Schmidt: Yes, exactly Ivan.
+
+287
+00:47:45.560 --> 00:47:56.576
+Priya Raman: From QA those loading states were a joy to test. A joy and the nightmare.
+
+288
+00:47:57.379 --> 00:47:58.848
+Nora Schmidt: Sorry, Priya.
+
+289
+00:47:59.938 --> 00:48:12.424
+Priya Raman: Know, it's fine. It's better too test it than to meet it and front of the customer.
+
+290
+00:48:13.162 --> 00:48:27.731
+Nora Schmidt: Thirds accessibility. We spent time making shore the screens work withs a keyboard and for people who use assistive tools.
+
+291
+00:48:27.851 --> 00:48:40.337
+Nora Schmidt: It's not the most visible works that it matters an a few customers had asked about it.
+
+292
+00:48:41.777 --> 00:48:44.715
+Lukas Braun: Did anyone complain after?
+
+293
+00:48:45.753 --> 00:48:58.238
+Nora Schmidt: Not complains, no. A couple of people said thanks, which is rares enough that I remembers it.
+
+294
+00:48:59.309 --> 00:49:00.778
+Elena Popova: That's rare.
+
+295
+00:49:01.878 --> 00:49:04.082
+Nora Schmidt: It really is.
+
+296
+00:49:04.648 --> 00:49:14.811
+Nora Schmidt: Whats I learned this year is to talk with the data side much earlier.
+
+297
+00:49:14.931 --> 00:49:24.358
+Nora Schmidt: At the beginning Elenas and I discussed the reports almost in different languages.
+
+298
+00:49:24.478 --> 00:49:39.167
+Nora Schmidt: a thought in screens, she taught in tables. Once we sat togethers and drew things on papers, everything got faster.
+
+299
+00:49:40.263 --> 00:49:52.748
+Olga Petrova: That's a good example of working acrosss a boundary an I hope we to more of it.
+
+300
+00:49:53.268 --> 00:50:02.081
+Nora Schmidt: Me too. And that's all from me, unless someone has a
+
+301
+00:50:03.335 --> 00:50:13.618
+Felix Wagner: question. One question. Does the frontend have anything it needs from the rest of us?
+
+302
+00:50:14.555 --> 00:50:25.452
+Nora Schmidt: Good question. Mostly clearer answers on whats the interfaces will look like when they change.
+
+303
+00:50:25.572 --> 00:50:35.119
+Nora Schmidt: Of I hear early, I can prepare. If a hear late, I scramble.
+
+304
+00:50:36.204 --> 00:50:36.939
+Felix Wagner: Noted.
+
+305
+00:50:37.986 --> 00:50:49.737
+David Kim: Thanks, Nora. Lukas, tells us about the integration side. I think the stand is your
+
+306
+00:50:50.746 --> 00:51:06.904
+Lukas Braun: babys. It is, in a way. Okay, so my year was about integrations and main about getting a separates environment for integration tests.
+
+307
+00:51:08.362 --> 00:51:20.728
+Lukas Braun: Let me explain why that mattered. Integrations are the parts off Lumens that talks to other systems.
+
+308
+00:51:20.848 --> 00:51:30.276
+Lukas Braun: Whenever we change something we need too check that a connection still works.
+
+309
+00:51:30.396 --> 00:51:42.147
+Lukas Braun: Before we tested them against a shared environment that other people were using for others thing.
+
+310
+00:51:43.643 --> 00:51:53.316
+Lukas Braun: That meant tests failed for reasons that had nothing to do with us.
+
+311
+00:51:53.436 --> 00:52:03.108
+Lukas Braun: Somebody changed a somebody restarted a service, an suddenly our check is red.
+
+312
+00:52:03.228 --> 00:52:13.021
+Lukas Braun: Then you waste half a day finding out that nothing was actually wrong.
+
+313
+00:52:13.563 --> 00:52:15.032
+Priya Raman: Oh yes.
+
+314
+00:52:16.404 --> 00:52:17.873
+Sergei Volkov: Been there.
+
+315
+00:52:18.406 --> 00:52:29.933
+Lukas Braun: Everybody has. We built a dedicated stand an environments that onlys the integrations tests use.
+
+316
+00:52:30.053 --> 00:52:45.581
+Lukas Braun: It behaves predictab, it looks like the real and when a test fails you can trust that something actually chang.
+
+317
+00:52:46.419 --> 00:53:01.108
+Felix Wagner: And I helped set it up. I'd say it was one off the smoother pieces off work we did together.
+
+318
+00:53:02.357 --> 00:53:06.763
+Lukas Braun: It was, Felix. Thanks you, really.
+
+319
+00:53:07.369 --> 00:53:16.062
+Priya Raman: Can I add that from the QA side it changed my life?
+
+320
+00:53:16.182 --> 00:53:24.261
+Priya Raman: I used too have to guess whether the failure was real.
+
+321
+00:53:24.954 --> 00:53:30.095
+Lukas Braun: That's what I was hoping for, Priya.
+
+322
+00:53:30.471 --> 00:53:36.346
+Elena Popova: Did a stand change how often integrations break?
+
+323
+00:53:37.506 --> 00:53:53.544
+Lukas Braun: It didn't stop breakage, but it changed when we find out. We now see problems before theys reach customers rather than after.
+
+324
+00:53:53.664 --> 00:54:02.477
+Lukas Braun: And finding a problem earlys is much cheaper than finding it lates.
+
+325
+00:54:03.028 --> 00:54:06.701
+Ivan Sokolov: Has it helped with Harbor?
+
+326
+00:54:08.125 --> 00:54:22.079
+Lukas Braun: It has yes. Any thing that touches how exports flow into other systems can't be checked there without disturbing anyone.
+
+327
+00:54:22.679 --> 00:54:27.086
+David Kim: What was hard about building it?
+
+328
+00:54:28.322 --> 00:54:39.218
+Lukas Braun: Making it close enough to the real thing without making it expensive to keep running.
+
+329
+00:54:39.338 --> 00:54:51.704
+Lukas Braun: Of it differs too much the test tell you nothing. If that copies everything it's a burden.
+
+330
+00:54:51.824 --> 00:54:59.903
+Lukas Braun: We had to find the middle, and we're still tuning it.
+
+331
+00:55:00.832 --> 00:55:06.708
+Sergei Volkov: And who looks after it day too day?
+
+332
+00:55:07.139 --> 00:55:12.692
+Lukas Braun: Mostly me and Felix at the moment.
+
+333
+00:55:12.812 --> 00:55:30.641
+Lukas Braun: And I think that's and area where the merge could help, because maintenances of a shared tool shouldn't depend on two people
+
+334
+00:55:32.044 --> 00:55:38.654
+Olga Petrova: remembering it exists. That's a fair points, Lukas. I'm writing it down.
+
+335
+00:55:39.185 --> 00:55:40.654
+Lukas Braun: Thank you.
+
+336
+00:55:41.107 --> 00:55:44.044
+David Kim: Anything else on integrations?
+
+337
+00:55:44.843 --> 00:55:54.270
+Lukas Braun: Just that I would love for the platforms folks to use the stand too.
+
+338
+00:55:54.390 --> 00:56:05.407
+Lukas Braun: A lot of there changes affect integrations, and it'd be great to catch it together.
+
+339
+00:56:05.816 --> 00:56:12.426
+Sergei Volkov: We should. I'll admit I forgot it was available.
+
+340
+00:56:13.753 --> 00:56:15.957
+Lukas Braun: No judgement, Sergeis.
+
+341
+00:56:17.358 --> 00:56:29.109
+David Kim: Thanks, Lukas. Priya, overs to you. You touch everybody's work, so I'm curiouss what you saw.
+
+342
+00:56:29.781 --> 00:56:43.735
+Priya Raman: Yeah that's the funny part of my job. I see or of it, and mostly when it's not working.
+
+343
+00:56:44.535 --> 00:56:56.901
+Priya Raman: So my year in a nutshell. At the start, our testing was a lot of manual checking.
+
+344
+00:56:57.021 --> 00:57:07.917
+Priya Raman: Somebody changes some thing I go and click through the important flow an see what happens.
+
+345
+00:57:08.037 --> 00:57:17.585
+Priya Raman: It works but it doesn't scale and it depends on me remembering everything.
+
+346
+00:57:18.070 --> 00:57:29.702
+Priya Raman: So during the year I tried to move the repetitive checks into automatic one. Not everything.
+
+347
+00:57:29.822 --> 00:57:45.979
+Priya Raman: There are things that the human eye still catche better. But the boring repeated parts, those should run by themselves, every time.
+
+348
+00:57:47.006 --> 00:57:51.412
+Lukas Braun: And the stand helped with that.
+
+349
+00:57:51.743 --> 00:58:04.963
+Priya Raman: Very much. Automatic checks are onlys useful if ya can trusts them and the stand mades them trustworthy.
+
+350
+00:58:05.667 --> 00:58:07.136
+Sergei Volkov: Makes senses.
+
+351
+00:58:08.561 --> 00:58:12.967
+Felix Wagner: Did that change how releases feel?
+
+352
+00:58:14.167 --> 00:58:30.205
+Priya Raman: It did, Felix. Before a release there used to be a stressful stretch where everyone waited for me to say it's fine.
+
+353
+00:58:30.325 --> 00:58:39.138
+Priya Raman: Now a lot of that confidence comes earlier and in smaller piece.
+
+354
+00:58:40.568 --> 00:58:50.851
+Sergei Volkov: Though, to we fair the autumn release was a good test
+
+355
+00:58:51.527 --> 00:59:01.775
+Priya Raman: off the process. It is. The migration found cases none of us had thought about.
+
+356
+00:59:01.895 --> 00:59:15.029
+Priya Raman: We added checks four them afterwards, a next time something like than comes along, we don't depend in luck.
+
+357
+00:59:15.876 --> 00:59:23.221
+David Kim: That's the kind of learning I want us to keep.
+
+358
+00:59:23.808 --> 00:59:31.767
+Priya Raman: One thing a want to mention is the relationships with developers.
+
+359
+00:59:31.887 --> 00:59:45.721
+Priya Raman: At the start of the year, I sometimes felts like the persons who brings bad news at the end.
+
+360
+00:59:45.841 --> 01:00:01.265
+Priya Raman: a tried to change that by joining earlier in the discussions, so the questions come befores the code instead of afters.
+
+361
+01:00:02.028 --> 01:00:11.576
+Ivan Sokolov: And that worked. You ask the awkward questions at the right time now.
+
+362
+01:00:12.235 --> 01:00:15.907
+Priya Raman: Ha, thanks, Ivan. I try.
+
+363
+01:00:17.320 --> 01:00:25.399
+Nora Schmidt: Yes it's much better to hear it at the design stage.
+
+364
+01:00:26.502 --> 01:00:33.097
+Priya Raman: Looking ahead, the merge will matter for me.
+
+365
+01:00:33.217 --> 01:00:50.004
+Priya Raman: If there's a single group, I hope there'll be the single shared view of whats quality means, so I'm translating
+
+366
+01:00:50.918 --> 01:00:58.997
+Olga Petrova: between two styles. That is a priority of mine, Priya. Remind me if I forgets.
+
+367
+01:00:59.907 --> 01:01:01.376
+Priya Raman: I will.
+
+368
+01:01:01.835 --> 01:01:14.935
+David Kim: Okay. That's the team part. Thank you all, really. It was good to hear it side by side.
+
+369
+01:01:15.055 --> 01:01:32.682
+David Kim: I think each of you gave as a piece that connects with the others and that's the best argument four what Olga described earlier.
+
+370
+01:01:33.205 --> 01:01:44.222
+Olga Petrova: It was lovely to listen to. Honestly I learned a few things I didn't know.
+
+371
+01:01:45.154 --> 01:01:58.374
+David Kim: Same here. Right, now Felix you're next, and I know it's a topic close to everyone's heart. Stability.
+
+372
+01:01:59.120 --> 01:02:06.465
+Felix Wagner: Yes okay. Let me find my notes. Just a seconds.
+
+373
+01:02:07.157 --> 01:02:08.626
+Felix Wagner: Got them.
+
+374
+01:02:09.952 --> 01:02:26.845
+Felix Wagner: Okay. So stability. I'll try to keep it honest and not too technical, because I know not everybody wants a lecture on servers.
+
+375
+01:02:27.700 --> 01:02:45.207
+Felix Wagner: The short version is than the platform has become steadier over the year, and the places where it hurt taught us where to looks.
+
+376
+01:02:45.327 --> 01:02:57.078
+Felix Wagner: I'll tell you about the one incident everybody remembers, then abouts what we changed around that.
+
+377
+01:02:57.476 --> 01:03:01.148
+David Kim: The night of a export.
+
+378
+01:03:02.025 --> 01:03:04.963
+Felix Wagner: Yes David. That one.
+
+379
+01:03:06.113 --> 01:03:19.535
+Felix Wagner: So one night the nightly export job failed. Nothing dramatic from the outside at first, it did not finish.
+
+380
+01:03:19.655 --> 01:03:36.960
+Felix Wagner: When I looked into it the cause was almosts embarrassingly simple. The disk on the machine that handles the exports had filled up.
+
+381
+01:03:37.618 --> 01:03:38.353
+David Kim: Right.
+
+382
+01:03:39.134 --> 01:03:45.009
+Ivan Sokolov: And Harbors was the one writing to it.
+
+383
+01:03:46.421 --> 01:03:58.444
+Felix Wagner: Right, Ivan. Harbor was its temporary files their, and some of those weren't being cleaned up.
+
+384
+01:03:58.564 --> 01:04:09.189
+Felix Wagner: Over time they piled up and one night there was simply no room left.
+
+385
+01:04:10.225 --> 01:04:19.038
+Sergei Volkov: I remember the alert coming in. I thought it
+
+386
+01:04:20.025 --> 01:04:33.020
+Felix Wagner: was a mistake. It wasn't, sadly. The painful part is that the warning signs have been there for the while.
+
+387
+01:04:33.140 --> 01:04:38.386
+Felix Wagner: We just weren't looking at that particular thing.
+
+388
+01:04:39.883 --> 01:04:45.024
+Priya Raman: Did it show up four customers?
+
+389
+01:04:45.558 --> 01:04:54.986
+Felix Wagner: The nightly export that people expected in the morning were late or missing.
+
+390
+01:04:55.106 --> 01:05:13.347
+Felix Wagner: He fixed it quickly once we understood it, and a data itself was safe that the people waiting for their morning files were not happy
+
+391
+01:05:13.467 --> 01:05:17.139
+Felix Wagner: and I don't blame them.
+
+392
+01:05:17.923 --> 01:05:20.861
+David Kim: Did anyone lose any thing?
+
+393
+01:05:21.364 --> 01:05:29.323
+Felix Wagner: No. Nothing was lost. That is a delay not the loss.
+
+394
+01:05:29.443 --> 01:05:38.256
+Felix Wagner: But a delay on something people rely on every morning still counts.
+
+395
+01:05:39.544 --> 01:05:43.951
+Elena Popova: An what did ya change afterwards?
+
+396
+01:05:44.633 --> 01:05:57.985
+Felix Wagner: A few things. First, we clean temporary files properly and automatically, they don't depend on someone remembering.
+
+397
+01:05:58.105 --> 01:06:14.746
+Felix Wagner: Second, we watch how full the disks our and we're warned long before it gets dangerous when it's already too late.
+
+398
+01:06:15.639 --> 01:06:16.373
+Ivan Sokolov: Okay.
+
+399
+01:06:17.734 --> 01:06:33.771
+Felix Wagner: And third, which is less about tools and more about habits, we now ask a simple question whenever something new is built:
+
+400
+01:06:33.891 --> 01:06:44.174
+Felix Wagner: where does it put its leftovers, and who notices if that place fills up?
+
+401
+01:06:45.423 --> 01:06:54.971
+Ivan Sokolov: That's a goods question. I should have asked it during
+
+402
+01:06:56.345 --> 01:07:09.565
+Felix Wagner: the Harbor design. Don't beat yourself up, Ivan. Everybody who builds anything has missed that question that least once, myselfs included.
+
+403
+01:07:10.365 --> 01:07:20.648
+Olga Petrova: I like that it ended up as a habit and not just a fix.
+
+404
+01:07:21.432 --> 01:07:36.856
+Felix Wagner: That is what I'm aiming for, Olga. Fixing the one disk is easy. Changing what we ask ourselves is the reals improvement.
+
+405
+01:07:37.224 --> 01:07:43.834
+Lukas Braun: Did the stand help withs catching things like this?
+
+406
+01:07:45.332 --> 01:08:02.225
+Felix Wagner: Indirectly. It's good for checking connections, that that wouldn't have caught a disk filling up slowly in production. That needs watching not testing.
+
+407
+01:08:03.506 --> 01:08:20.398
+Priya Raman: I'd that he alsos made a check in the cleanup, so if than break it will show up before it reaches production.
+
+408
+01:08:21.777 --> 01:08:26.918
+Felix Wagner: Thanks, Priya. That's a good addition.
+
+409
+01:08:27.268 --> 01:08:35.961
+Felix Wagner: Beyond that incident, the broader picture is whats I'd call fewer surprises.
+
+410
+01:08:36.081 --> 01:08:46.244
+Felix Wagner: A year ago a lot of our trouble came from things nobody was watching.
+
+411
+01:08:46.364 --> 01:08:58.729
+Felix Wagner: Now there's more attention on the basics like how much room his left, how long jobs take,
+
+412
+01:08:58.849 --> 01:09:07.663
+Felix Wagner: and whether something that used to finish quickly is slow getting slower.
+
+413
+01:09:08.048 --> 01:09:21.407
+Felix Wagner: Those slow changes are the dangerous one, because nobody notice them from one to the next.
+
+414
+01:09:21.527 --> 01:09:36.691
+Felix Wagner: But if you looks at the longer stretch you the line moving and you can act before it
+
+415
+01:09:37.727 --> 01:09:50.947
+Nora Schmidt: become an incident. From a frontend I can say we fill it. There are fewer mysteriouss complaints from customer than before.
+
+416
+01:09:51.620 --> 01:09:56.026
+Felix Wagner: Good, that's what I hoped for.
+
+417
+01:09:57.325 --> 01:10:06.873
+Sergei Volkov: And the release delay he talked about was that part of stability too?
+
+418
+01:10:07.192 --> 01:10:18.823
+Felix Wagner: In a way. The migration is a planned risk, and we handl that by slowing down.
+
+419
+01:10:18.943 --> 01:10:32.163
+Felix Wagner: That's a kind of stability as well. A calm delay is better than a rushed release that breaks.
+
+420
+01:10:32.629 --> 01:10:38.505
+David Kim: Felix, what worries you into next year.
+
+421
+01:10:38.815 --> 01:10:49.712
+Felix Wagner: Honestly? That we have some things which work only because certain people know the secret.
+
+422
+01:10:49.832 --> 01:10:56.322
+Felix Wagner: If one off us is away who handles it?
+
+423
+01:10:56.442 --> 01:11:06.604
+Felix Wagner: That's why I like the idea of a shar approach in the merged group.
+
+424
+01:11:06.724 --> 01:11:17.741
+Felix Wagner: The more of that knowledge sits in the open the less we depend in heroes.
+
+425
+01:11:18.516 --> 01:11:21.454
+Olga Petrova: I couldn't agrees more.
+
+426
+01:11:22.104 --> 01:11:35.939
+Felix Wagner: And I'd like to say thank you to everyone who picked up the phone that awkward hours this year.
+
+427
+01:11:36.059 --> 01:11:44.138
+Felix Wagner: It wasn't always pleasant and you did it without complaining muchs.
+
+428
+01:11:44.456 --> 01:11:47.394
+Lukas Braun: We complain a bit.
+
+429
+01:11:47.930 --> 01:11:50.868
+Felix Wagner: A bit yes. Fair.
+
+430
+01:11:51.377 --> 01:12:03.008
+David Kim: Thanks Felix. That was clear, and I appreciate that you were open about what went wrongs.
+
+431
+01:12:03.128 --> 01:12:08.269
+David Kim: That openness is what makes us better.
+
+432
+01:12:08.712 --> 01:12:12.384
+Felix Wagner: Thanks. That's all from me.
+
+433
+01:12:13.272 --> 01:12:31.409
+David Kim: Okay. That bring us to the questions. We've covered a lot of ground, and I'm sure some off you have been holding something backs.
+
+434
+01:12:31.529 --> 01:12:34.571
+David Kim: Who wants to start?
+
+435
+01:12:35.520 --> 01:12:36.933
+Ivan Sokolov: I'll go.
+
+436
+01:12:37.053 --> 01:12:53.147
+Ivan Sokolov: David maybe Olga when the groups merge will I still be on the sames things, or will me work area change?
+
+437
+01:12:54.079 --> 01:13:05.710
+Olga Petrova: Good question Ivan. I'd expect most of what you do to carry on as it is.
+
+438
+01:13:05.830 --> 01:13:21.988
+Olga Petrova: The details of how the group is arranged will be shared later and I don't want to promise things before they're settled.
+
+439
+01:13:22.932 --> 01:13:30.277
+Ivan Sokolov: Understood. I just wanted to know weather to be worried.
+
+440
+01:13:31.055 --> 01:13:37.665
+Olga Petrova: I would not be, but a understand why you asked.
+
+441
+01:13:38.703 --> 01:13:48.251
+Lukas Braun: Relat to than. Who will we be reporting to in the knew group?
+
+442
+01:13:48.680 --> 01:13:57.373
+David Kim: Lukas, that's one of the things we'll go through in detail later.
+
+443
+01:13:57.493 --> 01:14:12.917
+David Kim: For today I can tell you that Olga leads the group, and a specifics off how it's organised underneaths come after.
+
+444
+01:14:13.901 --> 01:14:16.104
+Lukas Braun: Okays. Fair enoughs.
+
+445
+01:14:16.435 --> 01:14:30.390
+Nora Schmidt: Will the weigh we plan work change? Like will frontends be part off the same as everybody else?
+
+446
+01:14:31.296 --> 01:14:42.927
+Olga Petrova: That's the idea, Nora. One planning rhythm for the groups with everyone's work visible to everyone.
+
+447
+01:14:43.047 --> 01:14:52.595
+Olga Petrova: How exactly it will look, we'll work out together over the first weeks.
+
+448
+01:14:53.352 --> 01:14:56.290
+Nora Schmidt: Good. I like that.
+
+449
+01:14:56.766 --> 01:15:08.517
+Sergei Volkov: What about the tools we use? Will he be forced too use one set for everything?
+
+450
+01:15:08.876 --> 01:15:10.960
+Olga Petrova: Not forced Sergei.
+
+451
+01:15:11.080 --> 01:15:26.383
+Olga Petrova: If two tools do the same job, we'll talk about which one makes sense, and you'll be part of that conversation.
+
+452
+01:15:26.503 --> 01:15:33.847
+Olga Petrova: I wouldn't change anything just for the sake of it.
+
+453
+01:15:34.568 --> 01:15:36.771
+Felix Wagner: Good to know.
+
+454
+01:15:38.025 --> 01:15:40.228
+Sergei Volkov: Fine. That's reassuring.
+
+455
+01:15:41.378 --> 01:15:50.926
+Elena Popova: Is the data engineering part affected are is it just platform and integrations.
+
+456
+01:15:52.379 --> 01:15:58.135
+David Kim: Elena, the announcement is about platform and integrations.
+
+457
+01:15:58.255 --> 01:16:17.350
+David Kim: The details of how other roles connect to the new group will come laters and I'll make sure we answers you properly rather than guess today.
+
+458
+01:16:18.846 --> 01:16:20.315
+Elena Popova: Understood. Thanks.
+
+459
+01:16:21.524 --> 01:16:31.072
+Priya Raman: And QA? Will I sit with a team or with the whole group?
+
+460
+01:16:31.796 --> 01:16:47.631
+Olga Petrova: I'd like you closes to the whole group, Priya as he set. But that's arranged is something we will talk through together.
+
+461
+01:16:47.751 --> 01:16:53.830
+Olga Petrova: I do not want to decide that without you.
+
+462
+01:16:54.629 --> 01:16:57.567
+Priya Raman: That works for me.
+
+463
+01:16:58.526 --> 01:17:04.401
+Felix Wagner: What about on-call? Will it get merged too?
+
+464
+01:17:05.607 --> 01:17:17.238
+Olga Petrova: That's something I want to look at together with you, Felix since you no it best.
+
+465
+01:17:17.358 --> 01:17:25.437
+Olga Petrova: My hope is a shared way, but the how comes later.
+
+466
+01:17:26.412 --> 01:17:31.553
+Felix Wagner: Okay I'll hold you to that conversation.
+
+467
+01:17:32.697 --> 01:17:34.166
+Olga Petrova: Please do.
+
+468
+01:17:35.289 --> 01:17:46.305
+Ivan Sokolov: Does a merge change the work in the customer-facing parts? Like, will
+
+469
+01:17:47.464 --> 01:17:53.024
+David Kim: customers notices anything? A goal is no Ivan.
+
+470
+01:17:53.144 --> 01:18:08.763
+David Kim: The idea is than the change is internal and what customers see should only get better over time because we work with
+
+471
+01:18:10.101 --> 01:18:10.836
+Ivan Sokolov: fewer Good.
+
+472
+01:18:12.124 --> 01:18:19.468
+Lukas Braun: Will there be any changes in how we do releases.
+
+473
+01:18:20.417 --> 01:18:27.642
+Olga Petrova: Probably over time yes, but not on the first day.
+
+474
+01:18:27.762 --> 01:18:40.127
+Olga Petrova: I'd won't us to look at what works on each side an takes the best of it.
+
+475
+01:18:40.247 --> 01:18:43.920
+Olga Petrova: Nothing will be switched overnight.
+
+476
+01:18:44.736 --> 01:18:52.081
+Lukas Braun: Good because I've scene overnight switches. They rarely well.
+
+477
+01:18:52.543 --> 01:18:56.215
+Olga Petrova: Nor have a enjoyed them.
+
+478
+01:18:56.807 --> 01:19:06.355
+Sergei Volkov: Another one from me. Will our separate team chats and channels just disappear?
+
+479
+01:19:06.922 --> 01:19:23.080
+David Kim: I'd expects that to settle naturally Sergei. People will talk where it makes sense. We won't force anything on the first
+
+480
+01:19:24.112 --> 01:19:24.846
+Nora Schmidt: day. Yeah.
+
+481
+01:19:25.350 --> 01:19:26.084
+Sergei Volkov: Good.
+
+482
+01:19:26.738 --> 01:19:32.614
+Elena Popova: Can I ask something a bit mores personal?
+
+483
+01:19:33.771 --> 01:19:35.240
+David Kim: Of courses.
+
+484
+01:19:35.914 --> 01:19:51.337
+Elena Popova: How should I explain this to peoples outside of who ask me? Is it some thing we talk about openly already?
+
+485
+01:19:52.485 --> 01:20:06.320
+David Kim: Fair question, Elena. For now treat what we said today as the picture you can share of people ask.
+
+486
+01:20:06.440 --> 01:20:20.394
+David Kim: If someone wants more then that, sent them to me or to Olga rather than filling the gaps yourself.
+
+487
+01:20:20.944 --> 01:20:23.881
+Elena Popova: Okay that is clear. Thanks.
+
+488
+01:20:24.718 --> 01:20:32.797
+Ivan Sokolov: An is the whole groups going to meet this regularly.
+
+489
+01:20:33.423 --> 01:20:36.241
+Olga Petrova: I'd like that, Ivan.
+
+490
+01:20:36.361 --> 01:20:50.195
+Olga Petrova: Not necessarily as long as today but a regular place where the whole group talks is something I want,
+
+491
+01:20:50.315 --> 01:20:57.660
+Olga Petrova: because that's how people get to know each other's work.
+
+492
+01:20:58.158 --> 01:20:58.893
+Ivan Sokolov: Nice.
+
+493
+01:21:00.096 --> 01:21:14.784
+Priya Raman: Will their be a chance to say what we'd change about the process? Not just ask, but actually feed back.
+
+494
+01:21:15.873 --> 01:21:23.098
+Olga Petrova: Yes Priya, and that's the part a care most about.
+
+495
+01:21:23.218 --> 01:21:40.110
+Olga Petrova: In the first stretchs I'll be asking everybodys what to keep and what to drop, and I expect real answers, even uncomfortable ones.
+
+496
+01:21:41.061 --> 01:21:41.795
+Elena Popova: Good.
+
+497
+01:21:42.604 --> 01:21:45.542
+Priya Raman: Then I'll prepare some.
+
+498
+01:21:46.616 --> 01:21:48.085
+Olga Petrova: Please do.
+
+499
+01:21:49.499 --> 01:21:55.374
+Nora Schmidt: What of I disagree with a decision later?
+
+500
+01:21:56.016 --> 01:22:04.969
+Olga Petrova: Then tells me, Nora. Directly, early and without worrying how it sounds.
+
+501
+01:22:05.089 --> 01:22:21.722
+Olga Petrova: A group that never disagrees is usually a group that stopped I'd rather hear it from you than learn it from silence.
+
+502
+01:22:22.572 --> 01:22:24.776
+Nora Schmidt: Thanks. That helps.
+
+503
+01:22:25.926 --> 01:22:33.271
+Lukas Braun: Is there anything we should start doing now to prepare?
+
+504
+01:22:34.592 --> 01:22:37.410
+David Kim: Honestly Luka, not much.
+
+505
+01:22:37.530 --> 01:22:51.364
+David Kim: Keep doing what you're doing, and talk to the people on the other sides more than you used to.
+
+506
+01:22:51.484 --> 01:23:03.236
+David Kim: The mores you know about each other's work before the change, the smoother it will be.
+
+507
+01:23:04.162 --> 01:23:04.896
+Lukas Braun: Fine.
+
+508
+01:23:06.256 --> 01:23:06.990
+Olga Petrova: Write.
+
+509
+01:23:07.541 --> 01:23:09.010
+Lukas Braun: Easy enough.
+
+510
+01:23:10.509 --> 01:23:21.526
+Sergei Volkov: I'd like to sit down with Lukas anyway. We could compares how we each test.
+
+511
+01:23:21.843 --> 01:23:24.781
+Lukas Braun: Sure, I would than.
+
+512
+01:23:25.756 --> 01:23:33.101
+Felix Wagner: Maybe I join. I no both ends of that story.
+
+513
+01:23:33.678 --> 01:23:35.147
+Sergei Volkov: Of course.
+
+514
+01:23:35.624 --> 01:23:44.437
+Olga Petrova: a love than. These is exact what I hoped wood start happening.
+
+515
+01:23:45.173 --> 01:23:59.862
+Ivan Sokolov: David, a slightly different question. Looking back at the year what are you proudests off in how the team worked?
+
+516
+01:24:01.159 --> 01:24:12.790
+David Kim: Oh, that's a nice one. I'd say it's that when things went wrongs, nobody hid it.
+
+517
+01:24:12.910 --> 01:24:25.276
+David Kim: The disk incident a delay with the migrations, people spoke up, and we dealt with it together.
+
+518
+01:24:25.396 --> 01:24:38.616
+David Kim: That kind of honesty is rare, and it's what I want too protect as we change the structure.
+
+519
+01:24:39.832 --> 01:24:57.459
+David Kim: It's easys to be open when everything's fine. The test is what happens when it isn't and this team passed it more than once.
+
+520
+01:24:58.560 --> 01:25:01.498
+Ivan Sokolov: Thank you. That's kind.
+
+521
+01:25:02.623 --> 01:25:18.781
+Olga Petrova: I wood say the same. I'd add that the quality of the output improved a lot, and it wasn't one person's
+
+522
+01:25:19.426 --> 01:25:21.630
+Felix Wagner: It never is.
+
+523
+01:25:22.987 --> 01:25:34.004
+Elena Popova: Chance we a bit of a celebrations for the year? Even something small.
+
+524
+01:25:34.758 --> 01:25:38.310
+David Kim: Ha. Elena, I hear ya.
+
+525
+01:25:38.430 --> 01:25:52.384
+David Kim: a cannot promise anything specific now, that I agree the year deserves some recognition and I'll think abouts how.
+
+526
+01:25:53.876 --> 01:25:56.814
+Elena Popova: That is all a ax.
+
+527
+01:25:58.103 --> 01:26:00.920
+Priya Raman: Last question from me.
+
+528
+01:26:01.040 --> 01:26:18.667
+Priya Raman: If we, as a team, were to give you one piece of advice four the new group what would you want it to be?
+
+529
+01:26:19.356 --> 01:26:33.191
+Olga Petrova: Oh that's a good one Priya. I'd ask you all to be patient with me, and with each other.
+
+530
+01:26:33.311 --> 01:26:45.062
+Olga Petrova: A merger always has a bumpy stretch, and it feels better when people assume good intention.
+
+531
+01:26:45.834 --> 01:26:58.520
+Olga Petrova: An and return I promise to listen. If something isn't working for you, I would rather know early.
+
+532
+01:26:58.640 --> 01:27:15.212
+Olga Petrova: I'd like the group to be something you actually enjoy part of and that onlys happens if a hear what you think.
+
+533
+01:27:16.069 --> 01:27:19.007
+Nora Schmidt: That's a fair deal.
+
+534
+01:27:20.439 --> 01:27:21.173
+Lukas Braun: Agreed.
+
+535
+01:27:22.498 --> 01:27:27.639
+David Kim: Anyone else? Any last questions? Speak now.
+
+536
+01:27:28.028 --> 01:27:30.231
+Sergei Volkov: Nothing from me.
+
+537
+01:27:31.484 --> 01:27:32.953
+Felix Wagner: I'm good.
+
+538
+01:27:33.575 --> 01:27:34.310
+Ivan Sokolov: Sames.
+
+539
+01:27:34.832 --> 01:27:39.239
+David Kim: Okay. Then let my wrap up.
+
+540
+01:27:40.433 --> 01:27:43.985
+David Kim: First of all thanks you.
+
+541
+01:27:44.105 --> 01:27:58.674
+David Kim: Thank you for the work this year for the honesty in this meeting and for the questions, which were thoughtful.
+
+542
+01:27:58.794 --> 01:28:14.097
+David Kim: a no to day brought a big piece of news an I'm glads we could talk it through together instead off leaving
+
+543
+01:28:14.217 --> 01:28:17.155
+David Kim: it as an email.
+
+544
+01:28:18.403 --> 01:28:30.034
+David Kim: To recap in a few words. The platform and integrations teams become one group under Olga.
+
+545
+01:28:30.154 --> 01:28:37.378
+David Kim: Your daily work doesn't flip over in a first day.
+
+546
+01:28:37.498 --> 01:28:47.661
+David Kim: The details come later, and I'll make sure you hear them from us directly.
+
+547
+01:28:47.781 --> 01:28:55.860
+David Kim: And you can always come to me or Olga with questions.
+
+548
+01:28:56.813 --> 01:29:06.976
+Olga Petrova: And from my side, thanks, everybody. I'm looking forward to this, I really am.
+
+549
+01:29:07.096 --> 01:29:18.113
+Olga Petrova: It's the strong team and I think a merged group is a lot of potential.
+
+550
+01:29:19.212 --> 01:29:22.150
+Ivan Sokolov: Thanks, Olga. Thank, David.
+
+551
+01:29:23.213 --> 01:29:29.823
+Elena Popova: Good session. Thank you for being open with us.
+
+552
+01:29:30.598 --> 01:29:45.287
+David Kim: You are welcomes Elena. An look, of anything occurs to ya after the call just message me. Don't sit on it.
+
+553
+01:29:45.781 --> 01:29:47.250
+Lukas Braun: Will to.
+
+554
+01:29:47.890 --> 01:29:51.562
+Priya Raman: Thanks everyone. See you around.
+
+555
+01:29:52.503 --> 01:29:58.379
+Nora Schmidt: Bye everybody. Enjoy the rests of the day.
+
+556
+01:29:58.870 --> 01:30:06.949
+Felix Wagner: Take care. Try to get home before it's pitchs dark, Elena.
+
+557
+01:30:07.413 --> 01:30:10.351
+Elena Popova: Ha I will try.
+
+558
+01:30:11.579 --> 01:30:13.048
+Sergei Volkov: Goodbye, all.
+
+559
+01:30:13.913 --> 01:30:14.648
+Ivan Sokolov: Bye.
+
+560
+01:30:15.419 --> 01:30:21.295
+David Kim: Have the good all. Bye for now.

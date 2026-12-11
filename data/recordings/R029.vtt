@@ -1,0 +1,449 @@
+WEBVTT
+
+dfdc4b27-c46d-461b-8d57-9f677be6adc2/27-0
+00:00:17.000 --> 00:00:55.636
+<v Hannah Klein>Hi everyone, thanks for joining the Harbor review. Can everybody hear me? Nora, I see you're on mute, or is that just me?</v>
+
+38d34ed6-542e-4204-a0c7-c9881bddefc0/23-0
+00:00:56.790 --> 00:01:16.948
+<v Nora Schmidt>Sorry, I was on mute. Hi all. Yes, I can hear you.</v>
+
+0586a416-9b7b-4cfe-b2ff-b6437907840f/13-0
+00:01:18.133 --> 00:01:26.532
+<v Ivan Sokolov>Hi. Hearing you fine here.</v>
+
+4b22eacc-e0ce-47ba-98e7-e527840c0ab1/22-0
+00:01:27.782 --> 00:01:36.182
+<v Priya Raman>Hi Hannah. Same, all good.</v>
+
+f3cf132f-4e57-4670-8ce1-d80937a26677/24-0
+00:01:36.698 --> 00:02:00.216
+<v Olga Petrova>Hi. Sorry, I'm a minute late with my coffee, but I'm here and ready.</v>
+
+dfdc4b27-c46d-461b-8d57-9f677be6adc2/28-0
+00:02:01.507 --> 00:02:24.905
+<v Hannah Klein>No worries, Olga. We haven't started. Okay, so the plan is the usual one.</v>
+
+dfdc4b27-c46d-461b-8d57-9f677be6adc2/28-1
+00:02:25.025 --> 00:02:55.142
+<v Hannah Klein>I want to look at what we finished this sprint, in order, so Nora shows the reports screen,</v>
+
+dfdc4b27-c46d-461b-8d57-9f677be6adc2/28-2
+00:02:55.262 --> 00:03:23.700
+<v Hannah Klein>then Priya tells us what testing found, then Ivan shows what he did on the export speed,</v>
+
+dfdc4b27-c46d-461b-8d57-9f677be6adc2/28-3
+00:03:23.820 --> 00:03:43.978
+<v Hannah Klein>and at the end Olga and I plan the next sprint together.</v>
+
+f3cf132f-4e57-4670-8ce1-d80937a26677/25-0
+00:03:44.502 --> 00:03:51.221
+<v Olga Petrova>Sounds good to me.</v>
+
+dfdc4b27-c46d-461b-8d57-9f677be6adc2/29-0
+00:03:51.874 --> 00:04:30.391
+<v Hannah Klein>Just to remind everyone, Harbor is our own project, the reports and exports service, and the first version is needed in the spring.</v>
+
+dfdc4b27-c46d-461b-8d57-9f677be6adc2/29-1
+00:04:30.511 --> 00:05:09.147
+<v Hannah Klein>So this review is also a check of how close we are. I'm not looking for perfect, I'm looking for an honest picture.</v>
+
+0586a416-9b7b-4cfe-b2ff-b6437907840f/14-0
+00:05:10.336 --> 00:05:18.735
+<v Ivan Sokolov>Understood. Honest picture it is.</v>
+
+f3cf132f-4e57-4670-8ce1-d80937a26677/26-0
+00:05:19.740 --> 00:05:39.898
+<v Olga Petrova>Fair enough. Better to say it now than to be surprised later.</v>
+
+dfdc4b27-c46d-461b-8d57-9f677be6adc2/30-0
+00:05:41.210 --> 00:06:06.408
+<v Hannah Klein>Exactly. That's the whole idea of this meeting, and nobody has to defend anything today.</v>
+
+dfdc4b27-c46d-461b-8d57-9f677be6adc2/31-0
+00:06:07.751 --> 00:06:21.189
+<v Hannah Klein>Nora, you're up. Can you share your screen?</v>
+
+38d34ed6-542e-4204-a0c7-c9881bddefc0/24-0
+00:06:22.588 --> 00:06:47.786
+<v Nora Schmidt>Sure. Let me just find the right window. Okay, can you see the reports screen?</v>
+
+dfdc4b27-c46d-461b-8d57-9f677be6adc2/32-0
+00:06:48.208 --> 00:06:54.927
+<v Hannah Klein>Yes, I see it.</v>
+
+f3cf132f-4e57-4670-8ce1-d80937a26677/27-0
+00:06:56.126 --> 00:07:14.605
+<v Olga Petrova>I see it too. It's a bit dark, maybe the brightness?</v>
+
+38d34ed6-542e-4204-a0c7-c9881bddefc0/25-0
+00:07:15.730 --> 00:07:45.967
+<v Nora Schmidt>Oh, that's the dark theme. Let me switch to the light one so it's easier on the call.</v>
+
+f3cf132f-4e57-4670-8ce1-d80937a26677/28-0
+00:07:46.985 --> 00:07:50.345
+<v Olga Petrova>Better, thanks.</v>
+
+38d34ed6-542e-4204-a0c7-c9881bddefc0/26-0
+00:07:51.839 --> 00:08:05.158
+<v Nora Schmidt>Okay. So this is the new reports screen.</v>
+
+38d34ed6-542e-4204-a0c7-c9881bddefc0/26-1
+00:08:05.278 --> 00:08:50.514
+<v Nora Schmidt>On the left you have the list of available reports, and when you select one, the main area shows a preview with the filters at the top.</v>
+
+38d34ed6-542e-4204-a0c7-c9881bddefc0/26-2
+00:08:50.634 --> 00:09:34.310
+<v Nora Schmidt>We rebuilt the filter bar this sprint, so it now stays visible while you scroll, which was a common complaint when people worked with long reports.</v>
+
+dfdc4b27-c46d-461b-8d57-9f677be6adc2/33-0
+00:09:35.045 --> 00:10:01.923
+<v Hannah Klein>That's a good change. Is the preview loading from real data, or still from sample data?</v>
+
+38d34ed6-542e-4204-a0c7-c9881bddefc0/27-0
+00:10:02.459 --> 00:10:35.936
+<v Nora Schmidt>Real data from the backend now. Ivan's endpoint is connected, so what you see is what a user would get.</v>
+
+38d34ed6-542e-4204-a0c7-c9881bddefc0/27-1
+00:10:36.056 --> 00:10:56.214
+<v Nora Schmidt>I'll show a bigger report so you can see how it behaves.</v>
+
+0586a416-9b7b-4cfe-b2ff-b6437907840f/15-0
+00:10:56.963 --> 00:11:25.520
+<v Ivan Sokolov>Yeah, that part is working on my side too. Let me know if the response looks odd.</v>
+
+38d34ed6-542e-4204-a0c7-c9881bddefc0/28-0
+00:11:26.354 --> 00:11:34.633
+<v Nora Schmidt>It looks right so far.</v>
+
+38d34ed6-542e-4204-a0c7-c9881bddefc0/28-1
+00:11:34.753 --> 00:12:21.789
+<v Nora Schmidt>You can also save a view, so if someone sets up filters in a certain way, they can come back to it later without doing it all again.</v>
+
+dfdc4b27-c46d-461b-8d57-9f677be6adc2/34-0
+00:12:22.887 --> 00:12:43.046
+<v Hannah Klein>Nice. And what about the empty state, when there's nothing to show?</v>
+
+38d34ed6-542e-4204-a0c7-c9881bddefc0/29-0
+00:12:43.611 --> 00:13:27.287
+<v Nora Schmidt>Yes, that's done too. It shows a short message and a hint on how to change the filters, so people don't think the screen is broken.</v>
+
+dfdc4b27-c46d-461b-8d57-9f677be6adc2/35-0
+00:13:28.504 --> 00:14:05.461
+<v Hannah Klein>Great, I like that. Is the saved view feature something users will find easily, or is it hidden somewhere in a menu?</v>
+
+38d34ed6-542e-4204-a0c7-c9881bddefc0/30-0
+00:14:06.042 --> 00:14:56.438
+<v Nora Schmidt>It sits right next to the filter bar, with a clear label, so I think people will notice it. We can watch how it goes once real users try it.</v>
+
+dfdc4b27-c46d-461b-8d57-9f677be6adc2/36-0
+00:14:57.907 --> 00:15:07.986
+<v Hannah Klein>Good. And anything that isn't finished?</v>
+
+38d34ed6-542e-4204-a0c7-c9881bddefc0/31-0
+00:15:09.157 --> 00:15:44.434
+<v Nora Schmidt>A few small visual things, mainly spacing on narrow windows, and the loading animation is still rough. Nothing that blocks anyone.</v>
+
+dfdc4b27-c46d-461b-8d57-9f677be6adc2/37-0
+00:15:44.865 --> 00:15:56.624
+<v Hannah Klein>Okay. That looks solid, Nora, thank you.</v>
+
+38d34ed6-542e-4204-a0c7-c9881bddefc0/32-0
+00:15:57.522 --> 00:15:59.202
+<v Nora Schmidt>Thanks.</v>
+
+dfdc4b27-c46d-461b-8d57-9f677be6adc2/38-0
+00:16:00.598 --> 00:16:22.436
+<v Hannah Klein>Priya, now we move to your side. What did testing find this sprint?</v>
+
+4b22eacc-e0ce-47ba-98e7-e527840c0ab1/23-0
+00:16:22.739 --> 00:17:09.655
+<v Priya Raman>Okay. So, as a general picture, I tested the main flows on the reports screen and the export screen, and the reports screen is in pretty good shape.</v>
+
+4b22eacc-e0ce-47ba-98e7-e527840c0ab1/23-1
+00:17:09.775 --> 00:17:46.732
+<v Priya Raman>The export screen is where most of the problems are. We found eleven bugs in the export screen, three of them blockers.</v>
+
+dfdc4b27-c46d-461b-8d57-9f677be6adc2/39-0
+00:17:47.507 --> 00:18:14.385
+<v Hannah Klein>Okay, that's quite a few. Can you say what the blockers are about, in general terms?</v>
+
+4b22eacc-e0ce-47ba-98e7-e527840c0ab1/24-0
+00:18:14.997 --> 00:18:43.435
+<v Priya Raman>Sure. They are the kind of problems that stop a user from finishing an export at all.</v>
+
+4b22eacc-e0ce-47ba-98e7-e527840c0ab1/24-1
+00:18:43.555 --> 00:19:13.672
+<v Priya Raman>For example, an export that starts but never completes, or a download that gives you an empty file.</v>
+
+4b22eacc-e0ce-47ba-98e7-e527840c0ab1/24-2
+00:19:13.792 --> 00:19:45.709
+<v Priya Raman>I've written each one up with steps to reproduce, so it's easy for the developers to pick them up.</v>
+
+f3cf132f-4e57-4670-8ce1-d80937a26677/29-0
+00:19:46.977 --> 00:20:03.775
+<v Olga Petrova>Are they connected to each other, or three separate causes?</v>
+
+4b22eacc-e0ce-47ba-98e7-e527840c0ab1/25-0
+00:20:04.995 --> 00:20:55.270
+<v Priya Raman>Hard to say yet, to be honest. I can see the symptoms from the outside, but I don't see what's happening inside, so it could be one cause or several.</v>
+
+4b22eacc-e0ce-47ba-98e7-e527840c0ab1/25-1
+00:20:55.390 --> 00:21:34.027
+<v Priya Raman>Some look like they might share a cause, but I don't want to guess. Ivan will know better after looking at the logs.</v>
+
+0586a416-9b7b-4cfe-b2ff-b6437907840f/16-0
+00:21:35.021 --> 00:21:48.339
+<v Ivan Sokolov>Yeah, I saw a couple of them already.</v>
+
+0586a416-9b7b-4cfe-b2ff-b6437907840f/16-1
+00:21:48.459 --> 00:22:33.815
+<v Ivan Sokolov>At least one of them looks like it comes from how I handle large exports, so that could be related to what I'm going to show anyway.</v>
+
+dfdc4b27-c46d-461b-8d57-9f677be6adc2/40-0
+00:22:34.154 --> 00:22:49.273
+<v Hannah Klein>And the other bugs, the ones that aren't blockers?</v>
+
+4b22eacc-e0ce-47ba-98e7-e527840c0ab1/26-0
+00:22:49.615 --> 00:23:33.291
+<v Priya Raman>Mostly smaller things. Wrong labels, a filter that doesn't reset, a date display that depends on the user's settings. Annoying, but people can work around them.</v>
+
+dfdc4b27-c46d-461b-8d57-9f677be6adc2/41-0
+00:23:33.764 --> 00:23:53.923
+<v Hannah Klein>Okay. Priya, how confident are you that the reports screen is clean?</v>
+
+4b22eacc-e0ce-47ba-98e7-e527840c0ab1/27-0
+00:23:54.434 --> 00:24:33.070
+<v Priya Raman>Fairly confident for the main flows. I'd like another round of testing after the changes, but I don't see any surprises waiting there.</v>
+
+dfdc4b27-c46d-461b-8d57-9f677be6adc2/42-0
+00:24:33.535 --> 00:24:40.254
+<v Hannah Klein>Good. Thanks, that's clear.</v>
+
+f3cf132f-4e57-4670-8ce1-d80937a26677/30-0
+00:24:40.877 --> 00:25:22.873
+<v Olga Petrova>Priya, I'd like to see the blockers first thing in the next sprint, so please make sure they have the right priority in the tracker.</v>
+
+4b22eacc-e0ce-47ba-98e7-e527840c0ab1/28-0
+00:25:24.054 --> 00:25:40.852
+<v Priya Raman>Already done. They are at the top of the list.</v>
+
+f3cf132f-4e57-4670-8ce1-d80937a26677/31-0
+00:25:41.993 --> 00:25:43.673
+<v Olga Petrova>Perfect.</v>
+
+dfdc4b27-c46d-461b-8d57-9f677be6adc2/43-0
+00:25:44.323 --> 00:26:16.120
+<v Hannah Klein>Thanks, Priya, that's a very useful summary. Let's keep it in mind for the plan. Ivan, over to you.</v>
+
+dfdc4b27-c46d-461b-8d57-9f677be6adc2/43-1
+00:26:16.240 --> 00:26:29.678
+<v Hannah Klein>You said you had something on export speed?</v>
+
+0586a416-9b7b-4cfe-b2ff-b6437907840f/17-0
+00:26:30.594 --> 00:26:52.432
+<v Ivan Sokolov>Yes. Let me share. Okay, can you see my terminal and the browser?</v>
+
+dfdc4b27-c46d-461b-8d57-9f677be6adc2/44-0
+00:26:53.365 --> 00:26:56.725
+<v Hannah Klein>Yes, both.</v>
+
+0586a416-9b7b-4cfe-b2ff-b6437907840f/18-0
+00:26:57.421 --> 00:27:20.819
+<v Ivan Sokolov>Good. So what I worked on this sprint was the speed of the export.</v>
+
+0586a416-9b7b-4cfe-b2ff-b6437907840f/18-1
+00:27:20.939 --> 00:27:47.696
+<v Ivan Sokolov>Before, when someone exported a big report, they had to wait for quite a long time,</v>
+
+0586a416-9b7b-4cfe-b2ff-b6437907840f/18-2
+00:27:47.816 --> 00:28:06.175
+<v Ivan Sokolov>and the page just sat there, which people obviously didn't like.</v>
+
+0586a416-9b7b-4cfe-b2ff-b6437907840f/18-3
+00:28:06.295 --> 00:28:38.092
+<v Ivan Sokolov>I changed how the data is read and written, so it's processed in parts and not all at once,</v>
+
+0586a416-9b7b-4cfe-b2ff-b6437907840f/18-4
+00:28:38.212 --> 00:28:51.651
+<v Ivan Sokolov>and the result starts being produced much earlier.</v>
+
+dfdc4b27-c46d-461b-8d57-9f677be6adc2/45-0
+00:28:53.009 --> 00:29:11.487
+<v Hannah Klein>Without going into numbers, how does it feel compared to before?</v>
+
+0586a416-9b7b-4cfe-b2ff-b6437907840f/19-0
+00:29:12.498 --> 00:29:51.134
+<v Ivan Sokolov>Noticeably faster. It's not a small improvement, you feel it right away. I'll run the same export now so you can see it.</v>
+
+0586a416-9b7b-4cfe-b2ff-b6437907840f/20-0
+00:29:51.639 --> 00:30:23.556
+<v Ivan Sokolov>Okay, it's running. See, the progress already moves, and before it would have stayed empty for a long time.</v>
+
+38d34ed6-542e-4204-a0c7-c9881bddefc0/33-0
+00:30:24.041 --> 00:30:49.239
+<v Nora Schmidt>Oh, that's a big difference. I remember how slow it was last time I tried.</v>
+
+0586a416-9b7b-4cfe-b2ff-b6437907840f/21-0
+00:30:49.811 --> 00:31:24.968
+<v Ivan Sokolov>Yeah. And memory usage is lower as well, so the server doesn't struggle when several people export at the same time.</v>
+
+0586a416-9b7b-4cfe-b2ff-b6437907840f/21-1
+00:31:25.088 --> 00:32:10.443
+<v Ivan Sokolov>That was the other thing that worried me, because on a busy day one big export used to slow down everybody else, and now it's much calmer.</v>
+
+f3cf132f-4e57-4670-8ce1-d80937a26677/32-0
+00:32:11.276 --> 00:32:26.394
+<v Olga Petrova>That matters a lot for the real use. Good.</v>
+
+f3cf132f-4e57-4670-8ce1-d80937a26677/33-0
+00:32:27.553 --> 00:32:40.991
+<v Olga Petrova>Does this change affect the blockers Priya found?</v>
+
+0586a416-9b7b-4cfe-b2ff-b6437907840f/22-0
+00:32:41.921 --> 00:33:25.477
+<v Ivan Sokolov>Partly. I think it should fix one of them, the export that never completes, because that was linked to the old way of handling big files.</v>
+
+0586a416-9b7b-4cfe-b2ff-b6437907840f/22-1
+00:33:25.597 --> 00:33:37.356
+<v Ivan Sokolov>For the others I need to check.</v>
+
+f3cf132f-4e57-4670-8ce1-d80937a26677/34-0
+00:33:38.613 --> 00:33:45.332
+<v Olga Petrova>Okay. Good to know.</v>
+
+dfdc4b27-c46d-461b-8d57-9f677be6adc2/46-0
+00:33:46.684 --> 00:33:55.083
+<v Hannah Klein>Ivan, that's really nice progress.</v>
+
+0586a416-9b7b-4cfe-b2ff-b6437907840f/23-0
+00:33:56.070 --> 00:33:57.750
+<v Ivan Sokolov>Thanks.</v>
+
+38d34ed6-542e-4204-a0c7-c9881bddefc0/34-0
+00:33:59.193 --> 00:34:04.232
+<v Nora Schmidt>Yes, great job.</v>
+
+0586a416-9b7b-4cfe-b2ff-b6437907840f/24-0
+00:34:04.865 --> 00:34:08.225
+<v Ivan Sokolov>Thank you.</v>
+
+dfdc4b27-c46d-461b-8d57-9f677be6adc2/47-0
+00:34:09.717 --> 00:34:21.356
+<v Hannah Klein>Okay, let me summarize what I heard.</v>
+
+dfdc4b27-c46d-461b-8d57-9f677be6adc2/47-1
+00:34:21.476 --> 00:34:59.992
+<v Hannah Klein>The reports screen is almost ready, the export screen has problems that we have to fix, and the export is much faster now.</v>
+
+dfdc4b27-c46d-461b-8d57-9f677be6adc2/47-2
+00:35:00.112 --> 00:35:25.310
+<v Hannah Klein>Olga, I'd like to plan the next sprint with you now. What do you think?</v>
+
+f3cf132f-4e57-4670-8ce1-d80937a26677/35-0
+00:35:26.131 --> 00:35:47.849
+<v Olga Petrova>Yes. My view is that the next sprint should be mostly about stability.</v>
+
+f3cf132f-4e57-4670-8ce1-d80937a26677/35-1
+00:35:47.969 --> 00:36:29.846
+<v Olga Petrova>We shouldn't add new features until the blockers are closed, because the first version needs to be reliable more than it needs to be rich.</v>
+
+f3cf132f-4e57-4670-8ce1-d80937a26677/35-2
+00:36:29.966 --> 00:37:08.602
+<v Olga Petrova>So the blockers go first, then the smaller bugs, and then whatever time is left goes to the polishing on the reports screen.</v>
+
+dfdc4b27-c46d-461b-8d57-9f677be6adc2/48-0
+00:37:09.898 --> 00:37:21.657
+<v Hannah Klein>I agree. Does that work for everyone?</v>
+
+38d34ed6-542e-4204-a0c7-c9881bddefc0/35-0
+00:37:22.661 --> 00:37:52.899
+<v Nora Schmidt>Works for me. I'll finish the visual details and help with the export screen on the frontend side.</v>
+
+0586a416-9b7b-4cfe-b2ff-b6437907840f/25-0
+00:37:53.927 --> 00:38:32.563
+<v Ivan Sokolov>And I'll take the blockers on the backend side. I'd like to start with the one I think is linked to my change.</v>
+
+4b22eacc-e0ce-47ba-98e7-e527840c0ab1/29-0
+00:38:33.539 --> 00:39:03.656
+<v Priya Raman>I'll retest each fix as soon as it's ready, so we don't pile everything up at the end.</v>
+
+4b22eacc-e0ce-47ba-98e7-e527840c0ab1/29-1
+00:39:03.776 --> 00:39:39.053
+<v Priya Raman>That way if a fix breaks something else, we see it the same day and the developer still remembers the context.</v>
+
+f3cf132f-4e57-4670-8ce1-d80937a26677/36-0
+00:39:39.756 --> 00:40:03.154
+<v Olga Petrova>That's what I'd like, a steady flow instead of a rush at the end.</v>
+
+f3cf132f-4e57-4670-8ce1-d80937a26677/36-1
+00:40:03.274 --> 00:40:36.871
+<v Olga Petrova>Nora, Ivan, if you need to coordinate on the export screen, do it directly and don't wait for the stand-up.</v>
+
+38d34ed6-542e-4204-a0c7-c9881bddefc0/36-0
+00:40:37.938 --> 00:40:39.617
+<v Nora Schmidt>Okay.</v>
+
+0586a416-9b7b-4cfe-b2ff-b6437907840f/26-0
+00:40:40.147 --> 00:40:41.827
+<v Ivan Sokolov>Sure.</v>
+
+dfdc4b27-c46d-461b-8d57-9f677be6adc2/49-0
+00:40:42.284 --> 00:41:09.162
+<v Hannah Klein>Great. Is there something that might get in our way? Any dependencies I should know about?</v>
+
+f3cf132f-4e57-4670-8ce1-d80937a26677/37-0
+00:41:10.290 --> 00:41:32.128
+<v Olga Petrova>Not that I see. If something comes up I'll tell you right away.</v>
+
+dfdc4b27-c46d-461b-8d57-9f677be6adc2/50-0
+00:41:33.136 --> 00:42:11.773
+<v Hannah Klein>Thanks. I ask because last time a small dependency surprised us in the middle of the sprint, and I'd like to avoid that.</v>
+
+f3cf132f-4e57-4670-8ce1-d80937a26677/38-0
+00:42:12.938 --> 00:42:21.338
+<v Olga Petrova>Understood. I remember that one.</v>
+
+dfdc4b27-c46d-461b-8d57-9f677be6adc2/51-0
+00:42:22.752 --> 00:42:49.629
+<v Hannah Klein>Good. Then I'll update the board after this call so the plan is visible to everyone.</v>
+
+4b22eacc-e0ce-47ba-98e7-e527840c0ab1/30-0
+00:42:50.689 --> 00:42:54.048
+<v Priya Raman>Thanks, Hannah.</v>
+
+dfdc4b27-c46d-461b-8d57-9f677be6adc2/52-0
+00:42:55.028 --> 00:43:03.427
+<v Hannah Klein>Does anyone have anything else?</v>
+
+38d34ed6-542e-4204-a0c7-c9881bddefc0/37-0
+00:43:04.091 --> 00:43:42.728
+<v Nora Schmidt>Just a small thing. Can we agree on the test data? Sometimes I see something odd on my side that Priya doesn't see.</v>
+
+4b22eacc-e0ce-47ba-98e7-e527840c0ab1/31-0
+00:43:43.592 --> 00:44:12.149
+<v Priya Raman>Yes, that happens because my test environment has different settings. Let's align on it after the meeting.</v>
+
+38d34ed6-542e-4204-a0c7-c9881bddefc0/38-0
+00:44:12.488 --> 00:44:15.847
+<v Nora Schmidt>Great, thanks.</v>
+
+dfdc4b27-c46d-461b-8d57-9f677be6adc2/53-0
+00:44:17.028 --> 00:44:45.585
+<v Hannah Klein>Okay, then I think we're done. Thanks, all, good sprint. Have a nice rest of the day.</v>
+
+f3cf132f-4e57-4670-8ce1-d80937a26677/39-0
+00:44:45.895 --> 00:44:52.614
+<v Olga Petrova>Thanks, Hannah. Bye everyone.</v>
+
+0586a416-9b7b-4cfe-b2ff-b6437907840f/27-0
+00:44:53.190 --> 00:44:54.870
+<v Ivan Sokolov>Bye.</v>
+
+38d34ed6-542e-4204-a0c7-c9881bddefc0/39-0
+00:44:55.680 --> 00:44:59.039
+<v Nora Schmidt>Bye all.</v>
+
+4b22eacc-e0ce-47ba-98e7-e527840c0ab1/32-0
+00:44:59.807 --> 00:45:01.487
+<v Priya Raman>Bye.</v>

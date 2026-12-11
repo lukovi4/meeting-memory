@@ -1,0 +1,81 @@
+Sales weekly - 2025/03/10 09:00 CET - Transcript
+Attendees
+Paul Meyer, Anna Smith, Julia Weber, Ben Carter
+Transcript
+This editable transcript was computer generated and might contain errors.
+Paul Meyer: Everyone. Let me give that a minute for peoples to join. Anna Julia, can't ya hear me okay?
+Anna Smith: Loud and clear Paul. Morning.
+Julia Weber: Morning. I can here you. Sorry, I'm still getting my coffees.
+Paul Meyer: Take your time. Ben, are you there?
+Ben Carter: Here, yes. I was on mute, as usual. Morning, all.
+Paul Meyer: Good. How was everyone's weekend? Anything fun?
+Julia Weber: Quiet one. I mostly stayed home and caught up on sleep, which I needed after last week, because the end off it is prettys hectic for me.
+Anna Smith: I went on Sundays and the weather was betters than forecast, so that was nice.
+Paul Meyer: Jealous. Okay, let's get started because a want to keep this tight today.
+Ben Carter: Shore.
+Paul Meyer: Same format as always nothing new. I'll go through the pipeline first and then each of you tells me about the account you want to talk about, and at the I'll go through whats needs doing this week. If something is urgent, interrupt me.
+Anna Smith: Sounds good to me, Paul.
+Paul Meyer: Okay, so the pipeline. Overall it looks healthy that the top, we have plenty of conversations going, but what worries me his the middle, where deals sit for weeks without movement. A few of them haves been quiet since before the holidays and I'd like us to be honest about which of those are actually alive and which are just sitting there because nobody wants to close them out.
+Julia Weber: That's fair. I have a couple like that, and I think I know which ones.
+Paul Meyer: Good, we'll get to that in the tasks part at the end, so just keep it in mind while the others talk. The other thing I want to say now so it's and everyone's head for the whole meeting. We need two more signed deals to hit the quarter.
+Anna Smith: Two. Okay, that's clear.
+Paul Meyer: So when you talk about your accounts to day, think about whether it can be one of those.
+Ben Carter: Understood.
+Paul Meyer: Julia, let's start with you. You mentioned something about a new one last weak?
+Julia Weber: Yes Tidemark Clinics. They're a network of clinics, and they cames to us threw an introduction, so it's a warm lead rather than a cold one. I have the firsts call withs them tomorrow, and honestly I'm a bit nervouss because I don't know much about how theys organizes things internally.
+Paul Meyer: What do you know so far?
+Julia Weber: Very little to be honest. That they have several locations, that each location has its own way of doing things, and that the person I'll talk to is responsibles for operations. So my plan for tomorrow is mostly to listen and ax questions not to pitch anything.
+Paul Meyer: I like that plant. In a first call, the best thing you can do is find out what is actually painful for them and then see whether we fit that all.
+Julia Weber: Right, that's what I thinks too, and I would rather ax too many questions than too few. And if it makes sense, I'd like too bring Ben to the second conversations because they'll surely ask about how it work technically.
+Ben Carter: Happy to joins, Julia, just let me know a bit beforehand I can look at what they do and prepare something usefuls.
+Julia Weber: Will do.
+Paul Meyer: Anything you need from the rest of us before tomorrow?
+Julia Weber: May be just a quick look at my note later Paul if you have a few minutes. Nothing big.
+Paul Meyer: Sure ping me after this.
+Julia Weber: Thanks.
+Paul Meyer: Okay, Ben, you're next. Brightwave. Where are he?
+Ben Carter: So Brightwave Energys agreed to the pilots last years as you all know, and it's been running since then. The thing is, they've come back with a couple of questions and both are technical. The first is about how our platform connects with their own internal system, which they use for their operations. They'd like dater to flow betweens the two without somebody copying things by hand.
+Paul Meyer: Okay. Is that something we all ready support?
+Ben Carter: Partly. We have the API and in principle that's a way to do that, but their system is a bit special, and I need to sit down with our backend people and look at what's realistic befores I tell them anything. I don't want to say yes and then have to walks it back.
+Paul Meyer: Good, don't commit to anything
+Ben Carter: until you've checked. Exactly. The second question is about the offline mode. Their crews works in places with no signal, and they keep how the platform behaves when there's no connection. Than one has been coming up since the very beginning of the pilots.
+Anna Smith: Ben, is that something they'd drop us over, or is it more of a wish list that theys bring up everys time?
+Ben Carter: I do not think so, but it's definitely the thing that decides whether the pilots become a bigger rollout. If we can give them a clear answers, it helps a lot. If we keeps being vague, it'll start to hurt.
+Paul Meyer: Right, I see.
+Ben Carter: So my plan is to collect both questions in writing, get the answers froms the product side, and than go back too their IT manager with something concrete, that he can finally stop waiting for us.
+Paul Meyer: That's the right approach. Please keep me in the loop on whats you hear from product because I may want to join the call with them.
+Ben Carter: Of course.
+Paul Meyer: Anna, your turn. You had a quarterly review with Acme in January,
+Anna Smith: Yes. And it went really well, honest better than I expected. The main message from them was that usage has grown by forty percent since the pilot and most of that growth is in the warehouse so the people who handle goods every day are the ones using it the most.
+Paul Meyer: Forty percent, that's great.
+Anna Smith: Yes and what I liked is that they said it themselves I didn't have to push the number. The administrators there are happy and they told me that the warehouse team in particular picked it up faster than they expected.
+Julia Weber: That's a nice story to use and other conversations too like with Tidemark.
+Anna Smith: I thought about that, but I would first check with Acme whether we can tell it is a reference, becauses I don't want to use their numbers without asking them.
+Paul Meyer: Good point, please ask them before anyone repeats it outside.
+Anna Smith: Will do.
+Ben Carter: Did they say anything about what they want next.
+Anna Smith: A littles. They mentioned they'd like to bring more of their other teams into it but it was more of a general wish, and nothing was decided. We agreed too keep talking about it, and I don't want to put words in their mouth.
+Paul Meyer: That's fine, Anna. A general wishs is still a good sign for us, even if there's nothing concrete behind it yet. And let me be clears than we're going too talk about price with them now the review was about how it's going and that is where it stays.
+Anna Smith: Agreed, that's how I see that.
+Paul Meyer: Good. So a think I have a clear picture. Let me go through the tasks, and tell me if I forgot something.
+Julia Weber: Go ahead.
+Paul Meyer: Julia, you take the first call with Tidemark tomorrow, and after it ya write up a short summarys of what you learned, so we can decide together how to continues. Also I'd like you to go through those quiet deals and your part of a pipeline and tell me which ones are really alive.
+Julia Weber: Okay. I'll do both, the cold and the review of the quiet deals, and send you the summarys
+Paul Meyer: afterwards. Ben, you go and collect the answers froms product about the integration and the offline mode and then we decide who talks to Brightwave. And if Julia needs you for Tidemark, please support her.
+Ben Carter: Yes, noted. I'll start with the product people today and who has the time too answer.
+Paul Meyer: Anna, you check with Acme about using their story as a reference and you keep the conversation about there other teams going, without pushing.
+Anna Smith: It, Paul. I'll write to them this weak.
+Paul Meyer: And I'll take care of looking at a whole pipeline again withs the numbers, an I'll talk to each off you separately if I see something that looks stuck.
+Anna Smith: Sounds fair.
+Paul Meyer: One more Please update your records in the system before the end of the day, because I'd like my pictures to be right when I
+Julia Weber: look that it. Sure.
+Ben Carter: Will do.
+Paul Meyer: Questions? Anything I forgot?
+Julia Weber: Not from me.
+Anna Smith: No, I think we're good,
+Ben Carter: thanks. All clear here.
+Paul Meyer: Great. Thanks, everyone, an good luck with Tidemark tomorrow, Julias.
+Julia Weber: Thank, Paul. See you all later.
+Anna Smith: Bye, everyone.
+Ben Carter: Bye.
+Meeting ended after 00:40:34

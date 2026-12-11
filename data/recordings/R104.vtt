@@ -1,0 +1,225 @@
+WEBVTT
+
+6fc0f0ea-e317-4496-9e16-45da740780ad/4-0
+00:00:12.000 --> 00:00:30.654
+<v Maria Lopez>Hi Marta, it's Maria from Lumen. Can you hear me okay?</v>
+
+1b8daacb-ec25-4d4b-bf3c-f17ea205aad0/24-0
+00:00:31.734 --> 00:01:00.563
+<v Marta Kowalski>Hi Maria. Yes, I can hear you. Sorry, give me one second, I'm just closing the door.</v>
+
+6fc0f0ea-e317-4496-9e16-45da740780ad/5-0
+00:01:01.233 --> 00:01:09.712
+<v Maria Lopez>Of course, take your time.</v>
+
+1b8daacb-ec25-4d4b-bf3c-f17ea205aad0/25-0
+00:01:10.485 --> 00:01:47.793
+<v Marta Kowalski>Okay, done. My flat is not very soundproof, and the neighbours just got a new dog who has a lot of opinions.</v>
+
+6fc0f0ea-e317-4496-9e16-45da740780ad/6-0
+00:01:48.934 --> 00:02:14.372
+<v Maria Lopez>Oh no. Well, if he starts barking, I promise I won't hold it against you.</v>
+
+1b8daacb-ec25-4d4b-bf3c-f17ea205aad0/26-0
+00:02:15.010 --> 00:02:25.185
+<v Marta Kowalski>Thank you. Fingers crossed he's asleep.</v>
+
+6fc0f0ea-e317-4496-9e16-45da740780ad/7-0
+00:02:26.561 --> 00:03:12.349
+<v Maria Lopez>So, thanks for making time for this, especially at the end of the day. I know it's not always easy to fit these calls in around work.</v>
+
+1b8daacb-ec25-4d4b-bf3c-f17ea205aad0/27-0
+00:03:13.058 --> 00:03:30.017
+<v Marta Kowalski>No, it's fine. This time actually works well for me.</v>
+
+6fc0f0ea-e317-4496-9e16-45da740780ad/8-0
+00:03:30.609 --> 00:03:52.535
+<v Maria Lopez>Great. So, here's how I'd like to use our time, if that's okay.</v>
+
+6fc0f0ea-e317-4496-9e16-45da740780ad/8-1
+00:03:52.655 --> 00:04:45.106
+<v Maria Lopez>I'll tell you a bit about the role and about Lumen, then I'd love to hear from you what you're looking for, and at the end we'll talk about next steps.</v>
+
+6fc0f0ea-e317-4496-9e16-45da740780ad/8-2
+00:04:45.226 --> 00:05:14.056
+<v Maria Lopez>It's an informal first conversation, so no trick questions and nothing technical today. Does that sound alright?</v>
+
+1b8daacb-ec25-4d4b-bf3c-f17ea205aad0/28-0
+00:05:15.179 --> 00:05:18.571
+<v Marta Kowalski>Sounds good.</v>
+
+6fc0f0ea-e317-4496-9e16-45da740780ad/9-0
+00:05:20.009 --> 00:06:12.460
+<v Maria Lopez>Okay. So, the role is Senior Backend Engineer. Lumen is a cloud platform for working teams, so things like seats and administrators, user groups, reports and exports, an API, single sign-on.</v>
+
+6fc0f0ea-e317-4496-9e16-45da740780ad/9-1
+00:06:12.580 --> 00:06:32.810
+<v Maria Lopez>The backend engineers build and run the services behind all of that.</v>
+
+6fc0f0ea-e317-4496-9e16-45da740780ad/9-2
+00:06:32.930 --> 00:07:22.110
+<v Maria Lopez>As a senior, you'd be working on the core services, designing things rather than just picking up tickets, and helping the team make good technical decisions along the way.</v>
+
+1b8daacb-ec25-4d4b-bf3c-f17ea205aad0/29-0
+00:07:22.803 --> 00:07:49.936
+<v Marta Kowalski>Okay. And the reports and exports part, is that a big piece of the backend work?</v>
+
+6fc0f0ea-e317-4496-9e16-45da740780ad/10-0
+00:07:51.321 --> 00:08:43.892
+<v Maria Lopez>It's one of the important areas, yes. But to be honest, any of our engineers would explain that much better than I can. From me you'd only get the recruiter version.</v>
+
+1b8daacb-ec25-4d4b-bf3c-f17ea205aad0/30-0
+00:08:44.663 --> 00:08:59.926
+<v Marta Kowalski>Fair enough. The recruiter version is fine for today.</v>
+
+6fc0f0ea-e317-4496-9e16-45da740780ad/11-0
+00:09:01.279 --> 00:09:33.500
+<v Maria Lopez>Good. And what about you? I'd really like to hear what made you open to a conversation right now.</v>
+
+1b8daacb-ec25-4d4b-bf3c-f17ea205aad0/31-0
+00:09:34.731 --> 00:10:18.703
+<v Marta Kowalski>Sure. I'll be honest, I'm not running away from anything. I'm happy at Globex, but I want to work on a product with more backend scale.</v>
+
+1b8daacb-ec25-4d4b-bf3c-f17ea205aad0/31-1
+00:10:18.823 --> 00:10:57.708
+<v Marta Kowalski>In my current role the backend side is solid, and I've learned a lot there, but it's not where the hardest problems are.</v>
+
+1b8daacb-ec25-4d4b-bf3c-f17ea205aad0/31-2
+00:10:57.828 --> 00:11:50.399
+<v Marta Kowalski>I'd like to work on something where the backend really has to carry a lot, where the difficult questions are about load and reliability, not only about adding the next feature.</v>
+
+6fc0f0ea-e317-4496-9e16-45da740780ad/12-0
+00:11:51.608 --> 00:12:22.134
+<v Maria Lopez>That's really clear, thank you. When you say backend scale, you mean volume, load, that kind of thing?</v>
+
+1b8daacb-ec25-4d4b-bf3c-f17ea205aad0/32-0
+00:12:22.968 --> 00:12:51.797
+<v Marta Kowalski>Yes, exactly. Lots of users, lots of data, systems that break in interesting ways when they grow.</v>
+
+6fc0f0ea-e317-4496-9e16-45da740780ad/13-0
+00:12:52.571 --> 00:13:04.442
+<v Maria Lopez>"Break in interesting ways." I like that.</v>
+
+1b8daacb-ec25-4d4b-bf3c-f17ea205aad0/33-0
+00:13:05.585 --> 00:13:12.369
+<v Marta Kowalski>It's the honest version.</v>
+
+6fc0f0ea-e317-4496-9e16-45da740780ad/14-0
+00:13:13.672 --> 00:13:47.589
+<v Maria Lopez>And is it mostly the technical side that draws you, or also the people who work on problems like that?</v>
+
+1b8daacb-ec25-4d4b-bf3c-f17ea205aad0/34-0
+00:13:48.935 --> 00:14:43.082
+<v Marta Kowalski>Both, really, but mostly the technical side. Working at that kind of scale usually means working with people who have already been through it, who have seen things break and fixed them.</v>
+
+1b8daacb-ec25-4d4b-bf3c-f17ea205aad0/34-1
+00:14:43.202 --> 00:15:05.248
+<v Marta Kowalski>That's how you learn the fastest, so for me the two go together.</v>
+
+6fc0f0ea-e317-4496-9e16-45da740780ad/15-0
+00:15:06.030 --> 00:15:22.988
+<v Maria Lopez>That makes sense. Okay, can I ask a practical question?</v>
+
+1b8daacb-ec25-4d4b-bf3c-f17ea205aad0/35-0
+00:15:24.008 --> 00:15:27.400
+<v Marta Kowalski>Of course.</v>
+
+6fc0f0ea-e317-4496-9e16-45da740780ad/16-0
+00:15:28.444 --> 00:16:19.320
+<v Maria Lopez>If this went well, when could you realistically start? No pressure at all, I'm just trying to understand the picture, so we don't plan something that doesn't fit your situation.</v>
+
+1b8daacb-ec25-4d4b-bf3c-f17ea205aad0/36-0
+00:16:20.198 --> 00:16:52.299
+<v Marta Kowalski>Not immediately. I'd have to give notice, and I'd also want to hand over what I'm working on properly.</v>
+
+1b8daacb-ec25-4d4b-bf3c-f17ea205aad0/36-1
+00:16:52.419 --> 00:17:27.912
+<v Marta Kowalski>I really don't like leaving people with half-finished work, I've been on the receiving end of that and it's not fun.</v>
+
+1b8daacb-ec25-4d4b-bf3c-f17ea205aad0/36-2
+00:17:28.032 --> 00:18:05.341
+<v Marta Kowalski>So, not right away, but not something far in the future either. I'd say it depends mostly on how the process goes.</v>
+
+6fc0f0ea-e317-4496-9e16-45da740780ad/17-0
+00:18:05.826 --> 00:18:14.306
+<v Maria Lopez>That's completely reasonable. Thank you.</v>
+
+1b8daacb-ec25-4d4b-bf3c-f17ea205aad0/37-0
+00:18:15.691 --> 00:18:36.041
+<v Marta Kowalski>And there's one more thing, and it's actually quite important for me.</v>
+
+6fc0f0ea-e317-4496-9e16-45da740780ad/18-0
+00:18:37.436 --> 00:18:42.524
+<v Maria Lopez>Sure, go ahead.</v>
+
+1b8daacb-ec25-4d4b-bf3c-f17ea205aad0/38-0
+00:18:43.777 --> 00:19:29.445
+<v Marta Kowalski>Please don't let anyone at Globex know we're talking. Nobody there knows that I'm looking, and I'd like to keep it that way until there's something real.</v>
+
+1b8daacb-ec25-4d4b-bf3c-f17ea205aad0/38-1
+00:19:29.565 --> 00:20:06.873
+<v Marta Kowalski>I'm sure you understand, it's a small world, and I'd rather they hear it from me, if it ever comes to that.</v>
+
+6fc0f0ea-e317-4496-9e16-45da740780ad/19-0
+00:20:08.355 --> 00:20:37.184
+<v Maria Lopez>Absolutely. I understand completely. Nobody there will hear anything from us, this stays between you and Lumen.</v>
+
+1b8daacb-ec25-4d4b-bf3c-f17ea205aad0/39-0
+00:20:37.888 --> 00:20:46.367
+<v Marta Kowalski>Thank you. That's a relief.</v>
+
+6fc0f0ea-e317-4496-9e16-45da740780ad/20-0
+00:20:46.976 --> 00:21:34.340
+<v Maria Lopez>Of course. Okay, so, next steps. I'll create your application on our side, so everything from today is in one place, and then I'll send you the task.</v>
+
+6fc0f0ea-e317-4496-9e16-45da740780ad/20-1
+00:21:34.460 --> 00:22:13.464
+<v Maria Lopez>It's a take-home technical task, and all the instructions will be in the message, so you'll know exactly what's expected before you start.</v>
+
+1b8daacb-ec25-4d4b-bf3c-f17ea205aad0/40-0
+00:22:14.893 --> 00:22:28.460
+<v Marta Kowalski>Great. Should I prepare anything before it arrives?</v>
+
+6fc0f0ea-e317-4496-9e16-45da740780ad/21-0
+00:22:28.984 --> 00:23:07.988
+<v Maria Lopez>No, nothing at all. Just keep an eye on your inbox, and if anything in the task is unclear, simply write to me.</v>
+
+1b8daacb-ec25-4d4b-bf3c-f17ea205aad0/41-0
+00:23:09.360 --> 00:23:17.840
+<v Marta Kowalski>Perfect. That sounds easy enough.</v>
+
+6fc0f0ea-e317-4496-9e16-45da740780ad/22-0
+00:23:19.057 --> 00:23:37.712
+<v Maria Lopez>Do you have any other questions for me in the meantime?</v>
+
+1b8daacb-ec25-4d4b-bf3c-f17ea205aad0/42-0
+00:23:38.795 --> 00:24:02.537
+<v Marta Kowalski>I think not for now. I'll probably have more once I see the task.</v>
+
+6fc0f0ea-e317-4496-9e16-45da740780ad/23-0
+00:24:03.615 --> 00:24:32.444
+<v Maria Lopez>That's completely normal. Then thank you so much, Marta, it was really nice to talk to you.</v>
+
+1b8daacb-ec25-4d4b-bf3c-f17ea205aad0/43-0
+00:24:33.295 --> 00:24:48.558
+<v Marta Kowalski>Thank you, Maria. Nice to talk to you too.</v>
+
+6fc0f0ea-e317-4496-9e16-45da740780ad/24-0
+00:24:48.981 --> 00:24:59.157
+<v Maria Lopez>And good luck with the dog.</v>
+
+1b8daacb-ec25-4d4b-bf3c-f17ea205aad0/44-0
+00:25:00.484 --> 00:25:08.963
+<v Marta Kowalski>Ha, thanks. I'll need it.</v>
+
+6fc0f0ea-e317-4496-9e16-45da740780ad/25-0
+00:25:09.871 --> 00:25:18.350
+<v Maria Lopez>Have a good evening, Marta.</v>
+
+1b8daacb-ec25-4d4b-bf3c-f17ea205aad0/45-0
+00:25:19.255 --> 00:25:24.342
+<v Marta Kowalski>You too. Bye!</v>
+
+6fc0f0ea-e317-4496-9e16-45da740780ad/26-0
+00:25:25.466 --> 00:25:27.162
+<v Maria Lopez>Bye.</v>

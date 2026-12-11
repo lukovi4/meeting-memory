@@ -1,0 +1,47 @@
+{
+  "id": "MSoZonbCfVqSABRQdXh0T7ycdYBGCn+0FTWjh4/7rtHsOzuDsjiFyGaTBimPzyTa9s/6Esu7Hy7BGC+",
+  "subject": "Intro call: Marta Kowalski",
+  "organizer": {
+    "upn": "maria.lopez@lumen.example",
+    "identity": {
+      "user": {
+        "displayName": "Maria Lopez"
+      }
+    }
+  },
+  "startDateTime": "2026-05-28T15:00:00Z",
+  "endDateTime": "2026-05-28T15:25:34Z",
+  "spokenLanguage": "en-US",
+  "attendanceRecords": [
+    {
+      "identity": {
+        "displayName": "Maria Lopez"
+      },
+      "emailAddress": "maria.lopez@lumen.example",
+      "role": "Organizer",
+      "totalAttendanceInSeconds": 1531,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2026-05-28T15:00:02Z",
+          "leaveDateTime": "2026-05-28T15:25:33Z",
+          "durationInSeconds": 1531
+        }
+      ]
+    },
+    {
+      "identity": {
+        "displayName": "Marta Kowalski"
+      },
+      "emailAddress": "marta.kowalski@globex.example",
+      "role": "Attendee",
+      "totalAttendanceInSeconds": 1508,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2026-05-28T15:00:24Z",
+          "leaveDateTime": "2026-05-28T15:25:32Z",
+          "durationInSeconds": 1508
+        }
+      ]
+    }
+  ]
+}

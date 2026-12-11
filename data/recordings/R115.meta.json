@@ -1,0 +1,39 @@
+{
+  "driveFileId": "1kO7FCKV6Q7PHJforezecsmyUM1wvRwxU",
+  "documentTitle": "Globex expansion - 2026/09/29 14:00 CEST - Transcript",
+  "meetingCode": "kbl-obdz-nwj",
+  "organizer": {
+    "displayName": "Julia Weber",
+    "email": "julia.weber@lumen.example"
+  },
+  "title": "Globex expansion",
+  "startTime": "2026-09-29T12:00:03Z",
+  "endTime": "2026-09-29T12:40:05Z",
+  "languageCode": "en-US",
+  "attendees": [
+    {
+      "First name": "Julia",
+      "Last name": "Weber",
+      "Email": "julia.weber@lumen.example",
+      "Duration": "40 min",
+      "Time joined": "2:00 PM",
+      "Time exited": "2:39 PM"
+    },
+    {
+      "First name": "Nina",
+      "Last name": "Park",
+      "Email": "nina.park@globex.example",
+      "Duration": "39 min",
+      "Time joined": "2:00 PM",
+      "Time exited": "2:39 PM"
+    },
+    {
+      "First name": "Owen",
+      "Last name": "Fletcher",
+      "Email": "owen.fletcher@globex-labs.example",
+      "Duration": "39 min",
+      "Time joined": "2:00 PM",
+      "Time exited": "2:39 PM"
+    }
+  ]
+}

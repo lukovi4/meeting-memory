@@ -1,0 +1,34 @@
+Coffee chat — Ethan Cole - 2026/08/12 12:30 CEST - Transcript
+Attendees
+David Kim, Ethan Cole
+Transcript
+This editable transcript was computer generated and might contain errors.
+David Kim: Hey Ethan, hi. Can you hear me okay? I'm David.
+Ethan Cole: Hi David, yes, I can hear you fine. Thanks for making the time, I know middle of the day isn't always easy.
+David Kim: Of course, happy to. Hope you don't mind if I drink my coffee through this, it's very much that time of day.
+Ethan Cole: Not at all, same here.
+David Kim: Perfect, then it really is a coffee chat. So, tell me a bit about yourself. What are you working on these days?
+Ethan Cole: Sure. I'm a developer, mostly backend, at a company where I've been for a while now. Services, APIs, a fair bit of database work, the usual. And I should say this up front, so there's no confusion. I'm not applying yet, I just want to understand how your backend team works. I came across Lumen, got curious, and I'd much rather talk to someone who's actually on the team than guess from the outside.
+David Kim: That's totally fine, honestly. No pressure here at all, this is just a conversation.
+Ethan Cole: Good, thanks.
+David Kim: So what would you like to know? I can give you the general picture, and you stop me wherever you want more detail.
+Ethan Cole: Yeah, the general picture would be great. How is the team set up, and what does a normal day look like?
+David Kim: Sure. So, Lumen is a cloud platform for working teams, and the backend team looks after most of what sits behind it: the services, the API, the data side of reports and exports, single sign-on, that kind of thing. People tend to own things end to end rather than hand them off halfway. Day to day it's fairly calm. We plan in short cycles, everything goes through code review, and we try hard to keep only the meetings that actually help.
+Ethan Cole: Who makes the technical decisions?
+David Kim: Mostly the people closest to the problem. Someone writes up a short proposal, others comment on it, and we pick a direction. I step in when there's a real disagreement, which honestly doesn't happen that often, and even then my job is mostly to make sure everyone's been heard.
+Ethan Cole: That sounds pretty healthy.
+David Kim: We try. It's not perfect, nothing is, but it works for us.
+Ethan Cole: And what about incidents, when something breaks? That's usually where you find out what a team is really like.
+David Kim: Ha, very true. It's shared across the team, and after anything goes wrong we write up what happened and what we're changing, without pointing fingers. The whole point is that the same problem shouldn't wake anyone up twice, and that nobody is scared to say they broke something.
+Ethan Cole: Makes sense. Can I ask about remote work? That's a big one for me.
+David Kim: Sure. The short version is that the team is used to working remotely, and a lot of how we work is built around that. We write things down a lot, so decisions don't just live in someone's head or in a call nobody recorded. Reviews and discussions happen mostly in writing, and we save meetings for things that really need a conversation. I can't speak to any specific situation, that depends on too many things, but remote work is normal for us, not an exception.
+Ethan Cole: That's good to hear. Do people ever meet in person?
+David Kim: Now and then, yes, and people really enjoy it when it happens. But the day-to-day work doesn't depend on being in the same room.
+Ethan Cole: Okay, that's reassuring.
+David Kim: Anything else you're curious about?
+Ethan Cole: Not right now, I think. I'd like to let all this sink in a bit first, and I'm sure I'll come up with more questions once I've thought about it.
+David Kim: That's completely fine. Why don't we just stay in touch? Drop me a message whenever something comes up, and we can pick it up from there.
+Ethan Cole: Sounds great, will do.
+David Kim: Perfect. Really nice talking to you, Ethan. Enjoy the rest of your coffee.
+Ethan Cole: Thanks, David, you too. Bye!
+Meeting ended after 00:20:12

@@ -1,0 +1,36 @@
+{
+  "uuid": "25641thocZVm/TRJeKbEvw==",
+  "id": 83949005742,
+  "host_email": "ben.carter@lumen.example",
+  "topic": "Fernlink integration partnership",
+  "start_time": "2025-03-18T13:00:00Z",
+  "duration": 45,
+  "timezone": "Europe/Berlin",
+  "transcript_language": "English",
+  "participants": [
+    {
+      "Name (Original Name)": "Ben Carter",
+      "User Email": "ben.carter@lumen.example",
+      "Join Time": "03/18/2025 02:00:03 PM",
+      "Leave Time": "03/18/2025 02:45:19 PM",
+      "Duration (Minutes)": "46",
+      "Guest": "No"
+    },
+    {
+      "Name (Original Name)": "Ivan Sokolov",
+      "User Email": "ivan.sokolov@lumen.example",
+      "Join Time": "03/18/2025 02:01:05 PM",
+      "Leave Time": "03/18/2025 02:45:09 PM",
+      "Duration (Minutes)": "45",
+      "Guest": "No"
+    },
+    {
+      "Name (Original Name)": "Raj Patel",
+      "User Email": "raj.patel@fernlink.example",
+      "Join Time": "03/18/2025 02:00:53 PM",
+      "Leave Time": "03/18/2025 02:45:12 PM",
+      "Duration (Minutes)": "45",
+      "Guest": "Yes"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "MSooS9A3cyEIKHPW7fRe0Jb9Zzarx7my3DIFNVWIe5frPdIHa8lwWwizLQSMgYtFDUM3rWa3rR9Kmf9",
+  "subject": "Initech renewal",
+  "organizer": {
+    "upn": "leo.brandt@lumen.example",
+    "identity": {
+      "user": {
+        "displayName": "Leo Brandt"
+      }
+    }
+  },
+  "startDateTime": "2024-09-10T08:00:00Z",
+  "endDateTime": "2024-09-10T08:35:28Z",
+  "spokenLanguage": "en-US",
+  "attendanceRecords": [
+    {
+      "identity": {
+        "displayName": "Leo Brandt"
+      },
+      "emailAddress": "leo.brandt@lumen.example",
+      "role": "Organizer",
+      "totalAttendanceInSeconds": 2108,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2024-09-10T08:00:03Z",
+          "leaveDateTime": "2024-09-10T08:35:11Z",
+          "durationInSeconds": 2108
+        }
+      ]
+    },
+    {
+      "identity": {
+        "displayName": "Sara Costa"
+      },
+      "emailAddress": "sara.costa@lumen.example",
+      "role": "Presenter",
+      "totalAttendanceInSeconds": 2073,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2024-09-10T08:00:50Z",
+          "leaveDateTime": "2024-09-10T08:35:23Z",
+          "durationInSeconds": 2073
+        }
+      ]
+    },
+    {
+      "identity": {
+        "displayName": "Steve Olsen"
+      },
+      "emailAddress": "steve.olsen@initech.example",
+      "role": "Attendee",
+      "totalAttendanceInSeconds": 2114,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2024-09-10T08:00:11Z",
+          "leaveDateTime": "2024-09-10T08:35:25Z",
+          "durationInSeconds": 2114
+        }
+      ]
+    }
+  ]
+}

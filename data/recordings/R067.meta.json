@@ -1,0 +1,62 @@
+{
+  "id": "MSopMcRNpiXhKxb6x79QeCYb8/d4Gm0Si5HRDsFk6eDz/+2wKmkp8bhfbV39bCWatzs2ij4VtcEdmYV",
+  "subject": "Globex technical deep-dive",
+  "organizer": {
+    "upn": "ben.carter@lumen.example",
+    "identity": {
+      "user": {
+        "displayName": "Ben Carter"
+      }
+    }
+  },
+  "startDateTime": "2025-09-16T09:00:00Z",
+  "endDateTime": "2025-09-16T09:45:14Z",
+  "spokenLanguage": "en-US",
+  "attendanceRecords": [
+    {
+      "identity": {
+        "displayName": "Ben Carter"
+      },
+      "emailAddress": "ben.carter@lumen.example",
+      "role": "Organizer",
+      "totalAttendanceInSeconds": 2706,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2025-09-16T09:00:02Z",
+          "leaveDateTime": "2025-09-16T09:45:08Z",
+          "durationInSeconds": 2706
+        }
+      ]
+    },
+    {
+      "identity": {
+        "displayName": "Ivan Sokolov"
+      },
+      "emailAddress": "ivan.sokolov@lumen.example",
+      "role": "Presenter",
+      "totalAttendanceInSeconds": 2675,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2025-09-16T09:00:28Z",
+          "leaveDateTime": "2025-09-16T09:45:04Z",
+          "durationInSeconds": 2675
+        }
+      ]
+    },
+    {
+      "identity": {
+        "displayName": "Owen Fletcher"
+      },
+      "emailAddress": "owen.fletcher@globex-labs.example",
+      "role": "Attendee",
+      "totalAttendanceInSeconds": 2692,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2025-09-16T09:00:10Z",
+          "leaveDateTime": "2025-09-16T09:45:02Z",
+          "durationInSeconds": 2692
+        }
+      ]
+    }
+  ]
+}

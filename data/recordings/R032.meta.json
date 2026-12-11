@@ -1,0 +1,47 @@
+{
+  "driveFileId": "1wxmkfztxvvlZNiBC3YIrh1ixJAPRJMsG",
+  "documentTitle": "Hiring pipeline review - 2025/02/05 14:00 CET - Transcript",
+  "meetingCode": "hlu-kzjv-ivm",
+  "organizer": {
+    "displayName": "Maria Lopez",
+    "email": "maria.lopez@lumen.example"
+  },
+  "title": "Hiring pipeline review",
+  "startTime": "2025-02-05T13:00:00Z",
+  "endTime": "2025-02-05T13:40:43Z",
+  "languageCode": "en-US",
+  "attendees": [
+    {
+      "First name": "Maria",
+      "Last name": "Lopez",
+      "Email": "maria.lopez@lumen.example",
+      "Duration": "41 min",
+      "Time joined": "2:00 PM",
+      "Time exited": "2:40 PM"
+    },
+    {
+      "First name": "Tim",
+      "Last name": "Fischer",
+      "Email": "tim.fischer@lumen.example",
+      "Duration": "40 min",
+      "Time joined": "2:00 PM",
+      "Time exited": "2:40 PM"
+    },
+    {
+      "First name": "David",
+      "Last name": "Kim",
+      "Email": "david.kim@lumen.example",
+      "Duration": "40 min",
+      "Time joined": "2:00 PM",
+      "Time exited": "2:40 PM"
+    },
+    {
+      "First name": "Olga",
+      "Last name": "Petrova",
+      "Email": "olga.petrova@lumen.example",
+      "Duration": "40 min",
+      "Time joined": "2:00 PM",
+      "Time exited": "2:40 PM"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+[
+  {
+    "vacancy": "V01",
+    "employee": "E08"
+  },
+  {
+    "vacancy": "V01",
+    "employee": "E07"
+  },
+  {
+    "vacancy": "V01",
+    "employee": "E17"
+  },
+  {
+    "vacancy": "V02",
+    "employee": "E23"
+  },
+  {
+    "vacancy": "V02",
+    "employee": "E07"
+  },
+  {
+    "vacancy": "V02",
+    "employee": "E06"
+  },
+  {
+    "vacancy": "V03",
+    "employee": "E08"
+  },
+  {
+    "vacancy": "V03",
+    "employee": "E05"
+  },
+  {
+    "vacancy": "V03",
+    "employee": "E07"
+  },
+  {
+    "vacancy": "V04",
+    "employee": "E01"
+  },
+  {
+    "vacancy": "V04",
+    "employee": "E08"
+  },
+  {
+    "vacancy": "V05",
+    "employee": "E23"
+  },
+  {
+    "vacancy": "V05",
+    "employee": "E14"
+  },
+  {
+    "vacancy": "V05",
+    "employee": "E21"
+  }
+]

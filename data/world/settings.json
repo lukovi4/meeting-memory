@@ -1,0 +1,13 @@
+{
+  "protected_group": "Executive",
+  "sales_group": "Sales",
+  "use_vacancy": true,
+  "duplicate_threshold": 0.7,
+  "duplicate_hint_threshold": 0.45,
+  "public_email_domains": [
+    "mail.example",
+    "inbox.example"
+  ],
+  "lists_as_of": "2026-12-01",
+  "timezone": "Europe/Berlin"
+}

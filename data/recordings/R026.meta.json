@@ -1,0 +1,62 @@
+{
+  "id": "MSoNMW0PI/7T9Qn/lNWB6s17lAL0+Zr3U1Pzd8Ui3g4pkme2rf9L5XQIch9V1sCSklbmAbz37/Lv+4h",
+  "subject": "Security awareness training",
+  "organizer": {
+    "upn": "felix.wagner@lumen.example",
+    "identity": {
+      "user": {
+        "displayName": "Felix Wagner"
+      }
+    }
+  },
+  "startDateTime": "2025-06-30T22:00:00Z",
+  "endDateTime": "2025-06-30T22:45:28Z",
+  "spokenLanguage": "en-US",
+  "attendanceRecords": [
+    {
+      "identity": {
+        "displayName": "Felix Wagner"
+      },
+      "emailAddress": "felix.wagner@lumen.example",
+      "role": "Organizer",
+      "totalAttendanceInSeconds": 2722,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2025-06-30T22:00:03Z",
+          "leaveDateTime": "2025-06-30T22:45:25Z",
+          "durationInSeconds": 2722
+        }
+      ]
+    },
+    {
+      "identity": {
+        "displayName": "Priya Raman"
+      },
+      "emailAddress": "priya.raman@lumen.example",
+      "role": "Presenter",
+      "totalAttendanceInSeconds": 2687,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2025-06-30T22:00:28Z",
+          "leaveDateTime": "2025-06-30T22:45:15Z",
+          "durationInSeconds": 2687
+        }
+      ]
+    },
+    {
+      "identity": {
+        "displayName": "Nora Schmidt"
+      },
+      "emailAddress": "nora.schmidt@lumen.example",
+      "role": "Presenter",
+      "totalAttendanceInSeconds": 2684,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2025-06-30T22:00:38Z",
+          "leaveDateTime": "2025-06-30T22:45:22Z",
+          "durationInSeconds": 2684
+        }
+      ]
+    }
+  ]
+}

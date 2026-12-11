@@ -1,0 +1,28 @@
+{
+  "uuid": "yjqRoRWtHR0rNZwDtY5Ucw==",
+  "id": 86870471529,
+  "host_email": "sara.costa@lumen.example",
+  "topic": "Brightwave: quarterly check-in",
+  "start_time": "2026-09-09T13:00:00Z",
+  "duration": 30,
+  "timezone": "Europe/Berlin",
+  "transcript_language": "English",
+  "participants": [
+    {
+      "Name (Original Name)": "Sara Costa",
+      "User Email": "sara.costa@lumen.example",
+      "Join Time": "09/09/2026 03:00:03 PM",
+      "Leave Time": "09/09/2026 03:30:04 PM",
+      "Duration (Minutes)": "31",
+      "Guest": "No"
+    },
+    {
+      "Name (Original Name)": "Felipe O.",
+      "User Email": "",
+      "Join Time": "09/09/2026 03:00:43 PM",
+      "Leave Time": "09/09/2026 03:29:48 PM",
+      "Duration (Minutes)": "30",
+      "Guest": "Yes"
+    }
+  ]
+}

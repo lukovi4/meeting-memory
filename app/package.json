@@ -1,0 +1,48 @@
+{
+  "name": "meeting-memory",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "NEXT_TELEMETRY_DISABLED=1 next dev -H 127.0.0.1",
+    "build": "NEXT_TELEMETRY_DISABLED=1 next build",
+    "start": "NEXT_TELEMETRY_DISABLED=1 next start -H 127.0.0.1",
+    "lint": "eslint",
+    "check": "tsx scripts/check-connections.ts",
+    "db:setup": "tsx scripts/db-setup.ts",
+    "db:load-lists": "tsx scripts/db-load-lists.ts",
+    "db:load-recordings": "tsx scripts/db-load-recordings.ts",
+    "db:compute-access": "tsx scripts/db-compute-access.ts",
+    "db:dedup": "tsx scripts/db-dedup.ts",
+    "db:extract-statements": "tsx scripts/db-extract-statements.ts",
+    "db:build-fragments": "tsx scripts/db-build-fragments.ts",
+    "fixtures:answer-questions": "tsx tests/db-answer-questions.ts",
+    "test": "npm run test:db && npm run test:recordings && npm run test:access && npm run test:dedup && npm run test:statements && npm run test:chat-tools && npm run test:line-context",
+    "test:db": "tsx tests/db-check.ts",
+    "test:recordings": "tsx tests/db-check-recordings.ts",
+    "test:access": "tsx tests/db-check-access.ts",
+    "test:dedup": "tsx tests/db-check-dedup.ts",
+    "test:statements": "tsx tests/db-check-statements.ts",
+    "test:chat-tools": "tsx tests/chat-check-tools.ts",
+    "test:line-context": "tsx tests/chat-check-line-context.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.18.0",
+    "lucide-react": "^1.90.0",
+    "next": "16.5.1",
+    "pg": "^8.23.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/turbopack": "4.3.3",
+    "@types/node": "^20",
+    "@types/pg": "^8.23.1",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^10",
+    "eslint-config-next": "16.5.1",
+    "tailwindcss": "4.3.3",
+    "tsx": "^4.23.15",
+    "typescript": "^5"
+  }
+}

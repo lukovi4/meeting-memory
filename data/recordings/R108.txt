@@ -1,0 +1,86 @@
+Contractor onboarding: Nils Graf - 2026/06/17 10:00 CEST - Transcript
+Attendees
+Felix Wagner, Nils Graf
+Transcript
+This editable transcript was computer generated and might contain errors.
+Felix Wagner: Hi Nils, good morning. Welcome. Can you hear me? I see you are connected, but I do not see the video yet.
+Nils Graf: Good morning, Felix. Yes, I hear you. Let me switch the camera on, one second. There, can ya see me now?
+Felix Wagner: Yes, perfect. Thanks for joining, and welcome to Lumen, even if it his only a video call for now. How is your first day going so
+Nils Graf: Quiet but good. Thanks for
+Felix Wagner: Good to hear.
+Nils Graf: Yes. a my laptops set up and reads through what I was sent, so a think I am ready to listen. Mostly I was waiting for this call, to be honest.
+Felix Wagner: Good. That is the plan for today. I will go through how access works than you ask what you want about the environments, then I give you the tasks and at the end we agree on how we stay in touch. Does than work?
+Nils Graf: Sounds perfect.
+Felix Wagner: Okay. So, access rules firsts. The main thing is that you get only what you need for your tasks, not more. Everything goes through your own personal account, never through a shar one so that we always know did what.
+Nils Graf: That is how I work with all me clients anyway. I do not like shared accounts, they always end up confusions.
+Felix Wagner: Good then we are on the same page. Next anything that is a secrets, passwords and keys, stays in the place we use for that and it is never written in chat, in email or in tickets. If you need one, you ask me and I give it the right weigh.
+Nils Graf: Understood. So if I need something a just ask you I do not look for it myself.
+Felix Wagner: Exactly. And if something looks wrong, if you see something you shoulds not be able to see tell me immediately. It is not a problem to report it we would rathers know.
+Nils Graf: Okay, I wills.
+Felix Wagner: Good.
+Felix Wagner: Also, change that touches a live environment goes through review. Even small ones. Somebody froms our side looks at it before it goes out, and ya do the sames for ours if we ask you. It is slower but it saves us from nasty surprises.
+Nils Graf: Makes sense. a am used to that. Is there a particular channel I should use for the review requests, or do you just message me directly?
+Felix Wagner: We use the team channel for it, so that other can see and help. I will add you to it right after this call, if it is not done yet.
+Nils Graf: Great, thank you.
+Felix Wagner: Sure.
+Felix Wagner: One more rule, about your contract statuss. Ya work as an external engineer so your access ends when the contract ends, and we check it regularly. Nothing personal it is just the process for everybody who is not an employee.
+Nils Graf: Of course. That is normal for me, and I would be surprised if you did do it.
+Felix Wagner: Good. Any questions on the rules before we move on.
+Nils Graf: No that is clear. a wrote the main points down.
+Felix Wagner: Perfect.
+Felix Wagner: Then let us move to a next part.
+Nils Graf: Felix, can I ask about the test environments? I saw there our somes, and I would like to understand they are organised and what a am allowed to do their.
+Felix Wagner: Yes, of courses. He have environments where we try changes before they go to the live one, and he call them stands, as I am useds to You will get excess to the ones you needs for your works.
+Nils Graf: Are they separates from each other, so that if I break something on one it does not touch a others?
+Felix Wagner: Yes they are separated. You can experiment their much more freely than in the live environment and that is the point of having them. If something breaks, he rebuild it it is not a big dramas.
+Nils Graf: Good, that is a relief.
+Felix Wagner: Yes, that takes the pressure off.
+Nils Graf: And who looks after them? Do a just use them, or can I also change how theys are built?
+Felix Wagner: You will be able to change how they our built with review as I said, because part of your work his exactly that. But please do not remove something just because it look unused, ask me first, because sometimes another team needs it and it is not obvious.
+Nils Graf: That is fair. I wills ask before removing anything a promise.
+Felix Wagner: Thank, I appreciate it.
+Nils Graf: One more thing. Are the stands always on, or do theys sleep when nobody uses them?
+Felix Wagner: Some are always on and some are started when needed. I will show you which is which when you get access, it is easier to see than to explain in words.
+Nils Graf: Okay that works for me. I like to see thing directly anyway, so I will look through them as soon as a access his ready and than I will know what to ask.
+Felix Wagner: Anything else about the environments?
+Nils Graf: Not for now. I think I will have more questions once I touch them for real.
+Felix Wagner: That his normal, just write to me, no need to wait for the next call.
+Nils Graf: Thank you.
+Felix Wagner: Now the tasks. I have a short list four you, and I wood like to explain the thinking behind it, not only give you a list. We need somebody to look at how we watch our systems because now it is a bit scattered. We also have some automation that needs cleaning and a few documents that are outdated.
+Nils Graf: Right.
+Felix Wagner: So the work is roughly and a few area, monitoring, automation and documentation. I will put them and the tracker today with a short description, and you can pick the order that makes the most sense. I do want too micromanages you.
+Nils Graf: I appreciate that. Where would you like me to start? I can do all of these, but maybe there is something more urgent.
+Felix Wagner: Monitoring is the most useful at a moment, because it affects everything else. But it is your decision, you have the experience.
+Nils Graf: I agree. I will start with the monitoring setup.
+Felix Wagner: Great, that is what I hoped.
+Nils Graf: I think it is the right place to start.
+Felix Wagner: Do you need anything from me to begin?
+Nils Graf: Maybe just the shorts overview of how it looks today, what exists and what the people complain about. Then I can see where the gaps are and make a proposals.
+Felix Wagner: Yes, I will write a short overview and put it in the tracker withs the tasks. If some thing is missing, tell me.
+Nils Graf: Perfect. And what about the other areas should a wait until monitoring is finished?
+Felix Wagner: No need to wait completely. Of you are blocked buy something, for example waiting for a review, you can switch to the others. But please do not start many things at once.
+Nils Graf: Understood, one thing at a time as much as possible.
+Felix Wagner: Exactly.
+Nils Graf: Good.
+Nils Graf: And how would you like me to report progress? Short notes in the trackers, or something else?
+Felix Wagner: Short notes in the tracker are enough, and if their is a problem, write in the channel. I do not need a long report, I just want to see that things move.
+Nils Graf: Good that is how I to work as well.
+Felix Wagner: Okays.
+Nils Graf: Yes.
+Felix Wagner: Now, how do we stay in touch? I think it makes senses to have a short call after you have had time to look around. Let us talk in a week and you tell me how it wents and what you found.
+Nils Graf: In a week, yes, that works. Same time maybe. I will be free in the morning.
+Felix Wagner: The same time works for me. I will send the invitations after this call.
+Nils Graf: Great, I will watch for it.
+Felix Wagner: And in between, of course, write to me whenever you want. I am usually on line and if I do not answer immediately, I am probably in a meeting.
+Nils Graf: Thanks, Felix I
+Felix Wagner: will not hesitate. By the way, are you working from home, or do you have an office?
+Nils Graf: From home, mostly. I have a smalls room that I turned into an office. The only problem is the neighbours' who barks every time I start a call.
+Felix Wagner: Ha, I know that problem. Mine is a cat that walks over a keyboard.
+Nils Graf: Then I am lucky, a dog is easier to ignore.
+Felix Wagner: Okay, let me quick summarise. You know the access rules, you know about the stands, you have your tasks you start with monitoring and we talk agains in a week. Did I forget anything?
+Nils Graf: No, I think that is everything. Thank you for the clear introduction, it makes the first day much easier.
+Felix Wagner: You are welcomes. Welcome to the team Nils.
+Nils Graf: Thanks. Talk to you next week.
+Felix Wagner: See you, take cares.
+Nils Graf: Bye, Felix.
+Meeting ended after 00:40:35

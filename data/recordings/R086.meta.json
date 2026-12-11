@@ -1,0 +1,39 @@
+{
+  "driveFileId": "1jZJjutmRZC9p90rFzGyZj6cIGwAOJAiV",
+  "documentTitle": "Interview: Chloe Martin - 2026/02/03 10:00 CET - Transcript",
+  "meetingCode": "frb-zuzo-cqu",
+  "organizer": {
+    "displayName": "Tim Fischer",
+    "email": "tim.fischer@lumen.example"
+  },
+  "title": "Interview: Chloe Martin",
+  "startTime": "2026-02-03T09:00:00Z",
+  "endTime": "2026-02-03T09:50:05Z",
+  "languageCode": "en-US",
+  "attendees": [
+    {
+      "First name": "Tim",
+      "Last name": "Fischer",
+      "Email": "tim.fischer@lumen.example",
+      "Duration": "50 min",
+      "Time joined": "10:00 AM",
+      "Time exited": "10:49 AM"
+    },
+    {
+      "First name": "David",
+      "Last name": "Kim",
+      "Email": "david.kim@lumen.example",
+      "Duration": "49 min",
+      "Time joined": "10:01 AM",
+      "Time exited": "10:50 AM"
+    },
+    {
+      "First name": "Chloe",
+      "Last name": "Martin",
+      "Email": "chloe.martin@mail.example",
+      "Duration": "49 min",
+      "Time joined": "10:00 AM",
+      "Time exited": "10:49 AM"
+    }
+  ]
+}

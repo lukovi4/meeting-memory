@@ -1,0 +1,853 @@
+WEBVTT
+
+1
+00:00:20.000 --> 00:00:30.100
+Maria Lopez: Hi Daniel, can you hear me? Great, welcome.
+
+2
+00:00:30.220 --> 00:00:42.876
+Maria Lopez: So, I'm Maria Lopez, I'm a recruiter here at Lumen.
+
+3
+00:00:42.996 --> 00:01:02.039
+Maria Lopez: And joining us today is David Kim, he's the engineering manager for our backend team
+
+4
+00:01:02.159 --> 00:01:21.322
+Maria Lopez: and the hiring manager for this role, so you'll mostly be hearing from him today.
+
+5
+00:01:21.717 --> 00:01:31.817
+Daniel's iPad: Hi Maria, hi David, nice to meet you.
+
+6
+00:01:31.937 --> 00:01:38.205
+Daniel's iPad: Can you hear me okay?
+
+7
+00:01:38.325 --> 00:01:56.210
+Daniel's iPad: I'm on my tablet today, my laptop started installing updates right before the call.
+
+8
+00:01:57.261 --> 00:02:07.481
+David Kim: Hi Daniel. Yeah, we can hear you fine.
+
+9
+00:02:07.884 --> 00:02:21.937
+Maria Lopez: There's a tiny bit of echo, but honestly it's not bad.
+
+10
+00:02:22.859 --> 00:02:38.189
+Daniel's iPad: Let me move away from the wall a bit. Is that better?
+
+11
+00:02:38.656 --> 00:02:42.489
+Maria Lopez: Yes, much better.
+
+12
+00:02:43.482 --> 00:03:06.358
+David Kim: And don't worry about the tablet at all, as long as we can hear each other, we're good.
+
+13
+00:03:06.478 --> 00:03:20.531
+David Kim: It's already getting dark here, I keep forgetting it's only October.
+
+14
+00:03:21.125 --> 00:03:40.289
+Daniel's iPad: Same here, I had to turn the lights on in the middle of the afternoon.
+
+15
+00:03:41.371 --> 00:03:50.194
+David Kim: Is the picture okay on your side?
+
+16
+00:03:50.314 --> 00:04:04.367
+David Kim: I can switch my camera off if it helps the connection.
+
+17
+00:04:04.801 --> 00:04:08.633
+Daniel's iPad: No, it's fine.
+
+18
+00:04:09.764 --> 00:04:31.363
+Maria Lopez: Okay, so today is a first conversation, mostly about getting to know you and your current work.
+
+19
+00:04:31.483 --> 00:04:40.426
+Maria Lopez: David, do you want to kick off?
+
+20
+00:04:41.386 --> 00:05:02.985
+David Kim: Sure. So, Daniel, I've had a look at your profile, but I'd rather hear it from you.
+
+21
+00:05:03.105 --> 00:05:25.981
+David Kim: Tell me about your current role, what you actually do day to day and what you're responsible for.
+
+22
+00:05:26.101 --> 00:05:45.264
+David Kim: I'm more interested in how you think about it than in a list of technologies.
+
+23
+00:05:45.581 --> 00:06:02.069
+Daniel's iPad: Okay, so right now I'm at a fintech company, on the backend side.
+
+24
+00:06:02.189 --> 00:06:14.845
+Daniel's iPad: I lead a team of four on the payments service.
+
+25
+00:06:14.965 --> 00:06:28.898
+Daniel's iPad: The service is written in Go and it sits on Postgres,
+
+26
+00:06:29.018 --> 00:06:42.951
+Daniel's iPad: so that's most of what I live in day to day.
+
+27
+00:06:43.071 --> 00:06:59.559
+Daniel's iPad: And on top of leading the team, I'm also responsible for on-call for
+
+28
+00:06:59.679 --> 00:07:12.454
+Daniel's iPad: the service, which in practice means that when something goes—
+
+29
+00:07:12.862 --> 00:07:20.528
+David Kim: Daniel? I think we lost you.
+
+30
+00:07:20.919 --> 00:07:29.862
+Maria Lopez: He's frozen on my side as well.
+
+31
+00:07:31.211 --> 00:07:37.599
+David Kim: Let's give it a second.
+
+32
+00:07:38.378 --> 00:07:54.866
+Daniel's iPad: Hello? Sorry, can you hear me now? The tablet dropped off the wifi.
+
+33
+00:07:54.986 --> 00:08:01.374
+Daniel's iPad: Where did I cut out?
+
+34
+00:08:02.209 --> 00:08:14.984
+David Kim: Right after Go and Postgres. You'd just started on on-call.
+
+35
+00:08:15.751 --> 00:08:18.186
+Daniel's iPad: Okay, yes.
+
+36
+00:08:18.306 --> 00:08:36.072
+Daniel's iPad: So, I said I own the on-call rotation, so incidents end up with me.
+
+37
+00:08:36.192 --> 00:08:43.737
+Daniel's iPad: And I mean that quite literally.
+
+38
+00:08:43.857 --> 00:08:59.068
+Daniel's iPad: I put the rotation together, I make sure it's fair and that
+
+39
+00:08:59.188 --> 00:09:14.398
+Daniel's iPad: people actually get to rest between shifts, and when something goes badly
+
+40
+00:09:14.518 --> 00:09:27.174
+Daniel's iPad: in the middle of the night, or when it escalates,
+
+41
+00:09:27.294 --> 00:09:37.514
+Daniel's iPad: in the end it's my phone that rings.
+
+42
+00:09:37.983 --> 00:09:44.371
+David Kim: That's a lot to carry.
+
+43
+00:09:45.766 --> 00:09:50.877
+Daniel's iPad: It can be, yeah.
+
+44
+00:09:51.210 --> 00:10:01.310
+David Kim: Let me go back to the team part.
+
+45
+00:10:01.430 --> 00:10:11.530
+David Kim: How much of your time is still hands-on,
+
+46
+00:10:11.650 --> 00:10:23.028
+David Kim: actually writing code, versus planning, reviews, talking to people?
+
+47
+00:10:23.148 --> 00:10:34.646
+David Kim: The balance is very different from place to place.
+
+48
+00:10:35.726 --> 00:10:40.717
+Daniel's iPad: Honestly, it moves around.
+
+49
+00:10:40.837 --> 00:11:02.435
+Daniel's iPad: In a normal stretch I still write code, mostly the risky parts or the ones nobody is
+
+50
+00:11:02.555 --> 00:11:16.488
+Daniel's iPad: keen to touch, and I do a lot of the reviews.
+
+51
+00:11:16.608 --> 00:11:38.206
+Daniel's iPad: When something big is coming, I spend much more time on planning and talking to the people
+
+52
+00:11:38.326 --> 00:11:52.379
+Daniel's iPad: around us, and less in the code. Does that make sense?
+
+53
+00:11:53.489 --> 00:11:57.322
+David Kim: Yes, go on.
+
+54
+00:11:58.530 --> 00:12:15.018
+Daniel's iPad: And the other thing I try to do is not become the bottleneck.
+
+55
+00:12:15.138 --> 00:12:32.904
+Daniel's iPad: It's very easy as a lead to keep the most interesting work for yourself,
+
+56
+00:12:33.024 --> 00:12:40.689
+Daniel's iPad: and then everything waits for you.
+
+57
+00:12:41.566 --> 00:12:55.619
+David Kim: Mm-hm. And how do you split the work across the team?
+
+58
+00:12:56.346 --> 00:13:16.666
+Daniel's iPad: Mostly by area of the service, but I try to move people around now and then,
+
+59
+00:13:16.786 --> 00:13:34.552
+Daniel's iPad: so nobody ends up being the only person who understands one part of it.
+
+60
+00:13:34.672 --> 00:13:46.170
+Daniel's iPad: That's the thing that really hurts you at night.
+
+61
+00:13:47.279 --> 00:14:01.332
+David Kim: What's the hardest part of leading the team, for you personally?
+
+62
+00:14:02.638 --> 00:14:06.350
+Daniel's iPad: Probably saying no.
+
+63
+00:14:06.470 --> 00:14:24.236
+Daniel's iPad: There's always more that people want from payments than a small team can do,
+
+64
+00:14:24.356 --> 00:14:37.011
+Daniel's iPad: and part of my job is protecting the team's time,
+
+65
+00:14:37.131 --> 00:14:49.787
+Daniel's iPad: so we can do things properly instead of just quickly.
+
+66
+00:14:49.907 --> 00:15:06.515
+Daniel's iPad: I'm still learning how to do that without sounding like I'm blocking everyone.
+
+67
+00:15:07.353 --> 00:15:13.621
+David Kim: Yeah, I know that one.
+
+68
+00:15:13.741 --> 00:15:31.626
+David Kim: And outside the team, how do you work with product and the other engineers?
+
+69
+00:15:32.995 --> 00:15:39.262
+Daniel's iPad: A lot of talking, honestly.
+
+70
+00:15:39.382 --> 00:15:58.426
+Daniel's iPad: Payments touches almost everything, so I spend a fair amount of time making sure other
+
+71
+00:15:58.546 --> 00:16:12.599
+Daniel's iPad: teams know what's changing before it surprises them, rather than after.
+
+72
+00:16:14.042 --> 00:16:16.477
+David Kim: Makes sense.
+
+73
+00:16:16.597 --> 00:16:38.315
+David Kim: And Go and Postgres, what do you like about working with them, and what drives you mad?
+
+74
+00:16:38.972 --> 00:16:47.795
+Daniel's iPad: Go is boring in a good way.
+
+75
+00:16:47.915 --> 00:17:03.125
+Daniel's iPad: When you're reading someone else's code in the middle of the night,
+
+76
+00:17:03.245 --> 00:17:10.791
+Daniel's iPad: boring is exactly what you want.
+
+77
+00:17:10.911 --> 00:17:27.399
+Daniel's iPad: Postgres I really like, it's very reliable, but it punishes you if you
+
+78
+00:17:27.519 --> 00:17:41.452
+Daniel's iPad: don't respect locks, which is something I learned the hard way.
+
+79
+00:17:41.572 --> 00:17:50.515
+Daniel's iPad: But that's probably a story for later.
+
+80
+00:17:51.200 --> 00:17:54.913
+David Kim: We'll get there.
+
+81
+00:17:55.033 --> 00:18:14.076
+David Kim: Let me come back to on-call first, since you said incidents end up with you.
+
+82
+00:18:14.196 --> 00:18:33.359
+David Kim: Are you the first person who gets paged, or more the person people escalate to?
+
+83
+00:18:33.825 --> 00:18:38.815
+Daniel's iPad: More the second one.
+
+84
+00:18:38.935 --> 00:18:56.700
+Daniel's iPad: The rotation is shared, so whoever is on call, well, whoever is on shift,
+
+85
+00:18:56.820 --> 00:19:08.198
+Daniel's iPad: gets the first alert and handles the normal stuff.
+
+86
+00:19:08.318 --> 00:19:29.917
+Daniel's iPad: If it gets serious, it comes to me, and afterwards it's on me to make sure we
+
+87
+00:19:30.037 --> 00:19:45.247
+Daniel's iPad: understand what happened and that it doesn't happen the same way again.
+
+88
+00:19:45.367 --> 00:20:06.965
+Daniel's iPad: So owning it is less about being awake every night and more about being responsible for how
+
+89
+00:20:07.085 --> 00:20:12.196
+Daniel's iPad: the whole thing works.
+
+90
+00:20:12.788 --> 00:20:20.453
+David Kim: Do you still take shifts yourself?
+
+91
+00:20:21.469 --> 00:20:31.569
+Daniel's iPad: Yes, I'm in the rotation like everyone else.
+
+92
+00:20:31.689 --> 00:20:47.020
+Daniel's iPad: It would feel strange to own it and not be in it.
+
+93
+00:20:48.087 --> 00:20:59.585
+David Kim: And how do you keep that sustainable for yourself?
+
+94
+00:21:00.389 --> 00:21:10.489
+Daniel's iPad: Mostly by not being a hero about it.
+
+95
+00:21:10.609 --> 00:21:28.375
+Daniel's iPad: I try to make sure the others are comfortable handling things on their own,
+
+96
+00:21:28.495 --> 00:21:37.317
+Daniel's iPad: so not everything comes back to me.
+
+97
+00:21:37.437 --> 00:21:47.658
+Daniel's iPad: It doesn't always work, but that's the idea.
+
+98
+00:21:48.842 --> 00:22:01.497
+Maria Lopez: Sorry to jump in, Daniel, your video is choppy again,
+
+99
+00:22:01.617 --> 00:22:13.115
+Maria Lopez: but the sound is fine, so let's keep going.
+
+100
+00:22:13.601 --> 00:22:18.711
+Daniel's iPad: Okay. I'll stay still.
+
+101
+00:22:19.633 --> 00:22:34.843
+David Kim: So, related to that, can you walk me through a recent incident,
+
+102
+00:22:34.963 --> 00:22:46.341
+David Kim: ideally one you were in the middle of yourself?
+
+103
+00:22:46.461 --> 00:23:03.069
+David Kim: What happened, how you found out, what you did, and what changed afterwards.
+
+104
+00:23:03.776 --> 00:23:16.431
+Daniel's iPad: Yeah, there's an obvious one, it's the story I mentioned.
+
+105
+00:23:16.551 --> 00:23:30.484
+Daniel's iPad: Last spring a migration locked a large table for twenty minutes.
+
+106
+00:23:30.604 --> 00:23:44.537
+Daniel's iPad: It was a schema change that looked completely harmless in review,
+
+107
+00:23:44.657 --> 00:23:56.035
+Daniel's iPad: the kind of thing you approve without thinking twice.
+
+108
+00:23:56.155 --> 00:24:13.921
+Daniel's iPad: But on a table that size it took a lock and just held it,
+
+109
+00:24:14.041 --> 00:24:25.539
+Daniel's iPad: and everything that needed that table sat there waiting.
+
+110
+00:24:25.982 --> 00:24:45.145
+David Kim: Sorry, you broke up a little there. Did you say it looked harmless in review?
+
+111
+00:24:45.941 --> 00:24:49.773
+Daniel's iPad: Yes, completely harmless.
+
+112
+00:24:50.483 --> 00:24:54.316
+David Kim: Twenty minutes. Ouch.
+
+113
+00:24:55.221 --> 00:25:01.609
+Daniel's iPad: It felt a lot longer.
+
+114
+00:25:03.088 --> 00:25:09.475
+David Kim: How did you notice? Alerts?
+
+115
+00:25:10.489 --> 00:25:30.810
+Daniel's iPad: Alerts first, things started timing out, and pretty quickly people were asking what was going on.
+
+116
+00:25:30.930 --> 00:25:46.140
+Daniel's iPad: It took us a little while to connect it to the migration,
+
+117
+00:25:46.260 --> 00:25:57.758
+Daniel's iPad: because nobody expected that change to be the problem.
+
+118
+00:25:58.287 --> 00:25:59.565
+David Kim: Mm-hm.
+
+119
+00:26:00.224 --> 00:26:16.713
+Daniel's iPad: And to be fair to whoever wrote it, the change itself was fine.
+
+120
+00:26:16.833 --> 00:26:32.163
+Daniel's iPad: It was the size of the table that nobody had thought about.
+
+121
+00:26:32.642 --> 00:26:44.140
+David Kim: And once you'd connected it, what did you do?
+
+122
+00:26:45.447 --> 00:26:59.380
+Daniel's iPad: First, just making sure everyone was looking at the same thing,
+
+123
+00:26:59.500 --> 00:27:12.156
+Daniel's iPad: because early on you get several people with different theories.
+
+124
+00:27:12.276 --> 00:27:32.597
+Daniel's iPad: Then it was a question of what was safer, interfering with the migration halfway through or
+
+125
+00:27:32.717 --> 00:27:45.372
+Daniel's iPad: letting it get through, and we talked that through quickly.
+
+126
+00:27:45.492 --> 00:28:00.703
+Daniel's iPad: Looking back, the bigger lesson wasn't what we did in those minutes,
+
+127
+00:28:00.823 --> 00:28:13.598
+Daniel's iPad: it was that we had no early warning at all.
+
+128
+00:28:14.505 --> 00:28:28.558
+David Kim: How did you keep people informed while it was going on?
+
+129
+00:28:29.254 --> 00:28:47.019
+Daniel's iPad: I'm a big believer in short updates, even when there's nothing new to say.
+
+130
+00:28:47.139 --> 00:29:02.350
+Daniel's iPad: So someone was posting what we knew and what we were trying,
+
+131
+00:29:02.470 --> 00:29:15.245
+Daniel's iPad: which stops people asking the same question in different places.
+
+132
+00:29:16.361 --> 00:29:21.472
+David Kim: So what changed afterwards?
+
+133
+00:29:22.473 --> 00:29:33.851
+Daniel's iPad: After that we added a check for long locks.
+
+134
+00:29:33.971 --> 00:29:49.181
+Daniel's iPad: So now, if a migration takes a lock and holds it longer
+
+135
+00:29:49.301 --> 00:29:59.402
+Daniel's iPad: than it should, we find out right away,
+
+136
+00:29:59.522 --> 00:30:08.345
+Daniel's iPad: instead of finding out from the timeouts.
+
+137
+00:30:08.465 --> 00:30:21.120
+Daniel's iPad: And it changed how people look at migrations in general.
+
+138
+00:30:21.240 --> 00:30:37.848
+Daniel's iPad: People think about table size and locking before something goes out, not after.
+
+139
+00:30:39.159 --> 00:30:51.935
+David Kim: How does the check decide what counts as too long?
+
+140
+00:30:52.973 --> 00:31:04.351
+Daniel's iPad: There's a limit we agreed on as a team.
+
+141
+00:31:04.471 --> 00:31:20.959
+Daniel's iPad: Honestly, the exact number matters a lot less than having one at all,
+
+142
+00:31:21.079 --> 00:31:27.467
+Daniel's iPad: and everyone knowing it's there.
+
+143
+00:31:28.666 --> 00:31:37.609
+David Kim: And looking back, anything you'd do differently?
+
+144
+00:31:38.520 --> 00:31:52.453
+Daniel's iPad: Mostly I'd stop trusting the fact that we'd been lucky before.
+
+145
+00:31:52.573 --> 00:32:11.617
+Daniel's iPad: We'd run plenty of migrations that way and nothing had happened, so nobody questioned it.
+
+146
+00:32:11.737 --> 00:32:33.335
+Daniel's iPad: If I'm honest, the thing I'd do differently is not wait for something to break before asking
+
+147
+00:32:33.455 --> 00:32:39.723
+Daniel's iPad: whether the process makes sense.
+
+148
+00:32:39.843 --> 00:32:56.451
+Daniel's iPad: That's probably what I took from it, more than the technical fix itself.
+
+149
+00:32:57.902 --> 00:33:06.845
+David Kim: Okay, thanks for walking me through it.
+
+150
+00:33:07.868 --> 00:33:28.188
+Maria Lopez: Thanks, both. David, I'm conscious of the time, so maybe we move to the design part?
+
+151
+00:33:28.308 --> 00:33:43.519
+Maria Lopez: Daniel, the proper system design interview is a separate session later on,
+
+152
+00:33:43.639 --> 00:33:57.572
+Maria Lopez: so today it's just a couple of warm-up questions, nothing deep.
+
+153
+00:33:57.692 --> 00:34:07.912
+Maria Lopez: And we'll keep the end for your questions.
+
+154
+00:34:09.367 --> 00:34:27.133
+Daniel's iPad: Sounds good. Sorry, one second, a notification just popped up right over your faces.
+
+155
+00:34:27.253 --> 00:34:31.085
+Daniel's iPad: Okay, it's gone.
+
+156
+00:34:31.527 --> 00:34:48.015
+David Kim: No problem. So, nothing to draw, just talk me through your first instinct.
+
+157
+00:34:48.135 --> 00:35:08.456
+David Kim: Say you're designing an API that takes payment requests, and clients sometimes retry because of timeouts.
+
+158
+00:35:08.576 --> 00:35:22.629
+David Kim: How would you make sure a retry doesn't charge someone twice?
+
+159
+00:35:23.112 --> 00:35:39.600
+Daniel's iPad: First instinct, idempotency keys. The client sends a unique key with each request,
+
+160
+00:35:39.720 --> 00:35:57.485
+Daniel's iPad: we store it together with the result, and if the same key comes in
+
+161
+00:35:57.605 --> 00:36:12.816
+Daniel's iPad: again, we return what we already did instead of doing it twice.
+
+162
+00:36:12.936 --> 00:36:30.702
+Daniel's iPad: The details get interesting quickly, like how long you keep the keys or what
+
+163
+00:36:30.822 --> 00:36:42.200
+Daniel's iPad: happens if the first request is still in progress,
+
+164
+00:36:42.320 --> 00:36:49.985
+Daniel's iPad: but that's the shape of it.
+
+165
+00:36:50.810 --> 00:36:52.088
+David Kim: Mm-hm.
+
+166
+00:36:52.620 --> 00:37:10.386
+Daniel's iPad: And I'd want saving the key and doing the actual charge to happen together,
+
+167
+00:37:10.506 --> 00:37:20.726
+Daniel's iPad: otherwise you've just moved the problem somewhere else.
+
+168
+00:37:22.021 --> 00:37:38.509
+David Kim: Let's not go into the details now, or we'll be here all evening.
+
+169
+00:37:38.629 --> 00:37:56.395
+David Kim: Second one, related to your story: if you had to change a really big,
+
+170
+00:37:56.515 --> 00:38:06.735
+David Kim: busy table today, how would you approach it?
+
+171
+00:38:07.530 --> 00:38:18.908
+Daniel's iPad: Carefully. In small steps rather than one big change,
+
+172
+00:38:19.028 --> 00:38:35.516
+Daniel's iPad: testing on something close to the real size instead of a tiny table
+
+173
+00:38:35.636 --> 00:38:49.569
+Daniel's iPad: where everything is instant, and watching the locks while it runs.
+
+174
+00:38:49.689 --> 00:38:59.909
+Daniel's iPad: Basically everything I wish we'd done last spring.
+
+175
+00:39:01.007 --> 00:39:03.562
+David Kim: Fair enough.
+
+176
+00:39:04.127 --> 00:39:23.291
+Maria Lopez: Okay, let's stop there. Daniel, over to you. What would you like to ask us?
+
+177
+00:39:24.120 --> 00:39:41.885
+Daniel's iPad: A few things, if that's okay. First, what would I actually be working on?
+
+178
+00:39:42.005 --> 00:39:49.671
+Daniel's iPad: What does the backend team own?
+
+179
+00:39:50.184 --> 00:39:51.341
+David Kim: Sure.
+
+180
+00:39:51.461 --> 00:40:07.949
+David Kim: So the backend team looks after the core of the platform: the API,
+
+181
+00:40:08.069 --> 00:40:20.725
+David Kim: reports and exports, single sign-on, and the whole admin side,
+
+182
+00:40:20.845 --> 00:40:36.055
+David Kim: seats, user groups, the things our customers' admins rely on every day.
+
+183
+00:40:36.175 --> 00:40:50.108
+David Kim: A lot of it is the kind of work you described,
+
+184
+00:40:50.228 --> 00:41:01.726
+David Kim: not flashy, but when it breaks, people notice immediately.
+
+185
+00:41:02.068 --> 00:41:07.058
+Daniel's iPad: Okay, that makes sense.
+
+186
+00:41:07.178 --> 00:41:21.111
+Daniel's iPad: And what do you expect from someone senior on the team,
+
+187
+00:41:21.231 --> 00:41:26.342
+Daniel's iPad: beyond writing good code?
+
+188
+00:41:27.838 --> 00:41:40.493
+David Kim: Honestly, the kind of things we've just been talking about.
+
+189
+00:41:40.613 --> 00:41:57.101
+David Kim: Owning something end to end, not just the ticket in front of you.
+
+190
+00:41:57.221 --> 00:42:18.820
+David Kim: Reviewing other people's work properly, helping people grow, and being someone the others are comfortable going to
+
+191
+00:42:18.940 --> 00:42:25.207
+David Kim: when something is on fire.
+
+192
+00:42:25.327 --> 00:42:43.213
+David Kim: Writing code is part of it, of course, but it's not the whole job.
+
+193
+00:42:44.183 --> 00:42:58.236
+Daniel's iPad: Got it. And on-call, how does that work on your side?
+
+194
+00:42:59.036 --> 00:43:10.414
+David Kim: There is an on-call rotation for the backend, yes.
+
+195
+00:43:10.534 --> 00:43:32.133
+David Kim: How it works day to day is honestly a longer conversation than we have time for right
+
+196
+00:43:32.253 --> 00:43:56.526
+David Kim: now, and I'd rather give you a proper answer than a rushed one at the end of a call.
+
+197
+00:43:57.781 --> 00:44:02.891
+Daniel's iPad: That's fair, no problem.
+
+198
+00:44:04.017 --> 00:44:07.850
+Maria Lopez: Anything else, Daniel?
+
+199
+00:44:09.161 --> 00:44:21.816
+Daniel's iPad: Just one more, and maybe that's more for you, Maria.
+
+200
+00:44:21.936 --> 00:44:27.047
+Daniel's iPad: What happens from here?
+
+201
+00:44:27.591 --> 00:44:45.356
+Maria Lopez: Sure. So from here, David and I will sit down and talk about today,
+
+202
+00:44:45.476 --> 00:44:58.132
+Maria Lopez: and then I'll come back to you with an answer.
+
+203
+00:44:58.252 --> 00:45:14.740
+Maria Lopez: And as I said, the system design interview is its own separate session,
+
+204
+00:45:14.860 --> 00:45:30.071
+Maria Lopez: so if we do go ahead, that would be the next conversation.
+
+205
+00:45:30.191 --> 00:45:49.354
+Maria Lopez: If anything comes up in the meantime, you can always just reply to my email.
+
+206
+00:45:49.804 --> 00:45:53.636
+Daniel's iPad: Great, thank you.
+
+207
+00:45:54.070 --> 00:46:05.568
+Maria Lopez: And the tablet held up in the end, mostly.
+
+208
+00:46:06.302 --> 00:46:11.412
+Daniel's iPad: Better than I expected.
+
+209
+00:46:12.864 --> 00:46:28.195
+David Kim: Thanks for your time, Daniel. And good luck with the laptop updates.
+
+210
+00:46:29.150 --> 00:46:34.260
+Daniel's iPad: Thanks, I'll need it.
+
+211
+00:46:34.795 --> 00:46:45.016
+Maria Lopez: Thanks so much, Daniel. Have a good evening.
+
+212
+00:46:46.376 --> 00:46:51.486
+Daniel's iPad: You too. Bye, both.
+
+213
+00:46:51.974 --> 00:46:53.251
+David Kim: Bye.

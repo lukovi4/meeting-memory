@@ -1,0 +1,68 @@
+{
+  "uuid": "fZGtqnYwyy3y84DU0TAuaw==",
+  "id": 82574563155,
+  "host_email": "hannah.klein@lumen.example",
+  "topic": "Harbor demo day",
+  "start_time": "2026-10-14T12:00:00Z",
+  "duration": 90,
+  "timezone": "Europe/Berlin",
+  "transcript_language": "English",
+  "participants": [
+    {
+      "Name (Original Name)": "Hannah Klein",
+      "User Email": "hannah.klein@lumen.example",
+      "Join Time": "10/14/2026 02:00:01 PM",
+      "Leave Time": "10/14/2026 03:30:09 PM",
+      "Duration (Minutes)": "91",
+      "Guest": "No"
+    },
+    {
+      "Name (Original Name)": "Olga Petrova",
+      "User Email": "olga.petrova@lumen.example",
+      "Join Time": "10/14/2026 02:00:30 PM",
+      "Leave Time": "10/14/2026 03:30:04 PM",
+      "Duration (Minutes)": "90",
+      "Guest": "No"
+    },
+    {
+      "Name (Original Name)": "Ivan Sokolov",
+      "User Email": "ivan.sokolov@lumen.example",
+      "Join Time": "10/14/2026 02:00:21 PM",
+      "Leave Time": "10/14/2026 03:30:10 PM",
+      "Duration (Minutes)": "90",
+      "Guest": "No"
+    },
+    {
+      "Name (Original Name)": "Anna Smith",
+      "User Email": "anna.smith@lumen.example",
+      "Join Time": "10/14/2026 02:00:32 PM",
+      "Leave Time": "10/14/2026 03:30:14 PM",
+      "Duration (Minutes)": "90",
+      "Guest": "No"
+    },
+    {
+      "Name (Original Name)": "Ben Carter",
+      "User Email": "ben.carter@lumen.example",
+      "Join Time": "10/14/2026 02:00:52 PM",
+      "Leave Time": "10/14/2026 03:30:18 PM",
+      "Duration (Minutes)": "90",
+      "Guest": "No"
+    },
+    {
+      "Name (Original Name)": "Elena Popova",
+      "User Email": "elena.popova@lumen.example",
+      "Join Time": "10/14/2026 02:00:40 PM",
+      "Leave Time": "10/14/2026 03:30:17 PM",
+      "Duration (Minutes)": "90",
+      "Guest": "No"
+    },
+    {
+      "Name (Original Name)": "Sergei Volkov",
+      "User Email": "sergei.volkov@lumen.example",
+      "Join Time": "10/14/2026 02:00:37 PM",
+      "Leave Time": "10/14/2026 03:30:05 PM",
+      "Duration (Minutes)": "90",
+      "Guest": "No"
+    }
+  ]
+}

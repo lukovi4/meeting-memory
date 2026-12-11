@@ -1,0 +1,985 @@
+WEBVTT
+
+1
+00:00:10.000 --> 00:00:20.247
+Tim Fischer: Good morning, Rahul! Can you hear me alright?
+
+2
+00:00:21.614 --> 00:00:35.703
+Rahul Mehta: Good morning. Yes, I can hear you. Can you hear me?
+
+3
+00:00:37.071 --> 00:00:45.917
+Tim Fischer: Perfectly, yes. And the video's fine too.
+
+4
+00:00:46.037 --> 00:01:00.006
+Tim Fischer: Thanks for making the time, I know a morning slot isn't
+
+5
+00:01:00.126 --> 00:01:06.530
+Tim Fischer: everyone's favourite on a Tuesday.
+
+6
+00:01:07.771 --> 00:01:21.740
+Rahul Mehta: No, it's fine, honestly. I'd rather do it in the morning,
+
+7
+00:01:21.860 --> 00:01:28.264
+Rahul Mehta: before the day gets going.
+
+8
+00:01:29.712 --> 00:01:44.962
+Tim Fischer: Same here. So, David should be joining us in just a moment,
+
+9
+00:01:45.082 --> 00:01:57.890
+Tim Fischer: he's coming straight from another meeting. Ah, here he is.
+
+10
+00:01:58.698 --> 00:02:08.944
+David Kim: Hi, sorry, I'm here. Morning, Tim. Morning, Rahul.
+
+11
+00:02:09.697 --> 00:02:13.540
+Rahul Mehta: Good morning, David.
+
+12
+00:02:14.456 --> 00:02:31.106
+David Kim: Give me a second, my camera's taking its time... okay, there we go.
+
+13
+00:02:31.459 --> 00:02:37.743
+Tim Fischer: Great, so we're all here.
+
+14
+00:02:37.863 --> 00:02:51.832
+Tim Fischer: Rahul, before we start, let me quickly introduce us and tell
+
+15
+00:02:51.952 --> 00:03:00.798
+Tim Fischer: you how today is going to work,
+
+16
+00:03:00.918 --> 00:03:07.202
+Tim Fischer: so there are no surprises.
+
+17
+00:03:07.322 --> 00:03:17.448
+Tim Fischer: I'm Tim, I'm a recruiter here at Lumen,
+
+18
+00:03:17.568 --> 00:03:28.976
+Tim Fischer: and I'm your main contact throughout the hiring process.
+
+19
+00:03:29.096 --> 00:03:40.503
+Tim Fischer: Timing, logistics, what comes next, you come to me.
+
+20
+00:03:40.623 --> 00:03:53.311
+Tim Fischer: And David is the engineering manager for the backend team,
+
+21
+00:03:53.431 --> 00:04:03.678
+Tim Fischer: which is where the Backend Engineer role sits.
+
+22
+00:04:04.227 --> 00:04:06.788
+Rahul Mehta: Okay, great.
+
+23
+00:04:07.156 --> 00:04:16.002
+Tim Fischer: In terms of how this conversation goes.
+
+24
+00:04:16.122 --> 00:04:33.933
+Tim Fischer: This is our first meeting, so it's really about getting to know each other.
+
+25
+00:04:34.053 --> 00:04:44.180
+Tim Fischer: David will start by asking about your experience,
+
+26
+00:04:44.300 --> 00:04:53.145
+Tim Fischer: what you work on, how you work.
+
+27
+00:04:53.265 --> 00:05:03.392
+Tim Fischer: Then he'll give you a small design problem.
+
+28
+00:05:03.512 --> 00:05:16.200
+Tim Fischer: And I want to stress this: there's no coding today,
+
+29
+00:05:16.320 --> 00:05:26.447
+Tim Fischer: nothing to write, nothing to share on screen.
+
+30
+00:05:26.567 --> 00:05:40.656
+Tim Fischer: You think out loud, and David asks questions along the way.
+
+31
+00:05:41.824 --> 00:05:48.229
+Rahul Mehta: That's good to hear, actually.
+
+32
+00:05:49.258 --> 00:06:05.789
+Tim Fischer: And at the end I'll keep some time to explain what happens after
+
+33
+00:06:05.909 --> 00:06:19.878
+Tim Fischer: today, and of course for any questions you have for us.
+
+34
+00:06:19.998 --> 00:06:25.121
+Tim Fischer: Does that sound okay?
+
+35
+00:06:25.883 --> 00:06:36.129
+Rahul Mehta: Yes, sounds good. Thanks for explaining it upfront.
+
+36
+00:06:37.119 --> 00:06:44.804
+Tim Fischer: Of course. David, over to you.
+
+37
+00:06:45.997 --> 00:06:48.439
+David Kim: Thanks, Tim.
+
+38
+00:06:48.559 --> 00:07:02.528
+David Kim: So, Rahul, I've read your CV, but I always prefer to
+
+39
+00:07:02.648 --> 00:07:10.213
+David Kim: hear it in people's own words.
+
+40
+00:07:10.333 --> 00:07:26.863
+David Kim: Could you tell me a bit about what you do day to day?
+
+41
+00:07:26.983 --> 00:07:41.072
+David Kim: What kind of systems, what you own, that kind of thing.
+
+42
+00:07:41.878 --> 00:07:54.566
+Rahul Mehta: Sure. So, I'm a backend engineer at my current company.
+
+43
+00:07:54.686 --> 00:08:11.217
+Rahul Mehta: I have three years of Python and I maintain our payment reconciliation jobs.
+
+44
+00:08:11.337 --> 00:08:24.025
+Rahul Mehta: That's the biggest part of my work at the moment,
+
+45
+00:08:24.145 --> 00:08:31.830
+Rahul Mehta: and the part I know best.
+
+46
+00:08:33.236 --> 00:08:44.764
+David Kim: Reconciliation, so you're matching payments against your own records?
+
+47
+00:08:45.639 --> 00:09:02.170
+Rahul Mehta: Yes, exactly. On one side you have what we think happened, the orders,
+
+48
+00:09:02.290 --> 00:09:12.416
+Rahul Mehta: the invoices, whatever is in our own database.
+
+49
+00:09:12.536 --> 00:09:31.628
+Rahul Mehta: And on the other side you have what the payment providers tell us actually happened,
+
+50
+00:09:31.748 --> 00:09:38.153
+Rahul Mehta: the money that really moved.
+
+51
+00:09:38.888 --> 00:09:40.169
+David Kim: Right.
+
+52
+00:09:41.555 --> 00:09:55.524
+Rahul Mehta: The jobs pull both sides in, try to match every payment
+
+53
+00:09:55.644 --> 00:10:09.613
+Rahul Mehta: to a record, and whatever doesn't match ends up in a
+
+54
+00:10:09.733 --> 00:10:19.860
+Rahul Mehta: list for someone in finance to look at.
+
+55
+00:10:19.980 --> 00:10:31.387
+Rahul Mehta: So my job is making sure the jobs run,
+
+56
+00:10:31.507 --> 00:10:45.476
+Rahul Mehta: that they're correct, and that the list only contains real problems,
+
+57
+00:10:45.596 --> 00:10:52.000
+Rahul Mehta: not noise we created ourselves.
+
+58
+00:10:52.845 --> 00:11:05.654
+David Kim: And noise you created yourselves, what does that look like?
+
+59
+00:11:06.169 --> 00:11:08.611
+Rahul Mehta: Mostly timing.
+
+60
+00:11:08.731 --> 00:11:26.542
+Rahul Mehta: A payment arrives a little late, or the provider sends the same notification twice,
+
+61
+00:11:26.662 --> 00:11:45.755
+Rahul Mehta: and if the job isn't careful it reports a mismatch that isn't really a mismatch.
+
+62
+00:11:45.875 --> 00:11:53.439
+Rahul Mehta: Or worse, it counts something twice.
+
+63
+00:11:53.559 --> 00:12:14.053
+Rahul Mehta: A lot of my recent work has been making the jobs more careful about exactly that.
+
+64
+00:12:14.362 --> 00:12:28.331
+David Kim: Interesting. And how do you find out when something's gone wrong?
+
+65
+00:12:28.451 --> 00:12:38.698
+David Kim: From the finance people, or before they do?
+
+66
+00:12:39.696 --> 00:12:42.138
+Rahul Mehta: Ideally before.
+
+67
+00:12:42.258 --> 00:12:56.227
+Rahul Mehta: Honestly, when I started, it was often finance who noticed first,
+
+68
+00:12:56.347 --> 00:13:02.631
+Rahul Mehta: which isn't a great feeling.
+
+69
+00:13:02.751 --> 00:13:16.720
+Rahul Mehta: Since then we've added checks at the end of each run,
+
+70
+00:13:16.840 --> 00:13:32.090
+Rahul Mehta: so if the totals on both sides don't line up in a
+
+71
+00:13:32.210 --> 00:13:51.422
+Rahul Mehta: way we can explain, the job flags it and our team looks at it first.
+
+72
+00:13:51.785 --> 00:13:53.066
+David Kim: Okay.
+
+73
+00:13:53.431 --> 00:14:07.520
+Rahul Mehta: It's not perfect, but it's a lot better than it was.
+
+74
+00:14:08.322 --> 00:14:22.411
+David Kim: And are these jobs something you inherited, or something you built?
+
+75
+00:14:23.241 --> 00:14:28.245
+Rahul Mehta: A bit of both.
+
+76
+00:14:28.365 --> 00:14:46.176
+Rahul Mehta: They existed when I joined, but I've rewritten a good part of them since.
+
+77
+00:14:46.296 --> 00:15:02.947
+Rahul Mehta: So by now I know every corner of them, including the ugly ones.
+
+78
+00:15:04.053 --> 00:15:09.177
+David Kim: Everybody has ugly corners.
+
+79
+00:15:10.166 --> 00:15:12.727
+Rahul Mehta: That's true.
+
+80
+00:15:14.163 --> 00:15:33.255
+David Kim: Okay, that's a nice bridge, actually, because the problem I want to give you is
+
+81
+00:15:33.375 --> 00:15:44.783
+David Kim: in a similar area. Like Tim said, no code.
+
+82
+00:15:44.903 --> 00:16:04.115
+David Kim: I'm much more interested in how you think about it than in a perfect answer.
+
+83
+00:16:05.240 --> 00:16:06.521
+Rahul Mehta: Okay.
+
+84
+00:16:07.414 --> 00:16:23.945
+David Kim: So, imagine a service where users ask for work that takes a while.
+
+85
+00:16:24.065 --> 00:16:34.191
+David Kim: Let's say a large export of their data.
+
+86
+00:16:34.311 --> 00:16:45.719
+David Kim: We don't want to do that while they wait,
+
+87
+00:16:45.839 --> 00:17:01.089
+David Kim: so the request goes into a queue, and a group of workers
+
+88
+00:17:01.209 --> 00:17:15.298
+David Kim: picks jobs off the queue and does them in the background.
+
+89
+00:17:16.206 --> 00:17:22.610
+Rahul Mehta: Okay, with you so far.
+
+90
+00:17:24.072 --> 00:17:31.637
+David Kim: How would you design that queue?
+
+91
+00:17:31.757 --> 00:17:43.164
+David Kim: And in particular, what happens when things go wrong.
+
+92
+00:17:43.284 --> 00:17:57.373
+David Kim: A worker crashes halfway, the network drops, that kind of thing.
+
+93
+00:17:58.345 --> 00:18:18.838
+Rahul Mehta: Can I ask a couple of questions first, just to make sure I understand the problem?
+
+94
+00:18:19.626 --> 00:18:20.907
+David Kim: Please.
+
+95
+00:18:22.097 --> 00:18:38.628
+Rahul Mehta: When a job is done, is there a side effect outside our system?
+
+96
+00:18:38.748 --> 00:18:48.875
+Rahul Mehta: Like, do we email the user a link,
+
+97
+00:18:48.995 --> 00:19:03.084
+Rahul Mehta: or does the file just sit somewhere for them to download?
+
+98
+00:19:03.901 --> 00:19:24.394
+David Kim: Let's say both. The file is stored, and the user gets an email saying it's ready.
+
+99
+00:19:25.317 --> 00:19:39.286
+Rahul Mehta: Okay. And is it a problem if a job runs twice?
+
+100
+00:19:39.406 --> 00:19:48.372
+Rahul Mehta: Apart from wasting some work, I mean.
+
+101
+00:19:48.960 --> 00:19:52.802
+David Kim: You tell me.
+
+102
+00:19:53.545 --> 00:20:07.514
+Rahul Mehta: Right. So I think it depends on which part runs twice.
+
+103
+00:20:07.634 --> 00:20:17.761
+Rahul Mehta: Generating the file twice is mostly wasted effort.
+
+104
+00:20:17.881 --> 00:20:25.445
+Rahul Mehta: Emailing the user twice is annoying.
+
+105
+00:20:25.565 --> 00:20:36.973
+Rahul Mehta: And if a job did something like charging money,
+
+106
+00:20:37.093 --> 00:20:47.219
+Rahul Mehta: running it twice would be a real problem.
+
+107
+00:20:47.339 --> 00:21:01.308
+Rahul Mehta: So I'd design it as if running twice is always possible,
+
+108
+00:21:01.428 --> 00:21:07.833
+Rahul Mehta: because in practice, it is.
+
+109
+00:21:09.327 --> 00:21:18.293
+David Kim: Why do you say it always is?
+
+110
+00:21:19.698 --> 00:21:27.262
+Rahul Mehta: Because of how the failures work.
+
+111
+00:21:27.382 --> 00:21:36.228
+Rahul Mehta: Let me think how to put this.
+
+112
+00:21:36.348 --> 00:21:46.475
+Rahul Mehta: A worker takes a job from the queue,
+
+113
+00:21:46.595 --> 00:21:59.283
+Rahul Mehta: does the work, and then tells the queue it's finished.
+
+114
+00:21:59.403 --> 00:22:12.211
+Rahul Mehta: But it can crash at any point in that sequence.
+
+115
+00:22:12.733 --> 00:22:14.014
+David Kim: Mm-hm.
+
+116
+00:22:14.721 --> 00:22:31.251
+Rahul Mehta: If it crashes before doing the work, fine, someone else picks it up.
+
+117
+00:22:31.371 --> 00:22:47.902
+Rahul Mehta: But if it does the work and crashes just before telling the queue,
+
+118
+00:22:48.022 --> 00:22:56.868
+Rahul Mehta: the queue has no way of knowing.
+
+119
+00:22:56.988 --> 00:23:08.395
+Rahul Mehta: From its point of view the job never finished,
+
+120
+00:23:08.515 --> 00:23:23.885
+Rahul Mehta: so it hands it to another worker, and the work happens again.
+
+121
+00:23:24.435 --> 00:23:39.805
+David Kim: And how does the queue know to hand it to someone else?
+
+122
+00:23:40.764 --> 00:24:01.137
+Rahul Mehta: I'd have the worker take a kind of lease on the job instead of removing it.
+
+123
+00:24:01.257 --> 00:24:16.507
+Rahul Mehta: While the lease is held, the job is invisible to other workers,
+
+124
+00:24:16.627 --> 00:24:24.192
+Rahul Mehta: but it stays in the queue.
+
+125
+00:24:24.312 --> 00:24:35.719
+Rahul Mehta: If the worker finishes, it marks the job done.
+
+126
+00:24:35.839 --> 00:24:52.370
+Rahul Mehta: If the worker dies, the lease runs out, the job becomes visible again,
+
+127
+00:24:52.490 --> 00:24:58.774
+Rahul Mehta: and someone else takes it.
+
+128
+00:24:58.894 --> 00:25:11.702
+Rahul Mehta: So nothing gets lost just because a machine went away.
+
+129
+00:25:12.811 --> 00:25:19.215
+David Kim: How long is that lease?
+
+130
+00:25:20.331 --> 00:25:24.054
+Rahul Mehta: That's a trade-off.
+
+131
+00:25:24.174 --> 00:25:45.828
+Rahul Mehta: Too short, and a slow but healthy worker loses its job to someone else while it's still
+
+132
+00:25:45.948 --> 00:26:01.198
+Rahul Mehta: working on it, so now two workers are doing the same thing.
+
+133
+00:26:01.318 --> 00:26:15.287
+Rahul Mehta: Too long, and a crashed job just sits there for ages.
+
+134
+00:26:15.407 --> 00:26:37.061
+Rahul Mehta: I'd base it on how long jobs normally take, and for long jobs let the worker extend
+
+135
+00:26:37.181 --> 00:26:51.270
+Rahul Mehta: the lease while it's still making progress, a sort of heartbeat.
+
+136
+00:26:52.512 --> 00:27:06.601
+David Kim: Okay. So, retries. Something fails, the job comes back. What then?
+
+137
+00:27:07.624 --> 00:27:16.470
+Rahul Mehta: First I'd separate the kinds of failure.
+
+138
+00:27:16.590 --> 00:27:30.559
+Rahul Mehta: Some are temporary, the network blipping, a downstream service briefly unavailable,
+
+139
+00:27:30.679 --> 00:27:36.963
+Rahul Mehta: and those are worth retrying.
+
+140
+00:27:37.083 --> 00:27:52.333
+Rahul Mehta: Others will fail every single time, like an invalid request or data
+
+141
+00:27:52.453 --> 00:28:00.018
+Rahul Mehta: in a state we can't handle.
+
+142
+00:28:00.138 --> 00:28:11.665
+Rahul Mehta: Retrying those just burns resources and fills the logs.
+
+143
+00:28:12.561 --> 00:28:13.842
+David Kim: Mm-hm.
+
+144
+00:28:14.772 --> 00:28:35.145
+Rahul Mehta: For the temporary ones, I'd retry with backoff, so each attempt waits longer than the last,
+
+145
+00:28:35.265 --> 00:28:44.111
+Rahul Mehta: and add some randomness to the wait.
+
+146
+00:28:44.231 --> 00:29:04.604
+Rahul Mehta: Otherwise, when a downstream service comes back, all the failed jobs retry at the same moment
+
+147
+00:29:04.724 --> 00:29:11.128
+Rahul Mehta: and knock it over again.
+
+148
+00:29:11.571 --> 00:29:17.975
+David Kim: And you keep retrying forever?
+
+149
+00:29:18.685 --> 00:29:23.688
+Rahul Mehta: No, I'd cap it.
+
+150
+00:29:23.808 --> 00:29:40.339
+Rahul Mehta: After a limited number of attempts the job goes to a separate place,
+
+151
+00:29:40.459 --> 00:29:59.551
+Rahul Mehta: a dead-letter queue, where it stops being retried and a person can look at it.
+
+152
+00:29:59.671 --> 00:30:12.359
+Rahul Mehta: It's actually quite similar to the mismatch list in reconciliation.
+
+153
+00:30:12.479 --> 00:30:35.534
+Rahul Mehta: The system handles the boring cases on its own and only brings the strange ones to a human.
+
+154
+00:30:36.640 --> 00:30:45.486
+David Kim: Okay. Now back to the double-run problem.
+
+155
+00:30:45.606 --> 00:30:54.451
+David Kim: You said running twice is always possible.
+
+156
+00:30:54.571 --> 00:31:02.256
+David Kim: How do you make that safe?
+
+157
+00:31:02.566 --> 00:31:08.850
+Rahul Mehta: That's where idempotency comes in.
+
+158
+00:31:08.970 --> 00:31:26.782
+Rahul Mehta: Running the same job twice should have the same effect as running it once.
+
+159
+00:31:26.902 --> 00:31:48.556
+Rahul Mehta: For the file it's fairly easy. Every job gets a stable identifier when the request comes in,
+
+160
+00:31:48.676 --> 00:31:58.802
+Rahul Mehta: and the file is stored under that identifier.
+
+161
+00:31:58.922 --> 00:32:16.734
+Rahul Mehta: If the job runs again, it writes the same file to the same place,
+
+162
+00:32:16.854 --> 00:32:27.100
+Rahul Mehta: or checks first and sees it's already there.
+
+163
+00:32:28.458 --> 00:32:32.301
+David Kim: And the email?
+
+164
+00:32:33.215 --> 00:32:48.465
+Rahul Mehta: The email is harder, because once it's sent, you can't un-send it.
+
+165
+00:32:48.585 --> 00:33:06.397
+Rahul Mehta: So I'd keep a record, per job, of which side effects have already happened.
+
+166
+00:33:06.517 --> 00:33:24.328
+Rahul Mehta: Before sending, the worker checks whether the email for this job has gone out.
+
+167
+00:33:24.448 --> 00:33:43.661
+Rahul Mehta: If yes, it skips it. If no, it sends it and records that it did.
+
+168
+00:33:44.945 --> 00:33:53.791
+David Kim: Let me push on that a bit.
+
+169
+00:33:53.911 --> 00:34:07.880
+David Kim: Two workers, same job, because of the lease problem you mentioned.
+
+170
+00:34:08.000 --> 00:34:20.808
+David Kim: Both check, both see "not sent", both send. What now?
+
+171
+00:34:21.359 --> 00:34:31.486
+Rahul Mehta: Right, the check and the action aren't atomic,
+
+172
+00:34:31.606 --> 00:34:45.575
+Rahul Mehta: so there's a race. Hmm. Okay, so I'd flip the order.
+
+173
+00:34:45.695 --> 00:34:58.383
+Rahul Mehta: The worker first tries to claim the right to send,
+
+174
+00:34:58.503 --> 00:35:13.753
+Rahul Mehta: by inserting a record for that job identifier with a uniqueness constraint.
+
+175
+00:35:13.873 --> 00:35:20.157
+Rahul Mehta: Only one insert can succeed.
+
+176
+00:35:20.277 --> 00:35:34.246
+Rahul Mehta: The winner sends the email, the other one sees its insert
+
+177
+00:35:34.366 --> 00:35:39.489
+Rahul Mehta: fail and backs off.
+
+178
+00:35:40.486 --> 00:35:53.294
+David Kim: And if the winner crashes after claiming but before sending?
+
+179
+00:35:54.627 --> 00:36:07.316
+Rahul Mehta: Then the user gets nothing, which is the opposite problem.
+
+180
+00:36:07.436 --> 00:36:18.843
+Rahul Mehta: So the claim needs a state, "claimed" versus "sent",
+
+181
+00:36:18.963 --> 00:36:30.370
+Rahul Mehta: and some way of noticing claims that never completed.
+
+182
+00:36:30.490 --> 00:36:47.021
+Rahul Mehta: But at some point, with email, you just choose which failure you prefer.
+
+183
+00:36:47.141 --> 00:37:02.391
+Rahul Mehta: For "your export is ready", I'd rather risk a duplicate than silence.
+
+184
+00:37:02.511 --> 00:37:19.161
+Rahul Mehta: For anything involving money, I'd go the other way and be much stricter.
+
+185
+00:37:19.606 --> 00:37:27.291
+David Kim: Okay. Let's leave the email there.
+
+186
+00:37:27.594 --> 00:37:39.001
+Rahul Mehta: And honestly, I've run into exactly this with reconciliation.
+
+187
+00:37:39.121 --> 00:37:53.090
+Rahul Mehta: Providers resend notifications, our own jobs get rerun after a failure,
+
+188
+00:37:53.210 --> 00:38:14.864
+Rahul Mehta: and it only works because every payment has an identifier we treat as the source of truth.
+
+189
+00:38:14.984 --> 00:38:32.796
+Rahul Mehta: If something arrives with an identifier we've already processed, we don't process it again.
+
+190
+00:38:32.916 --> 00:38:54.690
+Rahul Mehta: It took us some painful lessons to get there, but now it's just how we build things.
+
+191
+00:38:55.058 --> 00:39:10.308
+David Kim: One more thing on the queue itself. Do you care about order?
+
+192
+00:39:10.428 --> 00:39:23.236
+David Kim: Does job B ever have to wait for job A?
+
+193
+00:39:24.615 --> 00:39:34.741
+Rahul Mehta: For exports, probably not, each one is independent.
+
+194
+00:39:34.861 --> 00:39:48.830
+Rahul Mehta: If ordering did matter, say several updates for the same user
+
+195
+00:39:48.950 --> 00:40:00.358
+Rahul Mehta: that must apply in sequence, I'd keep it narrow,
+
+196
+00:40:00.478 --> 00:40:10.604
+Rahul Mehta: so only jobs for that user are ordered,
+
+197
+00:40:10.724 --> 00:40:15.728
+Rahul Mehta: not the whole queue.
+
+198
+00:40:15.848 --> 00:40:33.779
+Rahul Mehta: Ordering everything globally is hard to scale and fragile when one job gets stuck.
+
+199
+00:40:35.222 --> 00:40:38.945
+David Kim: Okay. Last one.
+
+200
+00:40:39.065 --> 00:40:55.715
+David Kim: Anything you'd change about your design if you had to build it tomorrow?
+
+201
+00:40:56.869 --> 00:41:09.557
+Rahul Mehta: I'd spend more time on visibility than I talked about.
+
+202
+00:41:09.677 --> 00:41:28.769
+Rahul Mehta: How many jobs are waiting, how many are retrying, what's sitting in the dead-letter queue.
+
+203
+00:41:28.889 --> 00:41:49.262
+Rahul Mehta: In my experience the design is half of it, the other half is seeing what it's
+
+204
+00:41:49.382 --> 00:41:59.629
+Rahul Mehta: doing when it misbehaves at an inconvenient hour.
+
+205
+00:42:00.993 --> 00:42:13.801
+David Kim: Okay, noted. Thanks, Rahul. Tim, I'll hand back to you.
+
+206
+00:42:14.874 --> 00:42:17.316
+Tim Fischer: Thanks, David.
+
+207
+00:42:17.436 --> 00:42:37.809
+Tim Fischer: Rahul, before I tell you about next steps, do you have any questions for David about
+
+208
+00:42:37.929 --> 00:42:44.333
+Tim Fischer: the team or the work?
+
+209
+00:42:45.386 --> 00:42:51.670
+Rahul Mehta: Yes, actually, if that's okay.
+
+210
+00:42:51.790 --> 00:43:05.759
+Rahul Mehta: David, what kind of problems does the backend team spend most
+
+211
+00:43:05.879 --> 00:43:13.564
+Rahul Mehta: of its time on right now?
+
+212
+00:43:14.786 --> 00:43:31.317
+David Kim: Good question. Broadly, it's the platform itself, so the API, reports and exports,
+
+213
+00:43:31.437 --> 00:43:41.563
+David Kim: and everything behind single sign-on and user management.
+
+214
+00:43:41.683 --> 00:43:59.495
+David Kim: A lot of it is exactly the kind of thing we just talked about,
+
+215
+00:43:59.615 --> 00:44:09.741
+David Kim: making background work reliable and not surprising customers.
+
+216
+00:44:09.861 --> 00:44:32.916
+David Kim: It's less glamorous than it sounds, but it's interesting if you like systems that have to be correct.
+
+217
+00:44:33.808 --> 00:44:46.616
+Rahul Mehta: That's the kind of thing I enjoy, to be honest.
+
+218
+00:44:48.012 --> 00:44:51.854
+Tim Fischer: Anything else, Rahul?
+
+219
+00:44:52.173 --> 00:45:03.581
+Rahul Mehta: Maybe one more. How does the team work together?
+
+220
+00:45:03.701 --> 00:45:16.509
+Rahul Mehta: Do people own areas, or does everyone work on everything?
+
+221
+00:45:16.998 --> 00:45:19.439
+David Kim: A mix.
+
+222
+00:45:19.559 --> 00:45:41.213
+David Kim: People have areas they know best, but we try not to have anything only one person understands.
+
+223
+00:45:41.333 --> 00:46:01.826
+David Kim: We review each other's code, and when something breaks, whoever's around helps, not only the owner.
+
+224
+00:46:03.129 --> 00:46:06.972
+Rahul Mehta: Okay, thank you.
+
+225
+00:46:07.346 --> 00:46:12.349
+Tim Fischer: Great. So, next steps.
+
+226
+00:46:12.469 --> 00:46:31.561
+Tim Fischer: After this call, David and I will sit down and talk through the conversation internally.
+
+227
+00:46:31.681 --> 00:46:53.335
+Tim Fischer: Then I'll get back to you by email to let you know where things stand and what
+
+228
+00:46:53.455 --> 00:47:01.020
+Tim Fischer: the next stage would look like.
+
+229
+00:47:01.140 --> 00:47:17.671
+Tim Fischer: Whatever happens, you will hear from me, I don't like leaving people waiting.
+
+230
+00:47:17.791 --> 00:47:35.602
+Tim Fischer: And if anything comes up in the meantime, about the role or the process,
+
+231
+00:47:35.722 --> 00:47:42.126
+Tim Fischer: just reply to my email.
+
+232
+00:47:42.569 --> 00:47:47.692
+Rahul Mehta: Sounds good. Thank you.
+
+233
+00:47:48.649 --> 00:47:56.334
+Tim Fischer: Any questions about the process itself?
+
+234
+00:47:57.426 --> 00:48:10.114
+Rahul Mehta: No, I think you explained it clearly at the start.
+
+235
+00:48:10.234 --> 00:48:16.638
+Rahul Mehta: I'll wait for your email.
+
+236
+00:48:17.321 --> 00:48:18.602
+Tim Fischer: Perfect.
+
+237
+00:48:19.746 --> 00:48:29.873
+David Kim: Sorry, my screen froze for a second there.
+
+238
+00:48:29.993 --> 00:48:36.397
+David Kim: Did I miss anything important?
+
+239
+00:48:37.807 --> 00:48:54.458
+Tim Fischer: No, nothing, we're just wrapping up. Rahul has no more questions for now.
+
+240
+00:48:55.911 --> 00:49:06.158
+David Kim: Okay, good. My connection picked a great moment.
+
+241
+00:49:07.267 --> 00:49:21.356
+Tim Fischer: Then thank you so much for your time this morning, Rahul.
+
+242
+00:49:22.796 --> 00:49:34.323
+David Kim: Yes, thanks for walking me through all of that.
+
+243
+00:49:35.494 --> 00:49:47.021
+Rahul Mehta: Thank you both. It was nice talking to you.
+
+244
+00:49:47.534 --> 00:49:57.780
+Tim Fischer: Likewise. Have a good rest of your Tuesday.
+
+245
+00:49:58.704 --> 00:50:02.547
+Rahul Mehta: You too. Bye.
+
+246
+00:50:03.208 --> 00:50:04.489
+David Kim: Bye.

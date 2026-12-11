@@ -1,0 +1,31 @@
+{
+  "driveFileId": "1xeKuZ7XwfdseOYhUTo53Lj2rECItB6uJ",
+  "documentTitle": "Board prep - 2025/11/26 08:00 CET - Transcript",
+  "meetingCode": "ewt-jwdo-hmj",
+  "organizer": {
+    "displayName": "Helen Ford",
+    "email": "helen.ford@lumen.example"
+  },
+  "title": "Board prep",
+  "startTime": "2025-11-26T07:00:00Z",
+  "endTime": "2025-11-26T07:40:42Z",
+  "languageCode": "en-US",
+  "attendees": [
+    {
+      "First name": "Helen",
+      "Last name": "Ford",
+      "Email": "helen.ford@lumen.example",
+      "Duration": "41 min",
+      "Time joined": "8:00 AM",
+      "Time exited": "8:40 AM"
+    },
+    {
+      "First name": "Victor",
+      "Last name": "Hale",
+      "Email": "victor.hale@lumen.example",
+      "Duration": "40 min",
+      "Time joined": "8:00 AM",
+      "Time exited": "8:40 AM"
+    }
+  ]
+}

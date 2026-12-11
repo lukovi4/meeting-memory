@@ -1,0 +1,91 @@
+Globex pricing follow-up - 2024/10/15 14:00 CEST - Transcript
+Attendees
+Julia Weber, Ben Carter, Owen Fletcher
+Transcript
+This editable transcript was computer generated and might contain errors.
+Julia Weber: Hi Owen, good afternoon. Can you hear me okay?
+Owen Fletcher: Hi Julia. Yes, loud and clear.
+Julia Weber: Great. Ben should be joining any second now, he messaged me that his previous call was running a little over.
+Owen Fletcher: No rush at all. Honestly, I'm happy to have a minute to breathe, it's been one of those weeks.
+Julia Weber: Oh, tell me about it. Is it planning season on your side as well?
+Owen Fletcher: Something like that. Everyone wants next year's budgets locked before the holidays, so every second meeting I'm in is about money. Which, I suppose, this one is too.
+Julia Weber: Guilty as charged. Are you at the office today, or at home?
+Owen Fletcher: Home, for once. So if you hear a dog barking at some point, that's not me.
+Julia Weber: Noted. Dogs are always welcome on my calls.
+Owen Fletcher: He'll be thrilled to hear that.
+Ben Carter: Hi, sorry, sorry. Am I on? Can you hear me?
+Julia Weber: We can hear you, Ben. Perfect timing, actually.
+Ben Carter: Hi Owen, nice to finally meet you.
+Owen Fletcher: Likewise, Ben. Good to put a face to the name.
+Julia Weber: So, quick introductions, since the two of you haven't spoken before. Ben is our sales engineer, he's the person who knows how the platform actually runs under the hood, so if anything technical comes up today, he's the one to ask. And Owen, I know you're picking this up from your colleagues, so I'll do a short recap first, just so we're all starting from the same place, and then we can get into where you are now.
+Owen Fletcher: Sounds good.
+Julia Weber: So, back in the spring, your team told me pretty openly that the per-seat price felt high for Globex. Which was useful to hear, honestly, I'd much rather know that early. After that conversation I put together a proposal and sent it over. I won't walk through the whole document again, but the idea was to give you something more workable, and to leave room to adjust once we understood better how you'd actually roll it out.
+Owen Fletcher: Right. I've read it. My colleagues forwarded it to me along with their notes, so I have the background, even though I wasn't part of that first conversation.
+Julia Weber: That's helpful. And how did it land internally?
+Owen Fletcher: Mixed, to be honest, but mostly positive. The product itself isn't really the question anymore, people liked what they saw. The question has always been cost. So we've been looking at it from the finance side, and here's where we ended up. Annual billing works for us if you give us twelve percent off. We'd rather commit for the year and have one predictable number, but it has to be worth our while.
+Julia Weber: Okay. Twelve percent.
+Owen Fletcher: Twelve.
+Julia Weber: Just so I'm reading you right, that's twelve percent off the per-seat price, in exchange for paying annually?
+Owen Fletcher: Exactly that. Off the per-seat price, billed once a year.
+Julia Weber: Okay. Thank you for being direct, it makes this a lot easier. And the honest answer depends on one thing.
+Owen Fletcher: Which is seats, I'm guessing.
+Julia Weber: You guessed right. Twelve percent is possible from fifty seats. The discount is tied to volume, so that's where twelve becomes something we can do together with annual billing.
+Owen Fletcher: Fifty. Okay.
+Julia Weber: Does that sound workable, at least roughly?
+Owen Fletcher: It might be. Let me park that for a moment, though, because before I take anything back to our team I have a few questions for Ben. Part of the hesitation on our side has nothing to do with price.
+Ben Carter: Sure, go ahead.
+Owen Fletcher: So, hosting. Our security people are going to ask me all of this anyway, so I'd rather have the answers myself. Where does the platform actually run? Is it all cloud, or is there some option to run it on our own infrastructure? And who on your side is responsible when something goes wrong at three in the morning?
+Ben Carter: Good questions, I'll take them one at a time. It's cloud only. Lumen runs with one of the big public cloud providers, and we operate the whole thing ourselves, so there's nothing for your team to install, patch or upgrade. We don't have a version that runs on your own servers. And when something breaks in the middle of the night, that's on us, not on you. We have people on call and monitoring around the clock, so your admins really only deal with seats and groups.
+Owen Fletcher: Okay. That's actually what I was hoping to hear.
+Ben Carter: Most people are relieved, yeah.
+Owen Fletcher: And our data, is it sitting right next to everyone else's?
+Ben Carter: It's a shared platform, yes, but each customer's data is kept separate, and access is controlled all the way down. Nobody from another company can see anything of yours. On our side, only a small group of engineers can get to production data at all, and only when there's an actual reason, like a support case. And everything is encrypted, both while it's moving and while it's stored.
+Owen Fletcher: Sorry, you cut out for a second there. Encrypted while it's moving and what?
+Ben Carter: And while it's stored. At rest as well, yes.
+Owen Fletcher: Got it, thanks. My connection's doing something odd today.
+Julia Weber: Happens to all of us.
+Owen Fletcher: What about backups? If something goes really wrong, how bad is it for us?
+Ben Carter: Backups run automatically and they're kept separately from the live system. And we regularly check that we can actually restore from them, which, honestly, is the part a lot of companies skip until the day they need it. On top of that, the platform is set up so that a single machine or a single data center going down doesn't take it offline. So the scenario where you just lose your data is something we've designed very deliberately against.
+Owen Fletcher: Okay. That's reassuring.
+Julia Weber: Any other hosting questions while we've got Ben with us?
+Owen Fletcher: One more, yeah. If we go annual, does anything change on the technical side? Do annual customers get a separate environment, or is it the same platform for everyone?
+Ben Carter: Same platform, same everything. Billing is purely a commercial thing, it doesn't change how or where you're hosted.
+Owen Fletcher: Fine by me. I'd rather not be the special case.
+Ben Carter: Ha, fair enough. Special cases are usually where things break.
+Owen Fletcher: And the login side? Our people already sign in to pretty much everything with one company account, and the last thing I want is to hand them yet another password they'll forget by Friday.
+Ben Carter: No new passwords. Single sign-on is supported, so your people would just use the company accounts they already have. Your admins set it up on their side, and after that it's invisible to everyone else.
+Owen Fletcher: Good. That would have been my security team's very first question.
+Julia Weber: So Ben's just saved you a meeting.
+Owen Fletcher: Probably two.
+Ben Carter: Glad to hear it.
+Owen Fletcher: Last one, I promise. If at some point we decided to leave, how hard is it to get our data out? That's always the question nobody asks until it's too late.
+Ben Carter: Not hard at all. Reports and exports are built into the platform, so your admins can pull data out themselves, and there's an API as well if your engineers would rather automate it. Honestly, we don't want anyone staying because they feel stuck. If you stay, it should be because it's working for you.
+Owen Fletcher: Good answer. Okay, let me just play it back, because I'll have to explain this to people who weren't on the call. It's cloud only, you run and operate it yourselves, nothing on our infrastructure. Our data is separated from other customers and encrypted both in transit and at rest. Backups are automatic, stored separately, and you actually test restoring them. Annual billing doesn't change anything technically. Sign-in goes through our existing accounts. And if we ever leave, we can take our data with us. Did I miss anything?
+Ben Carter: No, that's a very fair summary.
+Julia Weber: Honestly, better than I would have put it.
+Owen Fletcher: Okay, good. So, back to the money side.
+Julia Weber: Yes, please.
+Owen Fletcher: Here's what I'll do. I'll take the fifty seats back to our team and go through it properly, team by team, who really needs access and who's just curious. I don't want us to round up just to hit a discount and then pay for seats nobody uses. That doesn't help anyone. Once we've agreed on a number internally, I'll come back to you with it.
+Ben Carter: Makes sense. Seats nobody logs into help no one.
+Julia Weber: That's exactly the right way to do it.
+Owen Fletcher: I can't give you a figure today, though. I really don't want to guess.
+Julia Weber: No, of course not. A real number a bit later is worth much more to both of us than a made-up one now.
+Owen Fletcher: Appreciate that.
+Julia Weber: And on my side, I'll send you an updated proposal. It'll have annual billing in it and the twelve percent from fifty seats written out clearly, so when you sit down with your team, you're working from an actual document and not from someone's notes of this call. Once you've settled on seats, we just put your number in.
+Owen Fletcher: That works. And send it to me directly, if you can, rather than to the whole group.
+Julia Weber: Will do, straight to you.
+Ben Carter: And if your security team comes back with anything I didn't cover, just pass it through Julia.
+Owen Fletcher: I will. Though I think you've covered most of it already.
+Ben Carter: Good, that was the plan.
+Julia Weber: Anything else on your mind, Owen, while we're all here?
+Owen Fletcher: No, I think that's everything for today. This was more useful than I expected, to be honest.
+Julia Weber: I'll take that as a compliment.
+Owen Fletcher: It was meant as one.
+Julia Weber: Then we'll let you go. Is the weather any better on your side, by the way? It's been grey here all week.
+Owen Fletcher: Same here. Proper autumn, I'm afraid.
+Ben Carter: Good to meet you, Owen.
+Owen Fletcher: You too, Ben. And Julia, thanks for pulling this together.
+Julia Weber: Thank you both. Have a good rest of your afternoon, Owen.
+Owen Fletcher: You too. Bye now.
+Ben Carter: Bye.
+Meeting ended after 00:40:05

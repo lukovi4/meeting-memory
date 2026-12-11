@@ -1,0 +1,62 @@
+{
+  "id": "MSoKO5Q0/6393nYSWjI22I6PclSJxu0NOvC1AtJuvoO3Wwf6cxsTMWaRQm7BwQR3SY9NMqtJpkYIOgS",
+  "subject": "Kestrel Foods: payment terms",
+  "organizer": {
+    "upn": "mia.hoffmann@lumen.example",
+    "identity": {
+      "user": {
+        "displayName": "Mia Hoffmann"
+      }
+    }
+  },
+  "startDateTime": "2025-02-26T09:00:00Z",
+  "endDateTime": "2025-02-26T09:30:18Z",
+  "spokenLanguage": "en-US",
+  "attendanceRecords": [
+    {
+      "identity": {
+        "displayName": "Mia Hoffmann"
+      },
+      "emailAddress": "mia.hoffmann@lumen.example",
+      "role": "Organizer",
+      "totalAttendanceInSeconds": 1810,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2025-02-26T09:00:01Z",
+          "leaveDateTime": "2025-02-26T09:30:11Z",
+          "durationInSeconds": 1810
+        }
+      ]
+    },
+    {
+      "identity": {
+        "displayName": "Victor Hale"
+      },
+      "emailAddress": "victor.hale@lumen.example",
+      "role": "Presenter",
+      "totalAttendanceInSeconds": 1800,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2025-02-26T09:00:06Z",
+          "leaveDateTime": "2025-02-26T09:30:06Z",
+          "durationInSeconds": 1800
+        }
+      ]
+    },
+    {
+      "identity": {
+        "displayName": "Bruno Keller"
+      },
+      "emailAddress": "bruno.keller@kestrel.example",
+      "role": "Attendee",
+      "totalAttendanceInSeconds": 1791,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2025-02-26T09:00:22Z",
+          "leaveDateTime": "2025-02-26T09:30:13Z",
+          "durationInSeconds": 1791
+        }
+      ]
+    }
+  ]
+}

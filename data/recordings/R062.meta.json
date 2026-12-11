@@ -1,0 +1,52 @@
+{
+  "uuid": "SUW5ivINw6R4iNvvBLvFvQ==",
+  "id": 84048811067,
+  "host_email": "hannah.klein@lumen.example",
+  "topic": "Product roadmap 2026",
+  "start_time": "2025-07-15T11:00:02Z",
+  "duration": 100,
+  "timezone": "Europe/Berlin",
+  "transcript_language": "English",
+  "participants": [
+    {
+      "Name (Original Name)": "Hannah Klein",
+      "User Email": "hannah.klein@lumen.example",
+      "Join Time": "07/15/2025 01:00:05 PM",
+      "Leave Time": "07/15/2025 02:40:20 PM",
+      "Duration (Minutes)": "101",
+      "Guest": "No"
+    },
+    {
+      "Name (Original Name)": "Omar Haddad",
+      "User Email": "omar.haddad@lumen.example",
+      "Join Time": "07/15/2025 01:00:37 PM",
+      "Leave Time": "07/15/2025 02:40:28 PM",
+      "Duration (Minutes)": "100",
+      "Guest": "No"
+    },
+    {
+      "Name (Original Name)": "Olga Petrova",
+      "User Email": "olga.petrova@lumen.example",
+      "Join Time": "07/15/2025 01:00:15 PM",
+      "Leave Time": "07/15/2025 02:40:24 PM",
+      "Duration (Minutes)": "101",
+      "Guest": "No"
+    },
+    {
+      "Name (Original Name)": "Paul Meyer",
+      "User Email": "paul.meyer@lumen.example",
+      "Join Time": "07/15/2025 01:00:16 PM",
+      "Leave Time": "07/15/2025 02:40:20 PM",
+      "Duration (Minutes)": "101",
+      "Guest": "No"
+    },
+    {
+      "Name (Original Name)": "Chris Doyle",
+      "User Email": "chris.doyle@lumen.example",
+      "Join Time": "07/15/2025 01:00:33 PM",
+      "Leave Time": "07/15/2025 02:40:26 PM",
+      "Duration (Minutes)": "100",
+      "Guest": "No"
+    }
+  ]
+}

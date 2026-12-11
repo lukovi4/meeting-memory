@@ -1,0 +1,513 @@
+WEBVTT
+
+60c6e8bb-dd8b-4dc1-947f-f30ed9e07e52/29-0
+00:00:15.000 --> 00:00:26.463
+<v Anna Smith>Hi Tom, good morning. Can you hear me okay?</v>
+
+f6ff2b48-ba0d-472b-8ce0-b8e0f4c5c43d/20-0
+00:00:27.403 --> 00:00:33.771
+<v Tom Reed>Morning, Anna. Loud and clear.</v>
+
+60c6e8bb-dd8b-4dc1-947f-f30ed9e07e52/30-0
+00:00:35.177 --> 00:00:36.330
+<v Anna Smith>Great.</v>
+
+60c6e8bb-dd8b-4dc1-947f-f30ed9e07e52/30-1
+00:00:36.450 --> 00:01:13.386
+<v Anna Smith>Ben is on the call with me as well, he's dialing in from the office today, and I think Laura mentioned she might be a couple of minutes late.</v>
+
+8cbdfc70-2c17-44c2-abc7-7cbf5a381839/2-0
+00:01:14.501 --> 00:01:17.049
+<v Ben Carter>Morning, Tom.</v>
+
+f6ff2b48-ba0d-472b-8ce0-b8e0f4c5c43d/21-0
+00:01:17.859 --> 00:01:38.117
+<v Tom Reed>Hey Ben. Yeah, Laura is just wrapping up another call, she messaged me a minute ago.</v>
+
+f6ff2b48-ba0d-472b-8ce0-b8e0f4c5c43d/21-1
+00:01:38.237 --> 00:01:56.069
+<v Tom Reed>She'll be here any second, so we can wait a bit if that's okay.</v>
+
+60c6e8bb-dd8b-4dc1-947f-f30ed9e07e52/31-0
+00:01:57.475 --> 00:02:26.769
+<v Anna Smith>No problem at all, we're in no rush. How's the week going on your side? I saw it's been really hot over there.</v>
+
+f6ff2b48-ba0d-472b-8ce0-b8e0f4c5c43d/22-0
+00:02:27.864 --> 00:03:06.073
+<v Tom Reed>Hot is the word. The guys in the warehouse are suffering, honestly, the fans in there just move the warm air around. But otherwise a normal week, nothing on fire.</v>
+
+8cbdfc70-2c17-44c2-abc7-7cbf5a381839/3-0
+00:03:07.033 --> 00:03:12.128
+<v Ben Carter>Not literally, at least.</v>
+
+f6ff2b48-ba0d-472b-8ce0-b8e0f4c5c43d/23-0
+00:03:12.904 --> 00:03:15.452
+<v Tom Reed>Right, exactly.</v>
+
+ed7bbb02-ce66-48d0-937c-4e884486a5c8/20-0
+00:03:16.102 --> 00:03:41.575
+<v Laura Chen>Hi everyone, sorry, sorry. My last call ran over and I couldn't get out of it. Can you hear me?</v>
+
+60c6e8bb-dd8b-4dc1-947f-f30ed9e07e52/32-0
+00:03:41.953 --> 00:04:02.331
+<v Anna Smith>Hi Laura, yes, we hear you perfectly. Don't worry, we were just complaining about the weather.</v>
+
+ed7bbb02-ce66-48d0-937c-4e884486a5c8/21-0
+00:04:03.329 --> 00:04:28.802
+<v Laura Chen>Oh, don't get me started on that. Okay, I'm here, I have the draft contract open on my other screen.</v>
+
+60c6e8bb-dd8b-4dc1-947f-f30ed9e07e52/33-0
+00:04:29.424 --> 00:04:48.409
+<v Anna Smith>Perfect. So, thank you both for making the time today. The plan is pretty simple.</v>
+
+60c6e8bb-dd8b-4dc1-947f-f30ed9e07e52/33-1
+00:04:48.529 --> 00:05:08.787
+<v Anna Smith>I'd like to recap where we are with the pilot, then go through the commercial side,</v>
+
+60c6e8bb-dd8b-4dc1-947f-f30ed9e07e52/33-2
+00:05:08.907 --> 00:05:38.081
+<v Anna Smith>and then Ben will walk you through what the implementation would look like. And ideally we leave this call knowing when we sign.</v>
+
+60c6e8bb-dd8b-4dc1-947f-f30ed9e07e52/33-3
+00:05:38.201 --> 00:05:44.570
+<v Anna Smith>Does that work for you?</v>
+
+f6ff2b48-ba0d-472b-8ce0-b8e0f4c5c43d/24-0
+00:05:45.931 --> 00:05:48.478
+<v Tom Reed>Sounds good.</v>
+
+ed7bbb02-ce66-48d0-937c-4e884486a5c8/22-0
+00:05:49.785 --> 00:05:56.154
+<v Laura Chen>Yes, that works for me.</v>
+
+60c6e8bb-dd8b-4dc1-947f-f30ed9e07e52/34-0
+00:05:57.610 --> 00:06:11.500
+<v Anna Smith>Okay, quick recap, and stop me if I get anything wrong.</v>
+
+60c6e8bb-dd8b-4dc1-947f-f30ed9e07e52/34-1
+00:06:11.620 --> 00:06:36.973
+<v Anna Smith>You've been running Lumen in the warehouse since February, with the pilot seats on a discounted rate for the duration.</v>
+
+60c6e8bb-dd8b-4dc1-947f-f30ed9e07e52/34-2
+00:06:37.093 --> 00:07:02.446
+<v Anna Smith>The idea was that the team would use the platform in their real day-to-day work, not in a test setup.</v>
+
+60c6e8bb-dd8b-4dc1-947f-f30ed9e07e52/34-3
+00:07:02.566 --> 00:07:29.193
+<v Anna Smith>From what we see, usage picked up after the first few weeks, your admins got comfortable managing groups on their own,</v>
+
+60c6e8bb-dd8b-4dc1-947f-f30ed9e07e52/34-4
+00:07:29.313 --> 00:07:50.965
+<v Anna Smith>and the questions coming to us got fewer and more specific, which is usually a good sign.</v>
+
+f6ff2b48-ba0d-472b-8ce0-b8e0f4c5c43d/25-0
+00:07:51.347 --> 00:07:56.442
+<v Tom Reed>No, that's about right.</v>
+
+60c6e8bb-dd8b-4dc1-947f-f30ed9e07e52/35-0
+00:07:57.372 --> 00:08:20.297
+<v Anna Smith>Good. But Tom, I'd love to hear it from your side. How does the warehouse feel about it?</v>
+
+f6ff2b48-ba0d-472b-8ce0-b8e0f4c5c43d/26-0
+00:08:21.115 --> 00:08:27.364
+<v Tom Reed>Honestly, the pilot went well.</v>
+
+f6ff2b48-ba0d-472b-8ce0-b8e0f4c5c43d/26-1
+00:08:27.484 --> 00:09:03.026
+<v Tom Reed>The warehouse team is happy with it, and that's not a small thing, because they're usually the first ones to complain when we bring in a new tool.</v>
+
+f6ff2b48-ba0d-472b-8ce0-b8e0f4c5c43d/26-2
+00:09:03.146 --> 00:09:31.046
+<v Tom Reed>The shift leads were skeptical at the start, I'll be honest, they thought it would be one more thing to log into.</v>
+
+f6ff2b48-ba0d-472b-8ce0-b8e0f4c5c43d/26-3
+00:09:31.166 --> 00:09:51.425
+<v Tom Reed>But after a while they just stopped mentioning it, which with them means they like it.</v>
+
+f6ff2b48-ba0d-472b-8ce0-b8e0f4c5c43d/26-4
+00:09:51.545 --> 00:10:09.376
+<v Tom Reed>And a couple of them came to me and asked whether we're keeping it.</v>
+
+60c6e8bb-dd8b-4dc1-947f-f30ed9e07e52/36-0
+00:10:10.651 --> 00:10:17.019
+<v Anna Smith>That's really great to hear.</v>
+
+8cbdfc70-2c17-44c2-abc7-7cbf5a381839/4-0
+00:10:17.961 --> 00:10:39.613
+<v Ben Carter>That's the best kind of feedback, when people stop talking about the tool and just use it.</v>
+
+f6ff2b48-ba0d-472b-8ce0-b8e0f4c5c43d/27-0
+00:10:40.732 --> 00:10:47.100
+<v Tom Reed>Silence is good, with them.</v>
+
+60c6e8bb-dd8b-4dc1-947f-f30ed9e07e52/37-0
+00:10:48.190 --> 00:11:00.926
+<v Anna Smith>Laura, anything from the finance side on the pilot itself?</v>
+
+ed7bbb02-ce66-48d0-937c-4e884486a5c8/23-0
+00:11:01.490 --> 00:11:28.117
+<v Laura Chen>Not on the pilot, no. The pilot was easy for me, it was a small, contained cost and nobody asked questions.</v>
+
+ed7bbb02-ce66-48d0-937c-4e884486a5c8/23-1
+00:11:28.237 --> 00:11:46.068
+<v Laura Chen>My questions are all about what happens once this becomes a proper annual contract.</v>
+
+60c6e8bb-dd8b-4dc1-947f-f30ed9e07e52/38-0
+00:11:46.993 --> 00:12:11.073
+<v Anna Smith>Which is exactly where I wanted to go next. You both received the draft for the first annual contract.</v>
+
+60c6e8bb-dd8b-4dc1-947f-f30ed9e07e52/38-1
+00:12:11.193 --> 00:12:22.655
+<v Anna Smith>Have you had a chance to look at it?</v>
+
+ed7bbb02-ce66-48d0-937c-4e884486a5c8/24-0
+00:12:23.858 --> 00:12:28.953
+<v Laura Chen>I have. Twice, actually.</v>
+
+f6ff2b48-ba0d-472b-8ce0-b8e0f4c5c43d/28-0
+00:12:29.643 --> 00:12:44.926
+<v Tom Reed>I skimmed it. Laura is the one who reads the fine print.</v>
+
+ed7bbb02-ce66-48d0-937c-4e884486a5c8/25-0
+00:12:46.163 --> 00:13:07.695
+<v Laura Chen>Somebody has to. Okay, let me just tell you where finance landed, and then you can react.</v>
+
+ed7bbb02-ce66-48d0-937c-4e884486a5c8/25-1
+00:13:07.815 --> 00:13:36.989
+<v Laura Chen>We like the product, Tom has told me enough about the warehouse that I don't need convincing there. My concern is cash flow.</v>
+
+ed7bbb02-ce66-48d0-937c-4e884486a5c8/25-2
+00:13:37.109 --> 00:14:08.950
+<v Laura Chen>One big payment for the whole year up front is hard for us to absorb right now, and I'd rather not have that fight internally.</v>
+
+60c6e8bb-dd8b-4dc1-947f-f30ed9e07e52/39-0
+00:14:09.553 --> 00:14:15.921
+<v Anna Smith>Understood. That makes complete sense.</v>
+
+ed7bbb02-ce66-48d0-937c-4e884486a5c8/26-0
+00:14:16.298 --> 00:14:45.592
+<v Laura Chen>So here's our position. We can sign at ten percent off if we stay on monthly billing. That's really the shape of it.</v>
+
+60c6e8bb-dd8b-4dc1-947f-f30ed9e07e52/40-0
+00:14:46.158 --> 00:15:03.989
+<v Anna Smith>Okay. So ten percent off, and the billing stays monthly, like it is now.</v>
+
+ed7bbb02-ce66-48d0-937c-4e884486a5c8/27-0
+00:15:04.552 --> 00:15:36.394
+<v Laura Chen>Yes. The two together. If one of them falls away, I have to take it back to my side and we start the discussion over.</v>
+
+f6ff2b48-ba0d-472b-8ce0-b8e0f4c5c43d/29-0
+00:15:37.548 --> 00:15:53.986
+<v Tom Reed>And just to be clear, Anna, we're not trying to squeeze you here.</v>
+
+f6ff2b48-ba0d-472b-8ce0-b8e0f4c5c43d/29-1
+00:15:54.106 --> 00:16:17.032
+<v Tom Reed>This is simply the version that gets approved quickly on our side, without weeks of back and forth.</v>
+
+60c6e8bb-dd8b-4dc1-947f-f30ed9e07e52/41-0
+00:16:17.350 --> 00:16:33.787
+<v Anna Smith>No, I really appreciate you being upfront, it actually makes my life easier.</v>
+
+60c6e8bb-dd8b-4dc1-947f-f30ed9e07e52/41-1
+00:16:33.907 --> 00:17:09.450
+<v Anna Smith>I'd much rather hear the real condition now than go back and forth on redlines for ages and find out at the end what actually mattered to you.</v>
+
+60c6e8bb-dd8b-4dc1-947f-f30ed9e07e52/41-2
+00:17:09.570 --> 00:17:17.092
+<v Anna Smith>And yes, we can do that.</v>
+
+60c6e8bb-dd8b-4dc1-947f-f30ed9e07e52/41-3
+00:17:17.212 --> 00:17:45.232
+<v Anna Smith>Ten percent off, monthly billing stays, and we'll put both into the final version of the contract so there's no ambiguity later.</v>
+
+ed7bbb02-ce66-48d0-937c-4e884486a5c8/28-0
+00:17:46.566 --> 00:17:52.934
+<v Laura Chen>Great. That's a relief, honestly.</v>
+
+60c6e8bb-dd8b-4dc1-947f-f30ed9e07e52/42-0
+00:17:53.609 --> 00:18:17.689
+<v Anna Smith>The one thing I want to double-check is the number of seats, because that's what everything is calculated on.</v>
+
+60c6e8bb-dd8b-4dc1-947f-f30ed9e07e52/42-1
+00:18:17.809 --> 00:18:48.376
+<v Anna Smith>We're going with the number we settled on after the pilot, right? Not the pilot setup, the one we agreed for the full rollout.</v>
+
+f6ff2b48-ba0d-472b-8ce0-b8e0f4c5c43d/30-0
+00:18:49.589 --> 00:19:03.599
+<v Tom Reed>Yes. The number we agreed after the pilot. No changes there.</v>
+
+60c6e8bb-dd8b-4dc1-947f-f30ed9e07e52/43-0
+00:19:04.134 --> 00:19:18.145
+<v Anna Smith>Okay, perfect. And nobody has asked to be added since then?</v>
+
+f6ff2b48-ba0d-472b-8ce0-b8e0f4c5c43d/31-0
+00:19:18.910 --> 00:19:39.288
+<v Tom Reed>No, no. I double-checked with the warehouse before this call, it's the same number we discussed.</v>
+
+60c6e8bb-dd8b-4dc1-947f-f30ed9e07e52/44-0
+00:19:39.996 --> 00:19:56.554
+<v Anna Smith>Good. Then the seat count stays exactly as it is in the draft.</v>
+
+ed7bbb02-ce66-48d0-937c-4e884486a5c8/29-0
+00:19:56.927 --> 00:20:14.758
+<v Laura Chen>Yes, that's the number I used for my calculations as well, so we're consistent.</v>
+
+60c6e8bb-dd8b-4dc1-947f-f30ed9e07e52/45-0
+00:20:15.345 --> 00:20:35.723
+<v Anna Smith>So, Tom, with all of that on the table, how does it look for you overall?</v>
+
+f6ff2b48-ba0d-472b-8ce0-b8e0f4c5c43d/32-0
+00:20:36.078 --> 00:21:06.645
+<v Tom Reed>I'll say it plainly. With ten percent off, the first-year price works for us. I don't need to go back to anyone with that.</v>
+
+60c6e8bb-dd8b-4dc1-947f-f30ed9e07e52/46-0
+00:21:07.197 --> 00:21:12.292
+<v Anna Smith>Music to my ears.</v>
+
+ed7bbb02-ce66-48d0-937c-4e884486a5c8/30-0
+00:21:13.726 --> 00:21:32.831
+<v Laura Chen>And I agree, for the record. The figures I ran on my side look fine.</v>
+
+60c6e8bb-dd8b-4dc1-947f-f30ed9e07e52/47-0
+00:21:33.801 --> 00:21:54.180
+<v Anna Smith>Wonderful. Okay, so commercially we're aligned. Ben, do you want to take them through the implementation?</v>
+
+8cbdfc70-2c17-44c2-abc7-7cbf5a381839/5-0
+00:21:55.607 --> 00:22:26.174
+<v Ben Carter>Sure. Let me share my screen, I have the whole plan on a single slide. Give me a second. Can you see it now?</v>
+
+f6ff2b48-ba0d-472b-8ce0-b8e0f4c5c43d/33-0
+00:22:27.327 --> 00:22:33.695
+<v Tom Reed>Not yet, just your face.</v>
+
+8cbdfc70-2c17-44c2-abc7-7cbf5a381839/6-0
+00:22:34.782 --> 00:22:52.613
+<v Ben Carter>Hmm, hold on. It says I'm sharing. Let me stop it and try again.</v>
+
+ed7bbb02-ce66-48d0-937c-4e884486a5c8/31-0
+00:22:54.103 --> 00:23:08.113
+<v Laura Chen>There it is. We see a slide with weeks on it.</v>
+
+8cbdfc70-2c17-44c2-abc7-7cbf5a381839/7-0
+00:23:09.590 --> 00:23:47.680
+<v Ben Carter>Great, yes, that's the one. So the whole thing is six weeks from signing to the point where everyone is live and your admins run the platform on their own.</v>
+
+8cbdfc70-2c17-44c2-abc7-7cbf5a381839/7-1
+00:23:47.800 --> 00:23:56.596
+<v Ben Carter>I've split it roughly into three stretches.</v>
+
+8cbdfc70-2c17-44c2-abc7-7cbf5a381839/7-2
+00:23:56.716 --> 00:24:34.805
+<v Ben Carter>The first two weeks are setup: we configure the account properly, set up the admin roles, and build out the user groups based on how your teams are actually organized,</v>
+
+8cbdfc70-2c17-44c2-abc7-7cbf5a381839/7-3
+00:24:34.925 --> 00:24:51.483
+<v Ben Carter>not just the warehouse but everyone who comes in with the full rollout.</v>
+
+f6ff2b48-ba0d-472b-8ce0-b8e0f4c5c43d/34-0
+00:24:52.759 --> 00:25:06.769
+<v Tom Reed>Okay. And who do you need from us for that part?</v>
+
+8cbdfc70-2c17-44c2-abc7-7cbf5a381839/8-0
+00:25:07.714 --> 00:25:17.783
+<v Ben Carter>Mainly whoever is going to be your admins.</v>
+
+8cbdfc70-2c17-44c2-abc7-7cbf5a381839/8-1
+00:25:17.903 --> 00:25:55.992
+<v Ben Carter>During the pilot it was mostly people from the warehouse, and that worked fine, but for the full rollout I'd suggest having someone from your IT side involved as well,</v>
+
+8cbdfc70-2c17-44c2-abc7-7cbf5a381839/8-2
+00:25:56.112 --> 00:26:06.182
+<v Ben Carter>just so they understand how access is managed.</v>
+
+8cbdfc70-2c17-44c2-abc7-7cbf5a381839/8-3
+00:26:06.302 --> 00:26:40.690
+<v Ben Carter>We'd do a couple of working sessions with them, nothing heavy, and after that they should be able to set up groups and add people without us.</v>
+
+f6ff2b48-ba0d-472b-8ce0-b8e0f4c5c43d/35-0
+00:26:41.092 --> 00:26:53.829
+<v Tom Reed>That's fine, I can find the right people for that.</v>
+
+8cbdfc70-2c17-44c2-abc7-7cbf5a381839/9-0
+00:26:55.268 --> 00:27:05.337
+<v Ben Carter>Then the middle stretch is the actual rollout.</v>
+
+8cbdfc70-2c17-44c2-abc7-7cbf5a381839/9-1
+00:27:05.457 --> 00:27:28.263
+<v Ben Carter>We bring the rest of the users in team by team, rather than everybody on the same morning.</v>
+
+8cbdfc70-2c17-44c2-abc7-7cbf5a381839/9-2
+00:27:28.383 --> 00:28:01.378
+<v Ben Carter>That way, if something is off with permissions or groups, it only affects a small group and we fix it before the next team comes on.</v>
+
+8cbdfc70-2c17-44c2-abc7-7cbf5a381839/9-3
+00:28:01.498 --> 00:28:28.244
+<v Ben Carter>The warehouse is already live, so they basically just carry on as they are, and maybe help their colleagues a bit.</v>
+
+f6ff2b48-ba0d-472b-8ce0-b8e0f4c5c43d/36-0
+00:28:29.700 --> 00:28:32.248
+<v Tom Reed>Makes sense.</v>
+
+ed7bbb02-ce66-48d0-937c-4e884486a5c8/32-0
+00:28:32.862 --> 00:29:04.704
+<v Laura Chen>Sorry, Ben, one question. Do regular users need any kind of training, or is the idea that they just get an invite and start working?</v>
+
+8cbdfc70-2c17-44c2-abc7-7cbf5a381839/10-0
+00:29:05.273 --> 00:29:25.531
+<v Ben Carter>Good question. For most people a short intro session is enough, the platform is fairly intuitive.</v>
+
+8cbdfc70-2c17-44c2-abc7-7cbf5a381839/10-1
+00:29:25.651 --> 00:29:48.577
+<v Ben Carter>We usually run those team by team during the rollout, so people see it with their own setup.</v>
+
+ed7bbb02-ce66-48d0-937c-4e884486a5c8/33-0
+00:29:49.536 --> 00:29:52.083
+<v Laura Chen>Okay, good.</v>
+
+8cbdfc70-2c17-44c2-abc7-7cbf5a381839/11-0
+00:29:53.547 --> 00:30:07.437
+<v Ben Carter>And then the last two weeks are about reports and handover.</v>
+
+8cbdfc70-2c17-44c2-abc7-7cbf5a381839/11-1
+00:30:07.557 --> 00:30:35.457
+<v Ben Carter>We set up the reports and exports your managers actually want to see, check that everyone who should have access has it,</v>
+
+8cbdfc70-2c17-44c2-abc7-7cbf5a381839/11-2
+00:30:35.577 --> 00:30:57.229
+<v Ben Carter>and then there's a proper handover where your admins confirm they're comfortable running things day to day.</v>
+
+ed7bbb02-ce66-48d0-937c-4e884486a5c8/34-0
+00:30:57.694 --> 00:31:00.241
+<v Laura Chen>Got it.</v>
+
+f6ff2b48-ba0d-472b-8ce0-b8e0f4c5c43d/37-0
+00:31:01.077 --> 00:31:12.539
+<v Tom Reed>And after the six weeks, we're on our own?</v>
+
+8cbdfc70-2c17-44c2-abc7-7cbf5a381839/12-0
+00:31:13.578 --> 00:31:33.837
+<v Ben Carter>Not on your own, no. Anna is still your contact, and support is there as usual.</v>
+
+8cbdfc70-2c17-44c2-abc7-7cbf5a381839/12-1
+00:31:33.957 --> 00:31:51.788
+<v Ben Carter>It's just that the setup work is done and it becomes normal everyday use.</v>
+
+60c6e8bb-dd8b-4dc1-947f-f30ed9e07e52/48-0
+00:31:52.713 --> 00:32:02.902
+<v Anna Smith>Exactly. Nobody disappears on you after six weeks.</v>
+
+f6ff2b48-ba0d-472b-8ce0-b8e0f4c5c43d/38-0
+00:32:03.653 --> 00:32:17.664
+<v Tom Reed>Good. Because I've been on the other side of that before.</v>
+
+8cbdfc70-2c17-44c2-abc7-7cbf5a381839/13-0
+00:32:19.093 --> 00:32:33.103
+<v Ben Carter>I know the feeling. I promise it won't be like that.</v>
+
+ed7bbb02-ce66-48d0-937c-4e884486a5c8/35-0
+00:32:34.268 --> 00:32:44.337
+<v Laura Chen>Ben, could you send me that slide afterwards?</v>
+
+ed7bbb02-ce66-48d0-937c-4e884486a5c8/35-1
+00:32:44.457 --> 00:33:16.178
+<v Laura Chen>When I ask for the signature internally, I'll need to put something in front of people, and a plan with clear stages helps a lot.</v>
+
+ed7bbb02-ce66-48d0-937c-4e884486a5c8/35-2
+00:33:16.298 --> 00:33:46.866
+<v Laura Chen>They approve things faster when they can see it's been thought through and it's not just a contract with a number at the bottom.</v>
+
+8cbdfc70-2c17-44c2-abc7-7cbf5a381839/14-0
+00:33:47.346 --> 00:33:53.714
+<v Ben Carter>Sure, right after the call.</v>
+
+f6ff2b48-ba0d-472b-8ce0-b8e0f4c5c43d/39-0
+00:33:54.449 --> 00:34:04.638
+<v Tom Reed>And practically, when would the six weeks start?</v>
+
+8cbdfc70-2c17-44c2-abc7-7cbf5a381839/15-0
+00:34:05.256 --> 00:34:33.277
+<v Ben Carter>From signing. As soon as the contract is signed, we schedule the first setup session with your admins and the clock starts.</v>
+
+60c6e8bb-dd8b-4dc1-947f-f30ed9e07e52/49-0
+00:34:34.466 --> 00:34:53.571
+<v Anna Smith>Which brings us nicely to the last point, timing. Where do we stand on signing?</v>
+
+ed7bbb02-ce66-48d0-937c-4e884486a5c8/36-0
+00:34:53.989 --> 00:35:19.342
+<v Laura Chen>So from my side, once I get the final version with the ten percent and the monthly billing written in,</v>
+
+ed7bbb02-ce66-48d0-937c-4e884486a5c8/36-1
+00:35:19.462 --> 00:35:48.636
+<v Laura Chen>I need to run it through our usual approval, and with these terms that's not complicated. Then Tom signs as head of procurement.</v>
+
+ed7bbb02-ce66-48d0-937c-4e884486a5c8/36-2
+00:35:48.756 --> 00:36:19.324
+<v Laura Chen>If the final version comes through soon, I don't see any reason why we can't have it done before the end of the month.</v>
+
+60c6e8bb-dd8b-4dc1-947f-f30ed9e07e52/50-0
+00:36:19.816 --> 00:36:30.005
+<v Anna Smith>That would be great. So, end of June?</v>
+
+f6ff2b48-ba0d-472b-8ce0-b8e0f4c5c43d/40-0
+00:36:31.180 --> 00:36:46.464
+<v Tom Reed>End of June works. I'd actually prefer that, it's cleaner for us.</v>
+
+60c6e8bb-dd8b-4dc1-947f-f30ed9e07e52/51-0
+00:36:47.144 --> 00:37:01.034
+<v Anna Smith>Okay. Let me summarize so we're all on the same page.</v>
+
+60c6e8bb-dd8b-4dc1-947f-f30ed9e07e52/51-1
+00:37:01.154 --> 00:37:26.507
+<v Anna Smith>Ten percent off the first-year price, billing stays monthly, the seat count is the one we agreed after the pilot,</v>
+
+60c6e8bb-dd8b-4dc1-947f-f30ed9e07e52/51-2
+00:37:26.627 --> 00:37:39.244
+<v Anna Smith>and Ben's six-week implementation starts as soon as it's signed.</v>
+
+60c6e8bb-dd8b-4dc1-947f-f30ed9e07e52/51-3
+00:37:39.364 --> 00:38:09.931
+<v Anna Smith>I'll get you the final version of the contract with those terms, and we aim to have everything signed by the end of June.</v>
+
+ed7bbb02-ce66-48d0-937c-4e884486a5c8/37-0
+00:38:10.690 --> 00:38:15.784
+<v Laura Chen>Yes, that's exactly it.</v>
+
+f6ff2b48-ba0d-472b-8ce0-b8e0f4c5c43d/41-0
+00:38:17.278 --> 00:38:18.552
+<v Tom Reed>Agreed.</v>
+
+8cbdfc70-2c17-44c2-abc7-7cbf5a381839/16-0
+00:38:19.974 --> 00:38:26.342
+<v Ben Carter>I'll send the slide today.</v>
+
+60c6e8bb-dd8b-4dc1-947f-f30ed9e07e52/52-0
+00:38:27.197 --> 00:38:39.934
+<v Anna Smith>Anything else from either of you before we wrap up?</v>
+
+f6ff2b48-ba0d-472b-8ce0-b8e0f4c5c43d/42-0
+00:38:40.461 --> 00:38:46.829
+<v Tom Reed>No, that's it from me.</v>
+
+ed7bbb02-ce66-48d0-937c-4e884486a5c8/38-0
+00:38:48.254 --> 00:39:16.274
+<v Laura Chen>Just one small thing. Can you send the final version to both me and Tom? Sometimes things get stuck in one inbox.</v>
+
+60c6e8bb-dd8b-4dc1-947f-f30ed9e07e52/53-0
+00:39:16.618 --> 00:39:34.449
+<v Anna Smith>Of course, to both of you. And I'll put Ben in copy as well.</v>
+
+f6ff2b48-ba0d-472b-8ce0-b8e0f4c5c43d/43-0
+00:39:35.425 --> 00:39:41.794
+<v Tom Reed>Great. Thanks, Anna. Thanks, Ben.</v>
+
+8cbdfc70-2c17-44c2-abc7-7cbf5a381839/17-0
+00:39:42.467 --> 00:39:52.656
+<v Ben Carter>Thanks, Tom. Thanks, Laura. Stay cool out there.</v>
+
+ed7bbb02-ce66-48d0-937c-4e884486a5c8/39-0
+00:39:53.814 --> 00:39:58.909
+<v Laura Chen>We'll try. Bye, everyone.</v>
+
+60c6e8bb-dd8b-4dc1-947f-f30ed9e07e52/54-0
+00:39:59.801 --> 00:40:03.622
+<v Anna Smith>Bye, talk soon.</v>

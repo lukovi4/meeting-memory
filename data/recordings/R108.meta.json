@@ -1,0 +1,31 @@
+{
+  "driveFileId": "1I6y0qV1wdadI09BlzFIKKiSFolxl3Pxe",
+  "documentTitle": "Contractor onboarding: Nils Graf - 2026/06/17 10:00 CEST - Transcript",
+  "meetingCode": "unx-phce-gdd",
+  "organizer": {
+    "displayName": "Felix Wagner",
+    "email": "felix.wagner@lumen.example"
+  },
+  "title": "Contractor onboarding: Nils Graf",
+  "startTime": "2026-06-17T08:00:05Z",
+  "endTime": "2026-06-17T08:40:40Z",
+  "languageCode": "en-US",
+  "attendees": [
+    {
+      "First name": "Felix",
+      "Last name": "Wagner",
+      "Email": "felix.wagner@lumen.example",
+      "Duration": "40 min",
+      "Time joined": "10:00 AM",
+      "Time exited": "10:40 AM"
+    },
+    {
+      "First name": "Nils",
+      "Last name": "Graf",
+      "Email": "nils.graf@graf-it.example",
+      "Duration": "40 min",
+      "Time joined": "10:00 AM",
+      "Time exited": "10:40 AM"
+    }
+  ]
+}

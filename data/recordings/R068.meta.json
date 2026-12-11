@@ -1,0 +1,36 @@
+{
+  "uuid": "iV0L3gMZRaj8BuOB4QjgGA==",
+  "id": 86771994386,
+  "host_email": "ben.carter@lumen.example",
+  "topic": "Globex technical deep-dive",
+  "start_time": "2025-09-16T09:00:09Z",
+  "duration": 45,
+  "timezone": "Europe/Berlin",
+  "transcript_language": "English",
+  "participants": [
+    {
+      "Name (Original Name)": "Ben Carter",
+      "User Email": "ben.carter@lumen.example",
+      "Join Time": "09/16/2025 11:00:11 AM",
+      "Leave Time": "09/16/2025 11:45:08 AM",
+      "Duration (Minutes)": "45",
+      "Guest": "No"
+    },
+    {
+      "Name (Original Name)": "Ivan Sokolov",
+      "User Email": "ivan.sokolov@lumen.example",
+      "Join Time": "09/16/2025 11:00:27 AM",
+      "Leave Time": "09/16/2025 11:45:05 AM",
+      "Duration (Minutes)": "45",
+      "Guest": "No"
+    },
+    {
+      "Name (Original Name)": "Owen Fletcher",
+      "User Email": "owen.fletcher@globex-labs.example",
+      "Join Time": "09/16/2025 11:00:54 AM",
+      "Leave Time": "09/16/2025 11:45:11 AM",
+      "Duration (Minutes)": "45",
+      "Guest": "Yes"
+    }
+  ]
+}

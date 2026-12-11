@@ -1,0 +1,44 @@
+{
+  "uuid": "xZdKxLiJILaguyDrq3hKAQ==",
+  "id": 82327860860,
+  "host_email": "anna.smith@lumen.example",
+  "topic": "Acme intro: pricing and pilot",
+  "start_time": "2024-02-14T14:00:00Z",
+  "duration": 45,
+  "timezone": "Europe/Berlin",
+  "transcript_language": "English",
+  "participants": [
+    {
+      "Name (Original Name)": "Anna Smith",
+      "User Email": "anna.smith@lumen.example",
+      "Join Time": "02/14/2024 03:00:02 PM",
+      "Leave Time": "02/14/2024 03:45:12 PM",
+      "Duration (Minutes)": "46",
+      "Guest": "No"
+    },
+    {
+      "Name (Original Name)": "Leo Brandt",
+      "User Email": "leo.brandt@lumen.example",
+      "Join Time": "02/14/2024 03:00:57 PM",
+      "Leave Time": "02/14/2024 03:45:12 PM",
+      "Duration (Minutes)": "45",
+      "Guest": "No"
+    },
+    {
+      "Name (Original Name)": "Tom Reed",
+      "User Email": "tom.reed@acme.example",
+      "Join Time": "02/14/2024 03:00:37 PM",
+      "Leave Time": "02/14/2024 03:44:59 PM",
+      "Duration (Minutes)": "45",
+      "Guest": "Yes"
+    },
+    {
+      "Name (Original Name)": "Paula Ruiz",
+      "User Email": "paula.ruiz@acme.example",
+      "Join Time": "02/14/2024 03:01:03 PM",
+      "Leave Time": "02/14/2024 03:45:01 PM",
+      "Duration (Minutes)": "44",
+      "Guest": "Yes"
+    }
+  ]
+}

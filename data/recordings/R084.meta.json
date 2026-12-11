@@ -1,0 +1,36 @@
+{
+  "uuid": "Phq3OmwJmRLvsIrYbqrdzw==",
+  "id": 83350380167,
+  "host_email": "anna.smith@lumen.example",
+  "topic": "Acme budget check-in",
+  "start_time": "2026-01-20T10:00:02Z",
+  "duration": 30,
+  "timezone": "Europe/Berlin",
+  "transcript_language": "English",
+  "participants": [
+    {
+      "Name (Original Name)": "Anna Smith",
+      "User Email": "anna.smith@lumen.example",
+      "Join Time": "01/20/2026 11:00:03 AM",
+      "Leave Time": "01/20/2026 11:30:25 AM",
+      "Duration (Minutes)": "31",
+      "Guest": "No"
+    },
+    {
+      "Name (Original Name)": "Laura Chen",
+      "User Email": "laura.chen@acme.example",
+      "Join Time": "01/20/2026 11:00:16 AM",
+      "Leave Time": "01/20/2026 11:30:12 AM",
+      "Duration (Minutes)": "30",
+      "Guest": "Yes"
+    },
+    {
+      "Name (Original Name)": "Tom Reed",
+      "User Email": "tom.reed@acme.example",
+      "Join Time": "01/20/2026 11:00:37 AM",
+      "Leave Time": "01/20/2026 11:30:09 AM",
+      "Duration (Minutes)": "30",
+      "Guest": "Yes"
+    }
+  ]
+}

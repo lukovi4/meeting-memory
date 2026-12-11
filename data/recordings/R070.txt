@@ -1,0 +1,89 @@
+Interview: Frontend Engineer — Jamal Wright - 2025/09/24 15:00 CEST - Transcript
+Attendees
+Tim Fischer, Nora Schmidt, Omar Haddad, Jamal Wright
+Transcript
+This editable transcript was computer generated and might contain errors.
+Tim Fischer: Hi Jamal, welcome. Can you hear me okay, and can you see us? I'm Tim from recruiting, and we spoke briefly on the phone before.
+Jamal Wright: Hi Tim. Yes, I can hear you and see you fine. Thanks for having me.
+Tim Fischer: Great. And joining me today are Nora and Omar from the team. Nora, Omar, say hi.
+Nora Schmidt: Hi Jamal, nice to meet you. I'm Nora.
+Omar Haddad: Hi Jamal. I'm Omar. Sorry, my camera is being slow, there it is.
+Jamal Wright: Nice to meet you both.
+Tim Fischer: Before we start, how was your morning? Did you find the link easily?
+Jamal Wright: Yes, no problem at all. It's a bit rainy here, but that's good for staying focused.
+Tim Fischer: Ha, same here. Okay, so let me explain how we'll use the time. First I'll tell you about the team and the product, then I'd like you to tell us about your own experience, especially the design system work from your resume. Then Omar has some questions about working with designers, and Nora has a practical task for you, and at the end I'll tell you about the next steps and you can ask anything you want.
+Jamal Wright: That sounds good. I'm happy to follow that.
+Tim Fischer: Perfect. So, about us. Lumen is a cloud platform for work teams. People use it to manage seats, administrators, user groups, reports and exports, and it has an API and single sign-on for bigger customers. The frontend team is small and works closely with product design and with the backend engineers. Nora is on the frontend side, and Omar is our product designer, so you're meeting two of the people you'd work with every day.
+Jamal Wright: Okay. Is the frontend team responsible for the whole web application, or are there parts handled separately?
+Tim Fischer: Nora, maybe you can answer this better.
+Nora Schmidt: Sure. We own the whole web application, from the screens administrators use to the reports and exports. We work with the backend team through the API, but the interface itself is ours. We also care about accessibility and about keeping the interface consistent, which is why we're interested in your design system experience.
+Jamal Wright: That's interesting. I like teams that care about consistency, because it makes everything easier.
+Nora Schmidt: Right.
+Tim Fischer: Good. Jamal, I'd love to hear about your background now. Why don't you walk us through what you've been doing recently, and then go deeper on the design system?
+Jamal Wright: Sure. I've worked as a frontend engineer for quite some time, mostly on web applications used by business teams, so lots of forms, tables, dashboards and permission-heavy screens. In my last role, a big part of my work moved from building single screens to building the shared foundation underneath them. That's where the design system came in. I maintained a design system used by forty engineers.
+Tim Fischer: That sounds substantial.
+Jamal Wright: It was.
+Jamal Wright: It was, and honestly it was the part I enjoyed most. The goal was that any engineer could build a screen from ready components without reinventing buttons or tables, and that the result would look and behave the same everywhere.
+Omar Haddad: Can I jump in with a question? How did you decide what belonged in the system and what didn't? That's usually the hard part.
+Jamal Wright: Good question. My rule was that something goes into the system when at least a few teams need it, and when we can agree on what it should do. If only one team needs a very specific thing, it stays in their own code. Otherwise the system gets heavy and people stop trusting it.
+Omar Haddad: That's a sensible rule. I've seen the opposite, where everything ended up in the library.
+Jamal Wright: Yes, and then nobody knows what's safe to use, and every new person has to ask around.
+Omar Haddad: Exactly.
+Nora Schmidt: How did you handle changes to a component that many teams already used? That always worries me.
+Jamal Wright: Carefully. We never changed behavior silently. If a change could break someone, we announced it, kept the old behavior available for a transition period, and helped teams move over. I also wrote short migration notes with examples, because people read those much more than long documents.
+Nora Schmidt: Right, examples matter.
+Tim Fischer: Interesting.
+Jamal Wright: Definitely. And we tested the components visually, so we'd notice if a change altered how something looked in places we hadn't thought about.
+Nora Schmidt: That's good. We'd love to do more of that.
+Tim Fischer: Jamal, was it a team effort, or did you do most of it yourself?
+Jamal Wright: A mix. I was the main maintainer, so I decided on the direction and reviewed contributions, but other engineers and designers contributed components too. I tried to make it easy for people to contribute, so I wasn't a bottleneck.
+Tim Fischer: Good. Omar, you wanted to ask about the design side.
+Omar Haddad: Yes. Thanks, Tim. Jamal, you mentioned designers contributed. How did you work with them day to day? Say a designer gives you a new idea for a component that doesn't match what's there. What happens?
+Jamal Wright: First I try to understand the reason behind it, because there's usually a real problem the designer is solving. Then I show how it fits with what we have and what it would cost to support, and often we find a middle way. Sometimes the designer is right and the system should change, and in that case I'm happy to change it, as long as we do it deliberately.
+Omar Haddad: I like that you start with the reason.
+Jamal Wright: It saves a lot of arguments, honestly.
+Omar Haddad: And what about handoff? How do you prefer to receive designs?
+Jamal Wright: I prefer to be involved early, even when it's rough. A quick conversation before the design is final usually avoids rework, because I can point out what's easy and what's expensive in the browser. After that, annotated designs with all the states, like empty, loading and error, make a big difference.
+Omar Haddad: Yes, the states. That's the thing designers forget the most.
+Jamal Wright: And engineers forget the next most. So it's good to talk about them together.
+Omar Haddad: Ha, true.
+Jamal Wright: Yeah.
+Omar Haddad: One more question. What do you do if you disagree with the design?
+Jamal Wright: I say so, politely and with a reason. I'd rather bring it up while it's still a sketch than discover it when it's built. And if we still disagree, I'm fine with trying the designer's way and checking with real users afterwards.
+Omar Haddad: That's a healthy attitude. Thanks, Jamal. That's all from me.
+Tim Fischer: Thanks, Omar. Nora, would you like to take over with the task?
+Nora Schmidt: Yes. Jamal, I'd like to give you a small practical problem. You don't need to write any code. I'd like you to talk it through, like we're sitting together and designing it.
+Jamal Wright: Okay, sounds good. Can I ask for a moment to think, and may I talk while I think?
+Nora Schmidt: Of course, that's exactly what I'd like.
+Nora Schmidt: Imagine a table of users in the administrator area. It can have a very long list, and the administrator can filter and sort it, select several users, and apply an action to all of them, like moving them to a group. How would you approach building it so that it's fast, easy to use and accessible?
+Jamal Wright: Okay, let me think aloud. First, because the list can be very long, I wouldn't render all of it at once. I'd show only the rows that are visible and load more as the person scrolls, or use paging, depending on what the administrators prefer. Then for filtering and sorting, I'd keep the state in the address, so a person can share or reload the exact view.
+Nora Schmidt: Good. What about selection?
+Jamal Wright: Right.
+Jamal Wright: Selection needs care. Selecting everything on the screen is different from selecting everything that matches the filter, so I'd make that difference explicit, with a clear message, so nobody applies an action to more people than they intended. And I'd ask for confirmation for the bigger actions.
+Nora Schmidt: That's a good point. What about accessibility?
+Jamal Wright: Keyboard first. Every row and action reachable and visible with the keyboard, correct roles so screen readers understand it's a table, and announcements when the selection changes. And I'd not rely only on color to show status.
+Nora Schmidt: Nice. And what if the action takes a while?
+Jamal Wright: Good one.
+Jamal Wright: I'd show progress and let the person continue working, then report the result clearly, including what failed and why, so they can retry just those. Nothing silent.
+Nora Schmidt: I like that. You thought about the failure case.
+Jamal Wright: It's usually where the real work is.
+Nora Schmidt: Agreed. Thanks, Jamal, that was helpful. I don't have more.
+Tim Fischer: Thank you, Nora. Jamal, now let me tell you how the process continues. After today, the three of us will compare notes with the rest of the team, and I'll be the one to get back to you. I'll tell you what comes next as soon as we have talked, and I'll keep the waiting as short as I can. I don't have exact dates yet, so I'd rather not guess.
+Jamal Wright: That's fine. Thank you for being clear about it.
+Tim Fischer: Of course. Do you have questions for us?
+Jamal Wright: Yes, a couple. How does the frontend team work with the backend team day to day? And what does a typical week look like?
+Nora Schmidt: We talk a lot, mostly directly. When a screen needs new data, we agree on the shape of the API together, so there are few surprises. A typical week is a mix of building features, fixing bugs found by testing, and reviewing each other's work. There's a regular team meeting, but otherwise we try to keep the days free for focused work.
+Jamal Wright: That sounds healthy.
+Tim Fischer: Good.
+Omar Haddad: And we designers sit with the team in planning, so you'd see designs early.
+Jamal Wright: Good to know. Last question, what's the biggest challenge for the team right now?
+Nora Schmidt: Honestly, keeping the interface consistent while we add features. So your experience really matches.
+Jamal Wright: Good, I'm happy to hear that.
+Tim Fischer: Okay.
+Tim Fischer: Any other questions?
+Jamal Wright: No, that covers everything. Thanks, all three of you. I enjoyed this.
+Tim Fischer: Thank you, Jamal. We enjoyed it too. Have a good rest of your day.
+Nora Schmidt: Bye, Jamal.
+Omar Haddad: Bye, take care.
+Jamal Wright: Bye, thanks.
+Meeting ended after 00:50:13

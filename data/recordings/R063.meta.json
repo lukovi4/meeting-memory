@@ -1,0 +1,28 @@
+{
+  "uuid": "mP9VhP9ER5gXaq0UDoZRvw==",
+  "id": 89909093645,
+  "host_email": "julia.weber@lumen.example",
+  "topic": "Larkspur Studio: design feedback",
+  "start_time": "2025-08-06T09:00:00Z",
+  "duration": 30,
+  "timezone": "Europe/Berlin",
+  "transcript_language": "English",
+  "participants": [
+    {
+      "Name (Original Name)": "Julia Weber",
+      "User Email": "julia.weber@lumen.example",
+      "Join Time": "08/06/2025 11:00:03 AM",
+      "Leave Time": "08/06/2025 11:30:09 AM",
+      "Duration (Minutes)": "31",
+      "Guest": "No"
+    },
+    {
+      "Name (Original Name)": "Zoe Hart",
+      "User Email": "zoe.hart@mail.example",
+      "Join Time": "08/06/2025 11:00:11 AM",
+      "Leave Time": "08/06/2025 11:30:00 AM",
+      "Duration (Minutes)": "30",
+      "Guest": "Yes"
+    }
+  ]
+}

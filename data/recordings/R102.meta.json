@@ -1,0 +1,39 @@
+{
+  "driveFileId": "1rxBh9ji7tAyyUYUvg2jwZ3w8WXuHubyN",
+  "documentTitle": "Tidemark Clinics: renewal - 2026/05/12 10:00 CEST - Transcript",
+  "meetingCode": "vxx-jdhj-ext",
+  "organizer": {
+    "displayName": "Julia Weber",
+    "email": "julia.weber@lumen.example"
+  },
+  "title": "Tidemark Clinics: renewal",
+  "startTime": "2026-05-12T08:00:03Z",
+  "endTime": "2026-05-12T08:40:35Z",
+  "languageCode": "en-US",
+  "attendees": [
+    {
+      "First name": "Julia",
+      "Last name": "Weber",
+      "Email": "julia.weber@lumen.example",
+      "Duration": "40 min",
+      "Time joined": "10:00 AM",
+      "Time exited": "10:40 AM"
+    },
+    {
+      "First name": "Amara",
+      "Last name": "Okoye",
+      "Email": "amara.okoye@tidemark-clinics.example",
+      "Duration": "40 min",
+      "Time joined": "10:00 AM",
+      "Time exited": "10:40 AM"
+    },
+    {
+      "First name": "Lars",
+      "Last name": "Eriksen",
+      "Email": "lars.eriksen@tidemark-clinics.example",
+      "Duration": "40 min",
+      "Time joined": "10:00 AM",
+      "Time exited": "10:40 AM"
+    }
+  ]
+}

@@ -1,0 +1,350 @@
+Project Harbor kickoff - 2024/09/03 10:00 CEST - Transcript
+Attendees
+Olga Petrova, Ivan Sokolov, Sergei Volkov, Elena Popova, Hannah Klein, Nora Schmidt, Felix Wagner
+Transcript
+This editable transcript was computer generated and might contain errors.
+Olga Petrova: Okay, hi everyone. Can you all hear me? I see Sergei's mic is live, and Felix, you're a bit quiet on my side.
+Felix Wagner: Is this better? I moved the headset. Sorry, my laptop decided to update right before the call.
+Olga Petrova: Better, yes. Thanks, Felix.
+Sergei Volkov: Morning all. Ivan, I think you're muted.
+Ivan Sokolov: Ugh, sorry. Morning. Yes, I'm here now.
+Hannah Klein: Hi everyone. Is Nora joining? I saw her accept the invite.
+Nora Schmidt: I'm here, I'm here. Sorry, the link opened in the wrong browser profile and I had to sign in all over again.
+Elena Popova: Hi all. I'm in the office today, so there might be some noise behind me, apologies in advance.
+Olga Petrova: No worries, Elena. Okay, that is everyone. Thanks for being on time, it's been a busy start to the month, so I really appreciate it.
+Hannah Klein: September always feels like a second January, doesn't it?
+Olga Petrova: It really does. Alright, today is the kickoff for Harbor. I'll give the background first, then we go through it block by block, and I'll stop after each block so we all agree on where we are.
+Ivan Sokolov: Sounds good. Should I take notes, or is this recorded?
+Olga Petrova: It's recorded, so just listen and ask questions as they come.
+Olga Petrova: So let me start with the why, because I want everybody to hear the same story. For a long time reports and exports in Lumen have been something we bolted onto the main application. Every time a customer wanted a new kind of report, we added another piece inside the same code. It worked while the platform was small, but now it's heavy, and the people paying the price are the customers waiting for files and us fixing the same problems over and over.
+Ivan Sokolov: Yeah. That matches what I see on the backend side.
+Olga Petrova: Right. And Harbor is the answer to that. It's a new, separate service that does only reports and exports, nothing else, with its own life and its own scaling.
+Sergei Volkov: Separate how? Like its own repository and its own deployment, or a module inside the monolith?
+Olga Petrova: Separate service, separate deployment. Felix will talk about the setup in his block, so let's not go deep there now. I just want the idea to be clear.
+Sergei Volkov: Okay, got it.
+Felix Wagner: Fine by me. I have thoughts, but they can wait for my turn.
+Olga Petrova: The reason I'm pushing for it now is that the pain is spread across everyone. Support keeps sending us the same kind of complaint, product keeps asking for new report types, and backend people keep getting pulled away from other work to look at a stuck export. If one place owns this whole area, then somebody can finally think about it as a product and not as a side effect.
+Hannah Klein: And from the product side, I can confirm that. I'll go through the requests in a minute.
+Nora Schmidt: Is this a rewrite of what exists, Olga? Because that changes how I think about the screens.
+Olga Petrova: Good question, Nora. Not a rewrite for the sake of it. We keep the ideas that work, but we build the engine properly this time.
+Ivan Sokolov: So the current reports don't just vanish tomorrow.
+Olga Petrova: No, nobody is switching anything off tomorrow. How we move from old to new is something we'll work out together as we learn more.
+Elena Popova: Can I ask about the data? Where will Harbor read from, the same database the platform uses?
+Olga Petrova: That's exactly the kind of thing you'll cover, Elena. In short, today it reads from the main database, and that's part of the problem. I'd rather you describe the real picture in your block.
+Elena Popova: Okay, I'll make sure to cover it.
+Sergei Volkov: Can I add something from the engineering side, just so it's on the table? When the big exports run, they compete with normal user traffic. Somebody downloads a huge file, and somebody else in a different company sees their pages get slower. For me that's the real reason a separate service makes sense. Not only because it's tidier, but because it isolates the heavy stuff.
+Olga Petrova: Yes, Sergei, thank you. That's a very good way to say it. Isolation is half of the point.
+Ivan Sokolov: And the other half?
+Olga Petrova: Predictability. Customers should be able to ask for a report, know roughly how long it will take, and trust it won't fall over.
+Hannah Klein: Trust is the right word.
+Nora Schmidt: Does it also mean we can finally make report screens that feel modern? Right now they feel like an afterthought.
+Olga Petrova: That's a fair way to put it, Nora, and yes, that's part of it. Today the screens are shaped by whatever the backend could give us at the time. With a service built around reports, the backend and the screens can be designed together. You'll show your sketches later today, and I'd like everyone to look at them as a starting point, not a finished thing.
+Nora Schmidt: Great. I'm happy to hear that.
+Felix Wagner: One practical thing. Is Harbor internal only, or do we need to think about outside customers touching it directly?
+Olga Petrova: Customers use it through the platform. They won't see Harbor as a separate product. It's an internal service behind Lumen.
+Felix Wagner: Okay, that simplifies some choices.
+Olga Petrova: So, to sum up this block. Harbor exists to take reports and exports out of the main application, to protect everybody else from heavy jobs, and to give us one place that owns the area. Any objections before we move on?
+Ivan Sokolov: None from me.
+Sergei Volkov: No.
+Elena Popova: All clear.
+Olga Petrova: Good. Hannah, over to you.
+Hannah Klein: Thanks, Olga. So I went through the requests we've collected from customers over recent months, mostly support tickets, notes from calls, and what the account managers pass along to me. I grouped them, and honestly the picture is quite consistent. People don't ask for countless different things. They ask for the same few things in different words. Let me go through them in order of how often I see them.
+Ivan Sokolov: Please do.
+Hannah Klein: The first group is speed. People want to click export and get the file without waiting and wondering if something is broken. Acme asks for faster exports more than anyone else.
+Sergei Volkov: Acme, the newer customer?
+Hannah Klein: Yes, they joined us this summer. They use exports heavily, and they pull data out all the time for their own analysis.
+Olga Petrova: And when you say faster, Hannah, is it the waiting time itself or the failing?
+Hannah Klein: Both. Sometimes it's slow, and sometimes the file never arrives and they have to try again. That second case frustrates them even more.
+Ivan Sokolov: Retries on big exports, yes. I've seen those in the logs.
+Hannah Klein: Next group is scheduling. Customers want a report that arrives by itself, say at the start of the working week, without anyone clicking. Right now people set a reminder and do it by hand.
+Nora Schmidt: Do they want it by email, or just waiting in the app?
+Hannah Klein: Both come up, honestly. I wouldn't decide today, but I'll write down what I hear. Mostly they want it ready when they open the platform.
+Elena Popova: Is this also Acme, or other customers?
+Hannah Klein: Mixed. Acme is the loudest on speed, but scheduling comes from several customers. I'd say it's the most common request after speed.
+Sergei Volkov: Okay.
+Hannah Klein: Third group is flexibility. Customers want to choose which columns go into an export, filter by groups of users or by administrators, and save a configuration they can use again. Today they get a fixed shape and then fix it in a spreadsheet themselves. That's a lot of manual work, and some admins told us it's the part of the platform they like least.
+Nora Schmidt: That one matters a lot for the screens.
+Hannah Klein: Exactly why I'm saying it now, Nora.
+Ivan Sokolov: Is there anything about the format of the files?
+Hannah Klein: Yes, a small group. Some people want a different file type, some want cleaner headers so the file loads into their own tools without fixing. Nothing dramatic.
+Olga Petrova: Let me make sure I have the picture. Speed first, then scheduling, then flexibility, then little things like format.
+Hannah Klein: Correct. And a last theme is visibility. People want to see the status of an export, whether it's running, ready or failed, instead of staring at a spinner.
+Felix Wagner: That's easy on the infrastructure side if we have a proper job state.
+Sergei Volkov: It's easy if we design for it from the start. It's painful to add later.
+Hannah Klein: That's what I was hoping to hear.
+Olga Petrova: Hannah, something I want to double check. Are these requests mostly from large customers or all sizes? Because it influences what we build first. If it's a handful of loud accounts, I'd think about it differently than if it's a general complaint across the board. I'm not asking for exact counts, just your feeling from reading the tickets.
+Hannah Klein: My feeling is that it's general, but the pressure is stronger with customers who really use the data. Smaller teams complain less simply because they export less. So speed hurts everyone a bit and hurts the heavy users a lot. I'd say design for the heavy case, and the small ones benefit automatically.
+Olga Petrova: That's a useful framing.
+Ivan Sokolov: Do we know whether customers would accept a file arriving a bit later, if they get notified?
+Hannah Klein: Good question. From the conversations, yes. People don't need instant. They need honest and reliable.
+Sergei Volkov: That's good news for architecture.
+Elena Popova: Same for data.
+Hannah Klein: I'll share my grouped list after the meeting, so everyone can read the actual wording from customers.
+Olga Petrova: Please do. Okay, let me summarise this block. The main request is faster exports, with Acme the loudest voice, then scheduled reports, then more control over the content, plus clearer status. Hannah, did I miss anything important?
+Hannah Klein: No, that's the right shape.
+Olga Petrova: Great. Ivan, Sergei, you're next.
+Ivan Sokolov: Sure. I'll start with how an export works today, and Sergei will pick up from the workers. When a user clicks export, the request goes to the main application, and the application starts building the file right there, inside the same request. It runs the queries, loops over the rows, formats everything, and only at the end sends the file back. So the user is waiting on an open connection the whole time. If it takes too long, something in between gives up and the user sees an error.
+Olga Petrova: So no background job at all for the typical export?
+Ivan Sokolov: For the typical one, no. There's a background path for a few special reports that people added later, but it's inconsistent. Each of them was done in its own way.
+Sergei Volkov: Which is part of what I want to describe. We do have workers, but they're shared with everything else, emails, imports, notifications. There's no separate lane for reports.
+Felix Wagner: So a heavy export can sit in front of an email in the queue?
+Sergei Volkov: Exactly, or the other way around. Nobody planned it, it just happens. One shared queue, one pool of workers.
+Nora Schmidt: And what does the user see while all that happens?
+Ivan Sokolov: Honestly, a spinner. We don't store the state of an export anywhere, so we can't tell the user if it's running, stuck or finished. We only know when the response goes out.
+Hannah Klein: That's the visibility problem I mentioned.
+Ivan Sokolov: Yes, same root cause. No state, no status.
+Sergei Volkov: Then there's the database. Every report runs its queries on the same database that serves normal user actions. For small customers nobody notices. For a big customer asking for a long history, the query can hold things up for a while, and because it's the live database, other people feel it. We've tried adding indexes and tuning queries, and it helps for a bit, then a new kind of report arrives and we're back where we started.
+Elena Popova: Does it use a read replica, or the main one?
+Sergei Volkov: Mostly the main one. There's a replica used for a few things, but exports were never moved over consistently.
+Elena Popova: Okay, that's useful for my part.
+Olga Petrova: Can I stop you for a second? Ivan, what happens in memory? I remember a discussion about that.
+Ivan Sokolov: Right, thanks. The file is built in memory. For a modest export that's fine. For a very big one, the process uses a lot of memory, and sometimes the whole process gets killed, which hits other users on that same instance.
+Felix Wagner: Yes, I've seen those restarts in the monitoring. I never connected them to exports until now.
+Ivan Sokolov: That's likely the cause for some of them.
+Sergei Volkov: Not all, but some.
+Nora Schmidt: How hard is it to add a new report today?
+Ivan Sokolov: Honestly, slower than it should be. Every report type is its own piece of code in the main application, with its own query and its own formatting. To add one, we change the application, test it together with everything else, and ship it in the next regular release. There's no shared building block, so people copy a similar report and modify it. That's why you get small differences in naming and ordering between exports that should look the same.
+Hannah Klein: I see that in customer feedback, the inconsistent headers.
+Ivan Sokolov: Yes, that's exactly where it comes from.
+Sergei Volkov: And permissions. Checking who can see what is repeated in many places, and sometimes it's done slightly differently, so we have to be careful whenever we touch it.
+Olga Petrova: That one worries me more than speed, to be honest.
+Sergei Volkov: Agreed. A single place for access rules would be a big win.
+Felix Wagner: Is there any caching?
+Ivan Sokolov: Very little. If the same user asks for the same report twice, we do all the work twice.
+Felix Wagner: Right.
+Sergei Volkov: If I had to say the limits in one breath, it would be this. Heavy work runs inside user requests, there's no lane of its own for reports, no stored status, the live database takes the load, memory is used carelessly for large files, and every new report is a code change plus a release. None of these is a disaster alone. Together they make exports fragile, and every fix is a patch on top of a patch.
+Olga Petrova: That's a clear list. Thank you both.
+Hannah Klein: Is there anything on the API side? Some customers pull exports through the API.
+Ivan Sokolov: Same thing underneath. The API calls the same code, so it has the same limits, and a client waiting on a long call is even more likely to time out.
+Hannah Klein: Good to know. I'll keep that in mind for the requests.
+Nora Schmidt: Sorry, small question. Is the formatting layer separate, or is it in the same code?
+Ivan Sokolov: Mixed together, unfortunately. Querying and formatting sit in the same function in most reports.
+Nora Schmidt: Okay, makes sense.
+Olga Petrova: Let me sum up. Today an export is built inside a user request, on shared workers, against the live database, without any stored status, and every report is hand-written code. That's the starting point Harbor has to improve. Did I get it right?
+Sergei Volkov: Yes.
+Ivan Sokolov: Right, perfect summary.
+Olga Petrova: Okay. Elena, data and volumes, please.
+Elena Popova: Thanks, Olga. So, a picture of the data. Almost everything a report needs sits in the main database, in a handful of groups of tables. There are the entities, users, administrators, groups, seats. Those are relatively small and stable. Then there's the activity data, who did what and when, and that one is totally different. It only grows, it never shrinks, and it's by far the largest part of what exports ask for.
+Ivan Sokolov: Is it growing evenly?
+Elena Popova: Not really. It grows with usage, so busy customers produce far more than quiet ones, and it speeds up whenever we onboard a large customer.
+Hannah Klein: Which this summer was probably noticeable.
+Elena Popova: I can't tie it to one account without checking, but the growth did get steeper recently.
+Olga Petrova: Elena, how would you describe the size of the biggest exports? Roughly, in words.
+Elena Popova: Let me think. The entity exports are small, they open instantly in a spreadsheet. The activity exports for a large customer over a long period are huge, so large that spreadsheet programs would struggle to open them. Most real requests sit somewhere in the middle.
+Felix Wagner: That affects storage for the files, so I'm glad you said it.
+Elena Popova: Yes, and I'll come back to what's useful for you in a moment.
+Sergei Volkov: What about indexes on the activity data? Last time I looked, some queries had to scan far too much.
+Elena Popova: Right. Some filters customers ask for aren't supported by the indexes we have, so the database reads a very large part of the table. It's slow, and it's exactly the kind of load Sergei described.
+Sergei Volkov: Yes, that's what I was seeing.
+Elena Popova: There's another source I want to mention. We keep a separate analytical copy of some data, which we use for internal analysis. It's refreshed periodically, not live. It's tempting to say Harbor should read from there, because it's built for heavy reads. But it doesn't have everything, and customers expect recent data in their exports, so it's not a simple swap. I'd want us to decide carefully which reports can use it.
+Olga Petrova: That's an important point, and I'd like to bring it back in the risks later.
+Elena Popova: Yes, I'll flag it there too.
+Nora Schmidt: Would customers notice if the data is slightly old?
+Elena Popova: For some reports no, for others yes. A monthly overview, nobody cares. A list of people who were just added, they'd care a lot.
+Hannah Klein: I can confirm that. The freshness expectation depends on the report.
+Ivan Sokolov: Could Harbor keep its own copy of the data it needs?
+Elena Popova: It's an option. It means keeping a pipeline in sync, which is real work and a new thing to watch. I'm not against it, I just want it to be a conscious choice.
+Olga Petrova: Noted. Let's not decide it today.
+Elena Popova: Agreed.
+Felix Wagner: Do exports contain personal data? It matters for where the files live.
+Elena Popova: Yes, many contain names and work details of people. So the files are sensitive, and access control has to be airtight, like Sergei said about permissions.
+Sergei Volkov: That would be another reason to have a single place for access rules.
+Olga Petrova: Agreed. Good, that ties things together.
+Elena Popova: A last thing about volumes. Peaks. Exports aren't spread evenly across the day. Around the start of a working week and at the end of reporting periods, people all ask at once. So Harbor doesn't need to handle a high average load, but it needs to cope with bursts, where many large jobs arrive together and nothing should fall over.
+Felix Wagner: That's helpful for sizing. Bursts mean we'd want to scale up and down.
+Elena Popova: Right, that's why I mentioned it.
+Ivan Sokolov: Does the activity data get cleaned up or archived?
+Elena Popova: Not systematically. That's an open question for me, because old data makes everything heavier.
+Olga Petrova: Let's keep that as a topic, not a task for now.
+Elena Popova: Fine.
+Olga Petrova: Summary of the block. Entity data is small and stable, activity data is huge and keeps growing, the busiest customers dominate, we have a periodic analytical copy that might help for some reports but isn't live, and load comes in bursts. Elena, anything to add?
+Elena Popova: No, that covers it.
+Olga Petrova: Thank you. Nora, you're up with the screens.
+Nora Schmidt: Okay, let me share my screen. Can you see it? Sorry, it's showing the wrong window, one second. There. So these are only sketches, rough ones, boxes and labels, nothing polished. I made them after reading Hannah's grouped requests, so each screen answers one of the things she described. Please don't judge colours or fonts, I only want to check the flow and whether the right things are on the right screen.
+Olga Petrova: We can see it now. Go ahead, Nora.
+Nora Schmidt: The first screen is the reports library. It's a simple list of the report types a customer can choose from, each with a short description and a button to create an export.
+Ivan Sokolov: Is that replacing the current page?
+Nora Schmidt: In the sketch, yes, but how it's rolled out isn't up to me.
+Olga Petrova: Right, that's for later.
+Nora Schmidt: Next screen, the builder. This is for flexibility. You pick the report, then choose columns with simple checkboxes, add filters like a group of users or a role, and at the bottom there's a choice between download now or schedule it.
+Hannah Klein: I love that the schedule option sits right there.
+Nora Schmidt: That was the idea. People shouldn't have to hunt for it.
+Sergei Volkov: What does the builder need from the backend? A list of the columns for each report?
+Nora Schmidt: Yes, that's my question for you. The list of columns and filters should come from Harbor, so the screen doesn't have to change every time a report changes.
+Sergei Volkov: That's doable, and I'd prefer it too. Then the report definition lives in one place.
+Ivan Sokolov: Agreed. Otherwise we repeat the mess of today.
+Nora Schmidt: The status view is next, and this is what I'm most excited about. Every export becomes a row with a clear state, waiting, running, ready or failed. If it's ready, there's a download button. If it failed, there's a short, human message and a retry button. And when someone starts a long export, they can leave the page and come back, instead of watching a spinner and hoping.
+Felix Wagner: That needs the job states we talked about.
+Sergei Volkov: Yes, and we'd store them, so refreshing the page doesn't lose anything.
+Olga Petrova: And notification? Does the user get told?
+Nora Schmidt: In the sketch there's a small indicator in the header when something is ready. Email is a separate question, I left it open since Hannah wasn't sure.
+Hannah Klein: Right, still open from my side.
+Elena Popova: Is there a preview before export? Like the first few rows?
+Nora Schmidt: Good idea. I had a note about it, but it's not drawn. I think it would help people check that their filters are right before waiting.
+Elena Popova: It would also save a lot of wasted large exports.
+Ivan Sokolov: Though a preview means a query. Cheaper than a full export, but still a query.
+Nora Schmidt: Understood. Let's mark it as a maybe.
+Olga Petrova: Good, a maybe.
+Nora Schmidt: Last screen is scheduled reports. A list of saved schedules, who receives the report, and a pause button. Very simple, since I'd rather get the basics right.
+Hannah Klein: That covers what I hear from customers.
+Felix Wagner: Is there anything admin-only, for us, to see all the jobs running?
+Nora Schmidt: Not in these sketches. Those are customer-facing screens. An internal view could be useful, but I didn't design it.
+Felix Wagner: Noted. I'll think about what we'd need for monitoring.
+Olga Petrova: I want to say something about how we use these. Nora's sketches are an input, not a promise. They show a direction, and several things, like the preview or email, are still open. What I like is that every screen traces back to a real complaint. As the backend takes shape we'll go back and forth with Nora, so the interface and the engine fit each other from the beginning.
+Nora Schmidt: That works for me. I'll keep them in the shared folder, and anyone can leave comments.
+Olga Petrova: Perfect. To sum up this block, there are screens for the library, the builder, the status and the schedules, with open questions on preview and notifications. Nora, anything else?
+Nora Schmidt: No, that's everything for now.
+Olga Petrova: Thanks. Felix, infrastructure and test environments.
+Felix Wagner: Okay, thanks, Nora. Let me tell you how things look today and then what I think Harbor needs. Right now the platform runs as containers behind a load balancer, with a shared pool of workers, as Sergei said. We have a development environment, a staging environment that is a smaller copy of production, and production itself. Deployments go through a pipeline, but it's built around the main application, so everything ships together.
+Sergei Volkov: Which is why a report change needs a full release.
+Felix Wagner: Exactly. For Harbor I'd like to break that link. Its own pipeline, its own deployments, so you can ship a report change without touching the platform.
+Ivan Sokolov: That would be a huge improvement.
+Felix Wagner: I think so too.
+Olga Petrova: Felix, how much of this exists already, and how much is new work?
+Felix Wagner: Most pieces exist for the main app, so I can reuse a lot of patterns. New work is wiring them up for a second service, and some things that don't exist yet at all, for example proper file storage for the exports.
+Elena Popova: Where do the files go today?
+Felix Wagner: Honestly, mostly through the application and a temporary disk, which is bad. For Harbor I'd propose an object store, with the file kept for a limited time and downloaded through a link that expires. Given that files have personal data, that's the safer way.
+Sergei Volkov: I'd love that. It also takes the file transfer out of the request.
+Felix Wagner: Right. The workers write the file to storage, and the user downloads from there.
+Ivan Sokolov: And the queue? Dedicated to Harbor?
+Felix Wagner: Yes, that's my suggestion. A dedicated queue and a dedicated pool of workers just for report jobs, which can scale up when many big jobs come in and scale down when it's quiet. That addresses the bursts Elena described. And because it's separate, a runaway export can't starve emails and imports, which is the problem Sergei raised earlier. The details of the scaling rules I'll prepare once we agree on the shape.
+Elena Popova: Perfect, that matches the bursts.
+Olga Petrova: And test environments? What do we need for Harbor?
+Felix Wagner: At least a development one where people can break things freely, and a staging one that behaves like production, so we can test load and failures before customers see anything.
+Elena Popova: The staging data is a problem for me. We can't put real customer data there.
+Felix Wagner: Agreed, absolutely not. I'd want generated or anonymised data with a similar shape and size, so performance tests mean something.
+Elena Popova: I can help with the anonymised data. Shape matters more than content.
+Felix Wagner: That would be great, thanks.
+Ivan Sokolov: And locally? Can I run Harbor on my laptop without the rest of the platform?
+Felix Wagner: That's my goal. A simple way to start Harbor with a small local database and fake data, so you don't depend on shared environments.
+Ivan Sokolov: Good.
+Hannah Klein: Could we get a demo environment so I can show progress to people internally and collect feedback early?
+Felix Wagner: Sure, staging can serve for that, with the generated data. I'll make sure it's stable enough.
+Hannah Klein: Thank you.
+Nora Schmidt: Can the front end get preview branches somewhere? It helps me a lot.
+Felix Wagner: I think we can set that up, similar to what we do now. I'll check what works for a second service.
+Felix Wagner: Monitoring is the other piece. I'd like dashboards for job states, how long jobs wait, how long they run, how many fail, plus alerts when the queue grows unusually.
+Sergei Volkov: Please include memory usage. That's how we caught the earlier issues.
+Felix Wagner: Of course.
+Olga Petrova: Felix, one question. Is there anything that would block the team early?
+Felix Wagner: The things that would block you are the environments and the pipeline, because without them nobody can deploy anything. Those I can get going early, in parallel with your design work, so you don't wait for me. File storage and scaling rules can follow, since they're only needed once there's something real to run. The risky part is my own time, because I'm also covering the platform, so I'll raise that when we get to the risks.
+Olga Petrova: Good, I'm glad you said it. We'll get there.
+Olga Petrova: Summary of the block. Felix proposes its own pipeline and deployments for Harbor, a dedicated queue and workers that scale, object storage with expiring links, development and staging environments with anonymised data, a local way to run it, and proper monitoring. Anything missing, Felix?
+Felix Wagner: No, that's it.
+Olga Petrova: Okay, now timing. I'll be direct, because this part is not really up for negotiation. The first version of Harbor has to be in production by spring. We're talking about spring 2025, and I know that sounds like a long way off from here, but you all know how quickly the autumn and winter go once real work starts.
+Sergei Volkov: Spring of next year, to be clear.
+Olga Petrova: Yes, spring 2025.
+Ivan Sokolov: When you say first version, what's inside it? Everything Hannah listed?
+Olga Petrova: No, and that's the important part. The date stays, the scope bends. First version means the core path works and customers feel the difference.
+Hannah Klein: From product, I'd say the core is faster exports with a visible status. That's what everyone asks for, and it's what makes the case for the whole project.
+Nora Schmidt: And the builder with column choice? Or is that second?
+Hannah Klein: I'd put basic column and filter choice in if it's affordable, but scheduling can come right after.
+Olga Petrova: Let's not lock that today. I want us to agree on the order of work, not on the exact list.
+Sergei Volkov: I'd think about it in stages. First the foundation, the service skeleton, the queue, the job states, storage, so that anything can run. Then move a few real reports over to prove it works end to end. Then widen to more reports and the screens. If we try to do everything at once, we'll have a lot of half-done pieces and nothing customers can use.
+Ivan Sokolov: I like proving it with real reports early. Pick something that's slow today and make it fast.
+Hannah Klein: The export people complain about most would be the obvious candidate.
+Olga Petrova: We'll choose together later, once we've had time to look at the data. I don't want to pick a report during the call.
+Felix Wagner: From the infrastructure side, I need to start immediately, since everything else depends on environments.
+Olga Petrova: Agreed, that goes at the front.
+Elena Popova: For data, the decision about reading from the replica, the analytical copy, or a dedicated copy needs to happen early. If it's decided late, it changes everything.
+Olga Petrova: Good point, Elena. It's an early decision, and I'll make sure it's on the agenda.
+Nora Schmidt: For the front end, I can work from sketches against fake responses until the backend is ready, so I don't block anyone.
+Sergei Volkov: That's helpful. We agree on the shape of the responses first.
+Ivan Sokolov: My worry is migration. We have many old reports, and not all of them will move before the date. People might assume the old ones vanish. I'd like us to say clearly that both live side by side for a while, and the old ones only retire when the new ones are really better. Otherwise we create a rush at the end and quality suffers, which is exactly what I'd like to avoid.
+Olga Petrova: That's reasonable, Ivan. Old and new will coexist, and nothing gets switched off until we're confident.
+Hannah Klein: Good, that's also what I'd tell customers.
+Felix Wagner: Are we sure the date isn't tied to something external?
+Olga Petrova: It's what the company needs and what I've committed to. I'm treating it as a fixed point.
+Sergei Volkov: Understood.
+Ivan Sokolov: Then scope is the lever.
+Olga Petrova: Exactly.
+Elena Popova: Can we have checkpoints? Moments where we look and decide if we're on track.
+Olga Petrova: Yes, that's what the weekly meetings are for, and I'll also want a few bigger review points along the way.
+Nora Schmidt: That helps me, so I don't build the wrong thing for too long.
+Hannah Klein: Same for me, so product doesn't drift away from engineering.
+Olga Petrova: Let me sum up the timing block. The date is spring 2025, fixed. Scope is flexible, and the core is faster exports with visible status. Order is foundation first, prove it on real reports, then widen. Old and new live together until we trust the new one. And early decisions on data and environments. Did I get it?
+Sergei Volkov: Yes.
+Ivan Sokolov: Good.
+Olga Petrova: Okay, now the longest part, risks and owners.
+Olga Petrova: Alright. Here's how I'd like to run this. I'll ask each of you what worries you in your own area, and then we decide who owns it. An owner doesn't mean you do all the work alone. It means you watch it, you raise it when it gets worse, and you're the person I ask. Let me start with an open question. What could hurt us most? Don't be polite.
+Sergei Volkov: Can I go first? For me it's scope. Harbor sounds exciting, so everybody will want to add things. If every request lands inside the first version, we miss the date.
+Hannah Klein: That's a fair hit on product. I'll be honest, I do have a long list.
+Olga Petrova: Hannah, would you take scope as your risk? Keep the list, but be strict about what goes into the first version.
+Hannah Klein: Yes, I'll own it. I'll bring any change to Olga and the team before it goes in, rather than quietly adding it.
+Sergei Volkov: That's all I need.
+Olga Petrova: Good, scope with Hannah. Next.
+Elena Popova: My biggest one is the data source. If we pick the wrong approach, either customers see stale data or we keep hammering the live database. Either way we lose what we're building.
+Olga Petrova: Do you want to own it, Elena?
+Elena Popova: I do. I'd prepare the options with their trade-offs, since it's my area, and bring them to the team so we decide together.
+Ivan Sokolov: I can help with the query side.
+Elena Popova: Thanks, I'll ask.
+Olga Petrova: Great. Data source, Elena, with Ivan helping.
+Sergei Volkov: My next one is large exports and memory. If we repeat the same pattern, building the whole file in memory, then moving it to a new service doesn't help, we just crash somewhere else. We need streaming, writing the file piece by piece, and a clear limit on what a single job may take. I'd like to own that, because it's the core of the workers.
+Olga Petrova: Yes, please, Sergei. That's yours.
+Felix Wagner: I'll need to know what resources the workers want, so we size them properly.
+Sergei Volkov: I'll tell you as soon as I have a first picture.
+Olga Petrova: Good. Now permissions and personal data, which I said worries me. Ivan?
+Ivan Sokolov: I think it's high. If we copy the rules wrongly, a customer could see something that isn't theirs. That's the worst kind of bug for us. So, a single access layer, tested heavily, with someone reviewing it.
+Olga Petrova: Agreed. Ivan, it's yours. And I'd like another person reviewing it every time.
+Ivan Sokolov: Fine. Sergei, I'll ask you.
+Sergei Volkov: Of course.
+Nora Schmidt: From the front end, my risk is waiting. If the backend responses aren't ready, I stay on fake data, and then there's a nasty surprise when we connect.
+Olga Petrova: So what would reduce it?
+Nora Schmidt: If we agree on the shape of the responses early, even roughly, and write it down, then both sides work against the same description. And we try to connect real pieces early and often, not at the end. I'd be the one tracking it, since I feel it first, and I'd check with Sergei regularly that what I'm using still matches what he's building.
+Sergei Volkov: Fine for me. I'll keep you updated whenever it changes.
+Olga Petrova: Good. Nora owns the front-to-back agreement, with Sergei.
+Felix Wagner: Mine is capacity, and it's partly personal. Harbor needs a lot of early setup, and I'm still responsible for the platform's day-to-day. If something breaks in production, Harbor work waits. I don't want to promise the environments early and then disappear. I'd rather say it now than in the middle of the project.
+Olga Petrova: Thank you for saying that, Felix. That's what I asked for. I'll take that one myself. It's about priorities and people, and that's my job. I'll make sure the platform load doesn't swallow your Harbor time.
+Felix Wagner: Thank you. That helps.
+Hannah Klein: Can I add the customer side? The risk of expectations. Once word spreads that something faster is coming, customers will ask when. If we're not careful, someone promises something that isn't true.
+Olga Petrova: That's an excellent point. Hannah, can you own communication, so that nothing is promised to customers before we're sure?
+Hannah Klein: Yes. I'll tell the account managers to keep it general, and I won't share timing with anyone outside until we agree on it.
+Ivan Sokolov: Another risk is migration, which I mentioned earlier. Not every old report will be ready at once. If the new one differs even a little, customers who depend on the exact format may be upset.
+Hannah Klein: Yes, formats. Some customers feed these files into their own tools.
+Ivan Sokolov: Exactly. So we should keep the old behaviour where it matters, and say clearly when something changes.
+Olga Petrova: Ivan, would you own the migration from old to new?
+Ivan Sokolov: Yes, I can. With Hannah's help to know which customers rely on what.
+Hannah Klein: Count me in.
+Elena Popova: A smaller one is test data. If the staging data doesn't look like production, we'll trust tests that mean nothing.
+Felix Wagner: I already said I'd want anonymised data, and Elena, you offered to help.
+Elena Popova: Yes, I'll own that part too, together with the data source. They're linked anyway.
+Olga Petrova: Good. Elena, both.
+Nora Schmidt: Do we have a risk around the screens? Like, we design many nice screens and the backend can't support them?
+Olga Petrova: That's covered by your agreement with Sergei, I'd say. If you feel it's getting worse, tell me right away.
+Nora Schmidt: Okay.
+Ivan Sokolov: What about the team being pulled to other work? It's Felix's issue, but for everyone.
+Olga Petrova: Yes, honestly that's the biggest one, and also something I can't fully control. Other priorities will show up, there will be urgent things in the platform, and some of you will get pulled. What I can do is protect the team as much as possible and tell you early when I can't. If you see your Harbor time shrinking, say so in the weekly meeting right away. Don't wait until it's too late.
+Sergei Volkov: That's fair. Thanks for being straightforward.
+Olga Petrova: Any risk we haven't named? Anybody? Quiet people too.
+Elena Popova: Not from me.
+Nora Schmidt: I think we covered it.
+Felix Wagner: No.
+Olga Petrova: Alright. Let me read back who owns what, so we're all certain. Hannah, scope and what we tell customers. Elena, the data source and the test data. Sergei, large exports, memory and the workers. Ivan, permissions and the migration from old to new. Nora, the agreement between front end and backend. And I take team time and priorities, including Felix's capacity.
+Felix Wagner: That works. Plus the environments, obviously, which I'm doing.
+Olga Petrova: Of course, Felix. Environments and pipeline stay yours. Does everyone accept the list?
+Ivan Sokolov: Accepted.
+Sergei Volkov: Yes.
+Olga Petrova: Okay, let me wrap up the whole meeting. Harbor exists because reports and exports inside the main application are slow, fragile and hard to change, and customers feel that, Acme most of all. We heard how things work today and where they break, what the data looks like, what the screens could be, and how we'd run it. The date is fixed, the scope bends, and every risk now has a name next to it.
+Hannah Klein: That's a good summary.
+Olga Petrova: From here we meet every week, same slot as today. It's short. Status, blockers, and risks, in that order. If something is on fire, don't wait for the meeting, just write to me.
+Ivan Sokolov: Same invite then?
+Olga Petrova: I'll send a recurring one right after this call.
+Hannah Klein: I'll send my grouped list of customer requests today, so you have the actual wording.
+Nora Schmidt: And I'll keep the sketches in the shared folder. Comments welcome, really, even harsh ones.
+Felix Wagner: I'll start on the environments and the pipeline first, as agreed.
+Elena Popova: I'll start collecting the options for the data source, and I'll bring them to a weekly meeting when they're ready.
+Sergei Volkov: Ivan, shall we find time this week to talk through the shape of the responses with Nora?
+Ivan Sokolov: Yes, good idea. Let's do it before the next meeting.
+Nora Schmidt: Great, I'd like that.
+Olga Petrova: Perfect. Any last questions before we finish? Anything unclear about what you own?
+Elena Popova: No, it's clear.
+Felix Wagner: All good here.
+Olga Petrova: Then thank you, everyone. This was a good start, and I'm happy with how open the conversation was.
+Hannah Klein: Thanks, Olga. Talk soon, everybody.
+Ivan Sokolov: Bye all.
+Sergei Volkov: See you.
+Nora Schmidt: Bye, have a good day.
+Felix Wagner: Bye.
+Elena Popova: Bye everyone.
+Olga Petrova: Bye, take care.
+Meeting ended after 01:30:10

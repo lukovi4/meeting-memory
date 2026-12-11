@@ -1,0 +1,77 @@
+{
+  "id": "MSoI658nE92VL1faAivmZppAVQaWXWx9KDeLgxwHwM3u27GLIGnR406EQ6WoP7/Uw5RdoicTKmWeub5",
+  "subject": "Ретро платформы",
+  "organizer": {
+    "upn": "olga.petrova@lumen.example",
+    "identity": {
+      "user": {
+        "displayName": "Olga Petrova"
+      }
+    }
+  },
+  "startDateTime": "2025-11-12T14:00:00Z",
+  "endDateTime": "2025-11-12T14:40:38Z",
+  "spokenLanguage": "ru-RU",
+  "attendanceRecords": [
+    {
+      "identity": {
+        "displayName": "Olga Petrova"
+      },
+      "emailAddress": "olga.petrova@lumen.example",
+      "role": "Organizer",
+      "totalAttendanceInSeconds": 2417,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2025-11-12T14:00:03Z",
+          "leaveDateTime": "2025-11-12T14:40:20Z",
+          "durationInSeconds": 2417
+        }
+      ]
+    },
+    {
+      "identity": {
+        "displayName": "Ivan Sokolov"
+      },
+      "emailAddress": "ivan.sokolov@lumen.example",
+      "role": "Presenter",
+      "totalAttendanceInSeconds": 2411,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2025-11-12T14:00:13Z",
+          "leaveDateTime": "2025-11-12T14:40:24Z",
+          "durationInSeconds": 2411
+        }
+      ]
+    },
+    {
+      "identity": {
+        "displayName": "Sergei Volkov"
+      },
+      "emailAddress": "sergei.volkov@lumen.example",
+      "role": "Presenter",
+      "totalAttendanceInSeconds": 2409,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2025-11-12T14:00:15Z",
+          "leaveDateTime": "2025-11-12T14:40:24Z",
+          "durationInSeconds": 2409
+        }
+      ]
+    },
+    {
+      "identity": {
+        "displayName": "Elena Popova"
+      },
+      "emailAddress": "elena.popova@lumen.example",
+      "role": "Presenter",
+      "totalAttendanceInSeconds": 2426,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2025-11-12T14:00:11Z",
+          "leaveDateTime": "2025-11-12T14:40:37Z",
+          "durationInSeconds": 2426
+        }
+      ]
+    }
+  ]
+}

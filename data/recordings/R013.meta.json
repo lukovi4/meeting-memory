@@ -1,0 +1,36 @@
+{
+  "uuid": "lRYtLKo7cErW0i+LL51yew==",
+  "id": 89990243425,
+  "host_email": "ben.carter@lumen.example",
+  "topic": "Acme admin training",
+  "start_time": "2024-08-21T08:00:00Z",
+  "duration": 51,
+  "timezone": "Europe/Berlin",
+  "transcript_language": "English",
+  "participants": [
+    {
+      "Name (Original Name)": "Ben Carter",
+      "User Email": "ben.carter@lumen.example",
+      "Join Time": "08/21/2024 10:00:00 AM",
+      "Leave Time": "08/21/2024 10:50:30 AM",
+      "Duration (Minutes)": "51",
+      "Guest": "No"
+    },
+    {
+      "Name (Original Name)": "Hans Becker",
+      "User Email": "",
+      "Join Time": "08/21/2024 10:00:51 AM",
+      "Leave Time": "08/21/2024 10:50:31 AM",
+      "Duration (Minutes)": "50",
+      "Guest": "Yes"
+    },
+    {
+      "Name (Original Name)": "Diana Frost",
+      "User Email": "diana.frost@acme.example",
+      "Join Time": "08/21/2024 10:01:13 AM",
+      "Leave Time": "08/21/2024 10:50:17 AM",
+      "Duration (Minutes)": "50",
+      "Guest": "Yes"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "MSow9UnqmJc7XihenPjO3lQPcfGRkUceAudxFKRboOt9g1EixCnU9ruLoAzzmTDOKxvmPfLe5R3yvdn",
+  "subject": "Brightwave rollout planning",
+  "organizer": {
+    "upn": "paul.meyer@lumen.example",
+    "identity": {
+      "user": {
+        "displayName": "Paul Meyer"
+      }
+    }
+  },
+  "startDateTime": "2025-04-15T09:00:00Z",
+  "endDateTime": "2025-04-15T09:40:06Z",
+  "spokenLanguage": "en-US",
+  "attendanceRecords": [
+    {
+      "identity": {
+        "displayName": "Paul Meyer"
+      },
+      "emailAddress": "paul.meyer@lumen.example",
+      "role": "Organizer",
+      "totalAttendanceInSeconds": 2398,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2025-04-15T09:00:03Z",
+          "leaveDateTime": "2025-04-15T09:40:01Z",
+          "durationInSeconds": 2398
+        }
+      ]
+    },
+    {
+      "identity": {
+        "displayName": "Ben Carter"
+      },
+      "emailAddress": "ben.carter@lumen.example",
+      "role": "Presenter",
+      "totalAttendanceInSeconds": 2378,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2025-04-15T09:00:09Z",
+          "leaveDateTime": "2025-04-15T09:39:47Z",
+          "durationInSeconds": 2378
+        }
+      ]
+    },
+    {
+      "identity": {
+        "displayName": "Felipe Ortega"
+      },
+      "emailAddress": "felipe.ortega@brightwave.example",
+      "role": "Attendee",
+      "totalAttendanceInSeconds": 2390,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2025-04-15T09:00:12Z",
+          "leaveDateTime": "2025-04-15T09:40:02Z",
+          "durationInSeconds": 2390
+        }
+      ]
+    }
+  ]
+}

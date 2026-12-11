@@ -1,0 +1,36 @@
+{
+  "uuid": "qkuiXbp38/iKRBfaC51D6Q==",
+  "id": 81937085247,
+  "host_email": "sara.costa@lumen.example",
+  "topic": "Customer success weekly",
+  "start_time": "2026-03-04T09:00:00Z",
+  "duration": 35,
+  "timezone": "Europe/Berlin",
+  "transcript_language": "English",
+  "participants": [
+    {
+      "Name (Original Name)": "Sara Costa",
+      "User Email": "sara.costa@lumen.example",
+      "Join Time": "03/04/2026 10:00:01 AM",
+      "Leave Time": "03/04/2026 10:35:18 AM",
+      "Duration (Minutes)": "36",
+      "Guest": "No"
+    },
+    {
+      "Name (Original Name)": "Jonas Berg",
+      "User Email": "jonas.berg@lumen.example",
+      "Join Time": "03/04/2026 10:00:06 AM",
+      "Leave Time": "03/04/2026 10:35:05 AM",
+      "Duration (Minutes)": "35",
+      "Guest": "No"
+    },
+    {
+      "Name (Original Name)": "Anna Smith",
+      "User Email": "anna.smith@lumen.example",
+      "Join Time": "03/04/2026 10:00:45 AM",
+      "Leave Time": "03/04/2026 10:35:11 AM",
+      "Duration (Minutes)": "35",
+      "Guest": "No"
+    }
+  ]
+}

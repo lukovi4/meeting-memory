@@ -1,0 +1,62 @@
+{
+  "id": "MSonaN031yhFDf2UoF0M6HzvneM09IJDQ2w+SJTYGQn6SNAzO1XuqSL9/eDDrM0ZQTIdFxcMfsW9J34",
+  "subject": "UX research readout",
+  "organizer": {
+    "upn": "omar.haddad@lumen.example",
+    "identity": {
+      "user": {
+        "displayName": "Omar Haddad"
+      }
+    }
+  },
+  "startDateTime": "2024-08-14T09:00:00Z",
+  "endDateTime": "2024-08-14T09:40:18Z",
+  "spokenLanguage": "en-US",
+  "attendanceRecords": [
+    {
+      "identity": {
+        "displayName": "Omar Haddad"
+      },
+      "emailAddress": "omar.haddad@lumen.example",
+      "role": "Organizer",
+      "totalAttendanceInSeconds": 2410,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2024-08-14T09:00:02Z",
+          "leaveDateTime": "2024-08-14T09:40:12Z",
+          "durationInSeconds": 2410
+        }
+      ]
+    },
+    {
+      "identity": {
+        "displayName": "Hannah Klein"
+      },
+      "emailAddress": "hannah.klein@lumen.example",
+      "role": "Presenter",
+      "totalAttendanceInSeconds": 2396,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2024-08-14T09:00:07Z",
+          "leaveDateTime": "2024-08-14T09:40:03Z",
+          "durationInSeconds": 2396
+        }
+      ]
+    },
+    {
+      "identity": {
+        "displayName": "Greta Holm"
+      },
+      "emailAddress": "greta.holm@holm-design.example",
+      "role": "Attendee",
+      "totalAttendanceInSeconds": 2393,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2024-08-14T09:00:10Z",
+          "leaveDateTime": "2024-08-14T09:40:04Z",
+          "durationInSeconds": 2393
+        }
+      ]
+    }
+  ]
+}

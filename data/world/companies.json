@@ -1,0 +1,105 @@
+[
+  {
+    "id": "C01",
+    "external_id": "CRM-ACC-0101",
+    "name": "Acme",
+    "alt_names": [
+      "Acme Corp",
+      "ACME GmbH"
+    ],
+    "email_domains": [
+      "acme.example"
+    ],
+    "owner_employee": "E03",
+    "removed_on": null,
+    "note": "Главный клиент. Несколько названий, все считаются одним клиентом."
+  },
+  {
+    "id": "C02",
+    "external_id": "CRM-ACC-0102",
+    "name": "Globex",
+    "alt_names": [
+      "Globex Corporation"
+    ],
+    "email_domains": [
+      "globex.example",
+      "globex-labs.example"
+    ],
+    "owner_employee": "E12",
+    "removed_on": null,
+    "note": "Похожий клиент с похожим разговором о цене. Два домена почты. На доске (L2) статус «потенциальный клиент»: с 2025 года клиент."
+  },
+  {
+    "id": "C03",
+    "external_id": "CRM-ACC-0103",
+    "name": "Initech",
+    "alt_names": [],
+    "email_domains": [
+      "initech.example"
+    ],
+    "owner_employee": "E10",
+    "removed_on": "2025-04-30",
+    "note": "Ушла из CRM. Старые встречи остаются привязанными."
+  },
+  {
+    "id": "C04",
+    "external_id": "CRM-ACC-0104",
+    "name": "Tidemark Freight",
+    "alt_names": [],
+    "email_domains": [
+      "tidemark-freight.example"
+    ],
+    "owner_employee": "E11",
+    "removed_on": null,
+    "note": "Вместе с Tidemark Clinics даёт неясного клиента в вопросе «Tidemark»."
+  },
+  {
+    "id": "C05",
+    "external_id": "CRM-ACC-0105",
+    "name": "Tidemark Clinics",
+    "alt_names": [
+      "Tidemark Health"
+    ],
+    "email_domains": [
+      "tidemark-clinics.example"
+    ],
+    "owner_employee": "E12",
+    "removed_on": null
+  },
+  {
+    "id": "C06",
+    "external_id": "CRM-ACC-0106",
+    "name": "Larkspur Studio",
+    "alt_names": [],
+    "email_domains": [],
+    "owner_employee": "E12",
+    "removed_on": null,
+    "note": "Своего домена нет: люди пишут с общих почтовых доменов. Открывает только точная почта контакта."
+  },
+  {
+    "id": "C07",
+    "external_id": "CRM-ACC-0107",
+    "name": "Brightwave Energy",
+    "alt_names": [
+      "Brightwave"
+    ],
+    "email_domains": [
+      "brightwave.example"
+    ],
+    "owner_employee": "E11",
+    "removed_on": null
+  },
+  {
+    "id": "C08",
+    "external_id": "CRM-ACC-0108",
+    "name": "Kestrel Foods",
+    "alt_names": [
+      "Kestrel Foods GmbH"
+    ],
+    "email_domains": [
+      "kestrel.example"
+    ],
+    "owner_employee": "E11",
+    "removed_on": null
+  }
+]

@@ -1,0 +1,2346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What comes from the three tools</title>
+<style>
+  :root {
+    --canvas: #EDF0F3;
+    --dot: #C6CED7;
+    --paper: #FFFFFF;
+    --ink: #15233B;
+    --ink-2: #4D5B73;
+    --line: #9FABBA;
+    --hair: #D3DAE2;
+    --given: #2C4A7C;
+    --approved: #1B8257;
+    --open: #B87200;
+    --private: #8A4FB8;
+    --records: #B5386E;
+    --font: "PT Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --font-small: "PT Sans Caption", "PT Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --canvas: #111823;
+      --dot: #283345;
+      --paper: #1A2332;
+      --ink: #E7ECF4;
+      --ink-2: #9BA8BD;
+      --line: #4B5A72;
+      --hair: #2C384B;
+      --given: #86A8E0;
+      --approved: #4DC48B;
+      --open: #E6A537;
+      --private: #B996E6;
+      --records: #EE8DB4;
+    }
+  }
+
+  * { box-sizing: border-box; }
+  html, body { height: 100%; margin: 0; }
+  body {
+    font-family: var(--font);
+    color: var(--ink);
+    background: var(--canvas);
+    overflow: hidden;
+    -webkit-font-smoothing: antialiased;
+  }
+  button { font: inherit; color: inherit; }
+  :focus-visible { outline: 2px solid var(--given); outline-offset: 2px; }
+  [hidden] { display: none !important; }
+  .vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+  /* ── Board ── */
+  .viewport {
+    position: fixed; inset: 0;
+    overflow: hidden;
+    cursor: grab;
+    touch-action: none;
+    user-select: none; -webkit-user-select: none;
+    background-image: radial-gradient(circle, var(--dot) 1px, transparent 1.3px);
+    background-size: 24px 24px;
+  }
+  .viewport.panning { cursor: grabbing; }
+  .world { position: absolute; left: 0; top: 0; transform-origin: 0 0; }
+  .dragging { cursor: grabbing; z-index: 5; box-shadow: 0 8px 22px rgba(21, 35, 59, .2); }
+
+  /* ── Tool frames ── */
+  .frame {
+    position: absolute; left: 0; top: 0;
+    border: 1px dashed var(--line); border-radius: 6px;
+    background: color-mix(in srgb, var(--paper) 40%, transparent);
+  }
+  .frame-head { padding: 14px 18px 0; }
+  .frame h2 { margin: 0; font-size: 20px; line-height: 1.2; letter-spacing: -.01em; }
+
+  /* ── Card: the case on top, the recording as it arrived in the middle, our comment at the bottom ── */
+  .rcard {
+    position: absolute; left: 0; top: 0; width: 800px;
+    background: var(--paper); border: 1px solid var(--hair); border-radius: 4px;
+    cursor: grab; touch-action: none;
+  }
+  .r-about { padding: 9px 16px 10px; background: var(--canvas); border-bottom: 1px solid var(--hair); border-radius: 3px 3px 0 0; }
+  .r-type { font-size: 15px; font-weight: 700; line-height: 1.2; }
+  .r-raw { padding: 11px 16px 14px; }
+  .rcard.l-card { width: 600px; }
+
+  /* special card: its own tint for the strip and border; the legend uses the same tint */
+  .t-private { --tint-bg: color-mix(in srgb, var(--private) 14%, var(--paper)); --tint-line: color-mix(in srgb, var(--private) 55%, var(--hair)); }
+  .rcard.t-private { border-color: var(--tint-line); }
+  .rcard.t-private .r-about { background: var(--tint-bg); border-bottom-color: var(--tint-line); }
+  /* tinted table row: the background extends slightly past the edges, the text lines up with the other rows */
+  .x-table tr.t-private td { background: var(--tint-bg); padding-top: 2px; padding-bottom: 2px; }
+  .x-table tr.t-private td:first-child { box-shadow: -5px 0 0 var(--tint-bg); }
+  .x-table tr.t-private td:last-child { box-shadow: 5px 0 0 var(--tint-bg); }
+  .sw-card { flex: none; width: 18px; height: 13px; border-radius: 2px; background: var(--tint-bg); border: 1px solid var(--tint-line); }
+
+  .x-meta { display: grid; grid-template-columns: 146px 1fr; gap: 4px 10px; margin: 0; }
+  .x-meta dt { font: 12px/1.5 var(--font-small); color: var(--ink-2); }
+  .x-meta dd { margin: 0; font-size: 13.5px; line-height: 1.32; overflow-wrap: anywhere; }
+  .x-unknown { color: var(--ink-2); font-style: italic; }
+
+  .x-sec { margin-top: 15px; }
+  .x-sec h3, .x-notes h3 { display: flex; align-items: baseline; gap: 8px; margin: 0 0 6px; font-size: 14px; line-height: 1.2; }
+  .x-kind {
+    padding: 1px 6px 2px; border: 1px solid var(--hair); border-radius: 3px;
+    font: 400 11.5px/1.2 var(--font-small); color: var(--ink-2);
+  }
+
+  /* participant list — column names as in the tool itself */
+  .x-table { width: 100%; border-collapse: collapse; }
+  .x-table th {
+    padding: 0 10px 3px 0; text-align: left; vertical-align: bottom;
+    font: 400 11.5px/1.35 var(--mono); color: var(--ink-2);
+    border-bottom: 1px solid var(--hair);
+  }
+  .x-table td { padding: 4px 10px 0 0; vertical-align: top; font: 11.5px/1.4 var(--mono); white-space: nowrap; }
+  .x-table th:last-child, .x-table td:last-child { padding-right: 0; }
+  /* empty cell: the field arrived, but it has no value */
+  .empty {
+    display: inline-block; padding: 0 4px; vertical-align: 1px;
+    border: 1px dashed var(--hair); border-radius: 3px;
+    font: 10.5px/1.35 var(--font-small); color: var(--ink-2); opacity: .8;
+  }
+  .x-none { margin: 0; font: italic 13.5px/1.35 var(--font); color: var(--ink-2); }
+
+  /* text — as in the file: monospace, line breaks kept */
+  .x-text {
+    margin: 0; padding: 9px 11px 10px;
+    background: color-mix(in srgb, var(--canvas) 55%, var(--paper));
+    border: 1px solid var(--hair); border-radius: 3px;
+    font: 12px/1.5 var(--mono); white-space: pre-wrap; overflow-wrap: anywhere;
+  }
+
+  .x-notes { padding: 10px 16px 12px; background: var(--canvas); border-top: 1px solid var(--hair); border-radius: 0 0 3px 3px; }
+  .x-notes ul { margin: 0; padding-left: 18px; font-size: 13.5px; line-height: 1.38; }
+  .x-notes li + li { margin-top: 3px; }
+
+  /* basis — by color: documentation, sample file, our assumption */
+  .b-doc { --st: var(--approved); }
+  .b-sample { --st: var(--given); }
+  .b-guess { --st: var(--open); }
+  .x-basis { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+  .basis {
+    display: inline-flex; align-items: center; gap: 6px;
+    padding: 2px 8px 3px 6px;
+    background: var(--paper); border: 1px solid var(--hair); border-radius: 3px;
+    font: 12px/1.3 var(--font-small);
+  }
+  .sw { flex: none; width: 10px; height: 10px; border-radius: 2px; background: var(--st); }
+
+  /* ── Access rules: decision diagram ── */
+  .r-sub { margin: 0; font-size: 14px; line-height: 1.35; }
+  .r-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+  .r-chip {
+    padding: 1px 8px 2px; border: 1px solid var(--line); border-radius: 10px;
+    font: 12px/1.35 var(--font-small); color: var(--ink-2);
+  }
+  .r-chip.r-setting { border-style: dashed; }
+  .r-foot { margin: 14px 0 0; padding-top: 9px; border-top: 1px solid var(--hair); font: 12.5px/1.4 var(--font-small); color: var(--ink-2); }
+
+  .f-diagram { position: relative; margin-top: 16px; }
+  .f-edges { position: absolute; left: 0; top: 0; overflow: visible; pointer-events: none; }
+  .f-edge { fill: none; stroke: var(--ink-2); stroke-width: 1.25; }
+  .f-head { fill: var(--ink-2); }
+  .f-label {
+    position: absolute; left: 0; top: 0;
+    padding: 0 4px 1px; background: var(--paper);
+    font: 12px/1.3 var(--font-small); color: var(--ink-2); white-space: nowrap;
+  }
+  .fnode { position: absolute; left: 0; top: 0; padding: 9px 12px 10px; font-size: 13.5px; line-height: 1.35; border-radius: 3px; overflow-wrap: anywhere; }
+  /* node kinds: check — white block with a blue border; question to a person — amber dashed border with rounded corners;
+     access open — green fill; participants only — gray fill; start — a small "pill" */
+  .f-start { padding: 4px 14px 5px; border: 1px solid var(--line); border-radius: 18px; background: var(--paper); font-size: 13px; color: var(--ink-2); text-align: center; }
+  .f-check { background: var(--paper); border: 1.5px solid var(--given); }
+  .f-ask { background: color-mix(in srgb, var(--open) 10%, var(--paper)); border: 1.5px dashed var(--open); border-radius: 12px; }
+  .f-open { background: var(--approved); border: 1.5px solid var(--approved); color: var(--paper); font-weight: 700; }
+  .f-closed { background: color-mix(in srgb, var(--line) 24%, var(--paper)); border: 1.5px solid var(--line); color: var(--ink); }
+  /* only these two — filled with the tint of card No. 10; next rules — dashed border without fill, this is not an outcome */
+  .f-protected { background: var(--private); border: 1.5px solid var(--private); color: var(--paper); font-weight: 700; }
+  .f-next { background: transparent; border: 1.5px dashed var(--line); color: var(--ink-2); }
+  /* example label — on the node edge; its position is set by the diagram layout */
+  .f-ex {
+    position: absolute; left: 0; top: 0;
+    padding: 0 5px 1px; background: var(--paper); border: 1px solid var(--ink-2); border-radius: 3px;
+    font: 400 11px/15px var(--font-small); color: var(--ink); white-space: nowrap;
+  }
+  /* legend of node kinds — a row under the frame heading */
+  .f-legend { display: flex; flex-wrap: wrap; gap: 4px 16px; margin-top: 6px; font: 13px/1.3 var(--font-small); color: var(--ink-2); }
+  .f-key { display: inline-flex; align-items: center; gap: 6px; }
+  .f-sw { flex: none; width: 22px; height: 14px; border-radius: 2px; }
+  .f-sw.f-ask { border-radius: 7px; }
+
+  /* ── Database: tables with fields and link lines ── */
+  .frame-sub { margin: 5px 0 0; font-size: 14px; line-height: 1.35; color: var(--ink-2); }
+  /* layer color: table header and legend swatch */
+  .l-lists { --lc: var(--given); }
+  .l-records { --lc: var(--records); }
+  .l-computed { --lc: var(--approved); }
+  .l-people { --lc: var(--open); }
+  .db-sw {
+    flex: none; width: 22px; height: 14px; border-radius: 2px;
+    background: color-mix(in srgb, var(--lc) 16%, var(--paper));
+    border: 1px solid color-mix(in srgb, var(--lc) 40%, var(--hair)); box-shadow: inset 0 3px 0 var(--lc);
+  }
+  .db-board {
+    position: absolute; left: 0; top: 0;
+    background: color-mix(in srgb, var(--canvas) 45%, var(--paper)); border: 1px solid var(--hair); border-radius: 4px;
+  }
+  .db-edges { position: absolute; left: 0; top: 0; overflow: visible; }
+  .db-line { fill: none; stroke: var(--line); stroke-width: 1; }
+  .db-arrow, .db-dot { fill: var(--line); }
+  .db-table {
+    position: absolute; left: 0; top: 0; padding-bottom: 3px;
+    background: var(--paper); border: 1px solid color-mix(in srgb, var(--lc) 35%, var(--line)); border-radius: 4px;
+  }
+  .db-head {
+    display: flex; align-items: baseline; gap: 8px; height: 34px; padding: 10px 10px 0;
+    white-space: nowrap; border-radius: 3px 3px 0 0;
+    background: color-mix(in srgb, var(--lc) 16%, var(--paper)); box-shadow: inset 0 3px 0 var(--lc);
+    border-bottom: 1px solid color-mix(in srgb, var(--lc) 35%, var(--hair));
+  }
+  .db-tname { font: 700 13px/1.2 var(--mono); }
+  .db-ru { font: 12px/1.2 var(--font-small); color: var(--ink-2); }
+  .db-row { display: flex; align-items: center; height: 24px; padding: 0 10px 0 8px; font: 12px/1 var(--mono); white-space: nowrap; }
+  .db-keys { flex: none; display: flex; gap: 3px; width: 34px; font: 700 9.5px/1 var(--font-small); letter-spacing: .03em; }
+  .db-fk { color: var(--ink-2); }
+  .db-fname { flex: 1; }
+  .db-type { margin-left: 14px; color: var(--ink-2); }
+  .db-null { margin-left: 1px; }
+  .db-head:focus-visible, .db-row:focus-visible { outline-offset: -2px; }
+  /* hover: own lines and linked tables are brighter, the rest is dimmed */
+  .db-row.on { background: color-mix(in srgb, var(--given) 13%, var(--paper)); }
+  .db-link.on .db-line { stroke: var(--given); stroke-width: 2; }
+  .db-link.on .db-arrow, .db-link.on .db-dot { fill: var(--given); }
+  .db-focus .db-table:not(.on) { opacity: .38; }
+  .db-focus .db-link:not(.on) { opacity: .2; }
+  /* tooltip — our own, above the board, never goes past the screen edge */
+  .db-tip {
+    position: fixed; left: 0; top: 0; z-index: 30; max-width: min(320px, calc(100vw - 16px));
+    padding: 8px 11px 9px; background: var(--paper); border: 1px solid var(--line); border-radius: 4px;
+    box-shadow: 0 6px 18px rgba(21, 35, 59, .18);
+    font: 13.5px/1.4 var(--font); color: var(--ink); pointer-events: none;
+  }
+  .db-tip p { margin: 0; }
+  .db-tip code { font: 12px/1.3 var(--mono); color: var(--ink); }
+  .db-tip .tip-extra { margin-top: 6px; font: 12.5px/1.4 var(--font-small); color: var(--ink-2); }
+  .db-tip .tip-extra + .tip-extra { margin-top: 2px; }
+  .db-tip .tip-layer { margin-top: 8px; padding-top: 7px; border-top: 1px solid var(--hair); font: 12.5px/1.4 var(--font-small); color: var(--ink-2); }
+  .db-tip .tip-ltitle { display: flex; align-items: center; gap: 6px; margin-bottom: 2px; font-weight: 700; color: var(--ink); }
+  .db-tip .db-sw { width: 18px; height: 12px; }
+
+  /* ── Bottom panel ── */
+  .bar {
+    position: fixed; left: 16px; right: 16px; bottom: 16px; z-index: 10;
+    display: flex; flex-wrap: wrap; align-items: stretch; justify-content: space-between; gap: 8px 12px;
+    pointer-events: none;
+  }
+  .bar > * { pointer-events: auto; }
+  .panel {
+    display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px;
+    padding: 5px 12px;
+    background: var(--paper); border: 1px solid var(--hair); border-radius: 4px;
+  }
+  .legend { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+  .key { display: inline-flex; align-items: center; gap: 6px; margin-right: 10px; font-size: 13.5px; }
+  .key:last-child { margin-right: 0; }
+
+  .tools {
+    margin-left: auto;
+    display: flex; align-items: center; gap: 4px; padding: 4px;
+    background: var(--paper); border: 1px solid var(--hair); border-radius: 4px;
+  }
+  .tools button {
+    height: 30px; min-width: 30px; padding: 0 10px;
+    border: 1px solid transparent; border-radius: 3px;
+    background: none; font-size: 13.5px; cursor: pointer;
+  }
+  .tools button:hover { background: var(--canvas); }
+  .tools button.armed { background: var(--open); color: var(--paper); }
+  .tools output { min-width: 44px; text-align: center; font: 12.5px var(--font-small); color: var(--ink-2); }
+  .tools .sep { width: 1px; height: 18px; background: var(--hair); margin: 0 2px; }
+</style>
+</head>
+<body>
+
+<main id="viewport" class="viewport" aria-label="Board">
+  <div id="world" class="world">
+    <div id="frames"></div>
+    <div id="cards"></div>
+  </div>
+</main>
+
+<h1 class="vh">What comes from Google Meet, Zoom and Microsoft Teams: nine sample recordings</h1>
+
+<div id="bar" class="bar">
+<div class="panel">
+  <div id="legend" class="legend"></div>
+</div>
+
+<div class="tools">
+  <button id="zoomOut" type="button" aria-label="Zoom out">−</button>
+  <output id="zoomVal">100%</output>
+  <button id="zoomIn" type="button" aria-label="Zoom in">+</button>
+  <span class="sep"></span>
+  <button id="fit" type="button">Fit all</button>
+  <button id="reset" type="button">Reset layout</button>
+</div>
+</div>
+
+<script>
+(() => {
+'use strict';
+
+/* ════════════════ DATA ════════════════
+   Twelve sample recordings from Google Meet, Zoom and Microsoft Teams.
+   Example: { id, tool, num, title, tint?, meta, participants, fileKind, text, notes, basis }
+   tool         — 'meet' | 'zoom' | 'teams': which frame the card goes into;
+                  inside a frame, cards go in the same order as in the array
+   tint         — special card color, a key from TINTS (its label is in the bottom panel)
+   meta         — "label — value" rows
+   participants — { columns, rows } — participant list with the tool's own column names;
+                  an empty string in a cell means the field came empty; { none } — no list, text instead
+   text         — text exactly as in the file, line breaks are kept
+   basis        — [type, label]; type: doc — documentation, sample — sample file, guess — our assumption
+   All people and companies are made up, emails are only in the .example zone. */
+
+const EXAMPLES = [
+  /* ── Google Meet ── */
+  {
+    id: 'meet-1', tool: 'meet', num: 1, title: 'Client meeting in English',
+    meta: [
+      ['Source', 'Google Doc on the organizer\'s Drive, folder Legacy Meet Recordings'],
+      ['Recording ID', 'Doc ID on Drive: 1Hq7XbN2kLm9PzR4tVw6YcJ8dFs3GaE0u'],
+      ['Organizer', 'Anna Smith, anna.smith@lumen.example'],
+      ['Title', 'Acme pricing review'],
+      ['Start', 'March 12, 2026, 15:00 CET'],
+      ['Duration', '31 min'],
+      ['Recognition language', 'English'],
+    ],
+    participants: {
+      columns: ['First name', 'Last name', 'Email', 'Duration', 'Time joined', 'Time exited'],
+      rows: [
+        ['Anna', 'Smith', 'anna.smith@lumen.example', '31 min', '3:00 PM', '3:31 PM'],
+        ['Ben', 'Carter', 'ben.carter@lumen.example', '31 min', '3:00 PM', '3:31 PM'],
+        ['Tom', 'Reed', 'tom.reed@acme.example', '30 min', '3:01 PM', '3:31 PM'],
+        ['Laura', 'Chen', 'laura.chen@acme.example', '30 min', '3:01 PM', '3:31 PM'],
+      ],
+    },
+    fileKind: 'Google Doc',
+    text: `Acme pricing review - 2026/03/12 15:00 CET - Transcript
+Attendees
+Anna Smith, Ben Carter, Tom Reed, Laura Chen
+Transcript
+This editable transcript was computer generated and might contain errors.
+Anna Smith: Thanks for making the time, Tom and Laura. We sent the updated proposal on Monday, so I'd like to hear your first reaction.
+Tom Reed: Sure. The product fits, but the per-seat price is too high for us. We're looking at 40 seats, and at that number the total is well above our budget.
+Anna Smith: Understood. What range did you have in mind?
+Laura Chen: We'd need to come in about 15% lower. And we'd prefer annual billing instead of monthly, it's easier for us to approve.
+Ben Carter: Annual billing is no problem on our side. It also makes a volume discount easier to justify.
+Tom Reed: So is a volume discount possible at 40 seats? Our other vendor offers one from 25.
+Anna Smith: Yes, 40 seats puts Acme in our second tier. With annual billing paid up front, I can offer 12% off the list price.
+Laura Chen: That gets close. Can you put it in writing with the annual total, so I can take it to our CFO next week?
+Ben Carter: I'll also add the onboarding plan, so the setup cost is clear.
+Anna Smith: Great. I'll send the revised quote by Friday, and let's book a short follow-up for the week after.
+Meeting ended after 00:31:07`,
+    notes: [
+      'Everything is there: participants with emails, every line is labeled with a name.',
+      'The emails show two of our sales people and two people from Acme.',
+      'Lines have no timestamps: the file has only names and text.',
+    ],
+    basis: [
+      ['sample', 'line format: sample file from 2023–24'],
+      ['doc', 'Drive folder and participant list fields'],
+      ['doc', 'recording ID and organizer'],
+    ],
+  },
+  {
+    id: 'meet-2', tool: 'meet', num: 2, title: 'Meeting in Russian',
+    meta: [
+      ['Source', 'Google Doc on the organizer\'s Drive, folder Legacy Meet Recordings'],
+      ['Recording ID', 'Doc ID on Drive: 1Rk4WtM8nQp2ZsB6xCv9LdH3fJy7GeA5o'],
+      ['Organizer', 'Olga Petrova, olga.petrova@lumen.example'],
+      ['Title', 'Планёрка разработки'],
+      ['Start', 'May 20, 2026, 10:00 CEST'],
+      ['Duration', '24 min'],
+      ['Recognition language', 'English (Russian is not in the list)'],
+    ],
+    participants: {
+      columns: ['First name', 'Last name', 'Email', 'Duration', 'Time joined', 'Time exited'],
+      rows: [
+        ['Olga', 'Petrova', 'olga.petrova@lumen.example', '24 min', '10:00 AM', '10:24 AM'],
+        ['Ivan', 'Sokolov', 'ivan.sokolov@lumen.example', '23 min', '10:01 AM', '10:24 AM'],
+      ],
+    },
+    fileKind: 'Google Doc',
+    text: `Планёрка разработки - 2026/05/20 10:00 CEST - Transcript
+Attendees
+Olga Petrova, Ivan Sokolov
+Transcript
+This editable transcript was computer generated and might contain errors.
+Olga Petrova: Dober a route row. Cut a dealer with release sum?
+Ivan Sokolov: A movie. Mo Vivo movie. Sap ravine yet a tough cold.
+Olga Petrova: Nor much as cava pa sputnik. Stock a hotel.
+Ivan Sokolov: Yes, yes. Peach new parade, this cove dock.
+Olga Petrova: Hora show. Shall we tester ski sleeve?
+Ivan Sokolov: Nap a sure. Ultra pass meal.
+Olga Petrova: Dog over a lease. Spa sea bow.
+Ivan Sokolov: Spa sea bow. Pock a.
+Meeting ended after 00:24:13`,
+    notes: [
+      'Russian is not in the Meet language list, so the speech was recognized as English.',
+      'The file is not empty: it looks like a normal recording, but the content is nonsense.',
+      'Such a meeting can only be found by participants and date.',
+    ],
+    basis: [
+      ['doc', 'Russian is not among the transcript languages'],
+      ['sample', 'nonsense instead of text: a report from September 2026'],
+      ['guess', 'speaker labels in such a file'],
+      ['doc', 'recording ID and organizer'],
+    ],
+  },
+  {
+    id: 'meet-3', tool: 'meet', num: 3, title: 'Meeting room and a phone call',
+    meta: [
+      ['Source', 'Google Doc on the organizer\'s Drive, folder Google Meet / Q4 planning'],
+      ['Recording ID', 'Doc ID on Drive: 1Tz9KcV3mPq6WbN1xLr8YdF4hSg2JuE7a'],
+      ['Organizer', 'Anna Smith, anna.smith@lumen.example'],
+      ['Title', 'Q4 planning'],
+      ['Start', 'September 15, 2026, 11:00 CEST'],
+      ['Duration', '42 min'],
+      ['Recognition language', 'English'],
+    ],
+    participants: {
+      columns: ['First name', 'Last name', 'Email', 'Duration', 'Time joined', 'Time exited'],
+      rows: [
+        ['Anna', 'Smith', 'anna.smith@lumen.example', '42 min', '11:00 AM', '11:42 AM'],
+        ['Berlin-3', '(Lumen office, 8)', '', '42 min', '11:00 AM', '11:42 AM'],
+        ['+49 ••• ••• ••12', '', '', '34 min', '11:06 AM', '11:40 AM'],
+      ],
+    },
+    fileKind: 'Google Doc',
+    text: `Q4 planning - 2026/09/15 11:00 CEST - Transcript
+Attendees
+Anna Smith, Berlin-3 (Lumen office, 8), +49 ••• ••• ••12
+Transcript
+This editable transcript was computer generated and might contain errors.
+Anna Smith: Morning, everyone. I see the Berlin room and someone on the phone. Let's start with the Q4 pipeline.
+Berlin-3 (Lumen office, 8): Morning, Anna. We have three renewals in Q4, and Acme is the biggest one.
+Berlin-3 (Lumen office, 8): Plus two new deals in the DACH region. One of them is close to signing.
++49 ••• ••• ••12: Sorry, I'm on the train. Can you repeat the number for DACH?
+Berlin-3 (Lumen office, 8): Two new deals, about 60 thousand together.
+Anna Smith: Good. Who owns the Acme renewal plan?
+Berlin-3 (Lumen office, 8): I can take it. I'll have a draft by the end of next week.
++49 ••• ••• ••12: I can help with the pricing part, just send me the draft.
+Anna Smith: Perfect. Let's review it at the next planning call.
+Meeting ended after 00:42:36`,
+    notes: [
+      'Three people in the meeting room share one room name: it is unknown which of them spoke.',
+      'The phone caller has neither a name nor an email.',
+      'The rule "participants see the meeting" will find only Anna in this recording.',
+    ],
+    basis: [
+      ['sample', 'room as a participant: sample log'],
+      ['doc', 'caller shown by phone number digits'],
+      ['guess', 'how the caller is labeled in the text'],
+      ['doc', 'recording ID and organizer'],
+    ],
+  },
+  {
+    id: 'meet-10', tool: 'meet', num: 10, title: 'Executive one-on-one', tint: 'private',
+    meta: [
+      ['Source', 'Google Doc on the organizer\'s Drive, folder Google Meet / Catch-up'],
+      ['Recording ID', 'Doc ID on Drive: 1Mf2QyR8wTk5ZnB9vXc3LpH6dGs1JaU4e'],
+      ['Organizer', 'Helen Ford, helen.ford@lumen.example'],
+      ['Title', 'Catch-up'],
+      ['Start', 'November 10, 2026, 09:30 CET'],
+      ['Duration', '26 min'],
+      ['Recognition language', 'English'],
+    ],
+    participants: {
+      columns: ['First name', 'Last name', 'Email', 'Duration', 'Time joined', 'Time exited'],
+      rows: [
+        ['Helen', 'Ford', 'helen.ford@lumen.example', '26 min', '9:30 AM', '9:56 AM'],
+        ['Olga', 'Petrova', 'olga.petrova@lumen.example', '26 min', '9:30 AM', '9:56 AM'],
+      ],
+    },
+    fileKind: 'Google Doc',
+    text: `Catch-up - 2026/11/10 09:30 CET - Transcript
+Attendees
+Helen Ford, Olga Petrova
+Transcript
+This editable transcript was computer generated and might contain errors.
+Helen Ford: Thanks for finding the time, Olga. Before we start, please keep what I'm about to share between us for now.
+Olga Petrova: Of course. Is everything okay?
+Helen Ford: Yes, nothing to worry about. In January we plan to reorganise engineering: the platform and integrations teams will merge into one group.
+Olga Petrova: Who would lead the merged group?
+Helen Ford: We'd like it to be you. The announcement goes out to everyone in mid-December, so please don't mention it to the team yet.
+Olga Petrova: I appreciate that. It's a bigger scope, so what happens with the role itself?
+Helen Ford: That's my second point. We're running a salary review for your role, and HR will send you the new terms before the announcement.
+Olga Petrova: That sounds fair. Can we also talk about how to handle the two team leads before then?
+Helen Ford: Yes, let's meet again next week and go through the new structure together.
+Meeting ended after 00:26:18`,
+    notes: [
+      'Two participants, one of them an executive from the protected people list.',
+      'The title has no "1:1": the meeting is closed because of who attended, not because of the title.',
+      'Only these two see this recording. The admin does not see it either.',
+    ],
+    basis: [
+      ['sample', 'line format: sample file from 2023–24'],
+      ['doc', 'participant list fields'],
+      ['doc', 'recording ID and organizer'],
+    ],
+  },
+  {
+    id: 'meet-11', tool: 'meet', num: 11, title: 'Interview, candidate email present',
+    meta: [
+      ['Source', 'Google Doc on the organizer\'s Drive, folder Google Meet / Interview: Senior Backend Engineer'],
+      ['Recording ID', 'Doc ID on Drive: 1Bx6PnK2rWq9TzM4cVy7LhD3fSg8JeR5i'],
+      ['Organizer', 'Maria Lopez, maria.lopez@lumen.example'],
+      ['Title', 'Interview: Senior Backend Engineer'],
+      ['Start', 'October 21, 2026, 11:00 CEST'],
+      ['Duration', '38 min'],
+      ['Recognition language', 'English'],
+    ],
+    participants: {
+      columns: ['First name', 'Last name', 'Email', 'Duration', 'Time joined', 'Time exited'],
+      rows: [
+        ['Maria', 'Lopez', 'maria.lopez@lumen.example', '38 min', '11:00 AM', '11:38 AM'],
+        ['David', 'Kim', 'david.kim@lumen.example', '38 min', '11:00 AM', '11:38 AM'],
+        ['Sofia', 'Marin', 'sofia.marin@mail.example', '37 min', '11:01 AM', '11:38 AM'],
+      ],
+    },
+    fileKind: 'Google Doc',
+    text: `Interview: Senior Backend Engineer - 2026/10/21 11:00 CEST - Transcript
+Attendees
+Maria Lopez, David Kim, Sofia Marin
+Transcript
+This editable transcript was computer generated and might contain errors.
+Maria Lopez: Hi Sofia, welcome. I'm Maria from recruiting, and David leads the backend team you'd be joining.
+Sofia Marin: Hi both, thanks for having me.
+David Kim: Let's start with your background. What are you working on at the moment?
+Sofia Marin: I'm a backend engineer at a logistics company. I work on the order tracking service, mostly Python and Kafka.
+David Kim: What's the hardest problem you solved there in the last year?
+Sofia Marin: Duplicate events. Some messages were delivered twice, so we made every handler idempotent and added a deduplication key.
+David Kim: Good. How did you check that it actually worked?
+Sofia Marin: We replayed a day of production traffic in staging and compared the results with the original run.
+Maria Lopez: Thanks, Sofia. We'll keep ten minutes at the end for your questions, and I'll follow up by email on next steps.
+Sofia Marin: Great, thank you.
+Meeting ended after 00:38:04`,
+    notes: [
+      'The candidate\'s email is in the participant list and in the hiring system.',
+      'A recruiter from the hiring team and the candidate are in one meeting: the hiring rule applies.',
+      'No. 6 is the same kind of meeting, but without the candidate\'s email, so the rule does not apply.',
+    ],
+    basis: [
+      ['sample', 'line format: sample file from 2023–24'],
+      ['doc', 'participant list fields'],
+      ['guess', 'candidate signed in to a Google account'],
+      ['doc', 'recording ID and organizer'],
+    ],
+  },
+
+  /* ── Zoom ── */
+  {
+    id: 'zoom-4', tool: 'zoom', num: 4, title: 'The same meeting as No. 1',
+    meta: [
+      ['Source', '.vtt file next to the cloud recording'],
+      ['Recording ID', 'Meeting ID 83455219067, UUID 4fJq8Vb2TQyX1mN0kLs9aw=='],
+      ['Organizer', 'Ben Carter, ben.carter@lumen.example'],
+      ['Title', 'Acme / Lumen — pricing'],
+      ['Start', 'March 12, 2026, 15:02 CET'],
+      ['Duration', '29 min'],
+      ['Recognition language', 'English'],
+    ],
+    participants: {
+      columns: ['Name (Original Name)', 'User Email', 'Join Time', 'Leave Time', 'Duration (Minutes)', 'Guest'],
+      rows: [
+        ['Anna S.', 'anna.smith@lumen.example', '03/12/2026 03:02:05 PM', '03/12/2026 03:31:12 PM', '29', 'No'],
+        ['Ben Carter', 'ben.carter@lumen.example', '03/12/2026 03:02:09 PM', '03/12/2026 03:31:12 PM', '29', 'No'],
+        ['Tom Reed (Acme)', '', '03/12/2026 03:02:31 PM', '03/12/2026 03:31:04 PM', '29', 'Yes'],
+        ['Laura Chen', '', '03/12/2026 03:02:58 PM', '03/12/2026 03:31:04 PM', '28', 'Yes'],
+      ],
+    },
+    fileKind: '.vtt file',
+    text: `WEBVTT
+
+1
+00:00:02.310 --> 00:00:06.050
+Tom Reed (Acme): Sure. The product fits but the per seat price is too high for us.
+
+2
+00:00:06.400 --> 00:00:12.180
+Tom Reed (Acme): We are looking at forty seats and at that number the total is well above our budget.
+
+3
+00:00:13.020 --> 00:00:15.240
+Anna S.: Understood. What range did you have in mind?
+
+4
+00:00:16.110 --> 00:00:24.630
+Laura Chen: We need to come in about fifteen percent lower. And we prefer annual billing instead of monthly, it's easier for us to approve.
+
+5
+00:00:25.300 --> 00:00:30.870
+Ben Carter: Annual billing is not a problem on our side. It also makes a volume discount easier to justify.
+
+6
+00:00:31.540 --> 00:00:36.020
+Tom Reed (Acme): Is a volume discount possible at forty seats? Our other vendor offers one from twenty five.
+
+7
+00:00:36.880 --> 00:00:45.310
+Anna S.: Yes, forty seats puts Acne in our second tier. With annual billing paid upfront I can offer twelve percent off the list price.
+
+8
+00:00:46.090 --> 00:00:53.400
+Laura Chen: That gets us close. Can you put it in writing with the annual total so I can take it to our C.F.O. next week?
+
+9
+00:00:54.020 --> 00:00:58.160
+Ben Carter: I'll also add the on boarding plan so the set up cost is clear.
+
+10
+00:00:58.900 --> 00:01:05.470
+Anna S.: Great. I'll send a revised quote by Friday and let's book a short follow up for the week after.`,
+    notes: [
+      'The same meeting as No. 1, but from Zoom: it starts two minutes later and has a different title.',
+      'The text has the same meaning, but not word for word: two recognizers make different mistakes.',
+      'Names are written differently, guest emails are empty.',
+      'The recordings can be matched by time, attendees and shared words.',
+    ],
+    basis: [
+      ['sample', '.vtt file format: samples from 2020–2022'],
+      ['sample', 'empty guest email: sample from 2022'],
+      ['doc', 'recording ID and organizer'],
+    ],
+  },
+  {
+    id: 'zoom-12', tool: 'zoom', num: 12, title: 'Another meeting at the same time as No. 1',
+    meta: [
+      ['Source', '.vtt file next to the cloud recording'],
+      ['Recording ID', 'Meeting ID 86120394715, UUID Zk3pR7tWQ0ae5LnVx2bY8g=='],
+      ['Organizer', 'Olga Petrova, olga.petrova@lumen.example'],
+      ['Title', 'Acme / Lumen — review'],
+      ['Start', 'March 12, 2026, 15:00 CET'],
+      ['Duration', '34 min'],
+      ['Recognition language', 'English'],
+    ],
+    participants: {
+      columns: ['Name (Original Name)', 'User Email', 'Join Time', 'Leave Time', 'Duration (Minutes)', 'Guest'],
+      rows: [
+        ['Olga Petrova', 'olga.petrova@lumen.example', '03/12/2026 03:00:04 PM', '03/12/2026 03:34:20 PM', '34', 'No'],
+        ['Ivan Sokolov', 'ivan.sokolov@lumen.example', '03/12/2026 03:00:15 PM', '03/12/2026 03:34:20 PM', '34', 'No'],
+        ['Mark Davis (Acme)', '', '03/12/2026 03:01:10 PM', '03/12/2026 03:34:12 PM', '33', 'Yes'],
+      ],
+    },
+    fileKind: '.vtt file',
+    text: `WEBVTT
+
+1
+00:00:03.480 --> 00:00:08.120
+Olga Petrova: Hi Mark, let's go through the integration checklist, starting with single sign-on.
+
+2
+00:00:08.900 --> 00:00:15.360
+Mark Davis (Acme): Our identity provider is ready. We're only missing the metadata file from you to finish the configuration.
+
+3
+00:00:16.020 --> 00:00:20.740
+Ivan Sokolov: I'll upload it to the shared folder today. The redirect URL is in the same file.
+
+4
+00:00:21.500 --> 00:00:27.180
+Mark Davis (Acme): Okay. Now the API. How many requests per minute can one client make?
+
+5
+00:00:27.940 --> 00:00:35.610
+Ivan Sokolov: Six hundred per minute per token. Over that limit you get error 429 and should retry after a brief pause.
+
+6
+00:00:36.300 --> 00:00:40.950
+Mark Davis (Acme): That should be enough for the nightly sync. What about the data import?
+
+7
+00:00:41.700 --> 00:00:48.430
+Olga Petrova: We accept CSV or JSON. The initial load is done by our team, later loads run through the API.
+
+8
+00:00:49.100 --> 00:00:54.280
+Mark Davis (Acme): Then I'll prepare a test export of about a thousand records by Wednesday.
+
+9
+00:00:55.010 --> 00:01:00.560
+Ivan Sokolov: Perfect, I'll run it through validation and share the error report the same day.`,
+    notes: [
+      'Same time and same client as No. 1 and No. 4, similar title.',
+      'Different people and a different topic: this is a separate meeting.',
+      'If it is merged with No. 1, participants of one meeting will see the text of the other.',
+    ],
+    basis: [
+      ['sample', '.vtt file format: samples from 2020–2022'],
+      ['sample', 'empty guest email: sample from 2022'],
+      ['doc', 'recording ID and organizer'],
+    ],
+  },
+  {
+    id: 'zoom-5', tool: 'zoom', num: 5, title: 'Meeting in Russian with the right setting',
+    meta: [
+      ['Source', '.vtt file next to the cloud recording'],
+      ['Recording ID', 'Meeting ID 85203117648, UUID q9TbN4xKRm6uJ1sHc0vE3A=='],
+      ['Organizer', 'Olga Petrova, olga.petrova@lumen.example'],
+      ['Title', 'Синк команды платформы'],
+      ['Start', 'June 3, 2026, 12:00 CEST'],
+      ['Duration', '18 min'],
+      ['Recognition language', 'Russian (selected manually)'],
+    ],
+    participants: {
+      columns: ['Name (Original Name)', 'User Email', 'Join Time', 'Leave Time', 'Duration (Minutes)', 'Guest'],
+      rows: [
+        ['Ольга П.', 'olga.petrova@lumen.example', '06/03/2026 12:00:08 PM', '06/03/2026 12:18:05 PM', '18', 'No'],
+        ['Ivan Sokolov', 'ivan.sokolov@lumen.example', '06/03/2026 12:00:31 PM', '06/03/2026 12:18:05 PM', '18', 'No'],
+      ],
+    },
+    fileKind: '.vtt file',
+    text: `WEBVTT
+
+1
+00:00:02.640 --> 00:00:06.900
+Ольга П.: Привет. Давай быстро по релизу: успеваем к десятому июня?
+
+2
+00:00:07.520 --> 00:00:13.180
+Ivan Sokolov: В целом да, но есть один баг в выгрузке отчётов. На большом файле она падает.
+
+3
+00:00:13.900 --> 00:00:16.750
+Ольга П.: Насколько большом? Это у всех клиентов?
+
+4
+00:00:17.300 --> 00:00:23.410
+Ivan Sokolov: Больше ста мегабайт. Пока жаловался один клиент, но воспроизводится стабильно.
+
+5
+00:00:24.050 --> 00:00:28.620
+Ольга П.: Сколько нужно времени на исправление?
+
+6
+00:00:29.180 --> 00:00:35.900
+Ivan Sokolov: Дня два, плюс день на тесты. Если начну сегодня, к пятнице будет готово.
+
+7
+00:00:36.540 --> 00:00:42.030
+Ольга П.: Хорошо. Тогда релиз оставляем на десятое, а баг идёт в него первым пунктом.
+
+8
+00:00:42.700 --> 00:00:45.210
+Ivan Sokolov: Договорились. Заведу задачу и напишу в канал.`,
+    notes: [
+      'Zoom supports Russian if you select it in the settings: the text is fine.',
+      'People type their own display name: "Ольга П." is listed among employees as Olga Petrova.',
+    ],
+    basis: [
+      ['doc', 'Russian in the Zoom language list'],
+      ['sample', '.vtt file format: samples from 2020–2022'],
+      ['guess', 'name in Cyrillic'],
+      ['doc', 'recording ID and organizer'],
+    ],
+  },
+  {
+    id: 'zoom-6', tool: 'zoom', num: 6, title: 'Interview with a candidate',
+    meta: [
+      ['Source', '.vtt file next to the cloud recording'],
+      ['Recording ID', 'Meeting ID 87764120983, UUID H2wLd8yPSfK5oQ7rZa1mXw=='],
+      ['Organizer', 'Maria Lopez, maria.lopez@lumen.example'],
+      ['Title', 'Interview: Senior Backend Engineer'],
+      ['Start', 'October 8, 2026, 16:00 CEST'],
+      ['Duration', '47 min'],
+      ['Recognition language', 'English'],
+    ],
+    participants: {
+      columns: ['Name (Original Name)', 'User Email', 'Join Time', 'Leave Time', 'Duration (Minutes)', 'Guest'],
+      rows: [
+        ['Maria Lopez', 'maria.lopez@lumen.example', '10/08/2026 04:00:02 PM', '10/08/2026 04:47:10 PM', '47', 'No'],
+        ['David Kim', 'david.kim@lumen.example', '10/08/2026 04:00:40 PM', '10/08/2026 04:47:10 PM', '47', 'No'],
+        ["Daniel's iPad", '', '10/08/2026 04:01:55 PM', '10/08/2026 04:47:06 PM', '45', 'Yes'],
+      ],
+    },
+    fileKind: '.vtt file',
+    text: `WEBVTT
+
+1
+00:00:04.210 --> 00:00:09.050
+Maria Lopez: Hi Daniel, thanks for joining. I'm Maria from recruiting, and this is David, the hiring manager for the backend team.
+
+2
+00:00:09.800 --> 00:00:12.300
+Daniel's iPad: Hi, nice to meet you both. Can you hear me okay?
+
+3
+00:00:12.900 --> 00:00:18.640
+David Kim: Yes, loud and clear. Let's start with your current role. What do you work on day to day?
+
+4
+00:00:19.310 --> 00:00:28.020
+Daniel's iPad: I lead a team of four on the payments service. Mostly Go and Postgres, and I own the on-call rotation.
+
+5
+00:00:28.700 --> 00:00:31.150
+Sorry, you cut out for a second. Could you repeat the last part?
+
+6
+00:00:31.900 --> 00:00:38.400
+Daniel's iPad: Sure. I said I own the on-call rotation, so incidents end up with me.
+
+7
+00:00:39.120 --> 00:00:46.800
+David Kim: Got it. Tell us about a recent incident and what you changed afterwards.
+
+8
+00:00:47.500 --> 00:00:58.330
+Daniel's iPad: Last spring a migration locked a large table for twenty minutes. After that we added a check that blocks long locks before deploy.
+
+9
+00:00:59.010 --> 00:01:01.460
+Unknown Speaker: Mm-hmm. That's a good one.
+
+10
+00:01:02.200 --> 00:01:08.900
+Maria Lopez: Great. We'll leave time for your questions at the end. David, over to you for the system design part.`,
+    notes: [
+      'The candidate joined from a tablet: the participant is called "Daniel\'s iPad", no email.',
+      'One line has no name, one is labeled "Unknown Speaker".',
+      'From this recording the system cannot tell on its own that it is an interview: it has no candidate email.',
+    ],
+    basis: [
+      ['sample', 'line without a name: sample from 2022'],
+      ['doc', 'Unknown Speaker label'],
+      ['sample', 'device as a participant: sample from 2020'],
+      ['doc', 'recording ID and organizer'],
+    ],
+  },
+
+  /* ── Microsoft Teams ── */
+  {
+    id: 'teams-7', tool: 'teams', num: 7, title: '.vtt file without a participant list',
+    meta: [
+      ['Source', '.vtt file, Microsoft Teams meeting transcript'],
+      ['Recording ID', 'none: the file does not have it'],
+      ['Organizer', 'Anna Smith, anna.smith@lumen.example'],
+      ['Title', 'Acme <> Lumen: contract renewal'],
+      ['Start', 'November 4, 2026, 14:00 CET'],
+      ['Duration', '36 min'],
+      ['Recognition language', 'English'],
+    ],
+    participants: { none: 'The recording has no participant list: there is only a text file' },
+    fileKind: '.vtt file',
+    text: `WEBVTT
+
+5f2c1a9e-7b3d-4c1e-9a52-0d6e8f1b2c33/14-0
+00:00:04.210 --> 00:00:09.870
+<v Tom Reed>Thanks for setting this up, Anna. Our contract ends in January, so we want to agree on the renewal terms today.</v>
+
+5f2c1a9e-7b3d-4c1e-9a52-0d6e8f1b2c33/15-0
+00:00:10.540 --> 00:00:18.020
+<v Anna Smith>Of course. As I mentioned in my email, list prices go up 8% from January, and that applies to renewals too.</v>
+
+a81d40c7-2e95-4f6b-b3d8-71c9e0f45a12/3-0
+00:00:18.900 --> 00:00:25.310
+<v Laura Chen>Eight percent is hard for us. Our budget for next year assumes the current price.</v>
+
+5f2c1a9e-7b3d-4c1e-9a52-0d6e8f1b2c33/16-0
+00:00:26.050 --> 00:00:33.480
+<v Anna Smith>I understand. If you renew for two years instead of one, I can keep the increase at 4%.</v>
+
+5f2c1a9e-7b3d-4c1e-9a52-0d6e8f1b2c33/17-0
+00:00:34.200 --> 00:00:39.760
+<v Tom Reed>Two years works in principle. What happens if we add seats during the term?</v>
+
+5f2c1a9e-7b3d-4c1e-9a52-0d6e8f1b2c33/18-0
+00:00:40.310 --> 00:00:44.920
+<v Anna Smith>New seats get the same price as the renewal, for the whole term.</v>
+
+a81d40c7-2e95-4f6b-b3d8-71c9e0f45a12/4-0
+00:00:45.600 --> 00:00:51.140
+<v Laura Chen>Then we need the price cap written into the contract, not only in the quote.</v>
+
+5f2c1a9e-7b3d-4c1e-9a52-0d6e8f1b2c33/19-0
+00:00:51.800 --> 00:00:58.350
+<v Anna Smith>That's fine. I'll ask our legal team to add a clause and send you the draft this week.</v>
+
+5f2c1a9e-7b3d-4c1e-9a52-0d6e8f1b2c33/20-0
+00:00:59.020 --> 00:01:04.610
+<v Tom Reed>Good. Once we have the draft, we'll aim to sign before the end of November.</v>`,
+    notes: [
+      'Speaker names are there, but there is no participant list with emails.',
+      'Who attended can only be seen from the names in the text.',
+      'Only the organizer is known for sure.',
+    ],
+    basis: [
+      ['guess', 'the recording has no participant list'],
+      ['sample', '.vtt file format: Microsoft Graph documentation and a sample'],
+    ],
+  },
+  {
+    id: 'teams-8', tool: 'teams', num: 8, title: '.docx file, meeting room',
+    meta: [
+      ['Source', '.docx file, Microsoft Teams meeting transcript'],
+      ['Recording ID', 'none: the file does not have it'],
+      ['Organizer', 'Ben Carter, ben.carter@lumen.example'],
+      ['Title', 'Acme onboarding workshop'],
+      ['Start', 'November 18, 2026, 10:00 CET'],
+      ['Duration', '55 min'],
+      ['Recognition language', 'English'],
+    ],
+    participants: { none: 'The recording has no participant list: there is only a text file' },
+    fileKind: '.docx file',
+    text: `0:0:0.0 --> 0:0:6.340
+Speaker 1 (Acme HQ - Room 4)
+Good morning, Ben. There are six of us here in the room, so we'll all speak through this one microphone.
+
+0:0:7.120 --> 0:0:14.980
+Ben Carter
+Morning, everyone. The plan for today: account setup, user roles, and then the import of your existing data.
+
+0:0:15.600 --> 0:0:21.250
+Speaker 2 (Acme HQ - Room 4)
+Before the import, can we decide who gets admin rights? We don't want everyone to have them.
+
+0:0:21.900 --> 0:0:29.400
+Ben Carter
+Good point. I'd suggest two admins on your side and a standard role for everyone else.
+
+0:0:30.050 --> 0:0:35.700
+Speaker 1 (Acme HQ - Room 4)
+Two is fine. It will be our IT lead and someone from procurement.
+
+0:0:36.300 --> 0:0:44.120
+Speaker 2 (Acme HQ - Room 4)
+And for the import: our old system only exports CSV. Is that enough?
+
+0:0:44.800 --> 0:0:52.600
+Ben Carter
+CSV works. Send me a sample file with ten or twenty rows, and I'll check the columns before the full import.
+
+0:0:53.300 --> 0:0:58.900
+Speaker 1 (Acme HQ - Room 4)
+We'll send it tomorrow. Can we do the full import next Tuesday?
+
+0:0:59.500 --> 0:1:5.200
+Ben Carter
+Tuesday works. I'll send a calendar invite for the import session.`,
+    notes: [
+      'The client\'s people sat in one meeting room: "Speaker 1" and "Speaker 2" instead of names.',
+      'You can tell what the client said, but not who exactly said it.',
+      'Only the organizer is known for sure.',
+    ],
+    basis: [
+      ['doc', 'Speaker 1 (Room name) label'],
+      ['sample', '.docx file format: sample'],
+    ],
+  },
+  {
+    id: 'teams-9', tool: 'teams', num: 9, title: 'Plain text',
+    meta: [
+      ['Source', 'text file, transcript without names or times'],
+      ['Recording ID', 'none: the file does not have it'],
+      ['Organizer', 'Ivan Sokolov, ivan.sokolov@lumen.example'],
+      ['Title', 'Acme: integration status'],
+      ['Start', 'unknown'],
+      ['Duration', 'unknown'],
+      ['Recognition language', 'English'],
+    ],
+    participants: { none: 'The recording has no participant list: there is only a text file' },
+    fileKind: 'text file',
+    text: `Thanks for joining on short notice. So where are we with the integration, it was supposed to go live last week. We hit a problem with your single sign-on setup, the test accounts can't log in yet. Is that something on our side? Partly, we need your IT team to add our callback address to the allowed list. Okay, I can ask them today, but they usually need a few days. That's fine, once it's done we need about three working days for testing. So realistically we're looking at the end of next week. Yes, and I'll send a short checklist so nothing else blocks the launch. Great, let's check in again on Thursday.`,
+    notes: [
+      'The text has neither names nor times.',
+      'From such a recording you cannot tell what the client said and what we said.',
+      'Only the organizer is known for sure.',
+    ],
+    basis: [
+      ['guess', 'the whole case'],
+    ],
+  },
+];
+
+/* Lists for access rules — a separate frame on the right.
+   List: { id, num, title, tint?, meta, table: { columns, rows, tintRows? }, purpose, basis }
+   tintRows — { column, value, tint }: rows where column has value get tint
+   purpose — the "What it is for" block; other fields — same as in sample recordings. */
+
+const LISTS = [
+  {
+    id: 'list-1', num: 'L1', title: 'Employees',
+    meta: [['Source', 'employee table in the customer\'s data warehouse']],
+    table: {
+      columns: ['Email', 'Name', 'Department', 'Job title'],
+      rows: [
+        ['helen.ford@lumen.example', 'Helen Ford', 'Executive', 'CEO'],
+        ['victor.hale@lumen.example', 'Victor Hale', 'Executive', 'CFO'],
+        ['anna.smith@lumen.example', 'Anna Smith', 'Sales', 'Account Executive'],
+        ['ben.carter@lumen.example', 'Ben Carter', 'Sales', 'Sales Engineer'],
+        ['olga.petrova@lumen.example', 'Olga Petrova', 'Engineering', 'Engineering Lead'],
+        ['ivan.sokolov@lumen.example', 'Ivan Sokolov', 'Engineering', 'Backend Engineer'],
+        ['david.kim@lumen.example', 'David Kim', 'Engineering', 'Engineering Manager'],
+        ['maria.lopez@lumen.example', 'Maria Lopez', 'People', 'Recruiter'],
+      ],
+      // Executive department rows — in the tint of card No. 10
+      tintRows: { column: 'Department', value: 'Executive', tint: 'private' },
+    },
+    purpose: [
+      'By email we know that a meeting participant is our employee.',
+      'The department becomes one of the employee\'s groups. A person can be in several groups.',
+      'The Sales group is "sales" in the client meeting rule.',
+      'The Executive group is the protected people: no rule opens their one-on-one meetings.',
+    ],
+    basis: [
+      ['doc', 'fields exist in BambooHR, HiBob and the Google directory'],
+    ],
+  },
+  {
+    id: 'list-2', num: 'L2', title: 'Client contacts',
+    meta: [['Source', 'customer\'s CRM']],
+    table: {
+      columns: ['Email', 'Name', 'Company', 'Company status'],
+      rows: [
+        ['tom.reed@acme.example', 'Tom Reed', 'Acme', 'client'],
+        ['laura.chen@acme.example', 'Laura Chen', 'Acme', 'client'],
+        ['nina.park@globex.example', 'Nina Park', 'Globex', 'prospect'],
+      ],
+    },
+    purpose: [
+      'By a participant\'s email we know that a client was in the meeting, and which one.',
+      'A salesperson and a person from this list in one meeting: Sales sees the meeting.',
+    ],
+    basis: [
+      ['doc', 'fields exist in Salesforce and HubSpot'],
+    ],
+  },
+  {
+    id: 'list-3', num: 'L3', title: 'Candidates',
+    meta: [['Source', 'customer\'s hiring system']],
+    table: {
+      columns: ['Email', 'Name', 'Vacancy'],
+      rows: [
+        ['sofia.marin@mail.example', 'Sofia Marin', 'Senior Backend Engineer'],
+        ['daniel.novak@mail.example', 'Daniel Novak', 'Senior Backend Engineer'],
+      ],
+    },
+    purpose: [
+      'By a participant\'s email we know that the meeting is an interview.',
+      'A "candidate and vacancy" row is an application. It links the candidate to the hiring team. One candidate can have several applications.',
+    ],
+    basis: [
+      ['doc', 'fields exist in Greenhouse and Ashby'],
+    ],
+  },
+  {
+    id: 'list-4', num: 'L4', title: 'Hiring team',
+    meta: [['Source', 'customer\'s hiring system']],
+    table: {
+      columns: ['Vacancy', 'Employee email', 'Role'],
+      rows: [
+        ['Senior Backend Engineer', 'maria.lopez@lumen.example', 'recruiter'],
+        ['Senior Backend Engineer', 'david.kim@lumen.example', 'hiring manager'],
+        ['Sales Director', 'helen.ford@lumen.example', 'hiring manager'],
+      ],
+    },
+    purpose: [
+      'Who an interview is opened to.',
+      'The hiring manager works in their own department, so the employee table has no such list.',
+    ],
+    basis: [
+      ['doc', 'fields exist in Greenhouse and Ashby'],
+    ],
+  },
+];
+
+/* Access rules — a decision diagram for each rule, a frame to the right of the lists.
+   Rule: { id, prep?, title, subtitle, lists?, setting?, tree, footnote }
+   prep    — a step before the rules: no number, "Before rules · " is added to the title
+   lists   — names of the lists the rule relies on (chips under the subtitle), optional
+   setting — a setting or assumption of the rule (chip next to them), optional
+   tree    — decision tree; node: { type, text, example?, yes?, no? }
+             type: start  — start (yes — next step, may lead straight to an outcome)
+                   check  — a question the system answers from the lists: yes — "yes", no — "no"
+                   ask    — a question to a person: yes — "confirmed", no — "not confirmed"
+                   open   — access open; closed — participants only;
+                   protected — only these two see it (protected people);
+                   next   — the rule did not apply, the recording goes to the next rules
+             example — sample card number, shown as a label on the node
+   The diagram lays itself out: "yes" goes down, "no" goes right. A new rule needs only new data.
+   Rules are in checking order; the number in the card header follows this order. */
+
+const RULES = [
+  {
+    id: 'rule-protected',
+    title: 'Protected people',
+    subtitle: 'Who sees a protected person\'s one-on-one meeting',
+    lists: ['Employees', 'Client contacts', 'Candidates'],
+    setting: 'setting: which group gives protection — Executive',
+    tree: {
+      type: 'start', text: 'Meeting recording',
+      yes: {
+        type: 'check', text: 'Two participants? Meeting rooms are not counted',
+        yes: {
+          type: 'check', text: 'Is there an email of an employee from the protected group?',
+          yes: {
+            type: 'check', text: 'Is the other participant a client or a candidate? We check their email against the lists',
+            yes: {
+              type: 'ask', text: 'Question to the protected person: "Open the recording to Sales?" for a client, "Open the recording to the hiring team?" for a candidate',
+              yes: { type: 'open', text: 'Seen by participants from our company and Sales or the hiring team of the candidate\'s vacancy' },
+              no: { type: 'protected', text: 'Only these two see it' },
+            },
+            no: { type: 'protected', text: 'Only these two see it. Other rules do not open the recording, the admin does not see it', example: '№ 10' },
+          },
+          no: {
+            type: 'check', text: 'A participant has no email, but their name looks like the name of an employee from the protected group?',
+            yes: { type: 'protected', text: 'Only these two see it. Closed right away, without asking anyone' },
+            no: { type: 'next', text: 'The rule did not apply. The next rules check the recording' },
+          },
+        },
+        no: { type: 'next', text: 'The rule did not apply. The next rules check the recording' },
+      },
+    },
+    footnote: 'A protected person can open any of their one-on-one meetings to chosen people or a group, and close it again. Nobody else can do this.',
+  },
+  {
+    id: 'rule-interview',
+    title: 'Interview',
+    subtitle: 'Who an interview recording is opened to',
+    lists: ['Candidates', 'Hiring team'],
+    setting: 'setting: take the vacancy into account — yes',
+    tree: {
+      type: 'start', text: 'Meeting recording',
+      yes: {
+        type: 'check', text: 'Is there a candidate email from the "Candidates" list?',
+        yes: {
+          type: 'check', text: 'Does the candidate have one application, or was exactly one active on the meeting day?',
+          yes: { type: 'open', text: 'Seen by participants from our company and the hiring team of this vacancy', example: '№ 11' },
+          no: {
+            type: 'ask', text: 'Question to our meeting participant for each of the candidate\'s vacancies: "Is this an interview for this vacancy?"',
+            yes: { type: 'open', text: 'Seen by participants from our company and the hiring team of this vacancy' },
+            no: { type: 'closed', text: 'Seen only by participants from our company' },
+          },
+        },
+        no: {
+          type: 'check', text: 'A participant\'s name looks like a candidate\'s name, and someone from the hiring team for their vacancy is in the meeting?',
+          yes: {
+            type: 'ask', text: 'Question to this person: "Is this an interview with a candidate?"', example: '№ 6',
+            yes: { type: 'open', text: 'Seen by participants from our company and the hiring team of this candidate\'s vacancy' },
+            no: { type: 'next', text: 'The rule did not apply. The next rules check the recording' },
+          },
+          no: { type: 'next', text: 'The rule did not apply. The next rules check the recording' },
+        },
+      },
+    },
+    footnote: 'If the candidate has no applications, the rule does not apply. A protected person\'s one-on-one with a candidate is closed by rule 1: only that person can open it to the hiring team, by answering the question.',
+  },
+  {
+    id: 'rule-client',
+    title: 'Client',
+    subtitle: 'Who a client meeting is opened to',
+    lists: ['Client contacts', 'Employees'],
+    setting: 'setting: who counts as a client — set in the CRM import; sales group — Sales',
+    tree: {
+      type: 'start', text: 'Meeting recording',
+      yes: {
+        type: 'check', text: 'Is there a contact email from the "Client contacts" list or an email with a client company domain?',
+        yes: {
+          type: 'check', text: 'Is a protected person in the meeting, with nobody from Sales?',
+          yes: {
+            type: 'ask', text: 'Question to the protected person: "Open the recording to Sales?"',
+            yes: { type: 'open', text: 'Seen by participants from our company and the whole Sales group. The meeting is linked to the client company' },
+            no: { type: 'next', text: 'The rule did not apply. The next rules check the recording' },
+          },
+          no: { type: 'open', text: 'Seen by participants from our company and the whole Sales group. The meeting is linked to the client company', example: '№ 1' },
+        },
+        no: {
+          type: 'check', text: 'A participant\'s name looks like a contact\'s name, or a participant name or meeting title has a client company name?',
+          yes: {
+            type: 'ask', text: 'Question to our meeting participant: "Is this a client meeting?" If a protected person is in the meeting, we ask them', example: '№ 4, № 7, № 8, № 9, № 12',
+            yes: { type: 'open', text: 'Seen by participants from our company and the whole Sales group. The meeting is linked to the client company' },
+            no: { type: 'next', text: 'The rule did not apply. The next rules check the recording' },
+          },
+          no: { type: 'next', text: 'The rule did not apply. The next rules check the recording' },
+        },
+      },
+    },
+    footnote: 'A protected person\'s one-on-one with a client is closed by rule 1: only that person can open it to Sales, by answering the question.',
+  },
+  {
+    id: 'rule-default',
+    title: 'Default',
+    subtitle: 'Who sees a recording that no rule opened',
+    lists: ['Employees'],
+    tree: {
+      type: 'start', text: 'A recording for which rules 1–3 did not apply',
+      yes: {
+        type: 'check', text: 'Does the recording have a participant list?',
+        yes: { type: 'closed', text: 'Seen only by participants from our company: those whose email is in the recording and in the "Employees" list', example: '№ 2, № 3, № 5' },
+        no: { type: 'closed', text: 'Seen only by the meeting organizer: the employee who created or ran it' },
+      },
+    },
+    footnote: 'In a recording without a participant list, we take names from the text: the organizer gets a question about them. Until the question is answered (No. 4, No. 6, No. 7, No. 8, No. 9, No. 12), only participants or the organizer see the recording. In No. 3, the people in the meeting room will not see the recording: the list has the room name instead of them.',
+  },
+];
+
+// Database schema for the "Database" section of the board.
+// fk: 'table.field' — the field references this table. nullable: true — the value may be missing.
+
+const DB_LAYERS = [
+  { id: 'lists',    title: 'Customer data',       note: 'Comes as imports from the customer\'s systems. We only read it. An import updates rows by the key from the customer\'s system. Rows that disappear are not deleted, but marked as gone. After each import, recording access is recalculated.' },
+  { id: 'records',  title: 'Recordings',                 note: 'The original recording never changes. The common view is built from it by the parser. Re-parsing updates the same rows, the recording ID does not change.' },
+  { id: 'computed', title: 'Computed',            note: 'Calculated by the rules and the model. Recalculated when rules change and after each list import. Recalculation does not remove rules 1 and 2 once they have applied.' },
+  { id: 'people',   title: 'People\'s decisions and log', note: 'Recalculation does not overwrite them.' },
+];
+
+const DB_TABLES = [
+  // ───────── Customer data ─────────
+  { name: 'employees', ru: 'Employees', layer: 'lists',
+    note: 'The company\'s employee list. It tells us which recording participants are ours. Which groups an employee is in is stored in the "Who is in which group" table.',
+    fields: [
+      { name: 'id', type: 'bigint', pk: true, note: 'Employee number in our database.' },
+      { name: 'external_id', type: 'text', note: 'Permanent employee key in the customer\'s system. With it the import updates the row instead of creating a new one.' },
+      { name: 'email', type: 'text', note: 'Work email, in lowercase. It identifies the employee in recordings and at sign-in. Two employees cannot have the same email. Example: anna.smith@lumen.example' },
+      { name: 'alt_emails', type: 'text[]', note: 'Other addresses of the same person, in lowercase. Needed to recognize an employee who joined a meeting from another address.' },
+      { name: 'full_name', type: 'text', note: 'First and last name. Used only for questions about similar names. Access is never opened by name.' },
+      { name: 'removed_at', type: 'timestamptz', nullable: true, note: 'When the employee disappeared from the import, that is, left. Empty — still works here. A person who left cannot sign in and gets no access through groups, but meetings before they left are still identified by them as before.' },
+    ] },
+  { name: 'companies', ru: 'Client companies', layer: 'lists',
+    note: 'Clients from the CRM. Who counts as a client is decided when the import is set up.',
+    fields: [
+      { name: 'id', type: 'bigint', pk: true, note: 'Company number in our database.' },
+      { name: 'external_id', type: 'text', note: 'Permanent company key in the CRM. With it the import updates the row instead of creating a new one.' },
+      { name: 'name', type: 'text', note: 'Main name. Example: Acme' },
+      { name: 'alt_names', type: 'text[]', note: 'Other names of the same company: "Acme Corp", "ACME GmbH". All count as one client.' },
+      { name: 'email_domains', type: 'text[]', note: 'Company email domains, in lowercase. A participant with an email on such a domain counts as the client\'s person, even if they are not in the contacts. Public email domains like gmail.com are not included. Example: acme.example' },
+      { name: 'owner_employee_id', type: 'bigint', fk: 'employees.id', nullable: true, note: 'The employee responsible for the client. If they were in the meeting, they get the question "Is this a client meeting?".' },
+      { name: 'removed_at', type: 'timestamptz', nullable: true, note: 'When the company disappeared from the import. Empty — active client. Old meetings with it stay linked and can be found by search.' },
+    ] },
+  { name: 'contacts', ru: 'Client contacts', layer: 'lists',
+    note: 'Client people from the CRM. A contact\'s email in a recording is an exact sign of a client meeting (rule 3).',
+    fields: [
+      { name: 'id', type: 'bigint', pk: true, note: 'Contact number in our database.' },
+      { name: 'external_id', type: 'text', note: 'Permanent contact key in the CRM. With it the import updates the row instead of creating a new one.' },
+      { name: 'company_id', type: 'bigint', fk: 'companies.id', note: 'This person\'s company.' },
+      { name: 'email', type: 'text', nullable: true, note: 'Contact email, in lowercase. An exact sign: opens the recording to Sales and links it to the company. If there is no email, the value is missing: there is never an empty string. Example: tom.reed@acme.example' },
+      { name: 'full_name', type: 'text', note: 'Name. A similar name of a participant without email triggers a question to a person, but does not open access.' },
+      { name: 'removed_at', type: 'timestamptz', nullable: true, note: 'When the contact disappeared from the import. Empty — active. Meetings before that moment are still identified by it as before.' },
+    ] },
+  { name: 'vacancies', ru: 'Vacancies', layer: 'lists',
+    note: 'Vacancies from the hiring system. Through an application they link a candidate to the hiring team.',
+    fields: [
+      { name: 'id', type: 'bigint', pk: true, note: 'Vacancy number in our database.' },
+      { name: 'external_id', type: 'text', note: 'Permanent vacancy key in the hiring system. With it the import updates the row instead of creating a new one.' },
+      { name: 'title', type: 'text', note: 'Vacancy title.' },
+      { name: 'removed_at', type: 'timestamptz', nullable: true, note: 'When the vacancy disappeared from the import, that is, was closed. Empty — open. Old interviews for it stay with its hiring team.' },
+    ] },
+  { name: 'candidates', ru: 'Candidates', layer: 'lists',
+    note: 'Candidates from the hiring system. A candidate\'s email in a recording is an exact sign of an interview (rule 2). Which vacancies the candidate applied for is stored in the "Candidate applications" table.',
+    fields: [
+      { name: 'id', type: 'bigint', pk: true, note: 'Candidate number in our database.' },
+      { name: 'external_id', type: 'text', note: 'Permanent candidate key in the hiring system. With it the import updates the row instead of creating a new one.' },
+      { name: 'email', type: 'text', nullable: true, note: 'Candidate email, in lowercase. An exact sign: opens the recording to the hiring team of the vacancy they applied for on the meeting day. If there is no email, the value is missing: there is never an empty string.' },
+      { name: 'full_name', type: 'text', note: 'Name. A similar name of a participant without email triggers a question to a person from the hiring team.' },
+      { name: 'removed_at', type: 'timestamptz', nullable: true, note: 'When the candidate disappeared from the import. Empty — active. Interviews before that moment are still identified by them as before and do not go to other people.' },
+    ] },
+  { name: 'hiring_team', ru: 'Hiring team', layer: 'lists',
+    note: 'Who is on the hiring team for each vacancy. Membership is checked at the moment of the question: someone who leaves the team loses access right away. A closed vacancy keeps its last team.',
+    fields: [
+      { name: 'vacancy_id', type: 'bigint', pk: true, fk: 'vacancies.id', note: 'Vacancy.' },
+      { name: 'employee_id', type: 'bigint', pk: true, fk: 'employees.id', note: 'Employee on the hiring team for this vacancy.' },
+    ] },
+  { name: 'applications', ru: 'Candidate applications', layer: 'lists',
+    note: 'Which vacancy the candidate applied for, and when. One candidate can have several applications: in different years or at the same time. An interview belongs to the vacancy whose application was active on the meeting day. If there are two such applications or none, only participants see the recording, and our meeting participant gets a question. If the candidate has no applications at all, the interview rule does not apply.',
+    fields: [
+      { name: 'id', type: 'bigint', pk: true, note: 'Application number in our database.' },
+      { name: 'external_id', type: 'text', note: 'Permanent application key in the hiring system. With it the import updates the row instead of creating a new one.' },
+      { name: 'candidate_id', type: 'bigint', fk: 'candidates.id', note: 'Candidate.' },
+      { name: 'vacancy_id', type: 'bigint', fk: 'vacancies.id', note: 'The vacancy they applied for.' },
+      { name: 'applied_at', type: 'timestamptz', nullable: true, note: 'From when the application is active. Empty — the hiring system does not provide the date.' },
+      { name: 'closed_at', type: 'timestamptz', nullable: true, note: 'When the application was closed: rejection or hire. Empty — active, or no date.' },
+      { name: 'removed_at', type: 'timestamptz', nullable: true, note: 'When the application disappeared from the import. Empty — present in the import. Interviews before that moment stay with their hiring team.' },
+    ] },
+  { name: 'employee_groups', ru: 'Who is in which group', layer: 'lists',
+    note: 'Which groups an employee is in. The employee\'s department is one of their groups; the customer can send others too. Recordings are opened to groups. Protected people are also a group; its name is stored in the settings. A person can be in several groups. Membership is checked at the moment of the question. For an employee who left, the rows stay as they were on the day they left: they identify the person\'s old meetings, but give no access.',
+    fields: [
+      { name: 'employee_id', type: 'bigint', pk: true, fk: 'employees.id', note: 'Employee.' },
+      { name: 'group_name', type: 'text', pk: true, note: 'Group name, as in the customer\'s import. Examples: Sales, Executive, Engineering.' },
+    ] },
+
+  // ───────── Recordings ─────────
+  { name: 'raw_recordings', ru: 'Original recordings', layer: 'records',
+    note: 'The recording as it arrived from Meet, Zoom or Teams. Never changes: everything else can be rebuilt from it.',
+    fields: [
+      { name: 'id', type: 'bigint', pk: true, note: 'Original recording number.' },
+      { name: 'tool', type: 'text', note: 'Tool: meet, zoom or teams.' },
+      { name: 'format', type: 'text', note: 'Format of the meeting text file: json, vtt, docx or txt.' },
+      { name: 'file_name', type: 'text', nullable: true, note: 'File name, if there was one.' },
+      { name: 'payload', type: 'bytea', note: 'The meeting text file, byte for byte, as it arrived.' },
+      { name: 'meta', type: 'json', nullable: true, note: 'Meeting details, if the tool sends them separately from the text: organizer, time, participants. Stored as is.' },
+      { name: 'content_hash', type: 'text', note: 'Fingerprint of the file and details. The same file is not loaded twice.' },
+      { name: 'received_at', type: 'timestamptz', note: 'When the recording reached us.' },
+    ] },
+  { name: 'recordings', ru: 'Recordings in common form', layer: 'records',
+    note: 'One row per recording, the same for all three tools. Built from the original recording by the parser. Everything computed is linked to the recording: access, client, chunks, summary.',
+    fields: [
+      { name: 'id', type: 'bigint', pk: true, note: 'Recording number in our database. Does not change on re-parsing: people\'s answers and manual grants refer to it.' },
+      { name: 'raw_id', type: 'bigint', fk: 'raw_recordings.id', note: 'Which original recording it was built from. One row per original recording: re-parsing updates it instead of creating a new one.' },
+      { name: 'meeting_id', type: 'bigint', fk: 'meetings.id', note: 'Which meeting it belongs to. On load, the recording gets its own meeting right away. If a duplicate is found, both recordings point to one meeting.' },
+      { name: 'title', type: 'text', nullable: true, note: 'Meeting title. A client company name in it triggers a question to a person, but does not open access.' },
+      { name: 'organizer_email', type: 'text', nullable: true, note: 'Organizer email, in lowercase.' },
+      { name: 'organizer_employee_id', type: 'bigint', fk: 'employees.id', nullable: true, note: 'The organizer, found in the employee list. If the recording has no participant list, only they see it (rule 4). Checked again after each list import.' },
+      { name: 'started_at', type: 'timestamptz', nullable: true, note: 'Meeting start. May be missing (example No. 9).' },
+      { name: 'duration_sec', type: 'int', nullable: true, note: 'Duration in seconds.' },
+      { name: 'language', type: 'text', nullable: true, note: 'The language the tool used to recognize speech.' },
+      { name: 'parser_version', type: 'text', note: 'Parser version. It shows which recordings need to be parsed again.' },
+    ] },
+  { name: 'participants', ru: 'Recording participants', layer: 'records',
+    note: 'Who was in the meeting according to the recording. There is not always an email. By email a participant is linked to an employee, a client contact or a candidate. These links are checked again after each list import.',
+    fields: [
+      { name: 'id', type: 'bigint', pk: true, note: 'Participant number.' },
+      { name: 'recording_id', type: 'bigint', fk: 'recordings.id', note: 'Which recording this participant is in.' },
+      { name: 'display_name', type: 'text', note: 'The name the person had in the meeting. Can be a device name ("Daniel\'s iPad") or a room name ("Berlin-3").' },
+      { name: 'email', type: 'text', nullable: true, note: 'Participant email, in lowercase. If there is no email, the value is missing: there is never an empty string.' },
+      { name: 'source', type: 'text', note: 'Where it was taken from: list — from the participant list, transcript — from the text, when there is no list.' },
+      { name: 'employee_id', type: 'bigint', fk: 'employees.id', nullable: true, note: 'Filled if the email was found among employees. Such a participant sees the recording.' },
+      { name: 'contact_id', type: 'bigint', fk: 'contacts.id', nullable: true, note: 'Filled if the email was found among client contacts.' },
+      { name: 'candidate_id', type: 'bigint', fk: 'candidates.id', nullable: true, note: 'Filled if the email was found among candidates.' },
+    ] },
+  { name: 'turns', ru: 'Turns', layer: 'records',
+    note: 'The meeting text split into turns, in the order of the conversation. Chunks and quotes in answers refer to turns. Plain text without turns is split into turns by sentences.',
+    fields: [
+      { name: 'id', type: 'bigint', pk: true, note: 'Turn number.' },
+      { name: 'recording_id', type: 'bigint', fk: 'recordings.id', note: 'Which recording the turn is from.' },
+      { name: 'seq', type: 'int', note: 'Sequence number of the turn in the recording.' },
+      { name: 'speaker_name', type: 'text', nullable: true, note: 'Speaker label, as in the recording. In a recording without names — "Speaker 1" or empty.' },
+      { name: 'offset_sec', type: 'int', nullable: true, note: 'Second from the start of the recording. May be missing.' },
+      { name: 'text', type: 'text', note: 'What was said. Quotes in answers are checked against this text.' },
+    ] },
+
+  // ───────── Computed ─────────
+  { name: 'meetings', ru: 'Meetings', layer: 'computed',
+    note: 'One row per real meeting. Combines one or two recordings. Search shows the meeting, not each recording separately.',
+    fields: [
+      { name: 'id', type: 'bigint', pk: true, note: 'Meeting number in our database.' },
+      { name: 'primary_recording_id', type: 'bigint', fk: 'recordings.id', note: 'Main recording: the most complete of the copies. A meeting and its first recording are created in one operation.' },
+    ] },
+  { name: 'recording_access', ru: 'Recording access', layer: 'computed',
+    note: 'Which rule applied and who always sees the recording. One row per recording. Which groups the recording is also opened to is stored in the "Who the recording is opened to" table. Access is calculated for each recording separately, even if recordings are merged into one meeting. The database has no separate read path for the admin.',
+    fields: [
+      { name: 'recording_id', type: 'bigint', pk: true, fk: 'recordings.id', note: 'Which recording the access was calculated for.' },
+      { name: 'rule_no', type: 'smallint', note: 'Which rule applied: 1 — protected people, 2 — interview, 3 — client, 4 — default. Rules 1 and 2 are locked: if one of them applied, recalculation does not remove it.' },
+      { name: 'base_audience', type: 'text', note: 'Who always sees it: participants — participants from our company, organizer — only the organizer.' },
+      { name: 'rules_version', type: 'text', note: 'Version of the rules used to calculate access.' },
+      { name: 'computed_at', type: 'timestamptz', note: 'When it was calculated.' },
+    ] },
+  { name: 'recording_groups', ru: 'Who the recording is opened to', layer: 'computed',
+    note: 'Which groups the recording is opened to beyond the participants. One row per group. Today the rules give a recording at most one row, but the database does not prevent opening a recording to several groups. Exactly one of the two is filled in a row: group or vacancy. Group membership is checked at the moment of the question. A protected person\'s meeting has no rows: only that person can open it, with a manual grant.',
+    fields: [
+      { name: 'id', type: 'bigint', pk: true, note: 'Row number.' },
+      { name: 'recording_id', type: 'bigint', fk: 'recordings.id', note: 'Which recording is opened.' },
+      { name: 'group_name', type: 'text', nullable: true, note: 'Group name from the "Who is in which group" table. Example: Sales — a client meeting is opened to Sales. The special value hiring_team means everyone on the hiring team of at least one vacancy: this is how an interview is stored when the "take the vacancy into account" setting is off.' },
+      { name: 'vacancy_id', type: 'bigint', fk: 'vacancies.id', nullable: true, note: 'The hiring team of this vacancy. Filled for interviews. The row is locked: if the candidate is later moved to another vacancy, the old interview stays with the previous team.' },
+    ] },
+  { name: 'recording_companies', ru: 'Recording client', layer: 'computed',
+    note: 'Which client the recording is linked to. Search by client uses this link, not a word in the text. A recording can have two clients.',
+    fields: [
+      { name: 'recording_id', type: 'bigint', pk: true, fk: 'recordings.id', note: 'Recording.' },
+      { name: 'company_id', type: 'bigint', pk: true, fk: 'companies.id', note: 'Client company.' },
+      { name: 'matched_by', type: 'text', note: 'How it was linked: contact_email — contact email, email_domain — email domain, answer — a person\'s answer.' },
+    ] },
+  { name: 'fragments', ru: 'Search chunks', layer: 'computed',
+    note: 'Pieces of text of several neighboring turns. Keyword and meaning search runs on them. A chunk has no permissions of its own: permissions come from the recording.',
+    fields: [
+      { name: 'id', type: 'bigint', pk: true, note: 'Chunk number.' },
+      { name: 'recording_id', type: 'bigint', fk: 'recordings.id', note: 'Which recording the chunk is from. Permissions are checked through it.' },
+      { name: 'first_turn_seq', type: 'int', note: 'The turn the chunk starts with.' },
+      { name: 'last_turn_seq', type: 'int', note: 'The turn it ends with.' },
+      { name: 'text', type: 'text', note: 'Chunk text with speaker labels. Keyword search is built on it.' },
+      { name: 'embedding', type: 'halfvec(N)', note: 'A numeric representation of the chunk\'s meaning. Meaning search runs on it. The size N is set by the embedding model, which is not chosen yet.' },
+      { name: 'embedding_model', type: 'text', note: 'Which model produced the representation. Representations from different models are not compatible: a new model gets a new column.' },
+    ] },
+  { name: 'summaries', ru: 'Summaries', layer: 'computed',
+    note: 'A short retelling of the meeting written by the model. The same people who see the recording see it.',
+    fields: [
+      { name: 'recording_id', type: 'bigint', pk: true, fk: 'recordings.id', note: 'Which recording it summarizes. Permissions are checked through it.' },
+      { name: 'text', type: 'text', note: 'Summary text.' },
+      { name: 'model', type: 'text', note: 'Which model wrote it.' },
+      { name: 'created_at', type: 'timestamptz', note: 'When it was written.' },
+    ] },
+
+  // ───────── People's decisions and log ─────────
+  { name: 'questions', ru: 'Questions to people', layer: 'people',
+    note: 'Questions about access and duplicates, and the answers. Only someone who already sees the recording gets a question. Until there is an answer, the recording stays closed. Recalculation does not overwrite answers and never asks the same person the same question twice.',
+    fields: [
+      { name: 'id', type: 'bigint', pk: true, note: 'Question number.' },
+      { name: 'kind', type: 'text', note: 'What the question is about: is_client_meeting — "Is this a client meeting?", is_interview — "Is this an interview with a candidate?", is_interview_for_vacancy — "Is this an interview for this vacancy?", open_to_sales — "Open the recording to Sales?", open_to_hiring_team — "Open the recording to the hiring team?", is_same_meeting — "Is this the same meeting?"' },
+      { name: 'recording_id', type: 'bigint', fk: 'recordings.id', note: 'Which recording the question is about.' },
+      { name: 'other_recording_id', type: 'bigint', fk: 'recordings.id', nullable: true, note: 'For a duplicate question: the second recording of the pair. The pair is stored in one order: the recording with the lower number first.' },
+      { name: 'company_id', type: 'bigint', fk: 'companies.id', nullable: true, note: 'Which client the question is about.' },
+      { name: 'candidate_id', type: 'bigint', fk: 'candidates.id', nullable: true, note: 'Which candidate the question is about.' },
+      { name: 'vacancy_id', type: 'bigint', fk: 'vacancies.id', nullable: true, note: 'Which vacancy the question is about. Asked when the candidate had two active applications or none on the meeting day: one question for each of their vacancies.' },
+      { name: 'asked_employee_id', type: 'bigint', fk: 'employees.id', note: 'Who was asked. If a person reported "these are different meetings" on their own, it is them, and the row is created right away with the answer no.' },
+      { name: 'asked_at', type: 'timestamptz', note: 'When it was asked.' },
+      { name: 'answer', type: 'text', nullable: true, note: 'yes or no. Empty — no answer yet. A protected person\'s "yes" to "Open the recording?" creates a manual grant.' },
+      { name: 'answered_at', type: 'timestamptz', nullable: true, note: 'When the answer was received.' },
+    ] },
+  { name: 'manual_grants', ru: 'Manual grants', layer: 'people',
+    note: 'A protected person opened their own one-on-one meeting: with a button or by answering "yes" to a question. Only they can open it and close it again. Exactly one recipient: a person, a group or the hiring team of one vacancy.',
+    fields: [
+      { name: 'id', type: 'bigint', pk: true, note: 'Manual grant number.' },
+      { name: 'recording_id', type: 'bigint', fk: 'recordings.id', note: 'Which recording is opened.' },
+      { name: 'granted_by_employee_id', type: 'bigint', fk: 'employees.id', note: 'Who opened it.' },
+      { name: 'grantee_employee_id', type: 'bigint', fk: 'employees.id', nullable: true, note: 'Who it is opened to, if it is one person.' },
+      { name: 'grantee_group', type: 'text', nullable: true, note: 'Who it is opened to, if it is a group: its name from the "Who is in which group" table. Example: Sales.' },
+      { name: 'vacancy_id', type: 'bigint', fk: 'vacancies.id', nullable: true, note: 'Who it is opened to, if it is a hiring team: the team of which vacancy.' },
+      { name: 'created_at', type: 'timestamptz', note: 'When it was opened.' },
+      { name: 'revoked_at', type: 'timestamptz', nullable: true, note: 'When access was closed again. Empty — active.' },
+    ] },
+  { name: 'settings', ru: 'Rule settings', layer: 'people',
+    note: 'Values the admin changes without touching the code.',
+    fields: [
+      { name: 'key', type: 'text', pk: true, note: 'Setting name. Examples: protected_group — which group gives protection, sales_group — which group counts as Sales, use_vacancy, duplicate_threshold, public_email_domains.' },
+      { name: 'value', type: 'text', note: 'Value. Examples: Executive, Sales, true, 0.7, a list of public email domains.' },
+      { name: 'updated_at', type: 'timestamptz', note: 'When it was changed.' },
+    ] },
+  { name: 'search_log', ru: 'Question log', layer: 'people',
+    note: 'Who asked and when. It shows whether people use the system. The question text is not stored: it could reveal the content of a closed meeting.',
+    fields: [
+      { name: 'id', type: 'bigint', pk: true, note: 'Question number in the log.' },
+      { name: 'employee_id', type: 'bigint', fk: 'employees.id', note: 'Who asked. For an AI agent, this is the person it works for.' },
+      { name: 'via_agent', type: 'boolean', note: 'The question was asked by an AI agent, not directly by a person.' },
+      { name: 'company_id', type: 'bigint', fk: 'companies.id', nullable: true, note: 'The client the model understood from the question.' },
+      { name: 'meetings_in_scope', type: 'int', note: 'How many meetings were left after narrowing by client, dates and permissions.' },
+      { name: 'meetings_cited', type: 'int', note: 'In how many meetings the answer was found. Together with the previous field it gives coverage like "12 of 60".' },
+      { name: 'duration_ms', type: 'int', note: 'How many milliseconds the answer took.' },
+      { name: 'asked_at', type: 'timestamptz', note: 'When it was asked.' },
+    ] },
+];
+
+// schema layout: columns from left to right — by layer, tables in a column from top to bottom;
+// the order inside columns is chosen so that lines cross less
+const DB_COLUMNS = [
+  ['applications', 'vacancies', 'hiring_team', 'candidates'],
+  ['employees', 'employee_groups', 'contacts', 'companies'],
+  ['raw_recordings', 'recordings', 'participants', 'turns'],
+  ['recording_groups', 'summaries', 'recording_access', 'meetings', 'recording_companies', 'fragments'],
+  ['manual_grants', 'search_log', 'settings', 'questions'],
+];
+
+// frames from left to right; tool: 'lists' — frame with LISTS, 'rules' — with RULES, 'db' — database schema;
+// legend — legend row of node kinds under the frame heading; sub — subtitle; layers — legend of database layers
+const FRAMES = [
+  { tool: 'meet', title: 'Google Meet' },
+  { tool: 'zoom', title: 'Zoom' },
+  { tool: 'teams', title: 'Microsoft Teams' },
+  { tool: 'lists', title: 'Lists for access rules' },
+  { tool: 'rules', title: 'Access rules', legend: true },
+  { tool: 'db', title: 'Database', sub: 'Version of December 8, after the table-by-table review. Hover over a table or field to see its description.', layers: true },
+];
+
+// diagram node kinds — labels in the legend of the "Access rules" frame
+const FLOW_KINDS = {
+  check: 'check against the lists',
+  ask: 'question to a person',
+  open: 'access open',
+  closed: 'participants only',
+  protected: 'only these two',
+  next: 'next rules',
+};
+
+// branch labels: [down, right]
+const FLOW_BRANCHES = {
+  start: [null, null],
+  check: ['yes', 'no'],
+  ask: ['confirmed', 'not confirmed'],
+};
+
+const BASIS = {
+  doc: 'documentation, read in December 2026',
+  sample: 'sample file from past years',
+  guess: 'our assumption',
+};
+
+const TINTS = {
+  private: 'executive one-on-one',
+};
+
+const UNKNOWN = 'unknown';
+
+/* ════════════════════════ COMMON ════════════════════════ */
+
+const KMIN = 0.15, KMAX = 2.5;
+// own key: the saved state of board.html is left alone
+const KEY = 'meeting-memory-examples-2026-12-07-v2';
+
+const $ = id => document.getElementById(id);
+const viewport = $('viewport'), world = $('world');
+const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
+
+function el(tag, cls, text) {
+  const e = document.createElement(tag);
+  if (cls) e.className = cls;
+  if (text != null) e.textContent = text;
+  return e;
+}
+
+let saved = {};
+try { saved = JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { saved = {}; }
+const okView = v => (v && isFinite(v.k) && isFinite(v.x) && isFinite(v.y) ? v : null);
+const state = { cardPos: saved.cardPos || {} };
+let view = okView(saved.view);
+
+/* ════════════════ LEGEND ════════════════ */
+
+function swatch(type) { return el('span', 'sw b-' + type); }
+
+const legend = $('legend');
+Object.entries(BASIS).forEach(([type, name]) => {
+  const k = el('span', 'key');
+  k.append(swatch(type), name);
+  legend.append(k);
+});
+Object.entries(TINTS).forEach(([tint, name]) => {
+  const k = el('span', 'key');
+  k.append(el('span', 'sw-card t-' + tint), name);
+  legend.append(k);
+});
+const emptyKey = el('span', 'key');
+emptyKey.append(el('span', 'empty', 'empty'), 'field came without a value');
+legend.append(emptyKey);
+
+/* ════════════════ FRAMES AND CARDS ════════════════ */
+
+const framesEl = $('frames'), cardsEl = $('cards');
+const byId = new Map();
+let zTop = 1;
+
+// database schema — one block in its own frame; it is not dragged like a card, dragging it moves the board
+const DBITEM = { id: 'db-schema' };
+const SOURCES = { lists: LISTS, rules: RULES, db: [DBITEM] };
+
+FRAMES.forEach(f => {
+  const s = el('section', 'frame'), h = el('div', 'frame-head');
+  h.append(el('h2', '', f.title));
+  if (f.legend) {
+    const lg = el('div', 'f-legend');
+    Object.entries(FLOW_KINDS).forEach(([type, name]) => {
+      const k = el('span', 'f-key');
+      k.append(el('span', 'f-sw f-' + type), name);
+      lg.append(k);
+    });
+    h.append(lg);
+  }
+  if (f.sub) h.append(el('p', 'frame-sub', f.sub));
+  if (f.layers) {
+    const lg = el('div', 'f-legend');
+    DB_LAYERS.forEach(l => {
+      const k = el('span', 'f-key l-' + l.id);
+      k.append(el('span', 'db-sw'), l.title);
+      lg.append(k);
+    });
+    h.append(lg);
+  }
+  s.append(h);
+  framesEl.append(s);
+  f.el = s; f.head = h;
+  f.items = SOURCES[f.tool] || EXAMPLES.filter(x => x.tool === f.tool);
+});
+
+function participantsBlock(p) {
+  if (!p.columns) return el('p', 'x-none', p.none);
+  const t = el('table', 'x-table'), head = el('tr');
+  p.columns.forEach(c => head.append(el('th', '', c)));
+  t.createTHead().append(head);
+  const body = t.createTBody();
+  const tintCol = p.tintRows && p.columns.indexOf(p.tintRows.column);
+  p.rows.forEach(row => {
+    const tr = body.insertRow();
+    if (p.tintRows && row[tintCol] === p.tintRows.value) tr.className = 't-' + p.tintRows.tint;
+    row.forEach(v => {
+      const td = el('td');
+      if (v === '' || v == null) td.append(el('span', 'empty', 'empty'));
+      else td.textContent = v;
+      tr.append(td);
+    });
+  });
+  return t;
+}
+
+// card skeleton: strip with number and title, "label — value" rows; the rest is added below
+function cardShell(x, cls) {
+  const c = el('article', cls + (x.tint ? ' t-' + x.tint : ''));
+  c.dataset.id = x.id;
+  c.tabIndex = 0;
+
+  const about = el('div', 'r-about');
+  about.append(el('div', 'r-type', x.num + ' · ' + x.title));
+
+  const raw = el('div', 'r-raw'), dl = el('dl', 'x-meta');
+  x.meta.forEach(([name, value]) => {
+    dl.append(el('dt', '', name));
+    dl.append(el('dd', value === UNKNOWN ? 'x-unknown' : '', value));
+  });
+  raw.append(dl);
+
+  c.append(about, raw);
+  cardsEl.append(c);
+  x.el = c;
+  byId.set(x.id, x);
+  return raw;
+}
+
+// bottom block — our comment: heading, items, basis chips
+function commentBlock(title, items, basisList) {
+  const box = el('div', 'x-notes'), ul = el('ul');
+  items.forEach(n => ul.append(el('li', '', n)));
+  const basis = el('div', 'x-basis');
+  basisList.forEach(([type, label]) => {
+    const b = el('span', 'basis');
+    b.title = BASIS[type];
+    b.append(swatch(type), label);
+    basis.append(b);
+  });
+  box.append(el('h3', '', title), ul, basis);
+  return box;
+}
+
+function makeCard(x) {
+  const raw = cardShell(x, 'rcard');
+
+  const ps = el('section', 'x-sec');
+  ps.append(el('h3', '', 'Participants'), participantsBlock(x.participants));
+  raw.append(ps);
+
+  const ts = el('section', 'x-sec'), th = el('h3', '', 'Text as in the file');
+  th.append(el('span', 'x-kind', x.fileKind));
+  ts.append(th, el('pre', 'x-text', x.text));
+  raw.append(ts);
+
+  x.el.append(commentBlock('What matters here', x.notes, x.basis));
+}
+
+function makeList(l) {
+  const raw = cardShell(l, 'rcard l-card');
+  const ts = el('section', 'x-sec');
+  ts.append(participantsBlock(l.table));
+  raw.append(ts);
+  l.el.append(commentBlock('What it is for', l.purpose, l.basis));
+}
+
+/* ── Rule diagram ──
+   Nodes are HTML blocks, lines and arrows are SVG under them, branch labels are on top of the lines.
+   Layout: "yes" — down in the same column, "no" — right in the same row, to the right of everything
+   already taken by the "yes" branch in the rows the "no" branch reaches. This way lines do not cross. */
+
+const SVGNS = 'http://www.w3.org/2000/svg';
+const FLOW = { w: 188, gapX: 72, gapY: 40, labelRoom: 28, top: 10, arrow: 8, wing: 4.5 };
+
+function svgEl(tag, cls) {
+  const e = document.createElementNS(SVGNS, tag);
+  if (cls) e.setAttribute('class', cls);
+  return e;
+}
+
+// num — rule number in checking order; the preparation step has no number
+function makeRule(r, num) {
+  const c = el('article', 'rcard r-rule');
+  c.dataset.id = r.id;
+  c.tabIndex = 0;
+  const about = el('div', 'r-about');
+  about.append(el('div', 'r-type', (r.prep ? 'Before rules' : num) + ' · ' + r.title));
+
+  const raw = el('div', 'r-raw');
+  raw.append(el('p', 'r-sub', r.subtitle));
+  if ((r.lists && r.lists.length) || r.setting) {
+    const chips = el('div', 'r-chips');
+    (r.lists || []).forEach(n => chips.append(el('span', 'r-chip', n)));
+    if (r.setting) chips.append(el('span', 'r-chip r-setting', r.setting));
+    raw.append(chips);
+  }
+
+  const dia = el('div', 'f-diagram'), svg = svgEl('svg', 'f-edges');
+  svg.setAttribute('aria-hidden', 'true');
+  dia.append(svg);
+  r.nodes = []; r.edges = [];
+  (function build(n) {
+    const d = el('div', 'fnode f-' + n.type, n.text);
+    // start — as wide as its text, but not wider than the column; other nodes — full column width
+    if (n.type !== 'start') d.style.width = FLOW.w + 'px';
+    else d.style.maxWidth = FLOW.w + 'px';
+    dia.append(d);
+    d.dataset.k = r.nodes.length;
+    if (n.example) { n.ex = el('span', 'f-ex', n.example); n.ex.dataset.for = r.nodes.length; }
+    n.el = d;
+    r.nodes.push(n);
+    const [down, right] = FLOW_BRANCHES[n.type] || [null, null];
+    if (n.yes) { n.yes.inDir = 'down'; r.edges.push({ from: n, to: n.yes, dir: 'down', label: down }); build(n.yes); }
+    if (n.no) { n.no.inDir = 'right'; r.edges.push({ from: n, to: n.no, dir: 'right', label: right }); build(n.no); }
+  })(r.tree);
+  // example labels — above the nodes, branch labels — above everything
+  r.nodes.forEach(n => { if (n.ex) dia.append(n.ex); });
+  r.edges.forEach(e => {
+    e.line = svgEl('path', 'f-edge'); e.head = svgEl('path', 'f-head');
+    svg.append(e.line, e.head);
+    if (e.label) { e.tag = el('div', 'f-label', e.label); dia.append(e.tag); }
+  });
+  raw.append(dia, el('p', 'r-foot', r.footnote));
+
+  c.append(about, raw);
+  cardsEl.append(c);
+  r.el = c; r.dia = dia; r.svg = svg;
+  byId.set(r.id, r);
+}
+
+// columns taken by the subtree, by row: [[left, right], …] relative to the node's column
+function flowShape(n) {
+  const rows = [[0, 0]];
+  const add = (k, l, r) => { rows[k] = rows[k] ? [Math.min(rows[k][0], l), Math.max(rows[k][1], r)] : [l, r]; };
+  if (n.yes) flowShape(n.yes).forEach(([l, r], k) => add(k + 1, l, r));
+  if (n.no) {
+    const s = flowShape(n.no);
+    let d = 1;
+    s.forEach(([l], k) => { if (rows[k]) d = Math.max(d, rows[k][1] + 1 - l); });
+    n.noShift = d;
+    s.forEach(([l, r], k) => add(k, l + d, r + d));
+  }
+  return rows;
+}
+
+function flowAssign(n, row, col) {
+  n.row = row; n.col = col;
+  if (n.yes) flowAssign(n.yes, row + 1, col);
+  if (n.no) flowAssign(n.no, row, col + n.noShift);
+}
+
+function layoutRule(r) {
+  flowShape(r.tree);
+  flowAssign(r.tree, 0, 0);
+  r.nodes.forEach(n => { n.w = n.el.offsetWidth; n.h = n.el.offsetHeight; });
+  // the example label sits on the top edge on the right. If it is long and would cover the incoming arrow from above:
+  // no arrow down — the label moves to the bottom edge; otherwise it shifts right of the arrow and sticks out past the node
+  r.nodes.forEach(n => {
+    n.exOver = 0;
+    if (!n.ex) return;
+    const tw = n.ex.offsetWidth, wide = tw + 8 > n.w / 2 - 6, fromTop = n.inDir === 'down';
+    n.exPlace = !(wide && fromTop) ? 'top' : n.yes ? 'shift' : 'low';
+    if (n.exPlace === 'shift') n.exOver = Math.round(tw + 10 - n.w / 2);
+  });
+  const tags = r.edges.filter(e => e.tag);
+  const labW = Math.max(0, ...tags.filter(e => e.dir === 'right').map(e => e.tag.offsetWidth));
+  const labH = Math.max(0, ...tags.map(e => e.tag.offsetHeight));
+  const gx = Math.max(FLOW.gapX, labW + FLOW.labelRoom), gy = Math.max(FLOW.gapY, labH + 24);
+  const nRows = Math.max(...r.nodes.map(n => n.row)) + 1, nCols = Math.max(...r.nodes.map(n => n.col)) + 1;
+  // row height — by the tallest node, nodes sit in its middle
+  const rowH = Array(nRows).fill(0), rowY = [];
+  r.nodes.forEach(n => { rowH[n.row] = Math.max(rowH[n.row], n.h); });
+  let y = FLOW.top;
+  rowH.forEach((h, i) => { rowY[i] = y; y += h + gy; });
+  const colX = c => c * (FLOW.w + gx);
+  r.nodes.forEach(n => {
+    n.x = Math.round(colX(n.col) + (FLOW.w - n.w) / 2);
+    n.y = Math.round(rowY[n.row] + (rowH[n.row] - n.h) / 2);
+    n.el.style.transform = `translate(${n.x}px,${n.y}px)`;
+    if (n.ex) {
+      const tw = n.ex.offsetWidth, th = n.ex.offsetHeight;
+      const ex = n.exPlace === 'shift' ? n.x + n.w / 2 + 10 : n.x + n.w - 8 - tw;
+      const ey = n.exPlace === 'low' ? n.y + n.h + 9 - th : n.y - 9;
+      n.ex.style.transform = `translate(${Math.round(ex)}px,${Math.round(ey)}px)`;
+    }
+  });
+  // at the bottom — room for an example label on the bottom edge
+  // width — by the columns and by labels that stick out to the right of a node
+  const W = Math.max(colX(nCols - 1) + FLOW.w, ...r.nodes.map(n => n.x + n.w + n.exOver)), H = y - gy + 12;
+  r.dia.style.width = W + 'px'; r.dia.style.height = H + 'px';
+  r.svg.setAttribute('width', W); r.svg.setAttribute('height', H);
+
+  const A = FLOW.arrow, S = FLOW.wing;
+  r.edges.forEach(e => {
+    const a = e.from, b = e.to;
+    let x1, y1, x2, y2;
+    if (e.dir === 'down') { x1 = x2 = a.x + a.w / 2; y1 = a.y + a.h; y2 = b.y; }
+    else { y1 = y2 = a.y + a.h / 2; x1 = a.x + a.w; x2 = b.x; }
+    const ux = Math.sign(x2 - x1), uy = Math.sign(y2 - y1), bx = x2 - ux * A, by = y2 - uy * A;
+    e.line.setAttribute('d', `M${x1} ${y1}L${bx + ux} ${by + uy}`);
+    e.head.setAttribute('d', `M${x2} ${y2}L${bx - uy * S} ${by + ux * S}L${bx + uy * S} ${by - ux * S}Z`);
+    e.line.dataset.seg = [x1, y1, x2, y2].join(',');
+    if (e.tag) e.tag.style.transform = `translate(${(x1 + x2) / 2}px,${(y1 + y2) / 2}px) translate(-50%,-50%)`;
+  });
+  // card width — by the diagram, but not narrower than the subtitle and chips
+  r.cardW = Math.max(W + 34, 520);
+  r.el.style.width = r.cardW + 'px';
+}
+
+EXAMPLES.forEach(makeCard);
+LISTS.forEach(makeList);
+let ruleNum = 0;
+RULES.forEach(r => makeRule(r, r.prep ? null : ++ruleNum));
+// all board cards: sample recordings, lists, rules
+const CARDS = [...EXAMPLES, ...LISTS, ...RULES];
+
+/* ── Database ──
+   Tables are HTML blocks with field rows, links are SVG lines under them. A line goes from the row of a referencing field
+   to the key row of another table. Paths are searched on a grid in the gaps between tables: turns,
+   crossings and running over another line are costly; lines to the same key can merge into a shared trunk. */
+
+const DBL = { s: 12, gapX: 120, gapY: 56, maxGapY: 120, margin: 48, pad: 8, arrow: 7, wing: 3.5, r: 5 };
+const DBC = { bend: 8, cross: 6, over: 200, junc: 60, edge: 4, same: 0.4 };
+const DB_DIRS = [[1, 0], [-1, 0], [0, 1], [0, -1]]; // right, left, down, up
+const DB_T = new Map(DB_TABLES.map(t => [t.name, t]));
+const DB_LAYER = new Map(DB_LAYERS.map(l => [l.id, l]));
+const DB_LINKS = [];
+const dbInfo = new Map(); // header or field row → { t, f }
+
+const dbBoard = DBITEM.el = el('div', 'db-board');
+const dbSvg = svgEl('svg', 'db-edges');
+dbSvg.setAttribute('aria-hidden', 'true');
+dbBoard.append(dbSvg);
+DB_TABLES.forEach(t => {
+  t.links = [];
+  const box = el('section', 'db-table l-' + t.layer), head = el('div', 'db-head');
+  box.setAttribute('aria-label', t.name + ' — ' + t.ru);
+  head.tabIndex = 0;
+  head.append(el('span', 'db-tname', t.name), el('span', 'db-ru', t.ru));
+  box.append(head);
+  dbInfo.set(head, { t });
+  t.fields.forEach(f => {
+    f.in = [];
+    const row = el('div', 'db-row'), keys = el('span', 'db-keys'), type = el('span', 'db-type', f.type);
+    row.tabIndex = 0;
+    if (f.pk) keys.append(el('span', 'db-pk', 'PK'));
+    if (f.fk) keys.append(el('span', 'db-fk', 'FK'));
+    if (f.nullable) type.append(el('span', 'db-null', '?'));
+    row.append(keys, el('span', 'db-fname', f.name), type);
+    box.append(row);
+    f.el = row;
+    dbInfo.set(row, { t, f });
+  });
+  dbBoard.append(box);
+  t.el = box;
+});
+DB_TABLES.forEach(t => t.fields.forEach(f => {
+  if (!f.fk) return;
+  const [tn, fn] = f.fk.split('.'), dst = DB_T.get(tn), to = dst.fields.find(x => x.name === fn);
+  const L = { src: t, from: f, dst, to, g: svgEl('g', 'db-link') };
+  L.g.dataset.fk = t.name + '.' + f.name + ' → ' + f.fk;
+  L.line = svgEl('path', 'db-line'); L.head = svgEl('path', 'db-arrow'); L.dot = svgEl('circle', 'db-dot');
+  L.g.append(L.line, L.head, L.dot);
+  dbSvg.append(L.g);
+  f.link = L; to.in.push(L);
+  t.links.push(L); if (dst !== t) dst.links.push(L);
+  DB_LINKS.push(L);
+}));
+cardsEl.append(dbBoard);
+
+function dbHeap() {
+  const ks = [], ps = [];
+  return {
+    size: () => ks.length,
+    push(k, p) {
+      let i = ks.length;
+      ks.push(k); ps.push(p);
+      while (i > 0) { const j = (i - 1) >> 1; if (ps[j] <= p) break; ks[i] = ks[j]; ps[i] = ps[j]; i = j; }
+      ks[i] = k; ps[i] = p;
+    },
+    pop() {
+      const top = ks[0], lk = ks.pop(), lp = ps.pop(), n = ks.length;
+      if (n) {
+        let i = 0;
+        for (;;) {
+          let c = 2 * i + 1;
+          if (c >= n) break;
+          if (c + 1 < n && ps[c + 1] < ps[c]) c++;
+          if (ps[c] >= lp) break;
+          ks[i] = ks[c]; ps[i] = ps[c]; i = c;
+        }
+        ks[i] = lk; ps[i] = lp;
+      }
+      return top;
+    },
+  };
+}
+
+// cheapest path from one of the field's exits to one of the key's entries; state — cell and direction
+function dbAstar(G, starts, goals, key) {
+  const { nx, N, blocked, nearX, occH, occV } = G;
+  const g = new Float32Array(N * 4).fill(Infinity), prev = new Int32Array(N * 4).fill(-1), done = new Uint8Array(N * 4);
+  const goalDir = new Map(goals.map(q => [q.cell, q.dir]));
+  const gxy = goals.map(q => [q.cell % nx, Math.floor(q.cell / nx)]);
+  const h = c => { const x = c % nx, y = Math.floor(c / nx); let m = 1e9; gxy.forEach(([a, b]) => { m = Math.min(m, Math.abs(a - x) + Math.abs(b - y)); }); return m; };
+  const other = v => v !== 0 && v !== key;
+  const heap = dbHeap();
+  starts.forEach(q => { const st = q.cell * 4 + q.dir; g[st] = 0; heap.push(st, h(q.cell)); });
+  while (heap.size()) {
+    const st = heap.pop();
+    if (done[st]) continue;
+    done[st] = 1;
+    const c = st >> 2, d = st & 3;
+    if (goalDir.get(c) === d) {
+      const cells = [];
+      for (let k = st; k !== -1; k = prev[k]) cells.push(k >> 2);
+      return cells.reverse();
+    }
+    const turnBusy = other(occH[c]) || other(occV[c]);
+    for (let nd = 0; nd < 4; nd++) {
+      if (nd === (d ^ 1)) continue;
+      const nc = c + DB_DIRS[nd][0] + DB_DIRS[nd][1] * nx, gd = goalDir.get(nc);
+      if (blocked[nc] && gd === undefined) continue;
+      const horiz = nd < 2, along = horiz ? occH[nc] : occV[nc], across = horiz ? occV[nc] : occH[nc];
+      let cost = along === key ? DBC.same : 1, ndir = nd;
+      if (nd !== d) cost += DBC.bend + (turnBusy ? DBC.junc : 0);
+      if (other(along)) cost += DBC.over;
+      if (across !== 0) cost += DBC.cross;
+      if (!horiz && nearX[nc]) cost += DBC.edge;
+      // the line enters the key's entry horizontally, toward the table
+      if (gd !== undefined && gd !== nd) { if (gd === (nd ^ 1)) continue; cost += DBC.bend; ndir = gd; }
+      const ns = nc * 4 + ndir, ng = g[st] + cost;
+      if (ng < g[ns]) { g[ns] = ng; prev[ns] = st; heap.push(ns, ng + h(nc)); }
+    }
+  }
+  return null;
+}
+
+function dbRouteAll(W, H) {
+  const { s, pad } = DBL, nx = W / s + 1, ny = H / s + 1, N = nx * ny;
+  const blocked = new Uint8Array(N), nearX = new Uint8Array(N), occH = new Int16Array(N), occV = new Int16Array(N);
+  for (let i = 0; i < nx; i++) { blocked[i] = 1; blocked[(ny - 1) * nx + i] = 1; }
+  for (let j = 0; j < ny; j++) { blocked[j * nx] = 1; blocked[j * nx + nx - 1] = 1; }
+  // a table with a margin around it — taken
+  DB_TABLES.forEach(t => {
+    t.i0 = Math.ceil((t.x - pad) / s); t.i1 = Math.floor((t.x + t.w + pad) / s);
+    const j0 = Math.ceil((t.y - pad) / s), j1 = Math.floor((t.y + t.h + pad) / s);
+    for (let j = j0; j <= j1; j++) for (let i = t.i0; i <= t.i1; i++) blocked[j * nx + i] = 1;
+  });
+  // the line avoids running along the very edge of a table: field exits are there
+  for (let c = 0; c < N; c++) if (!blocked[c] && (blocked[c - 1] || blocked[c + 1])) nearX[c] = 1;
+  const G = { nx, N, blocked, nearX, occH, occV };
+  const keys = new Map();
+  DB_LINKS.forEach(L => { if (!keys.has(L.to)) keys.set(L.to, keys.size + 1); L.key = keys.get(L.to); });
+  const row = f => Math.round(f.py / s) * nx;
+  const est = L => Math.abs(L.src.x - L.dst.x) + Math.abs(L.from.py - L.to.py);
+  [...DB_LINKS].sort((a, b) => est(a) - est(b)).forEach(L => {
+    const a = L.src, b = L.dst, ja = row(L.from), jb = row(L.to);
+    const starts = [{ cell: ja + a.i0 - 1, dir: 1, x: a.x }, { cell: ja + a.i1 + 1, dir: 0, x: a.x + a.w }];
+    const goals = [{ cell: jb + b.i0 - 1, dir: 0, x: b.x }, { cell: jb + b.i1 + 1, dir: 1, x: b.x + b.w }];
+    const cells = dbAstar(G, starts, goals, L.key);
+    const mark = (arr, c) => { arr[c] = arr[c] === 0 || arr[c] === L.key ? L.key : -1; };
+    mark(occH, cells[0]); mark(occH, cells[cells.length - 1]);
+    for (let k = 0; k + 1 < cells.length; k++) {
+      const arr = Math.abs(cells[k + 1] - cells[k]) === 1 ? occH : occV;
+      mark(arr, cells[k]); mark(arr, cells[k + 1]);
+    }
+    const sx = starts.find(q => q.cell === cells[0]).x, ex = goals.find(q => q.cell === cells[cells.length - 1]).x;
+    const raw = [[sx, L.from.py], ...cells.map(c => [(c % nx) * s, Math.floor(c / nx) * s]), [ex, L.to.py]];
+    // only the bends remain
+    L.pts = raw.filter((p, k) => k === 0 || k === raw.length - 1 ||
+      (p[0] - raw[k - 1][0]) * (raw[k + 1][1] - p[1]) !== (p[1] - raw[k - 1][1]) * (raw[k + 1][0] - p[0]));
+  });
+  DB_LINKS.forEach(dbDraw);
+}
+
+function dbDraw(L) {
+  const { arrow: A, wing: S, r } = DBL, P = L.pts.map(p => p.slice()), n = P.length;
+  const [ex, ey] = P[n - 1], ux = Math.sign(ex - P[n - 2][0]);
+  P[n - 1] = [ex - ux * (A - 1), ey];
+  let d = `M${P[0][0]} ${P[0][1]}`;
+  for (let k = 1; k < n - 1; k++) {
+    const [px, py] = P[k], [ax, ay] = P[k - 1], [bx, by] = P[k + 1];
+    const la = Math.hypot(px - ax, py - ay), lb = Math.hypot(bx - px, by - py), rr = Math.min(r, la / 2, lb / 2);
+    d += `L${px - (px - ax) / la * rr} ${py - (py - ay) / la * rr}Q${px} ${py} ${px + (bx - px) / lb * rr} ${py + (by - py) / lb * rr}`;
+  }
+  d += `L${P[n - 1][0]} ${P[n - 1][1]}`;
+  L.line.setAttribute('d', d);
+  L.head.setAttribute('d', `M${ex} ${ey}L${ex - ux * A} ${ey - S}L${ex - ux * A} ${ey + S}Z`);
+  L.dot.setAttribute('cx', L.pts[0][0]); L.dot.setAttribute('cy', L.pts[0][1]); L.dot.setAttribute('r', 2.2);
+  L.g.dataset.pts = L.pts.map(p => p.join(',')).join(' ');
+}
+
+let dbSig = '';
+function layoutDb() {
+  const { s, margin } = DBL;
+  DB_TABLES.forEach(t => { t.el.style.width = 'max-content'; });
+  // column width — by the widest table in it
+  const colW = DB_COLUMNS.map(c => Math.ceil(Math.max(...c.map(n => DB_T.get(n).el.offsetWidth)) / s) * s);
+  DB_COLUMNS.forEach((c, ci) => c.forEach(n => { const t = DB_T.get(n); t.w = colW[ci]; t.el.style.width = t.w + 'px'; }));
+  DB_TABLES.forEach(t => { t.h = t.el.offsetHeight; });
+  // columns of equal height: in shorter ones the gaps between tables are wider
+  const sumH = c => c.reduce((a, n) => a + DB_T.get(n).h, 0);
+  const Hmax = Math.max(...DB_COLUMNS.map(c => sumH(c) + DBL.gapY * (c.length - 1)));
+  let x = margin, bottom = 0;
+  DB_COLUMNS.forEach((c, ci) => {
+    const gap = c.length > 1 ? clamp((Hmax - sumH(c)) / (c.length - 1), DBL.gapY, DBL.maxGapY) : 0;
+    let y = margin;
+    c.forEach(n => {
+      const t = DB_T.get(n);
+      // field rows sit on grid lines: the line leaves the field straight, without a step
+      const r0 = t.fields[0].el, base = t.el.clientTop + r0.offsetTop + r0.offsetHeight / 2;
+      t.x = x; t.y = Math.ceil((y + base) / s) * s - base;
+      t.el.style.transform = `translate(${t.x}px,${t.y}px)`;
+      t.fields.forEach(f => { f.py = t.y + t.el.clientTop + f.el.offsetTop + f.el.offsetHeight / 2; });
+      y = t.y + t.h + gap;
+      bottom = Math.max(bottom, t.y + t.h);
+    });
+    x += colW[ci] + DBL.gapX;
+  });
+  const W = Math.ceil((x - DBL.gapX + margin) / s) * s, H = Math.ceil((bottom + margin) / s) * s;
+  dbBoard.style.width = W + 'px'; dbBoard.style.height = H + 'px';
+  dbSvg.setAttribute('width', W); dbSvg.setAttribute('height', H);
+  const sig = W + ':' + H + ':' + DB_TABLES.map(t => [t.x, t.y, t.w, t.h].join()).join(';');
+  if (sig !== dbSig) { dbSig = sig; dbRouteAll(W, H); }
+}
+
+/* ════════════════ LAYOUT ════════════════
+   Frames side by side, cards in a column in each. Frame height — by the tallest one. */
+
+const L = { gap: 20, pad: 18, frameGap: 40, headGap: 14 };
+
+function positionCards() {
+  CARDS.forEach(x => {
+    const o = state.cardPos[x.id] || [0, 0];
+    x.x = x.ax + o[0]; x.y = x.ay + o[1];
+    x.el.style.transform = `translate(${x.x}px,${x.y}px)`;
+  });
+}
+
+function layout() {
+  RULES.forEach(layoutRule);
+  layoutDb();
+  // all rule cards — the same width, by the widest one
+  const ruleW = Math.max(0, ...RULES.map(r => r.cardW));
+  RULES.forEach(r => { r.el.style.width = ruleW + 'px'; });
+  FRAMES.forEach(f => {
+    f.items.forEach(x => { x.w = x.el.offsetWidth; x.h = x.el.offsetHeight; });
+    f.w = L.pad * 2 + Math.max(0, ...f.items.map(x => x.w));
+    f.el.style.width = f.w + 'px';
+  });
+  let fx = 0, H = 0;
+  FRAMES.forEach(f => {
+    f.x = fx; f.y = 0;
+    // cards start under the heading of their frame: a legend in one frame does not shift the others
+    let y = f.head.offsetHeight + L.headGap;
+    f.items.forEach(x => { x.ax = fx + L.pad; x.ay = y; y += x.h + L.gap; });
+    H = Math.max(H, y - L.gap + L.pad);
+    fx += f.w + L.frameGap;
+  });
+  FRAMES.forEach(f => {
+    f.h = H;
+    f.el.style.transform = `translate(${f.x}px,0px)`;
+    f.el.style.height = H + 'px';
+  });
+  positionCards();
+  DBITEM.x = DBITEM.ax; DBITEM.y = DBITEM.ay;
+  DBITEM.el.style.transform = `translate(${DBITEM.x}px,${DBITEM.y}px)`;
+}
+
+/* ════════════════ VIEW: PAN AND ZOOM ════════════════ */
+
+function applyView() {
+  world.style.transform = `translate(${view.x}px,${view.y}px) scale(${view.k})`;
+  let g = 24 * view.k;
+  while (g < 16) g *= 2;
+  viewport.style.backgroundSize = `${g}px ${g}px`;
+  viewport.style.backgroundPosition = `${view.x}px ${view.y}px`;
+  $('zoomVal').textContent = Math.round(view.k * 100) + '%';
+}
+
+function zoomAt(cx, cy, f) {
+  const k = clamp(view.k * f, KMIN, KMAX);
+  view.x = cx - (cx - view.x) * k / view.k;
+  view.y = cy - (cy - view.y) * k / view.k;
+  view.k = k;
+  applyView(); save();
+}
+
+// byWidth === true — fit by width only: cards are readable, the rest is below
+function fit(byWidth) {
+  let x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity;
+  [...FRAMES, ...CARDS].forEach(b => {
+    x0 = Math.min(x0, b.x); y0 = Math.min(y0, b.y);
+    x1 = Math.max(x1, b.x + b.w); y1 = Math.max(y1, b.y + b.h);
+  });
+  const vw = viewport.clientWidth, vh = viewport.clientHeight;
+  const top = 28, side = 28, bottom = vh - $('bar').getBoundingClientRect().top + 22;
+  const kw = (vw - side * 2) / (x1 - x0), kh = (vh - top - bottom) / (y1 - y0);
+  const k = clamp(byWidth === true ? kw : Math.min(kw, kh), KMIN, 1);
+  view = { k, x: (vw - (x1 - x0) * k) / 2 - x0 * k, y: top - y0 * k };
+  applyView(); save();
+}
+
+let saveT;
+function save() {
+  clearTimeout(saveT);
+  saveT = setTimeout(() => {
+    try { localStorage.setItem(KEY, JSON.stringify({ cardPos: state.cardPos, view })); } catch (e) {}
+  }, 200);
+}
+
+/* ── Mouse, trackpad, fingers ── */
+const pointers = new Map();
+let gesture = null;
+const dist = (a, b) => Math.hypot(a.x - b.x, a.y - b.y);
+
+function dragStart(t) {
+  const x = byId.get(t.dataset.id), o = state.cardPos[x.id] || [0, 0];
+  t.style.zIndex = ++zTop;
+  return (dx, dy) => { state.cardPos[x.id] = [o[0] + dx, o[1] + dy]; positionCards(); };
+}
+
+viewport.addEventListener('pointerdown', e => {
+  if (e.pointerType === 'mouse' && e.button !== 0) return;
+  pointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
+  if (pointers.size === 2) {
+    if (gesture && gesture.type === 'item') gesture.el.classList.remove('dragging');
+    const [a, b] = [...pointers.values()];
+    gesture = { type: 'pinch', d: dist(a, b) || 1, k: view.k, cx: (a.x + b.x) / 2, cy: (a.y + b.y) / 2, vx: view.x, vy: view.y };
+    return;
+  }
+  if (pointers.size > 2) return;
+  const t = e.target.closest('.rcard');
+  if (t) {
+    gesture = { type: 'item', el: t, drag: dragStart(t), sx: e.clientX, sy: e.clientY, moved: false };
+  } else {
+    gesture = { type: 'pan', sx: e.clientX, sy: e.clientY, vx: view.x, vy: view.y, moved: false };
+    viewport.classList.add('panning');
+  }
+});
+
+window.addEventListener('pointermove', e => {
+  if (!pointers.has(e.pointerId) || !gesture) return;
+  pointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
+  if (gesture.type === 'pinch') {
+    if (pointers.size < 2) return;
+    const [a, b] = [...pointers.values()];
+    const k = clamp(gesture.k * dist(a, b) / gesture.d, KMIN, KMAX);
+    const wx = (gesture.cx - gesture.vx) / gesture.k, wy = (gesture.cy - gesture.vy) / gesture.k;
+    view.k = k; view.x = (a.x + b.x) / 2 - wx * k; view.y = (a.y + b.y) / 2 - wy * k;
+    applyView();
+    return;
+  }
+  const dx = e.clientX - gesture.sx, dy = e.clientY - gesture.sy;
+  if (!gesture.moved && Math.hypot(dx, dy) < 4) return;
+  gesture.moved = true;
+  if (gesture.type === 'pan') {
+    view.x = gesture.vx + dx; view.y = gesture.vy + dy;
+    applyView();
+  } else {
+    gesture.el.classList.add('dragging');
+    gesture.drag(dx / view.k, dy / view.k);
+  }
+});
+
+function pointerEnd(e) {
+  if (!pointers.delete(e.pointerId) || !gesture) return;
+  if (gesture.type === 'pinch' && pointers.size === 1) {
+    const p = [...pointers.values()][0];
+    gesture = { type: 'pan', sx: p.x, sy: p.y, vx: view.x, vy: view.y, moved: true };
+    return;
+  }
+  if (pointers.size === 0) {
+    if (gesture.type === 'item') gesture.el.classList.remove('dragging');
+    viewport.classList.remove('panning');
+    gesture = null;
+    save();
+  }
+}
+window.addEventListener('pointerup', pointerEnd);
+window.addEventListener('pointercancel', pointerEnd);
+
+viewport.addEventListener('wheel', e => {
+  e.preventDefault();
+  if (e.ctrlKey || e.metaKey) {
+    zoomAt(e.clientX, e.clientY, Math.exp(-clamp(e.deltaY, -40, 40) * 0.01));
+  } else {
+    const m = e.deltaMode === 1 ? 32 : 1;
+    view.x -= e.deltaX * m; view.y -= e.deltaY * m;
+    applyView(); save();
+  }
+}, { passive: false });
+
+// double-click on a moved card puts it back in place
+viewport.addEventListener('dblclick', e => {
+  const t = e.target.closest('.rcard');
+  if (!t) return;
+  delete state.cardPos[t.dataset.id];
+  positionCards(); save();
+});
+
+/* ── Buttons ── */
+const center = () => [viewport.clientWidth / 2, viewport.clientHeight / 2];
+$('zoomIn').addEventListener('click', () => zoomAt(...center(), 1.2));
+$('zoomOut').addEventListener('click', () => zoomAt(...center(), 1 / 1.2));
+$('fit').addEventListener('click', () => fit(false));
+
+const resetBtn = $('reset');
+let armT;
+function disarm() { clearTimeout(armT); resetBtn.classList.remove('armed'); resetBtn.textContent = 'Reset layout'; }
+resetBtn.addEventListener('click', () => {
+  if (!resetBtn.classList.contains('armed')) {
+    resetBtn.classList.add('armed');
+    resetBtn.textContent = 'Really reset?';
+    armT = setTimeout(disarm, 3000);
+    return;
+  }
+  disarm();
+  state.cardPos = {};
+  layout(); fit(true);
+});
+
+window.addEventListener('keydown', e => {
+  if (e.metaKey || e.ctrlKey || e.altKey) return;
+  if (e.key === '+' || e.key === '=') zoomAt(...center(), 1.2);
+  else if (e.key === '-' || e.key === '−') zoomAt(...center(), 1 / 1.2);
+  else if (e.key === '0') fit(false);
+});
+
+/* ── Database: tooltips and highlighting ──
+   Our own tooltip: appears right away, on mouse hover, on keyboard focus and on touch. */
+const dbTip = el('div', 'db-tip');
+dbTip.id = 'dbTip';
+dbTip.setAttribute('role', 'tooltip');
+dbTip.hidden = true;
+document.body.append(dbTip);
+let dbCur = null, dbDown = null;
+
+function dbTipFill({ t, f }) {
+  dbTip.replaceChildren();
+  if (f) {
+    dbTip.append(el('p', '', f.note));
+    if (f.fk) { const p = el('p', 'tip-extra', 'references: '); p.append(el('code', '', f.fk)); dbTip.append(p); }
+    if (f.nullable) dbTip.append(el('p', 'tip-extra', 'may be missing'));
+  } else {
+    const l = DB_LAYER.get(t.layer), box = el('div', 'tip-layer l-' + t.layer), title = el('p', 'tip-ltitle');
+    title.append(el('span', 'db-sw'), l.title);
+    box.append(title, el('p', '', l.note));
+    dbTip.append(el('p', '', t.note), box);
+  }
+}
+
+// to the right of the table; if it does not fit — to the left; otherwise below or above the row; always within the screen
+function dbPlaceTip(target) {
+  const tb = target.closest('.db-table').getBoundingClientRect(), rb = target.getBoundingClientRect();
+  const vw = document.documentElement.clientWidth, vh = document.documentElement.clientHeight, m = 8, gap = 10;
+  const w = dbTip.offsetWidth, h = dbTip.offsetHeight;
+  let x, y = rb.top + rb.height / 2 - h / 2;
+  if (tb.right + gap + w <= vw - m) x = tb.right + gap;
+  else if (tb.left - gap - w >= m) x = tb.left - gap - w;
+  else { x = rb.left; y = rb.bottom + 6 + h <= vh - m ? rb.bottom + 6 : rb.top - 6 - h; }
+  dbTip.style.transform = `translate(${Math.round(clamp(x, m, vw - w - m))}px,${Math.round(clamp(y, m, vh - h - m))}px)`;
+}
+
+function dbClear() {
+  dbBoard.classList.remove('db-focus');
+  dbBoard.querySelectorAll('.on').forEach(e => e.classList.remove('on'));
+}
+
+// a field with a reference — its line; a key that is referenced — incoming lines; otherwise — all lines of the table
+function dbFocus({ t, f }) {
+  dbClear();
+  const links = f && f.fk ? [f.link] : f && f.in.length ? f.in : t.links;
+  t.el.classList.add('on');
+  if (f) f.el.classList.add('on');
+  links.forEach(L => {
+    L.g.classList.add('on'); dbSvg.append(L.g);
+    L.src.el.classList.add('on'); L.dst.el.classList.add('on');
+    L.from.el.classList.add('on'); L.to.el.classList.add('on');
+  });
+  dbBoard.classList.add('db-focus');
+}
+
+function dbShow(target) {
+  const info = dbInfo.get(target);
+  if (!info) return;
+  if (dbCur !== target) {
+    if (dbCur) dbCur.removeAttribute('aria-describedby');
+    dbTipFill(info); dbFocus(info);
+    target.setAttribute('aria-describedby', 'dbTip');
+    dbCur = target;
+  }
+  dbTip.hidden = false;
+  dbPlaceTip(target);
+}
+
+function dbHide() {
+  if (!dbCur) return;
+  dbCur.removeAttribute('aria-describedby');
+  dbCur = null; dbTip.hidden = true;
+  dbClear();
+}
+
+// the field went off screen while moving with the keyboard — we move the board
+function dbReveal(target) {
+  const r = target.getBoundingClientRect(), m = 24;
+  const vw = viewport.clientWidth, vh = Math.min(viewport.clientHeight, $('bar').getBoundingClientRect().top);
+  let dx = 0, dy = 0;
+  if (r.left < m) dx = m - r.left; else if (r.right > vw - m) dx = Math.max(vw - m - r.right, m - r.left);
+  if (r.top < m) dy = m - r.top; else if (r.bottom > vh - m) dy = vh - m - r.bottom;
+  if (dx || dy) { view.x += dx; view.y += dy; applyView(); save(); }
+}
+
+const dbTarget = e => e.target.closest && e.target.closest('.db-head, .db-row');
+dbBoard.addEventListener('pointerover', e => {
+  if (e.pointerType === 'touch' || gesture) return;
+  const t = dbTarget(e);
+  if (t) dbShow(t); else dbHide();
+});
+dbBoard.addEventListener('pointerleave', e => { if (e.pointerType !== 'touch') dbHide(); });
+dbBoard.addEventListener('focusin', e => {
+  const t = dbTarget(e);
+  if (!t) return;
+  viewport.scrollLeft = 0; viewport.scrollTop = 0;
+  if (t.matches(':focus-visible')) dbReveal(t);
+  dbShow(t);
+});
+dbBoard.addEventListener('focusout', e => { if (!dbBoard.contains(e.relatedTarget)) dbHide(); });
+// touch: the tooltip stays until a touch somewhere else
+dbBoard.addEventListener('pointerdown', e => { dbDown = [e.clientX, e.clientY]; });
+dbBoard.addEventListener('click', e => {
+  const t = dbTarget(e);
+  if (!t || !dbDown || Math.hypot(e.clientX - dbDown[0], e.clientY - dbDown[1]) > 6) return;
+  t.focus({ preventScroll: true });
+  dbShow(t);
+});
+viewport.addEventListener('pointerdown', e => {
+  if (dbTarget(e)) return;
+  if (dbBoard.contains(document.activeElement)) document.activeElement.blur();
+  dbHide();
+});
+// the board is moved or zoomed — the tooltip is removed; the window changes — it moves to its new place
+window.addEventListener('pointermove', () => { if (dbCur && gesture && gesture.moved) dbHide(); });
+viewport.addEventListener('wheel', dbHide, { passive: true });
+window.addEventListener('resize', () => { if (dbCur) dbPlaceTip(dbCur); });
+window.addEventListener('keydown', e => { if (dbCur && ['Escape', '+', '=', '-', '−', '0'].includes(e.key)) dbHide(); });
+
+/* ── Startup ── */
+layout();
+if (view) applyView(); else fit(true);
+if (document.fonts && document.fonts.ready) document.fonts.ready.then(layout);
+})();
+</script>
+</body>
+</html>

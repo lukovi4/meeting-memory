@@ -1,0 +1,44 @@
+{
+  "uuid": "6VtHV/N0rpSgVk4Z3sS31A==",
+  "id": 87478549785,
+  "host_email": "anna.smith@lumen.example",
+  "topic": "Acme pricing review",
+  "start_time": "2026-03-12T14:02:03Z",
+  "duration": 29,
+  "timezone": "Europe/Berlin",
+  "transcript_language": "English",
+  "participants": [
+    {
+      "Name (Original Name)": "Anna S.",
+      "User Email": "anna.smith@lumen.example",
+      "Join Time": "03/12/2026 03:02:03 PM",
+      "Leave Time": "03/12/2026 03:31:08 PM",
+      "Duration (Minutes)": "30",
+      "Guest": "No"
+    },
+    {
+      "Name (Original Name)": "Ben Carter",
+      "User Email": "ben.carter@lumen.example",
+      "Join Time": "03/12/2026 03:02:40 PM",
+      "Leave Time": "03/12/2026 03:31:13 PM",
+      "Duration (Minutes)": "29",
+      "Guest": "No"
+    },
+    {
+      "Name (Original Name)": "Tom Reed (Acme)",
+      "User Email": "",
+      "Join Time": "03/12/2026 03:02:43 PM",
+      "Leave Time": "03/12/2026 03:31:24 PM",
+      "Duration (Minutes)": "29",
+      "Guest": "Yes"
+    },
+    {
+      "Name (Original Name)": "Laura Chen",
+      "User Email": "",
+      "Join Time": "03/12/2026 03:02:43 PM",
+      "Leave Time": "03/12/2026 03:31:25 PM",
+      "Duration (Minutes)": "29",
+      "Guest": "Yes"
+    }
+  ]
+}

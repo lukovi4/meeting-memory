@@ -1,0 +1,28 @@
+{
+  "uuid": "jq0nEmIOyMDiqUdfjEoo1A==",
+  "id": 81672835432,
+  "host_email": "chris.doyle@lumen.example",
+  "topic": "Partner webinar rehearsal",
+  "start_time": "2025-06-30T22:00:00Z",
+  "duration": 30,
+  "timezone": "Europe/Berlin",
+  "transcript_language": "English",
+  "participants": [
+    {
+      "Name (Original Name)": "Chris Doyle",
+      "User Email": "chris.doyle@lumen.example",
+      "Join Time": "07/01/2025 12:00:00 AM",
+      "Leave Time": "07/01/2025 12:29:58 AM",
+      "Duration (Minutes)": "30",
+      "Guest": "No"
+    },
+    {
+      "Name (Original Name)": "Raj Patel",
+      "User Email": "raj.patel@fernlink.example",
+      "Join Time": "07/01/2025 12:00:56 AM",
+      "Leave Time": "07/01/2025 12:30:12 AM",
+      "Duration (Minutes)": "30",
+      "Guest": "Yes"
+    }
+  ]
+}

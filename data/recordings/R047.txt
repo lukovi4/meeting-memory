@@ -1,0 +1,97 @@
+Harbor: Acme export requirements - 2025/04/24 10:00 CEST - Transcript
+Attendees
+Hannah Klein, Olga Petrova, Ivan Sokolov, Elena Popova
+Transcript
+This editable transcript was computer generated and might contain errors.
+Hannah Klein: Morning, everyone. Olga, Elena, I see you. Ivan, are you with us?
+Olga Petrova: Morning, Hannah.
+Elena Popova: Good morning.
+Hannah Klein: Ivan?
+Ivan Sokolov: Yes, I'm here, sorry, I was on mute and talking to nobody for a while. Can you hear me now?
+Hannah Klein: Now we can, yes. What were you saying to nobody?
+Ivan Sokolov: Only that the coffee machine on our floor is broken again, which is honestly the most important news of the week.
+Olga Petrova: It's been broken since Monday. I've stopped asking.
+Elena Popova: I bring my own now. Lesson learned.
+Hannah Klein: Okay, well, I'll try to keep this efficient so you can go hunt for coffee afterwards. Thanks for joining. So this one is about Harbor and specifically about exports for Acme. I got another email from them, and I'd like us to agree today on what we do about it, at least for this sprint.
+Olga Petrova: Sounds good. Go ahead.
+Hannah Klein: So, let me give you the gist, I won't read the whole thing out. It's a fairly long email, and a big part of it is them explaining how they use exports, which we mostly know already. They rely on exports a lot, and right now the export is the step that holds everything up for them. They've clearly had a few frustrating weeks with it and they wanted us to know.
+Ivan Sokolov: Same person as last time?
+Hannah Klein: Same contact, yes. And the tone is still polite, but it's firmer than before. They're not asking whether we can make it faster anymore, they're telling us what they need.
+Elena Popova: And what do they need, concretely? Last time it was more like make it faster in general.
+Hannah Klein: This time they put a number on it, which I actually think is helpful. Acme needs the export to finish in under ten minutes for a full month of data. That's the bar. From their side, that means from the moment someone clicks export until they actually have the file.
+Olga Petrova: Under ten minutes. Clear.
+Ivan Sokolov: From click to file. Okay. That's end to end, not just the query.
+Hannah Klein: Yes, end to end. They don't care which part of it is slow, they just see the spinner.
+Olga Petrova: Fair enough. That's how I'd look at it too, if I were them.
+Hannah Klein: The other thing they repeated, and I'll just mention it so nobody's surprised, is that they won't go live without single sign-on. But that's a separate track, it's not what today is about.
+Olga Petrova: Right. Let's park that one, we know about it.
+Hannah Klein: Exactly. So today it's only the export. Elena, you've looked at this more than anyone. Where are we right now with a full month?
+Elena Popova: Honestly, not close. A full month takes much longer than ten minutes today. I don't want to give you an exact figure, because it moves around depending on the load and on how much activity there was in that month, and I'd rather not have a number floating around that someone then quotes back at us. But it's not a case of shaving off a bit here and there. We're talking about a different order of speed.
+Ivan Sokolov: Yeah, I've watched it run.
+Hannah Klein: Okay. That's roughly what I feared.
+Olga Petrova: Do we know where the time actually goes? Is it the query, or building the file, or something else?
+Elena Popova: Mostly the query, and then building the file on top of it. Right now the export reads the whole month in a single pass. One big query, one big result, and only when all of it is in does it start writing the file. So nothing comes out until everything is done, and the bigger the month, the worse it gets.
+Ivan Sokolov: And memory goes up the whole time, I assume.
+Elena Popova: It does. It doesn't fall over, but it's not pretty to watch.
+Hannah Klein: Sorry, can I ask a naive question? Is this something we could fix by just giving it more resources? Bigger machine, more power?
+Elena Popova: It would help a little, but not by enough. The problem is more the shape of the job than the hardware. One long query over a full month is going to be slow on almost anything.
+Olga Petrova: I agree. Throwing hardware at it would buy us a bit, and then we'd be back here.
+Hannah Klein: Okay. Good, that's useful to know, so I don't suggest it to anyone.
+Ivan Sokolov: Can I propose something? I've been thinking about this since Hannah forwarded the email.
+Olga Petrova: Please.
+Ivan Sokolov: So, instead of exporting the month in one go, we export it in parts. We split the month into smaller pieces, say by day, and each piece is its own small job. Each one runs a small query, writes its own part of the file, and at the end we put the parts together into one file for the user. The user still clicks once and gets one file, they don't see any of this, but on our side it's many small jobs instead of one giant one.
+Hannah Klein: Okay, I think I follow.
+Elena Popova: By day makes sense for the data, yes. That's how it's naturally split anyway.
+Ivan Sokolov: Right. And the nice thing is that the small jobs don't have to wait for each other. Several can run at the same time, so the total time is not the sum of all of them.
+Olga Petrova: And where do those jobs live? We're not bringing in anything new for this, I hope.
+Ivan Sokolov: No, no. We decided to keep the export jobs in Postgres, and I'd keep it that way. Each part is just another row in the same jobs table. Workers pick them up the same way they do now. Nothing new to deploy, nothing new to monitor.
+Olga Petrova: Good. That's important to me. I don't want to reopen the Postgres decision because of one customer request.
+Ivan Sokolov: Agreed. It's not needed for this at all.
+Elena Popova: I like it in general, but let me be the annoying one for a second.
+Ivan Sokolov: Go for it.
+Elena Popova: If we split by day and run the parts in parallel, they'll finish in random order. So putting the file together is not just gluing parts, we need to make sure the final file is in the right order and that nothing is missing or doubled. And if one part fails, we need to decide what happens to the whole export.
+Ivan Sokolov: Yes, true. I'd keep that simple for the prototype. Parts know their position, and the export is only marked done when every part is done. If one fails, the export stays unfinished and we can see exactly which part it was.
+Elena Popova: That works for me. As long as the user never gets a file with a hole in it.
+Hannah Klein: That's actually the thing I'd worry about most from Acme's side. A fast file that's wrong would be much worse than a slow file that's right.
+Olga Petrova: Completely. Correctness first, then speed.
+Ivan Sokolov: Absolutely, agreed.
+Olga Petrova: One more thing I want to understand, though. If we run a lot of these small parts at the same time, are we going to hurt everything else that's running on that database? Exports aren't the only thing Harbor does, and I really don't want one big export to slow down everybody else's reports.
+Ivan Sokolov: Fair point. We wouldn't let them all run at once. There'd be a limit on how many parts of one export run in parallel, so the load is spread out instead of one big spike. And we can tune that limit once Elena has measurements.
+Elena Popova: And honestly, many small queries are often easier on the database than one huge one that holds everything for a long time.
+Olga Petrova: Good. Keep it configurable.
+Hannah Klein: And Ivan, do we know it'll actually get us under ten minutes? Or is that a hope?
+Ivan Sokolov: Right now it's a hope, honestly. A reasonable hope. The logic says that many small queries in parallel should be a lot faster than one big one, but I'd rather measure it than promise anything. That's what the prototype is for.
+Elena Popova: I can help there. If I set up a proper full month of test data, we can measure the current export and the new one on exactly the same data. Then we have a real comparison instead of feelings.
+Olga Petrova: Yes, I want that. Same data, both versions, side by side.
+Hannah Klein: That would also make it much easier for me to explain things later. If I can say we measured it like this, on this data, it's a completely different conversation.
+Olga Petrova: Okay. I think we have enough to plan. Let me go through the sprint, and tell me if anything doesn't fit with what you already have.
+Ivan Sokolov: Sure.
+Olga Petrova: Ivan, you take the chunked export prototype. Split by day, parts as jobs in the existing Postgres table, assembly at the end, and a clear status when a part fails. Keep it minimal, it doesn't need to be pretty, it needs to show whether the approach works.
+Ivan Sokolov: Got it. Minimal and honest.
+Olga Petrova: Elena, two things for you. First, the full month of test data, so we have a fixed baseline. Second, measuring: the current export on that data, and then Ivan's version as soon as there's something to run. And keep an eye on the assembly logic with him, since you raised it.
+Elena Popova: Okay. I'll start with the test data, that's the part everything else depends on.
+Olga Petrova: Exactly, that should come first.
+Ivan Sokolov: Elena, can you ping me when the data is there? I'll probably have the first version running against something smaller before that.
+Elena Popova: Sure, I'll let you know.
+Olga Petrova: Hannah, from you I'd like the requirement written down properly, as something we can test against. Under ten minutes, full month of data, from click to file. So that when we measure, we're all measuring the same thing.
+Hannah Klein: Yes, I can do that today. I'll put it in the Harbor doc and link the email so we have the source.
+Olga Petrova: Great. And I'll review the design with Ivan once there's a first version, mainly to check we're not painting ourselves into a corner.
+Ivan Sokolov: Please do. I'd rather hear it early.
+Hannah Klein: And how long do you think until we can see something?
+Olga Petrova: I'd say two weeks for a prototype. Ivan, Elena, does that sound realistic to you?
+Ivan Sokolov: Two weeks for something that runs and that we can measure, yes. Not production-ready, but real.
+Elena Popova: Two weeks is fine for me, as long as I start on the data right away.
+Olga Petrova: Okay. So we show the prototype in two weeks, with Elena's measurements next to it.
+Hannah Klein: Perfect. That's exactly what I needed from this meeting.
+Ivan Sokolov: Shall I put a session in the calendar for that?
+Olga Petrova: Yes, please, two weeks from today, same time slot works for me.
+Hannah Klein: For me too.
+Elena Popova: Fine.
+Olga Petrova: Anything else? Anything blocking anyone?
+Ivan Sokolov: Nothing from me. Coffee, maybe.
+Elena Popova: Nothing from my side either. I'll start on the data this afternoon.
+Hannah Klein: Then I think we're done, and with time to spare, which never happens. Thanks, everyone, this was really helpful.
+Olga Petrova: Thanks, Hannah. Thanks, all.
+Ivan Sokolov: See you. I'm off to find a working coffee machine.
+Elena Popova: Good luck with that. Bye.
+Meeting ended after 00:45:41

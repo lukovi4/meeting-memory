@@ -1,0 +1,28 @@
+{
+  "uuid": "jR3yKlC+i+Abhvrgm7smWg==",
+  "id": 87587717507,
+  "host_email": "felix.wagner@lumen.example",
+  "topic": "Contractor onboarding: Nils Graf",
+  "start_time": "2026-06-17T08:00:00Z",
+  "duration": 41,
+  "timezone": "Europe/Berlin",
+  "transcript_language": "English",
+  "participants": [
+    {
+      "Name (Original Name)": "Felix Wagner",
+      "User Email": "felix.wagner@lumen.example",
+      "Join Time": "06/17/2026 10:00:02 AM",
+      "Leave Time": "06/17/2026 10:40:34 AM",
+      "Duration (Minutes)": "41",
+      "Guest": "No"
+    },
+    {
+      "Name (Original Name)": "Nils Graf",
+      "User Email": "nils.graf@graf-it.example",
+      "Join Time": "06/17/2026 10:00:27 AM",
+      "Leave Time": "06/17/2026 10:40:30 AM",
+      "Duration (Minutes)": "41",
+      "Guest": "Yes"
+    }
+  ]
+}

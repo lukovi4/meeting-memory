@@ -1,0 +1,47 @@
+{
+  "driveFileId": "1omM5OIS0aOUV3LckuxH9XQAOuxqWvSa6",
+  "documentTitle": "Acme pricing review - 2026/03/12 15:00 CET - Transcript",
+  "meetingCode": "ipr-gwso-uuy",
+  "organizer": {
+    "displayName": "Anna Smith",
+    "email": "anna.smith@lumen.example"
+  },
+  "title": "Acme pricing review",
+  "startTime": "2026-03-12T14:00:00Z",
+  "endTime": "2026-03-12T14:31:29Z",
+  "languageCode": "en-US",
+  "attendees": [
+    {
+      "First name": "Anna",
+      "Last name": "Smith",
+      "Email": "anna.smith@lumen.example",
+      "Duration": "31 min",
+      "Time joined": "3:00 PM",
+      "Time exited": "3:31 PM"
+    },
+    {
+      "First name": "Ben",
+      "Last name": "Carter",
+      "Email": "ben.carter@lumen.example",
+      "Duration": "31 min",
+      "Time joined": "3:00 PM",
+      "Time exited": "3:31 PM"
+    },
+    {
+      "First name": "Tom",
+      "Last name": "Reed",
+      "Email": "tom.reed@acme.example",
+      "Duration": "30 min",
+      "Time joined": "3:00 PM",
+      "Time exited": "3:31 PM"
+    },
+    {
+      "First name": "Laura",
+      "Last name": "Chen",
+      "Email": "laura.chen@acme.example",
+      "Duration": "31 min",
+      "Time joined": "3:00 PM",
+      "Time exited": "3:31 PM"
+    }
+  ]
+}

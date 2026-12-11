@@ -1,0 +1,91 @@
+Entrevista: Engineering Team Lead - 2025/06/11 16:00 CEST - Transcript
+Attendees
+Maria Lopez, Olga Petrova, Inés Duarte
+Transcript
+This editable transcript was computer generated and might contain errors.
+Maria Lopez: Hola, Inés, buenas tardes. ¿Me oyes bien?
+Inés Duarte: Hola, María. Sí, te oigo perfectamente. ¿Tú a mí?
+Maria Lopez: Yo a ti también, perfecto. Olga está entrando ahora mismo, me acaba de escribir que el enlace le estaba dando guerra.
+Inés Duarte: Vale, sin problema, la esperamos.
+Maria Lopez: ¿Qué tal por Madrid? Me han dicho que estos días está haciendo un calor tremendo.
+Inés Duarte: Ni me lo recuerdes. Tengo el ventilador puesto a tope, así que si se oye un zumbido de fondo, ya sabéis lo que es.
+Maria Lopez: No se oye nada, tranquila.
+Inés Duarte: Menos mal.
+Olga Petrova: Hola, buenas tardes. Perdón por el retraso, el enlace no me funcionaba a la primera.
+Maria Lopez: Nada, Olga, justo a tiempo. Estábamos hablando del calor que hace en Madrid.
+Olga Petrova: Hola, Inés. Encantada.
+Inés Duarte: Igualmente, Olga, encantada.
+Maria Lopez: Bueno, pues empezamos. Inés, te presento a Olga. Olga es Engineering Lead en Lumen, y la he invitado porque nadie mejor que ella para hablarte de cómo trabajan nuestros equipos de ingeniería y para hacerte las preguntas más de fondo sobre liderazgo. Yo, como ya sabes, soy María, de selección, y hoy mi papel es más bien de moderadora: que la conversación fluya, que tengas espacio para preguntar lo que quieras y, al final, contarte cómo seguimos.
+Olga Petrova: Gracias, María. Inés, antes de nada, perdona si a veces busco alguna palabra. El español no es mi lengua materna, pero me apetecía mucho tener esta conversación en español.
+Inés Duarte: Pues lo hablas muy bien, de verdad.
+Olga Petrova: Gracias, eres muy amable.
+Maria Lopez: Inés, para arrancar, nos gustaría que nos contaras cómo es tu equipo actual: qué hacéis, cómo os organizáis y cuál es tu papel en el día a día.
+Inés Duarte: Claro. Ahora mismo estoy en una empresa en Madrid, en el área de producto, y llevo un equipo de backend. Es un equipo bastante mezclado: hay gente muy senior, que lleva mucho tiempo y conoce el sistema mejor que nadie, y gente que entró hace poco y todavía está cogiendo ritmo. Eso para mí es lo más bonito y a la vez lo más complicado, porque cada persona necesita algo distinto de mí.
+Olga Petrova: ¿Y tú sigues programando o ya no?
+Inés Duarte: Algo sigo, sí, pero cada vez menos. Sobre todo hago revisiones de código y me meto en el diseño de las partes más delicadas. Lo que ya no hago es coger tareas del camino crítico, porque si me bloqueo yo, se bloquea todo el equipo.
+Olga Petrova: Tiene sentido.
+Maria Lopez: Y de tu equipo, ¿qué es lo que más te gusta?
+Inés Duarte: Que se ayudan sin que nadie se lo pida. Si alguien se atasca, casi siempre hay otra persona que lo ve antes que yo y se ofrece. Eso no se puede imponer, se va construyendo poco a poco.
+Maria Lopez: Qué bien. ¿Y cómo os organizáis? ¿Planificáis por ciclos, o cómo lo hacéis?
+Inés Duarte: Trabajamos en ciclos cortos. Al principio de cada ciclo nos sentamos con producto, vemos qué es lo más importante y lo repartimos, intentando que nadie se quede siempre con lo mismo. Luego tenemos una reunión breve cada mañana, que intento que sea breve de verdad, y al final del ciclo hacemos una retro. Y aparte tengo reuniones individuales con cada persona, que para mí son lo más importante de todo, porque ahí sale lo que en grupo no se dice.
+Olga Petrova: ¿Y qué suele salir en esas reuniones individuales?
+Inés Duarte: De todo. A veces cosas técnicas, a veces que alguien está cansado, o que no se siente escuchado en las discusiones de diseño. Muchas veces son cosas pequeñas que, si no las hablas a tiempo, crecen.
+Olga Petrova: Y cuando entra alguien nuevo, ¿cómo lo incorporáis?
+Inés Duarte: Le asigno a alguien del equipo como referencia, alguien a quien pueda preguntar sin sentir que molesta. Las primeras tareas son pequeñas pero reales, nada de tareas de mentira, para que vea pronto algo suyo en producción. Y yo hablo bastante con esa persona al principio, más de lo normal, hasta que veo que ya se mueve sola.
+Olga Petrova: Vale.
+Maria Lopez: Oye, y cuéntanos un poco cómo llegaste a liderar el equipo. ¿Fue algo que buscabas o surgió?
+Inés Duarte: Un poco las dos cosas. Yo empecé como desarrolladora y me di cuenta de que me gustaba más ayudar a otros a desbloquearse que cerrar mis propias tareas. Empecé a hacer de mentora con la gente nueva, luego a coordinar algún proyecto, y en algún momento mi responsable de entonces me propuso dar el paso. Al principio me costó bastante soltar el código, la verdad, pero ahora no me imagino haciendo otra cosa.
+Olga Petrova: Lo de soltar el código le pasa a todo el mundo.
+Inés Duarte: Sí, ¿verdad? Es casi un duelo.
+Maria Lopez: Y si no es indiscreción, ¿qué te hace mirar fuera ahora? ¿Qué estás buscando?
+Inés Duarte: No es que esté mal donde estoy, al contrario, he aprendido muchísimo. Pero llevo tiempo con el mismo sistema y los mismos retos, y me apetece un sitio nuevo donde seguir creciendo como líder, con un producto que use mucha gente y con problemas que todavía no conozco. Cuando vi la oferta de Lumen, pensé que podía encajar con eso.
+Olga Petrova: Entendido, gracias por contarlo.
+Maria Lopez: Perdonad, se me ha congelado la imagen un momento. ¿Me seguís oyendo?
+Olga Petrova: Sí, te oímos, María.
+Maria Lopez: Vale, genial. Olga, ¿quieres seguir tú?
+Olga Petrova: Sí, gracias. Inés, quería preguntarte por los conflictos. En cualquier equipo los hay, eso es normal, y a mí me interesa menos si hay conflictos y más cómo los gestionas tú. Por ejemplo, cuando dos personas del equipo no están de acuerdo y la cosa empieza a ponerse personal, ¿qué haces? Y ponlo en contexto, por favor: cuéntame con cuánta gente trabajas directamente, porque no es lo mismo un equipo grande que uno pequeño.
+Inés Duarte: Vale. Dirijo un equipo de seis personas en Madrid. Es un equipo pequeño, y en un equipo pequeño un conflicto se nota enseguida, no hay dónde esconderlo. Lo primero que hago es no dejarlo pasar: si veo que en una discusión el tono cambia, hablo con cada persona por separado, ese mismo día o al siguiente, antes de que se enquiste. Y en esa primera conversación escucho mucho y opino poco.
+Olga Petrova: ¿Y después?
+Inés Duarte: Después, si hace falta, los junto. Pero intento que la conversación vaya sobre el problema y no sobre las personas. Casi siempre, cuando rascas un poco, el conflicto no es personal: es que cada uno tiene una idea distinta de qué es lo importante, uno prioriza la velocidad y otro la calidad, por ejemplo. Cuando eso se pone encima de la mesa, la discusión cambia mucho, porque ya no es tú contra mí, sino dos maneras de ver lo mismo.
+Olga Petrova: ¿Y si aun así no se ponen de acuerdo?
+Inés Duarte: Entonces decido yo, o quien tenga que decidir, y lo dejo por escrito con los motivos. Prefiero una decisión clara que alguien no comparte del todo a una discusión eterna que agota a todo el equipo.
+Olga Petrova: ¿Y la persona que no estaba de acuerdo?
+Inés Duarte: Hablo con ella después, a solas. Le explico por qué se decidió así y le dejo claro que su opinión contaba, aunque esta vez no haya salido adelante. Eso es importante, porque si no, la próxima vez ya no opina.
+Olga Petrova: Entiendo. ¿Y alguna vez el conflicto ha sido contigo? Me refiero a alguien del equipo que no estaba de acuerdo con una decisión tuya.
+Inés Duarte: Sí, claro, y más de una vez. Ahí lo que intento es no ponerme a la defensiva, que es lo que me sale de forma natural, para qué te voy a engañar. Le pido que me explique su punto de vista con calma, y a veces resulta que tiene razón, cambio de opinión y lo digo delante del equipo. Creo que ver a la responsable reconocer que se ha equivocado le quita mucha tensión a todo.
+Olga Petrova: Eso no es tan fácil de hacer.
+Inés Duarte: No, no lo es. Cuesta.
+Olga Petrova: Lo sé por experiencia.
+Maria Lopez: ¿Y con otros equipos? Porque no todos los conflictos son de puertas para dentro.
+Inés Duarte: Totalmente. Con producto, por ejemplo, el roce típico es el de siempre: ellos quieren más cosas y antes, y nosotros vemos el coste técnico. Ahí mi papel es hacer de traductora, explicar en su idioma qué implica cada decisión y qué riesgo asumimos. Si lo explicas bien, normalmente se llega a un acuerdo razonable. Lo que no permito nunca es que mi equipo se entere por terceros de una fecha que se ha comprometido sin contar con ellos.
+Olga Petrova: Esa imagen de traductora la entiendo muy bien.
+Inés Duarte: Es que al final es eso, sí.
+Olga Petrova: Una pregunta más concreta. ¿Cómo te das cuenta de que hay un conflicto si nadie te lo dice? Porque mucha gente no lo dice.
+Inés Duarte: Por los silencios, sobre todo. Cuando alguien que normalmente participa deja de opinar en las reuniones, o cuando las revisiones de código entre dos personas se vuelven secas, muy cortas, eso me dice más que cualquier queja. También en las reuniones individuales: si pregunto qué tal con un compañero y me contestan con un bien seco, sin más, a veces merece la pena tirar un poco del hilo.
+Olga Petrova: ¿Y cómo das un feedback difícil? Cuando tienes que decirle a alguien algo que no quiere oír.
+Inés Duarte: Pronto y en privado. Intento hablar de hechos concretos, de algo que pasó, no de cómo es la persona. Y siempre acabo preguntando cómo lo ve ella, porque muchas veces hay un contexto que yo no tenía.
+Olga Petrova: Vale, gracias.
+Inés Duarte: Perdonad, ¿se oye mucho el ventilador? Lo acabo de subir.
+Olga Petrova: Yo no lo oigo.
+Maria Lopez: Un poquito, pero no molesta, no te preocupes.
+Inés Duarte: Vale, lo bajo un poco por si acaso.
+Maria Lopez: Gracias. Inés, ¿tienes tú alguna pregunta para Olga? Es el momento.
+Inés Duarte: Sí, tengo una. Olga, ¿qué esperas tú de una persona en este puesto? No en la descripción formal, sino en el día a día, qué es lo que de verdad te importa.
+Olga Petrova: Buena pregunta. Para mí, lo más importante es que el equipo confíe en su responsable y que su responsable confíe en el equipo. Lo técnico importa, claro, pero una buena team lead no es la persona que más sabe, sino la que consigue que el equipo funcione cuando ella no está en la sala. Y también que sea honesta conmigo cuando algo va mal, que no me entere tarde.
+Inés Duarte: Eso de que el equipo funcione cuando no estás en la sala lo comparto mucho, creo que es la mejor prueba de que lo estás haciendo bien.
+Olga Petrova: Sí, para mí también.
+Maria Lopez: ¿Alguna pregunta más, Inés?
+Inés Duarte: Tenía alguna sobre el producto, pero creo que tiene más sentido hacerlas cuando conozca un poco mejor la plataforma, así que me las guardo.
+Maria Lopez: Perfecto, como tú veas. Olga, ¿tú tienes algo más?
+Olga Petrova: No, por mi parte está todo, he podido preguntar lo que quería.
+Maria Lopez: Pues entonces te cuento cómo seguimos. Después de esta llamada, Olga y yo lo comentamos con calma entre nosotras. Sea cual sea el resultado, te escribo yo personalmente para contártelo, así que no te vas a quedar sin respuesta. Y si pasamos a una siguiente fase, te explico con tiempo en qué consiste y con quién sería, para que puedas prepararla tranquila y nada te pille por sorpresa.
+Inés Duarte: Genial, muchas gracias. ¿Tenéis una idea aproximada de cuándo sabré algo?
+Maria Lopez: Prefiero no darte una fecha que luego no pueda cumplir. Lo que sí te puedo decir es que en cuanto lo hablemos te escribo, y si mientras tanto te surge cualquier duda, me escribes a mí directamente.
+Inés Duarte: Perfecto, me parece muy bien.
+Olga Petrova: Inés, muchas gracias por tu tiempo y por la conversación. Y por la paciencia con mi español.
+Inés Duarte: ¡Qué va! Si ni se nota. Gracias a vosotras, ha sido un placer, de verdad.
+Maria Lopez: Igualmente. Y que sobrevivas al calor.
+Inés Duarte: Haré lo que pueda. ¡Hasta luego!
+Olga Petrova: Hasta luego, Inés.
+Maria Lopez: Chao, hasta pronto.
+Meeting ended after 00:45:35

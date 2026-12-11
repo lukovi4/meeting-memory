@@ -1,0 +1,342 @@
+[
+  {
+    "id": "E01",
+    "external_id": "HR-1001",
+    "email": "helen.ford@lumen.example",
+    "alt_emails": [],
+    "full_name": "Helen Ford",
+    "groups": [
+      "Executive"
+    ],
+    "job_title": "CEO",
+    "left_on": null,
+    "note": "С доски (L1). Защищённый человек."
+  },
+  {
+    "id": "E02",
+    "external_id": "HR-1002",
+    "email": "victor.hale@lumen.example",
+    "alt_emails": [],
+    "full_name": "Victor Hale",
+    "groups": [
+      "Finance",
+      "Executive"
+    ],
+    "job_title": "CFO",
+    "left_on": null,
+    "note": "С доски (L1). Защищённый человек, который числится в обычном отделе Finance. На доске в столбце «Отдел» стоит Executive, здесь отдел Finance, а Executive вторая группа (design.md, разделы 3.2 и 10)."
+  },
+  {
+    "id": "E03",
+    "external_id": "HR-1003",
+    "email": "anna.smith@lumen.example",
+    "alt_emails": [],
+    "full_name": "Anna Smith",
+    "groups": [
+      "Sales"
+    ],
+    "job_title": "Account Executive",
+    "left_on": null,
+    "note": "С доски. Ответственная за Acme."
+  },
+  {
+    "id": "E04",
+    "external_id": "HR-1004",
+    "email": "ben.carter@lumen.example",
+    "alt_emails": [],
+    "full_name": "Ben Carter",
+    "groups": [
+      "Sales",
+      "Engineering"
+    ],
+    "job_title": "Sales Engineer",
+    "left_on": null,
+    "note": "С доски. Инженер продаж в двух рабочих группах."
+  },
+  {
+    "id": "E05",
+    "external_id": "HR-1005",
+    "email": "olga.petrova@lumen.example",
+    "alt_emails": [],
+    "full_name": "Olga Petrova",
+    "groups": [
+      "Engineering"
+    ],
+    "job_title": "Engineering Lead",
+    "left_on": null,
+    "note": "С доски."
+  },
+  {
+    "id": "E06",
+    "external_id": "HR-1006",
+    "email": "ivan.sokolov@lumen.example",
+    "alt_emails": [
+      "i.sokolov@lumen.example"
+    ],
+    "full_name": "Ivan Sokolov",
+    "groups": [
+      "Engineering"
+    ],
+    "job_title": "Backend Engineer",
+    "left_on": null,
+    "note": "С доски. Второй адрес почты, с которого иногда заходит на встречи."
+  },
+  {
+    "id": "E07",
+    "external_id": "HR-1007",
+    "email": "david.kim@lumen.example",
+    "alt_emails": [],
+    "full_name": "David Kim",
+    "groups": [
+      "Engineering"
+    ],
+    "job_title": "Engineering Manager",
+    "left_on": null,
+    "note": "С доски. Нанимающий менеджер бэкенда."
+  },
+  {
+    "id": "E08",
+    "external_id": "HR-1008",
+    "email": "maria.lopez@lumen.example",
+    "alt_emails": [],
+    "full_name": "Maria Lopez",
+    "groups": [
+      "People"
+    ],
+    "job_title": "Recruiter",
+    "left_on": null,
+    "note": "С доски. Рекрутер."
+  },
+  {
+    "id": "E09",
+    "external_id": "HR-1009",
+    "email": "richard.moss@lumen.example",
+    "alt_emails": [],
+    "full_name": "Richard Moss",
+    "groups": [
+      "Executive"
+    ],
+    "job_title": "COO",
+    "left_on": "2025-09-30",
+    "note": "Ушёл. Был в защищённой группе: группы сохранены на день ухода."
+  },
+  {
+    "id": "E10",
+    "external_id": "HR-1010",
+    "email": "leo.brandt@lumen.example",
+    "alt_emails": [],
+    "full_name": "Leo Brandt",
+    "groups": [
+      "Sales"
+    ],
+    "job_title": "Account Executive",
+    "left_on": "2025-06-30",
+    "note": "Ушёл. Был ответственным за Initech."
+  },
+  {
+    "id": "E11",
+    "external_id": "HR-1011",
+    "email": "paul.meyer@lumen.example",
+    "alt_emails": [],
+    "full_name": "Paul Meyer",
+    "groups": [
+      "Sales"
+    ],
+    "job_title": "Head of Sales",
+    "left_on": null
+  },
+  {
+    "id": "E12",
+    "external_id": "HR-1012",
+    "email": "julia.weber@lumen.example",
+    "alt_emails": [],
+    "full_name": "Julia Weber",
+    "groups": [
+      "Sales"
+    ],
+    "job_title": "Account Executive",
+    "left_on": null,
+    "note": "Ответственная за Globex, Tidemark Clinics и Larkspur Studio."
+  },
+  {
+    "id": "E13",
+    "external_id": "HR-1013",
+    "email": "marco.rossi@lumen.example",
+    "alt_emails": [],
+    "full_name": "Marco Rossi",
+    "groups": [
+      "Sales"
+    ],
+    "job_title": "Account Executive",
+    "left_on": null,
+    "note": "Новый продавец: вошёл в группу Sales 1 сентября 2026 года. Истории групп в списке нет, это пометка для тестового вопроса «новый продавец видит старые встречи»."
+  },
+  {
+    "id": "E14",
+    "external_id": "HR-1014",
+    "email": "nora.schmidt@lumen.example",
+    "alt_emails": [],
+    "full_name": "Nora Schmidt",
+    "groups": [
+      "Engineering"
+    ],
+    "job_title": "Frontend Engineer",
+    "left_on": null
+  },
+  {
+    "id": "E15",
+    "external_id": "HR-1015",
+    "email": "felix.wagner@lumen.example",
+    "alt_emails": [],
+    "full_name": "Felix Wagner",
+    "groups": [
+      "Engineering"
+    ],
+    "job_title": "DevOps Engineer",
+    "left_on": null
+  },
+  {
+    "id": "E16",
+    "external_id": "HR-1016",
+    "email": "priya.raman@lumen.example",
+    "alt_emails": [],
+    "full_name": "Priya Raman",
+    "groups": [
+      "Engineering"
+    ],
+    "job_title": "QA Engineer",
+    "left_on": null
+  },
+  {
+    "id": "E17",
+    "external_id": "HR-1017",
+    "email": "lukas.braun@lumen.example",
+    "alt_emails": [],
+    "full_name": "Lukas Braun",
+    "groups": [
+      "Engineering"
+    ],
+    "job_title": "Backend Engineer",
+    "left_on": null
+  },
+  {
+    "id": "E18",
+    "external_id": "HR-1018",
+    "email": "elena.popova@lumen.example",
+    "alt_emails": [],
+    "full_name": "Elena Popova",
+    "groups": [
+      "Engineering"
+    ],
+    "job_title": "Data Engineer",
+    "left_on": null
+  },
+  {
+    "id": "E19",
+    "external_id": "HR-1019",
+    "email": "sergei.volkov@lumen.example",
+    "alt_emails": [],
+    "full_name": "Sergei Volkov",
+    "groups": [
+      "Engineering"
+    ],
+    "job_title": "Backend Engineer",
+    "left_on": null
+  },
+  {
+    "id": "E20",
+    "external_id": "HR-1020",
+    "email": "hannah.klein@lumen.example",
+    "alt_emails": [],
+    "full_name": "Hannah Klein",
+    "groups": [
+      "Product"
+    ],
+    "job_title": "Product Manager",
+    "left_on": null
+  },
+  {
+    "id": "E21",
+    "external_id": "HR-1021",
+    "email": "omar.haddad@lumen.example",
+    "alt_emails": [],
+    "full_name": "Omar Haddad",
+    "groups": [
+      "Product"
+    ],
+    "job_title": "Product Designer",
+    "left_on": null
+  },
+  {
+    "id": "E22",
+    "external_id": "HR-1022",
+    "email": "grace.liu@lumen.example",
+    "alt_emails": [],
+    "full_name": "Grace Liu",
+    "groups": [
+      "People"
+    ],
+    "job_title": "HR Business Partner",
+    "left_on": null
+  },
+  {
+    "id": "E23",
+    "external_id": "HR-1023",
+    "email": "tim.fischer@lumen.example",
+    "alt_emails": [],
+    "full_name": "Tim Fischer",
+    "groups": [
+      "People"
+    ],
+    "job_title": "Recruiter",
+    "left_on": null
+  },
+  {
+    "id": "E24",
+    "external_id": "HR-1024",
+    "email": "sara.costa@lumen.example",
+    "alt_emails": [],
+    "full_name": "Sara Costa",
+    "groups": [
+      "Customer Success"
+    ],
+    "job_title": "Customer Success Manager",
+    "left_on": null
+  },
+  {
+    "id": "E25",
+    "external_id": "HR-1025",
+    "email": "jonas.berg@lumen.example",
+    "alt_emails": [],
+    "full_name": "Jonas Berg",
+    "groups": [
+      "Customer Success"
+    ],
+    "job_title": "Support Lead",
+    "left_on": null
+  },
+  {
+    "id": "E26",
+    "external_id": "HR-1026",
+    "email": "mia.hoffmann@lumen.example",
+    "alt_emails": [],
+    "full_name": "Mia Hoffmann",
+    "groups": [
+      "Finance"
+    ],
+    "job_title": "Accountant",
+    "left_on": null
+  },
+  {
+    "id": "E27",
+    "external_id": "HR-1027",
+    "email": "chris.doyle@lumen.example",
+    "alt_emails": [],
+    "full_name": "Chris Doyle",
+    "groups": [
+      "Marketing"
+    ],
+    "job_title": "Marketing Manager",
+    "left_on": null
+  }
+]

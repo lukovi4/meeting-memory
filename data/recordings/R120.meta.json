@@ -1,0 +1,36 @@
+{
+  "uuid": "GmO8QNxG8V3sZAHLthVyog==",
+  "id": 82516131610,
+  "host_email": "david.kim@lumen.example",
+  "topic": "Interview: Senior Backend Engineer — system design",
+  "start_time": "2026-10-27T09:00:00Z",
+  "duration": 60,
+  "timezone": "Europe/Berlin",
+  "transcript_language": "English",
+  "participants": [
+    {
+      "Name (Original Name)": "David Kim",
+      "User Email": "david.kim@lumen.example",
+      "Join Time": "10/27/2026 10:00:04 AM",
+      "Leave Time": "10/27/2026 10:59:45 AM",
+      "Duration (Minutes)": "60",
+      "Guest": "No"
+    },
+    {
+      "Name (Original Name)": "Lukas Braun",
+      "User Email": "lukas.braun@lumen.example",
+      "Join Time": "10/27/2026 10:00:52 AM",
+      "Leave Time": "10/27/2026 10:59:57 AM",
+      "Duration (Minutes)": "60",
+      "Guest": "No"
+    },
+    {
+      "Name (Original Name)": "Daniel Novak",
+      "User Email": "daniel.novak@mail.example",
+      "Join Time": "10/27/2026 10:00:41 AM",
+      "Leave Time": "10/27/2026 11:00:01 AM",
+      "Duration (Minutes)": "60",
+      "Guest": "Yes"
+    }
+  ]
+}

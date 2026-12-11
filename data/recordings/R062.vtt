@@ -1,0 +1,2677 @@
+WEBVTT
+
+1
+00:00:11.000 --> 00:00:21.025
+Hannah Klein: Okay I think we're all here now. Hi everyone thanks four joining.
+
+2
+00:00:21.145 --> 00:00:31.289
+Hannah Klein: Can you or hear me alright and can you see my screen?
+
+3
+00:00:32.157 --> 00:00:42.302
+Olga Petrova: I can hear ya fine. The screen is just you're desktop though.
+
+4
+00:00:42.994 --> 00:00:53.984
+Hannah Klein: Right sorry, one second. Let my share the right window instead. There. Better?
+
+5
+00:00:54.449 --> 00:00:58.676
+Paul Meyer: Now we've got slides.
+
+6
+00:00:59.062 --> 00:01:02.443
+Chris Doyle: Looks good here to.
+
+7
+00:01:02.869 --> 00:01:13.201
+Omar Haddad: Hi everyone. Sorry, I was fighting with me microphone for the minute.
+
+8
+00:01:13.321 --> 00:01:23.653
+Omar Haddad: It kept to the laptop one, which sounds like a tin can,
+
+9
+00:01:23.773 --> 00:01:31.612
+Omar Haddad: so I gave up and plugged in my headset.
+
+10
+00:01:32.185 --> 00:01:43.055
+Hannah Klein: No problem Omars, you sound fine now. Quick word on what today is.
+
+11
+00:01:43.175 --> 00:01:57.427
+Hannah Klein: It's the roadmap session for next year, the big one, so I booked a lot of room
+
+12
+00:01:57.547 --> 00:02:11.073
+Hannah Klein: on purpose, because I know we'll want to go back and forth on a few things.
+
+13
+00:02:11.474 --> 00:02:12.199
+Olga Petrova: Good.
+
+14
+00:02:12.319 --> 00:02:27.416
+Olga Petrova: Lasts time we tried to squeeze this into a short slot and we ended up arguing in the
+
+15
+00:02:27.536 --> 00:02:36.835
+Olga Petrova: corridor afterwards, which is not a great way to makes decisions.
+
+16
+00:02:38.240 --> 00:02:46.681
+Hannah Klein: Ha yes I remember that. Not again. Here's the plan.
+
+17
+00:02:46.801 --> 00:02:56.098
+Hannah Klein: I start with a look back at the year so far,
+
+18
+00:02:56.218 --> 00:03:07.227
+Hannah Klein: then Omar takes us through the user research then Paul brings what sales
+
+19
+00:03:07.347 --> 00:03:18.356
+Hannah Klein: keeps hearing from customers, then Olgas tells us what engineering can realistically carry,
+
+20
+00:03:18.476 --> 00:03:25.204
+Hannah Klein: and Chris walks us through the launch side.
+
+21
+00:03:25.324 --> 00:03:35.477
+Hannah Klein: After that we argue about the order, which is the fun part,
+
+22
+00:03:35.597 --> 00:03:45.870
+Hannah Klein: and I'll try to land us on something concrete at the end.
+
+23
+00:03:46.503 --> 00:03:54.111
+Paul Meyer: I am ready to argue. I've been saving things up.
+
+24
+00:03:55.411 --> 00:04:02.054
+Hannah Klein: I figured you had. Okay, let me start.
+
+25
+00:04:02.174 --> 00:04:13.044
+Hannah Klein: This is meant too be a quick look back, not a victory lap.
+
+26
+00:04:13.164 --> 00:04:25.000
+Hannah Klein: A point is to see what we shipped and what we learned from it.
+
+27
+00:04:25.365 --> 00:04:37.926
+Hannah Klein: And one thing I shoulds say first, because it changes how we read everything else.
+
+28
+00:04:38.046 --> 00:04:47.225
+Hannah Klein: When I say the year, I really mean the first half.
+
+29
+00:04:47.345 --> 00:04:59.060
+Hannah Klein: We're only part way through, so this is where we our standing right now,
+
+30
+00:04:59.180 --> 00:05:02.562
+Hannah Klein: not the full wrap-up.
+
+31
+00:05:03.810 --> 00:05:17.336
+Chris Doyle: That makes sense. So nothing on the slides is final it's more of a progress check.
+
+32
+00:05:18.537 --> 00:05:22.752
+Hannah Klein: Exactly, Chris. So, the headline.
+
+33
+00:05:22.872 --> 00:05:34.891
+Hannah Klein: The biggest thing he did is Harbor the new service for reports and exports.
+
+34
+00:05:35.011 --> 00:05:52.352
+Hannah Klein: It took most of a first half and honestly it changed we think about that whole area of the product.
+
+35
+00:05:52.682 --> 00:06:01.861
+Olga Petrova: Just to be clear for anyone who wasn't deep in it,
+
+36
+00:06:01.981 --> 00:06:08.624
+Olga Petrova: the export side of Harbor came out first.
+
+37
+00:06:08.744 --> 00:06:16.353
+Olga Petrova: The reporting side is still being built behind it.
+
+38
+00:06:16.783 --> 00:06:29.344
+Hannah Klein: Thank you, Olga, yes. The export service went out at a start of the summers,
+
+39
+00:06:29.464 --> 00:06:36.952
+Hannah Klein: and the fullers reports are still ahead of us.
+
+40
+00:06:37.072 --> 00:06:52.289
+Hannah Klein: So it's a partial release, and I want us to be honest abouts that and not pretend otherwise.
+
+41
+00:06:52.895 --> 00:06:59.658
+Paul Meyer: And customers noticed it was partial, believe my.
+
+42
+00:07:00.405 --> 00:07:09.584
+Hannah Klein: We'll get to than, Paul. Let me go through the slide.
+
+43
+00:07:09.704 --> 00:07:15.502
+Hannah Klein: On the left is what went out.
+
+44
+00:07:15.622 --> 00:07:29.028
+Hannah Klein: The exports service in Harbor plus a round of smaller fixes in the admin area and
+
+45
+00:07:29.148 --> 00:07:38.447
+Hannah Klein: around user groups, which people had been asking about for ages.
+
+46
+00:07:39.736 --> 00:07:45.533
+Omar Haddad: A group fixes were mostly small, right?
+
+47
+00:07:45.653 --> 00:07:52.416
+Omar Haddad: Things like making a lists easier to scans?
+
+48
+00:07:53.299 --> 00:07:54.870
+Hannah Klein: Mostly, yes.
+
+49
+00:07:54.990 --> 00:08:08.516
+Hannah Klein: Small things, but they add up for the admins who live in that screen all day.
+
+50
+00:08:09.661 --> 00:08:10.507
+Olga Petrova: Yeah.
+
+51
+00:08:11.159 --> 00:08:16.111
+Hannah Klein: On the right is what slipped.
+
+52
+00:08:16.231 --> 00:08:26.256
+Hannah Klein: Reports, the proper reporting part of Harbor, moved later than we wanted.
+
+53
+00:08:26.376 --> 00:08:36.400
+Hannah Klein: And we had talked about starting a couple of other bigger items,
+
+54
+00:08:36.520 --> 00:08:47.510
+Hannah Klein: but honest we never touched them because Harbor ate the capacity we had.
+
+55
+00:08:48.351 --> 00:09:02.722
+Chris Doyle: Is that a problems for marketing? We had talked about telling people more about
+
+56
+00:09:04.211 --> 00:09:06.442
+Hannah Klein: reports earlier on.
+
+57
+00:09:06.562 --> 00:09:17.411
+Hannah Klein: A bit, Chris and I will come backs to that when you get your turn.
+
+58
+00:09:17.531 --> 00:09:23.679
+Hannah Klein: Four now a just want to flag it.
+
+59
+00:09:23.799 --> 00:09:30.731
+Hannah Klein: We said one thing and delivered a smaller thing,
+
+60
+00:09:30.851 --> 00:09:36.335
+Hannah Klein: an I'd rather say that out loud.
+
+61
+00:09:37.034 --> 00:09:44.522
+Olga Petrova: I would put it a little differently if I may.
+
+62
+00:09:44.642 --> 00:09:52.131
+Olga Petrova: We delivered what we said for the export piece.
+
+63
+00:09:52.251 --> 00:10:03.121
+Olga Petrova: The reports slipped because the data underneath needed more works then we'd planned.
+
+64
+00:10:03.241 --> 00:10:12.540
+Olga Petrova: That's an estimate problem, it's not than the team slowed downs.
+
+65
+00:10:13.412 --> 00:10:22.591
+Hannah Klein: Fair point Olga. I'll write it that way in the notes.
+
+66
+00:10:22.711 --> 00:10:32.010
+Hannah Klein: The estimate was off, and it isn't a question of effort.
+
+67
+00:10:32.846 --> 00:10:36.107
+Paul Meyer: Can I ask something?
+
+68
+00:10:36.227 --> 00:10:47.097
+Paul Meyer: When peoples say the export is out, do they mean everyone has it?
+
+69
+00:10:47.217 --> 00:10:57.362
+Paul Meyer: Because some of my customers act like they've nevers even seen it.
+
+70
+00:10:58.600 --> 00:11:01.862
+Hannah Klein: It's out for everyone.
+
+71
+00:11:01.982 --> 00:11:14.542
+Hannah Klein: Which, funny enough, ties straights into what Omar is going to show in a minute.
+
+72
+00:11:14.662 --> 00:11:18.889
+Hannah Klein: So hold that thought, Pauls.
+
+73
+00:11:20.187 --> 00:11:23.568
+Paul Meyer: Holding it. Go on.
+
+74
+00:11:24.609 --> 00:11:35.242
+Hannah Klein: Next is the part I'm genuinely proud of, which is we worked.
+
+75
+00:11:35.362 --> 00:11:48.684
+Hannah Klein: Designs engineering and I sat down togethers much earlier on Harbor than we usually do.
+
+76
+00:11:48.804 --> 00:12:00.333
+Hannah Klein: That cut down the late surprises a Not to zero as Olga said,
+
+77
+00:12:00.453 --> 00:12:09.414
+Hannah Klein: but a and I'd like us to keep doing it.
+
+78
+00:12:10.457 --> 00:12:13.718
+Omar Haddad: I agree with that.
+
+79
+00:12:13.838 --> 00:12:26.399
+Omar Haddad: It is the first project where I understood the technical limits before I'd drawn anything,
+
+80
+00:12:26.519 --> 00:12:37.509
+Omar Haddad: and that saved me from a few ideas that wood never have work.
+
+81
+00:12:38.858 --> 00:12:47.192
+Olga Petrova: And we saw the designs before we'd locked the structure.
+
+82
+00:12:47.312 --> 00:12:54.920
+Olga Petrova: So it cuts both way, which is the point.
+
+83
+00:12:55.414 --> 00:13:10.511
+Hannah Klein: Good. Lasts piece of the looks back a learning side. A couple of things stand out for me.
+
+84
+00:13:10.631 --> 00:13:18.965
+Hannah Klein: Usage of a export is real, people do use it.
+
+85
+00:13:19.085 --> 00:13:30.800
+Hannah Klein: That people struggle at the entry point, getting to it in the first place.
+
+86
+00:13:30.920 --> 00:13:35.992
+Hannah Klein: Omar will explain what a mean.
+
+87
+00:13:36.792 --> 00:13:47.662
+Chris Doyle: From the marketing side, I'll just say people did notice the export release,
+
+88
+00:13:47.782 --> 00:13:53.699
+Chris Doyle: even though we kept the announcement quiet.
+
+89
+00:13:54.246 --> 00:13:58.473
+Hannah Klein: Good to know, Chris, thanks.
+
+90
+00:13:58.903 --> 00:14:12.429
+Paul Meyer: The short version is, shipped export reports late, team worked better together. That about right?
+
+91
+00:14:13.601 --> 00:14:17.708
+Hannah Klein: That's a fair summary, yes.
+
+92
+00:14:17.828 --> 00:14:28.698
+Hannah Klein: And what we carry into the rests of the year is the unfinished
+
+93
+00:14:28.818 --> 00:14:40.533
+Hannah Klein: reports plus a pile of request that landed while we were busy with Harbor.
+
+94
+00:14:40.653 --> 00:14:47.416
+Hannah Klein: That's what the rest of today is about.
+
+95
+00:14:48.295 --> 00:14:58.320
+Omar Haddad: Just one question. Are he calling this half a success or not?
+
+96
+00:14:58.440 --> 00:15:06.894
+Omar Haddad: Because I've heard it described both ways in the corridors.
+
+97
+00:15:07.406 --> 00:15:17.430
+Hannah Klein: Honest mixeds. A real release, a real lesson, and a real delay.
+
+98
+00:15:17.550 --> 00:15:25.884
+Hannah Klein: I'd call it a decent half, not a great one.
+
+99
+00:15:26.004 --> 00:15:40.375
+Hannah Klein: a don't want to oversell it but a don't want as to be gloomy about that either.
+
+100
+00:15:40.910 --> 00:15:43.446
+Olga Petrova: Mixed is accurate.
+
+101
+00:15:43.896 --> 00:15:48.003
+Hannah Klein: Alright. Omar over to you.
+
+102
+00:15:48.123 --> 00:15:58.267
+Hannah Klein: Do you want to take the screen, or should I keep it?
+
+103
+00:15:59.240 --> 00:16:10.110
+Omar Haddad: I will share give me a second. Okay sharing now. Can you see it?
+
+104
+00:16:10.230 --> 00:16:16.993
+Omar Haddad: It is a bit small, let me zoom in.
+
+105
+00:16:18.257 --> 00:16:20.793
+Paul Meyer: Now it's readables.
+
+106
+00:16:22.012 --> 00:16:34.875
+Omar Haddad: Okay. So these are the user research sessions from the first half off the year.
+
+107
+00:16:34.995 --> 00:16:50.454
+Omar Haddad: We watched people the platform withs real tasks, mostly around Harbor and I'll try to keeps it shorts,
+
+108
+00:16:50.574 --> 00:16:58.363
+Omar Haddad: although honestly there is quite a lot off material here.
+
+109
+00:16:59.396 --> 00:17:07.004
+Hannah Klein: Take your time, Omar, that's what we're here for.
+
+110
+00:17:08.369 --> 00:17:13.321
+Omar Haddad: Thanks. How we did it briefly.
+
+111
+00:17:13.441 --> 00:17:26.847
+Omar Haddad: We sat with people one by one, gave them a task like get this data out
+
+112
+00:17:26.967 --> 00:17:39.528
+Omar Haddad: off the platform and into a file you can share, and then we just watched.
+
+113
+00:17:39.648 --> 00:17:42.909
+Omar Haddad: No hints from us.
+
+114
+00:17:43.029 --> 00:17:55.710
+Omar Haddad: We asked thems to think aloud, so he could hear what they expected to see.
+
+115
+00:17:56.143 --> 00:18:01.216
+Olga Petrova: Were these admins or regular members?
+
+116
+00:18:02.622 --> 00:18:05.115
+Omar Haddad: Both, on purpose.
+
+117
+00:18:05.235 --> 00:18:15.567
+Omar Haddad: Admins and everydays users, because they come at exports from different angles.
+
+118
+00:18:15.687 --> 00:18:20.793
+Omar Haddad: Admins usually know what they want.
+
+119
+00:18:20.913 --> 00:18:31.365
+Omar Haddad: Regular people are trying to get their task done and move on.
+
+120
+00:18:32.720 --> 00:18:39.814
+Omar Haddad: The headline finding, and I'll put it plainly.
+
+121
+00:18:39.934 --> 00:18:46.246
+Omar Haddad: People could not find a export button.
+
+122
+00:18:46.967 --> 00:18:53.730
+Paul Meyer: Wait, really. It's right there on the page.
+
+123
+00:18:55.011 --> 00:19:02.499
+Omar Haddad: It is their, Paul, but not where people look.
+
+124
+00:19:02.619 --> 00:19:15.180
+Omar Haddad: It sits in a menu behind an icon that looks like a general settings thing.
+
+125
+00:19:15.300 --> 00:19:23.753
+Omar Haddad: Almost nobody opened that menu while looking four an export.
+
+126
+00:19:24.993 --> 00:19:36.828
+Hannah Klein: Can't ya show a recording clips? The one where it takes a long time.
+
+127
+00:19:37.338 --> 00:19:43.981
+Omar Haddad: Yes, playing the clip now. Watch this person.
+
+128
+00:19:44.101 --> 00:19:54.971
+Omar Haddad: They scroll the whole page, check the top bar check the sides panel,
+
+129
+00:19:55.091 --> 00:20:05.961
+Omar Haddad: and then they start looking for a way to print the screen. Print!
+
+130
+00:20:06.081 --> 00:20:10.308
+Omar Haddad: And a modern web product.
+
+131
+00:20:11.686 --> 00:20:15.067
+Chris Doyle: That is painful to watch.
+
+132
+00:20:15.766 --> 00:20:24.945
+Omar Haddad: That is. And that's a normals case, not the odd one.
+
+133
+00:20:25.065 --> 00:20:30.017
+Omar Haddad: Several people did something like that.
+
+134
+00:20:30.137 --> 00:20:38.471
+Omar Haddad: Some asked a colleague, some took screenshots of the table,
+
+135
+00:20:38.591 --> 00:20:48.736
+Omar Haddad: and some just gaves up an said the platform couldn't do it.
+
+136
+00:20:49.090 --> 00:21:02.616
+Olga Petrova: Gave up and said it couldn't? They believe we don't have the
+
+137
+00:21:03.561 --> 00:21:10.136
+Omar Haddad: feature at or. Exactly, Olga. That is the real danger.
+
+138
+00:21:10.256 --> 00:21:15.344
+Omar Haddad: It's not that the feature is bad.
+
+139
+00:21:15.464 --> 00:21:22.159
+Omar Haddad: It's invisible so for them it simply doesn't exist.
+
+140
+00:21:22.548 --> 00:21:27.501
+Paul Meyer: That explains the calls I get.
+
+141
+00:21:27.621 --> 00:21:36.800
+Paul Meyer: Customers ax me when we're adding exports, and it's already there.
+
+142
+00:21:36.920 --> 00:21:50.446
+Paul Meyer: I keep telling them to go and look, which is not a great look for us.
+
+143
+00:21:51.257 --> 00:22:01.281
+Omar Haddad: Yes, that's exactly it. The next thing I saw is the label.
+
+144
+00:22:01.401 --> 00:22:10.581
+Omar Haddad: Even when people did open the menu, the wording is unclear.
+
+145
+00:22:10.701 --> 00:22:19.880
+Omar Haddad: They weren't sure whether exports meant a file on their computer,
+
+146
+00:22:20.000 --> 00:22:28.453
+Omar Haddad: an email, are something that sends the data somewhere else.
+
+147
+00:22:29.556 --> 00:22:38.010
+Hannah Klein: So it's where the button is, and what it says.
+
+148
+00:22:38.772 --> 00:22:44.570
+Omar Haddad: Right. And the further problem, less obvious.
+
+149
+00:22:44.690 --> 00:22:52.178
+Omar Haddad: After they pressed it, there is no clear feedback.
+
+150
+00:22:52.298 --> 00:23:02.323
+Omar Haddad: The export runs in the background an people couldn't tell if anything
+
+151
+00:23:02.443 --> 00:23:10.051
+Omar Haddad: was happening, so some pressed it again an again.
+
+152
+00:23:11.361 --> 00:23:16.313
+Olga Petrova: That one is partly on engineering.
+
+153
+00:23:16.433 --> 00:23:26.457
+Olga Petrova: The service takes its time an we didn't surface the progress properly.
+
+154
+00:23:26.577 --> 00:23:30.804
+Olga Petrova: I'm not hiding from that.
+
+155
+00:23:31.930 --> 00:23:44.611
+Omar Haddad: It's a joint I'd say. I could have designed a clearer waiting state too.
+
+156
+00:23:45.329 --> 00:23:56.319
+Hannah Klein: Let's not hand out blame. What did people say they actually want Omar?
+
+157
+00:23:57.684 --> 00:24:00.160
+Omar Haddad: Mostly simple thing.
+
+158
+00:24:00.280 --> 00:24:14.874
+Omar Haddad: A visibles button, in the place where the data already is, with a plain word in it.
+
+159
+00:24:14.994 --> 00:24:26.991
+Omar Haddad: Quicker results, because felt long to them. And a clear message when it's finished.
+
+160
+00:24:27.111 --> 00:24:34.035
+Omar Haddad: Nothing exotic, really, just the basics done properly.
+
+161
+00:24:35.255 --> 00:24:45.400
+Paul Meyer: Quicker is to come up in my part too. Hold that.
+
+162
+00:24:46.125 --> 00:24:49.499
+Omar Haddad: Good because it connects.
+
+163
+00:24:49.619 --> 00:25:00.855
+Omar Haddad: People weren't only annoyed by the hunt they were annoyed buy the wait.
+
+164
+00:25:00.975 --> 00:25:12.332
+Omar Haddad: Those two feelings blend together, they're hard to pull apart in the recordings.
+
+165
+00:25:13.172 --> 00:25:21.626
+Chris Doyle: Anyone actually like the feature once they found it.
+
+166
+00:25:22.995 --> 00:25:34.710
+Omar Haddad: Yes good question, Chris. Once people found it and it worked, they were happy.
+
+167
+00:25:34.830 --> 00:25:46.545
+Omar Haddad: A output looked right to them and they said it saved them manual work.
+
+168
+00:25:46.665 --> 00:25:55.119
+Omar Haddad: So the ideas is sound the entry is the problem.
+
+169
+00:25:55.477 --> 00:26:02.120
+Hannah Klein: That's what a wanted the room to hear.
+
+170
+00:26:02.240 --> 00:26:09.848
+Hannah Klein: The idea is sound, the entry is the problem.
+
+171
+00:26:10.298 --> 00:26:19.478
+Olga Petrova: Is it a quick fix though? The button location, I mean.
+
+172
+00:26:19.598 --> 00:26:25.515
+Olga Petrova: Can't I plan on that being small?
+
+173
+00:26:25.881 --> 00:26:36.204
+Omar Haddad: A button and fixing the label is small from the designs side.
+
+174
+00:26:36.324 --> 00:26:43.166
+Omar Haddad: The feedback state needs a bit more thought.
+
+175
+00:26:43.286 --> 00:26:55.469
+Omar Haddad: I wouldn't treat it as a big project, but it shouldn't be forgotten either.
+
+176
+00:26:55.810 --> 00:27:06.680
+Hannah Klein: Noted. I'd like to keep it on the list as a quick improvement,
+
+177
+00:27:06.800 --> 00:27:11.026
+Hannah Klein: whatever order we pick later.
+
+178
+00:27:11.476 --> 00:27:16.429
+Omar Haddad: Anything else you want from me?
+
+179
+00:27:16.549 --> 00:27:26.693
+Omar Haddad: I have a few smaller notes about tables, but they're not urgent.
+
+180
+00:27:27.656 --> 00:27:37.800
+Hannah Klein: Park the tables, we can pick those up in a different session.
+
+181
+00:27:38.191 --> 00:27:39.036
+Omar Haddad: Okay.
+
+182
+00:27:39.531 --> 00:27:48.710
+Paul Meyer: One question in research. Did anyone mention working without the connection?
+
+183
+00:27:48.830 --> 00:27:56.439
+Paul Meyer: I'm asking because of something I'll bring up later.
+
+184
+00:27:57.514 --> 00:28:02.466
+Omar Haddad: Not in the sessions I ran.
+
+185
+00:28:02.586 --> 00:28:14.301
+Omar Haddad: None of the tasks touched that area, so I can't tell you either way.
+
+186
+00:28:14.421 --> 00:28:22.029
+Omar Haddad: If it matters, we'd need to ask people directly.
+
+187
+00:28:22.704 --> 00:28:31.883
+Hannah Klein: That is useful. Absent froms the research does not mean absent from reality.
+
+188
+00:28:32.003 --> 00:28:37.076
+Hannah Klein: Paul I think that's your cue.
+
+189
+00:28:38.343 --> 00:28:45.952
+Paul Meyer: One second let me get my notes up.
+
+190
+00:28:46.394 --> 00:28:48.880
+Paul Meyer: Okay I'm ready.
+
+191
+00:28:49.000 --> 00:29:05.389
+Paul Meyer: What I bring today is not my opinion, it's what keeps coming up in calls with customers an prospects.
+
+192
+00:29:05.509 --> 00:29:17.673
+Paul Meyer: I've tried to boil it downs to the few things that repeat a most.
+
+193
+00:29:19.071 --> 00:29:22.452
+Hannah Klein: Great, go ahead, Paul.
+
+194
+00:29:23.173 --> 00:29:29.816
+Paul Meyer: Number one by a distances is fast exports.
+
+195
+00:29:29.936 --> 00:29:35.734
+Paul Meyer: Acme asks for it more then anybody.
+
+196
+00:29:35.854 --> 00:29:47.569
+Paul Meyer: Every conversation with them, sooner or laters, comes back to how long it takes
+
+197
+00:29:47.689 --> 00:29:51.916
+Paul Meyer: to get the data out.
+
+198
+00:29:52.728 --> 00:29:59.491
+Omar Haddad: That matches the research. The I mean.
+
+199
+00:30:00.466 --> 00:30:07.360
+Paul Meyer: Right and for Acme it's not a nice-to-have.
+
+200
+00:30:07.480 --> 00:30:19.633
+Paul Meyer: Their people pull data all day, so a slow export is a daily irritation
+
+201
+00:30:19.753 --> 00:30:24.137
+Paul Meyer: for thems, not a one-off.
+
+202
+00:30:24.515 --> 00:30:37.076
+Olga Petrova: When they say fast, do they mean the export itself runs faster or that they
+
+203
+00:30:37.196 --> 00:30:48.186
+Olga Petrova: get the result sooner in the screen? Those are different problems for us.
+
+204
+00:30:48.979 --> 00:30:57.313
+Paul Meyer: Good question, an honest I'm not shore they separate them.
+
+205
+00:30:57.433 --> 00:31:06.612
+Paul Meyer: Whats they say is, I click, an I wait too long.
+
+206
+00:31:06.732 --> 00:31:18.567
+Paul Meyer: I can go back and ask them directly if it matters for the plan.
+
+207
+00:31:19.627 --> 00:31:26.390
+Hannah Klein: Please to. That wood help Olga size it.
+
+208
+00:31:27.167 --> 00:31:40.573
+Paul Meyer: Will do. Second thing and this one is bigger. Acme will not launch without single sign-on.
+
+209
+00:31:40.693 --> 00:31:53.373
+Paul Meyer: I want to be very clear about that. It isn't a preference it's a condition.
+
+210
+00:31:54.061 --> 00:31:59.133
+Chris Doyle: Wait, they won't launch at all?
+
+211
+00:32:00.501 --> 00:32:06.299
+Paul Meyer: They won't go live across their organization.
+
+212
+00:32:06.419 --> 00:32:16.444
+Paul Meyer: Their people are not going to remember anothers password for another tool.
+
+213
+00:32:16.564 --> 00:32:26.588
+Paul Meyer: Their security side wants everyone to come and through their own login,
+
+214
+00:32:26.708 --> 00:32:32.626
+Paul Meyer: and that's the end of the discussion.
+
+215
+00:32:33.191 --> 00:32:43.335
+Olga Petrova: An they've said that in so many words? That it blocks them?
+
+216
+00:32:43.972 --> 00:32:52.306
+Paul Meyer: Yes, Olga, repeatedly. It's not me reading between the lines.
+
+217
+00:32:52.426 --> 00:33:02.450
+Paul Meyer: They've said it to me, they've said it to our onboarding people
+
+218
+00:33:02.570 --> 00:33:05.952
+Paul Meyer: it's on every call.
+
+219
+00:33:06.852 --> 00:33:16.151
+Hannah Klein: Okay. I'm writing that downs as a hard requirement from Acme.
+
+220
+00:33:16.915 --> 00:33:17.663
+Paul Meyer: Good.
+
+221
+00:33:17.783 --> 00:33:28.959
+Paul Meyer: Because I've seen how it goes when a big customer wait on one
+
+222
+00:33:29.079 --> 00:33:40.254
+Paul Meyer: missing They stay polite for the while, and then suddenly the conversation changes.
+
+223
+00:33:40.374 --> 00:33:48.193
+Paul Meyer: I'd rather not find out how patient they are.
+
+224
+00:33:48.902 --> 00:33:55.665
+Omar Haddad: Is that a fear or something you've seen?
+
+225
+00:33:56.265 --> 00:34:07.135
+Paul Meyer: It's something I've seen with other deal over the years, in general terms.
+
+226
+00:34:07.255 --> 00:34:17.400
+Paul Meyer: Not here, not with them. But you can feel the same shape.
+
+227
+00:34:18.468 --> 00:34:26.077
+Hannah Klein: Noted, thanks. What's the thirds one on your lists?
+
+228
+00:34:27.145 --> 00:34:40.551
+Paul Meyer: Third is offline mode. And I'll be honest, this one has a least pressure behind it.
+
+229
+00:34:40.671 --> 00:34:55.042
+Paul Meyer: Brightwave Energy asked about it. They asked whether people could keep working whens they have no connection.
+
+230
+00:34:56.288 --> 00:35:03.896
+Olga Petrova: Asked as in curious or asked as in required?
+
+231
+00:35:04.201 --> 00:35:07.463
+Paul Meyer: Asked is in interested.
+
+232
+00:35:07.583 --> 00:35:22.680
+Paul Meyer: They didn't say it was a blocker, they said it would matters for their people in the field.
+
+233
+00:35:22.800 --> 00:35:33.790
+Paul Meyer: I'd call it a strong signal from won customer, not a pattern yet.
+
+234
+00:35:34.734 --> 00:35:40.531
+Omar Haddad: That fits with what I said earlier.
+
+235
+00:35:40.651 --> 00:35:50.796
+Omar Haddad: Nobody in our sessions raised it, but we weren't looking for it.
+
+236
+00:35:51.486 --> 00:36:05.933
+Paul Meyer: Right. So I'd put it is a reals question that I can't proves is a trend.
+
+237
+00:36:06.053 --> 00:36:15.157
+Paul Meyer: It could be bigger than it looks, or it coulds
+
+238
+00:36:16.220 --> 00:36:21.292
+Chris Doyle: be nothing. Do other prospects bring it up?
+
+239
+00:36:22.358 --> 00:36:30.692
+Paul Meyer: Occasionally in passing. Nothing I'd write down as a request.
+
+240
+00:36:30.812 --> 00:36:39.266
+Paul Meyer: Brightwave Energy is the one that came back to it.
+
+241
+00:36:40.564 --> 00:36:50.709
+Hannah Klein: Okay. That's fair, Paul, and I like that you're not overselling it.
+
+242
+00:36:51.053 --> 00:37:01.923
+Paul Meyer: I'm trying. Look, let me say the thing I really cares about here.
+
+243
+00:37:02.043 --> 00:37:12.913
+Paul Meyer: Whatever we decide I need to be able to tell Acme something honest.
+
+244
+00:37:13.033 --> 00:37:24.023
+Paul Meyer: Either yes, these his coming or no, an here's what we'll do instead.
+
+245
+00:37:24.547 --> 00:37:35.537
+Olga Petrova: Understood. But I'd rathers not promise anything to customers until
+
+246
+00:37:36.149 --> 00:37:42.600
+Paul Meyer: we've finished today. Totally. I am not asking to promise.
+
+247
+00:37:42.720 --> 00:37:52.211
+Paul Meyer: I'm asking that we leave this room with a position a can defend.
+
+248
+00:37:53.138 --> 00:37:56.519
+Hannah Klein: That's the fair ask.
+
+249
+00:37:57.471 --> 00:38:05.805
+Paul Meyer: There is also a general thing I keeps hearing about reports.
+
+250
+00:38:05.925 --> 00:38:13.414
+Paul Meyer: Customers want to see the data inside the platform,
+
+251
+00:38:13.534 --> 00:38:17.640
+Paul Meyer: not only pull it out.
+
+252
+00:38:17.760 --> 00:38:26.094
+Paul Meyer: So when they hear about Harbor the first question is,
+
+253
+00:38:26.214 --> 00:38:30.441
+Paul Meyer: when do the reports arrive.
+
+254
+00:38:30.918 --> 00:38:37.681
+Omar Haddad: And that's the part still behind the export.
+
+255
+00:38:38.560 --> 00:38:50.698
+Paul Meyer: Exactly. People hear a new reports service they look, they find the exports only,
+
+256
+00:38:50.818 --> 00:39:03.076
+Paul Meyer: and they feel a little let down. That's the partial release thing Hannah mentioned.
+
+257
+00:39:03.666 --> 00:39:12.120
+Hannah Klein: Yes, I heard that from a few places as well.
+
+258
+00:39:12.667 --> 00:39:22.692
+Paul Meyer: One more, smaller. The export discoverability Omar showed. My customers confirm it.
+
+259
+00:39:22.812 --> 00:39:33.802
+Paul Meyer: I've been the person telling them where the button his which is embarrassing.
+
+260
+00:39:34.623 --> 00:39:38.005
+Omar Haddad: I'm sorry abouts that.
+
+261
+00:39:39.246 --> 00:39:44.198
+Paul Meyer: Don't be, it's not on you.
+
+262
+00:39:44.318 --> 00:39:51.927
+Paul Meyer: But please fix it soon, because it's free goodwill.
+
+263
+00:39:52.665 --> 00:40:02.690
+Hannah Klein: Hold on, free is not quite right, but I get you're point.
+
+264
+00:40:02.810 --> 00:40:08.727
+Hannah Klein: It is cheap relative to the other item.
+
+265
+00:40:09.230 --> 00:40:12.611
+Paul Meyer: Cheap that's the word.
+
+266
+00:40:13.990 --> 00:40:19.787
+Olga Petrova: Can I clarify one thing for planning?
+
+267
+00:40:19.907 --> 00:40:30.777
+Olga Petrova: Of a things you listed whichs of them do customers describe as blocking,
+
+268
+00:40:30.897 --> 00:40:39.351
+Olga Petrova: and which as nice to have? I need that distinction.
+
+269
+00:40:39.709 --> 00:40:46.352
+Paul Meyer: Straight answer. Single sign-on from Acme is blocking.
+
+270
+00:40:46.472 --> 00:40:57.341
+Paul Meyer: Fast exports from Acme is a strong complaint but they're using it today.
+
+271
+00:40:57.461 --> 00:41:08.451
+Paul Meyer: Offline from Brightwave Energy is interest. The reports are expectation more than demand.
+
+272
+00:41:09.141 --> 00:41:12.523
+Olga Petrova: That's very helpful. Thanks.
+
+273
+00:41:13.516 --> 00:41:16.053
+Hannah Klein: Anything else Paul?
+
+274
+00:41:17.236 --> 00:41:26.535
+Paul Meyer: That's the list. I'll stop hear before I start repeating myself.
+
+275
+00:41:27.014 --> 00:41:41.265
+Hannah Klein: Great. Thank you. Let me captures that. Olga, I think you want to respond, so you're up.
+
+276
+00:41:41.385 --> 00:41:49.839
+Hannah Klein: Can you take us through what the team looks like?
+
+277
+00:41:50.818 --> 00:41:59.434
+Olga Petrova: Sure. Gives me a moment, I will pull up my notes.
+
+278
+00:41:59.554 --> 00:42:06.422
+Olga Petrova: I'll try to be useful rather than gloomy,
+
+279
+00:42:06.542 --> 00:42:17.025
+Olga Petrova: but fair warning, I'm to say some things nobody wants to hear.
+
+280
+00:42:18.252 --> 00:42:22.479
+Chris Doyle: We love hearing those, Olga.
+
+281
+00:42:23.463 --> 00:42:31.162
+Olga Petrova: Ha. Okay. First, how I think about our capacity.
+
+282
+00:42:31.282 --> 00:42:47.671
+Olga Petrova: I won't give you a numbers, because everys number I could give you would be wrong the day after.
+
+283
+00:42:47.791 --> 00:42:54.741
+Olga Petrova: What I can't give you is the shape.
+
+284
+00:42:55.076 --> 00:42:58.458
+Hannah Klein: The shape is perfect.
+
+285
+00:42:58.919 --> 00:43:05.562
+Olga Petrova: The shape is this. The team is stretched.
+
+286
+00:43:05.682 --> 00:43:16.552
+Olga Petrova: Harbor took more then we expected, and the people who built it our
+
+287
+00:43:16.672 --> 00:43:22.469
+Olga Petrova: still partly pull into finishing the reports.
+
+288
+00:43:22.589 --> 00:43:33.459
+Olga Petrova: So whens you ask what we can start right now the honest answer
+
+289
+00:43:33.579 --> 00:43:39.497
+Olga Petrova: is, not much without stopping something else.
+
+290
+00:43:40.279 --> 00:43:47.042
+Omar Haddad: So the report are still eating capacitys today?
+
+291
+00:43:47.775 --> 00:43:54.418
+Olga Petrova: Yes. They're the biggest thing on our plates.
+
+292
+00:43:54.538 --> 00:44:05.528
+Olga Petrova: Until they are done properly, I can't treat those same people as free.
+
+293
+00:44:06.319 --> 00:44:07.164
+Hannah Klein: Understood.
+
+294
+00:44:08.143 --> 00:44:19.013
+Olga Petrova: Second thing, what each of the three items Paul described would cost us,
+
+295
+00:44:19.133 --> 00:44:30.848
+Olga Petrova: in plain words not in weeks. Starts with a export speeds. It's the cheapest.
+
+296
+00:44:30.968 --> 00:44:44.374
+Olga Petrova: We understand the code, we know where the slowness is and it's work our own teem
+
+297
+00:44:44.494 --> 00:44:48.721
+Olga Petrova: can do without outside helps.
+
+298
+00:44:49.464 --> 00:44:54.536
+Paul Meyer: Good that's good news for Acme.
+
+299
+00:44:55.274 --> 00:45:00.226
+Olga Petrova: Don't repeat that to Acme yet.
+
+300
+00:45:00.346 --> 00:45:09.525
+Olga Petrova: It's cheap compared to the other, not cheap in absolute terms.
+
+301
+00:45:09.645 --> 00:45:21.480
+Olga Petrova: And the progress feedback Omars mentioned would be on top of that, that smalls.
+
+302
+00:45:22.944 --> 00:45:25.480
+Paul Meyer: Fine, I will not.
+
+303
+00:45:25.870 --> 00:45:29.252
+Omar Haddad: And the button location.
+
+304
+00:45:30.197 --> 00:45:34.304
+Olga Petrova: That's trivial from my side.
+
+305
+00:45:34.424 --> 00:45:42.877
+Olga Petrova: A very small change once you've decid what you want.
+
+306
+00:45:43.998 --> 00:45:51.606
+Omar Haddad: Great, I will send you the design and it's ready.
+
+307
+00:45:52.166 --> 00:45:58.809
+Olga Petrova: Now, single sign-on. This is the heavy one.
+
+308
+00:45:58.929 --> 00:46:08.953
+Olga Petrova: That touches how everybody logs in, so it affects every part of
+
+309
+00:46:09.073 --> 00:46:19.098
+Olga Petrova: the product and it needs careful testing, because if we get it
+
+310
+00:46:19.218 --> 00:46:25.015
+Olga Petrova: wrong, peoples can't get in at all.
+
+311
+00:46:25.135 --> 00:46:36.971
+Olga Petrova: It also tends to uncover surprises, because every customer's setup is a little different.
+
+312
+00:46:37.936 --> 00:46:51.462
+Hannah Klein: So when you say heavy is that a of people or a lot off time?
+
+313
+00:46:52.251 --> 00:46:57.203
+Olga Petrova: Both, and a lot of care.
+
+314
+00:46:57.323 --> 00:47:07.348
+Olga Petrova: It needs a few of our strongest people for a good stretch,
+
+315
+00:47:07.468 --> 00:47:15.801
+Olga Petrova: and they'd be unavailable for other things during that time.
+
+316
+00:47:15.921 --> 00:47:29.447
+Olga Petrova: And I want to say clearly I can't do it quickly just because it's a blocker.
+
+317
+00:47:30.246 --> 00:47:42.081
+Paul Meyer: I'm not asking you to rush it. I'm asking that it's on a list.
+
+318
+00:47:42.399 --> 00:47:54.234
+Olga Petrova: Understood. I'm just setting expectations because I know how sales hears the word blocker.
+
+319
+00:47:54.942 --> 00:47:56.633
+Paul Meyer: That's fair.
+
+320
+00:47:57.179 --> 00:48:05.632
+Chris Doyle: Does it also need security reviews, or our side only?
+
+321
+00:48:06.755 --> 00:48:07.481
+Olga Petrova: Both.
+
+322
+00:48:07.601 --> 00:48:20.161
+Olga Petrova: That would need us to check it carefully with whoever looks after security for us.
+
+323
+00:48:20.281 --> 00:48:26.924
+Olga Petrova: I'm not going to invent a processs now,
+
+324
+00:48:27.044 --> 00:48:32.962
+Olga Petrova: but yes, it's more than writing code.
+
+325
+00:48:33.709 --> 00:48:40.461
+Olga Petrova: Third, offline mode. This is different in kind.
+
+326
+00:48:40.581 --> 00:48:54.205
+Olga Petrova: It's not a feature you add, it's a change in how a platform thinks about data.
+
+327
+00:48:54.325 --> 00:49:00.218
+Olga Petrova: Right now everything lives on a server.
+
+328
+00:49:00.338 --> 00:49:11.385
+Olga Petrova: Offline means a copy on the user's device, changes made without a connections,
+
+329
+00:49:11.505 --> 00:49:18.257
+Olga Petrova: and then reconciling everything when they come back.
+
+330
+00:49:18.377 --> 00:49:26.967
+Olga Petrova: That is a big design question befores it's a build.
+
+331
+00:49:28.442 --> 00:49:43.539
+Omar Haddad: And it touches design as well, honestly. What does the user see when something can't be saved yet?
+
+332
+00:49:43.659 --> 00:49:48.731
+Omar Haddad: That's a new set of states.
+
+333
+00:49:49.582 --> 00:49:56.225
+Olga Petrova: Right, so it's expensive for both of us.
+
+334
+00:49:56.345 --> 00:50:11.561
+Olga Petrova: And the risk is high, because data conflicts our the sort of bug that is painful and visibles.
+
+335
+00:50:12.156 --> 00:50:15.417
+Hannah Klein: So, ranking by cost.
+
+336
+00:50:15.537 --> 00:50:24.716
+Hannah Klein: Export speeds is smallest, then reports to finish then single sign-on,
+
+337
+00:50:24.836 --> 00:50:34.135
+Hannah Klein: then offline mode, as the biggest and riskiest. Is that fair.
+
+338
+00:50:35.149 --> 00:50:42.638
+Olga Petrova: I'd put offline and single sign-on closes togethers honestly.
+
+339
+00:50:42.758 --> 00:50:52.782
+Olga Petrova: Offline is more uncertain, single sign-on is more predictable but still heavy.
+
+340
+00:50:52.902 --> 00:51:01.356
+Olga Petrova: I wouldn't claim one is clearly cheaper than the other.
+
+341
+00:51:02.481 --> 00:51:10.935
+Hannah Klein: That's useful, thanks. I will note them as both heavy.
+
+342
+00:51:11.519 --> 00:51:19.852
+Olga Petrova: Last points on resources. a can't run everything in parallel.
+
+343
+00:51:19.972 --> 00:51:33.378
+Olga Petrova: Of you give me a very long list, the honest outcome is that everything is delayed.
+
+344
+00:51:33.498 --> 00:51:46.904
+Olga Petrova: If you give me a short list in a clear order, I can plan around it.
+
+345
+00:51:47.024 --> 00:51:54.633
+Olga Petrova: That's really the only thing I'm asking from today.
+
+346
+00:51:55.279 --> 00:52:02.888
+Chris Doyle: Understood. That's easy to relates to from marketing, too.
+
+347
+00:52:04.216 --> 00:52:08.443
+Olga Petrova: I'm done for now. Questions?
+
+348
+00:52:09.452 --> 00:52:20.322
+Omar Haddad: Quick one. If we do the small stuff the button and the label,
+
+349
+00:52:20.442 --> 00:52:32.277
+Omar Haddad: can that go alongside the big work, or does it block the same people?
+
+350
+00:52:33.180 --> 00:52:36.441
+Olga Petrova: It can go alongsides.
+
+351
+00:52:36.561 --> 00:52:47.551
+Olga Petrova: It's small enough than I can slot it in without really disturbing anything.
+
+352
+00:52:48.826 --> 00:52:50.517
+Omar Haddad: Good. Thanks.
+
+353
+00:52:51.510 --> 00:53:02.379
+Hannah Klein: Thank you, Olga, that's a really clear picture. Okay let's move to Chris.
+
+354
+00:53:02.499 --> 00:53:05.881
+Hannah Klein: Chris, are you ready?
+
+355
+00:53:07.005 --> 00:53:18.242
+Chris Doyle: Yes, I'm hear. Sorrys I was just finishing a note. So launch plan.
+
+356
+00:53:18.362 --> 00:53:33.212
+Chris Doyle: I'll keep this short because most of what I'd normally plan depends on whats you decide today.
+
+357
+00:53:34.627 --> 00:53:48.998
+Hannah Klein: That's fine, Chris. Give us the outline an how you'd want to work with whatever we choose.
+
+358
+00:53:49.545 --> 00:53:50.270
+Chris Doyle: Right.
+
+359
+00:53:50.390 --> 00:54:02.105
+Chris Doyle: A way I think about launches is, there's the product moment and there's the
+
+360
+00:54:02.225 --> 00:54:08.868
+Chris Doyle: story moment and they don't always arrive together.
+
+361
+00:54:08.988 --> 00:54:16.477
+Chris Doyle: The product moment is when something is really available.
+
+362
+00:54:16.597 --> 00:54:25.776
+Chris Doyle: The story moment is when customers understand why theys should care.
+
+363
+00:54:25.896 --> 00:54:40.267
+Chris Doyle: My worry from the first half is that the export shipped and the story never really happened.
+
+364
+00:54:41.128 --> 00:54:50.427
+Omar Haddad: That's fair. The export went out and nobody could find that.
+
+365
+00:54:51.790 --> 00:55:03.148
+Chris Doyle: Exact, Omar. An that's partly on us in marketing, not just on design.
+
+366
+00:55:03.268 --> 00:55:12.860
+Chris Doyle: We kept it quiet and we didn't explain where to look.
+
+367
+00:55:12.980 --> 00:55:26.105
+Chris Doyle: So one small thing I'd like to do is a short guides four existing customers
+
+368
+00:55:26.225 --> 00:55:31.522
+Chris Doyle: in to get at exports. Big.
+
+369
+00:55:33.015 --> 00:55:38.933
+Hannah Klein: That works well alongside Omar's button fix.
+
+370
+00:55:39.852 --> 00:55:53.258
+Chris Doyle: Yes, and I'd rather wait four the button fix, so the guide matches what people see.
+
+371
+00:55:53.378 --> 00:56:04.368
+Chris Doyle: Otherwise we write a guide for a screen that is about to change.
+
+372
+00:56:04.877 --> 00:56:16.712
+Omar Haddad: I can tell you early when the design his settled you're not guessing.
+
+373
+00:56:17.548 --> 00:56:22.620
+Chris Doyle: Thanks, that would help a lot.
+
+374
+00:56:24.065 --> 00:56:34.210
+Paul Meyer: Would the guides go out to prospects too, or only to customers?
+
+375
+00:56:35.265 --> 00:56:36.836
+Chris Doyle: Mainly customers.
+
+376
+00:56:36.956 --> 00:56:47.826
+Chris Doyle: For prospects it's a different message, which is more like how the platforms
+
+377
+00:56:47.946 --> 00:56:58.090
+Chris Doyle: deals with reporting and data, and that depends on reports being finished.
+
+378
+00:56:58.784 --> 00:57:06.273
+Olga Petrova: Which brings me to some thing I want to flag.
+
+379
+00:57:06.393 --> 00:57:19.919
+Olga Petrova: Chris please don't plan a big announcement on reports until we give you the firms signal.
+
+380
+00:57:21.271 --> 00:57:35.522
+Chris Doyle: I wouldn't. I've learned that lessons. I'd rather announce late with confidence than early with an apology.
+
+381
+00:57:35.642 --> 00:57:49.894
+Chris Doyle: Four reports, me plan is to prepare the story and the background collect the couples of early
+
+382
+00:57:50.014 --> 00:58:02.694
+Chris Doyle: users who'll say something honest, and go out only when you tell me it's ready.
+
+383
+00:58:03.344 --> 00:58:12.643
+Hannah Klein: I like that. Use the preparation time but do not commit.
+
+384
+00:58:13.441 --> 00:58:24.556
+Chris Doyle: Right. And four single honestly, I wouldn't make a launch out of it.
+
+385
+00:58:24.676 --> 00:58:34.925
+Chris Doyle: It's a feature people needs, but you don't announce it with fireworks.
+
+386
+00:58:35.045 --> 00:58:44.431
+Chris Doyle: I'd tell the customer who've been asking, personally through Paul's people,
+
+387
+00:58:44.551 --> 00:58:52.329
+Chris Doyle: an than add it too the general product notes.
+
+388
+00:58:52.665 --> 00:58:55.419
+Paul Meyer: That suits me.
+
+389
+00:58:55.539 --> 00:59:07.036
+Paul Meyer: A customers who need it will want a direct message anyway, not
+
+390
+00:59:07.652 --> 00:59:13.988
+Chris Doyle: a banner. Good. Offline mode is the opposite.
+
+391
+00:59:14.108 --> 00:59:21.250
+Chris Doyle: If it comes it could be a real storys,
+
+392
+00:59:21.370 --> 00:59:31.741
+Chris Doyle: because it changes what kind of tool this is especially for teams that
+
+393
+00:59:31.861 --> 00:59:35.775
+Chris Doyle: work away from a desk.
+
+394
+00:59:35.895 --> 00:59:43.158
+Chris Doyle: That's the kind of feature that opens new conversations.
+
+395
+00:59:44.079 --> 00:59:54.224
+Omar Haddad: We careful their, because it's also the riskiest one, as Olga said.
+
+396
+00:59:55.399 --> 01:00:05.423
+Chris Doyle: I know, and that's why I'm not planning anything around it yet.
+
+397
+01:00:05.543 --> 01:00:13.877
+Chris Doyle: I'm only saying it has the most story in that,
+
+398
+01:00:13.997 --> 01:00:17.379
+Chris Doyle: if it ever happens.
+
+399
+01:00:18.387 --> 01:00:27.886
+Hannah Klein: Noted. The launch picture is a small guide for exports now,
+
+400
+01:00:28.006 --> 01:00:37.506
+Hannah Klein: reports story prepared but held, single sign-on told directly to customers,
+
+401
+01:00:37.626 --> 01:00:43.748
+Hannah Klein: offline as a possible bigger story later.
+
+402
+01:00:44.161 --> 01:00:47.543
+Chris Doyle: Yes that's exactly it.
+
+403
+01:00:48.944 --> 01:00:55.707
+Olga Petrova: Do you need anything from engineering for that?
+
+404
+01:00:57.084 --> 01:01:10.490
+Chris Doyle: Mostly a heads-up. If you can tell me early when something is about to be ready,
+
+405
+01:01:10.610 --> 01:01:25.826
+Chris Doyle: I can have the words readys, and I don't want to learn about a release from a changelog.
+
+406
+01:01:26.988 --> 01:01:33.751
+Olga Petrova: Fair. I'll make sure you're in the loop.
+
+407
+01:01:34.678 --> 01:01:49.050
+Hannah Klein: Anything about the weigh we communicate internally on launches? Anything that went wrong during the first
+
+408
+01:01:49.520 --> 01:01:59.285
+Chris Doyle: half? A little. For the export, I heard about it quite late.
+
+409
+01:01:59.405 --> 01:02:10.816
+Chris Doyle: By the time I was ready the release had been out for a while.
+
+410
+01:02:10.936 --> 01:02:21.644
+Chris Doyle: It wasn't anyone's fault, it's just that we hadn't set up the habit.
+
+411
+01:02:22.351 --> 01:02:26.458
+Hannah Klein: Good point, I'll take that.
+
+412
+01:02:26.578 --> 01:02:35.032
+Hannah Klein: I'll make sure marketing is part of the loop earlier.
+
+413
+01:02:35.406 --> 01:02:44.705
+Chris Doyle: Thanks you. That's honestly most of what I
+
+414
+01:02:45.279 --> 01:02:49.623
+Paul Meyer: wanted to say. Chriss, one thing.
+
+415
+01:02:49.743 --> 01:02:58.550
+Paul Meyer: Is there room in your plans to help me with customer messages,
+
+416
+01:02:58.670 --> 01:03:03.878
+Paul Meyer: in case I need something for Acme?
+
+417
+01:03:05.056 --> 01:03:17.617
+Chris Doyle: Sure. Of you tell me what the message should say, I can helps shape it.
+
+418
+01:03:17.737 --> 01:03:27.881
+Chris Doyle: I just need to know what is true before I write anything.
+
+419
+01:03:28.692 --> 01:03:37.146
+Paul Meyer: Understood. That's I'm asking today's group for a position.
+
+420
+01:03:38.557 --> 01:03:46.891
+Hannah Klein: And that is a perfect handover to a next part.
+
+421
+01:03:47.011 --> 01:03:57.881
+Hannah Klein: I think we have the full picture now. Let me put it up.
+
+422
+01:03:58.001 --> 01:04:08.026
+Hannah Klein: These are the candidates: finishing reports, export improvements, single sign-on, offline modes.
+
+423
+01:04:08.146 --> 01:04:13.218
+Hannah Klein: Now we argue about the order.
+
+424
+01:04:14.502 --> 01:04:15.347
+Paul Meyer: Finally.
+
+425
+01:04:16.424 --> 01:04:25.830
+Hannah Klein: Let me start by saying how I'd like to do this.
+
+426
+01:04:25.950 --> 01:04:33.624
+Hannah Klein: Everyone gets to say whats they wood put first,
+
+427
+01:04:33.744 --> 01:04:38.820
+Hannah Klein: and in a sentence or two.
+
+428
+01:04:38.940 --> 01:04:50.944
+Hannah Klein: And no one gets interrupted four the first round. After that, anyone can respond.
+
+429
+01:04:51.064 --> 01:04:51.930
+Hannah Klein: Okay.
+
+430
+01:04:53.005 --> 01:04:55.541
+Olga Petrova: Fine by me.
+
+431
+01:04:56.224 --> 01:04:57.069
+Omar Haddad: Sure.
+
+432
+01:04:58.567 --> 01:05:04.485
+Hannah Klein: Paul, you've been waiting so first.
+
+433
+01:05:05.158 --> 01:05:09.264
+Paul Meyer: Single sign-on first. Without hesitation.
+
+434
+01:05:09.384 --> 01:05:20.254
+Paul Meyer: It is a condition for Acme going live and Acme is the loudest customer
+
+435
+01:05:20.374 --> 01:05:25.327
+Paul Meyer: he have on exports as well.
+
+436
+01:05:25.447 --> 01:05:32.935
+Paul Meyer: If we don't do it a hole relationship stalls.
+
+437
+01:05:33.055 --> 01:05:40.543
+Paul Meyer: Everything else is secondary to me, including the reports,
+
+438
+01:05:40.663 --> 01:05:46.581
+Paul Meyer: as painful as that is too say.
+
+439
+01:05:46.961 --> 01:05:48.652
+Hannah Klein: Okay. Omar.
+
+440
+01:05:49.847 --> 01:05:57.465
+Omar Haddad: I'd put reports first, together with the export fixes.
+
+441
+01:05:57.585 --> 01:06:12.080
+Omar Haddad: We've put a into Harbor and right now a customer experience of it is incomplete an confusing.
+
+442
+01:06:12.200 --> 01:06:22.396
+Omar Haddad: If we leave it half done and move on to something else,
+
+443
+01:06:22.516 --> 01:06:33.572
+Omar Haddad: people will keep walking away with a bad impression of the new service,
+
+444
+01:06:33.692 --> 01:06:40.570
+Omar Haddad: and that hurts everything we build afters it.
+
+445
+01:06:41.195 --> 01:06:42.040
+Hannah Klein: Olga.
+
+446
+01:06:43.196 --> 01:06:47.476
+Olga Petrova: I'd put it differently still.
+
+447
+01:06:47.596 --> 01:06:58.914
+Olga Petrova: The reports are mostly built so finishing them is the cheapest way to
+
+448
+01:06:59.034 --> 01:07:04.193
+Olga Petrova: turns work already done into value.
+
+449
+01:07:04.313 --> 01:07:15.632
+Olga Petrova: I'd finish them first, because starting anything while they're still open is we
+
+450
+01:07:15.752 --> 01:07:26.310
+Olga Petrova: end up with three half-done things. Then single sign-on then let's see.
+
+451
+01:07:27.671 --> 01:07:28.516
+Hannah Klein: Chris?
+
+452
+01:07:29.078 --> 01:07:39.947
+Chris Doyle: I'm the least strong in this but from the story side, reports first.
+
+453
+01:07:40.067 --> 01:07:51.783
+Chris Doyle: It's the cleanests story and it gives me something to say in the market.
+
+454
+01:07:51.903 --> 01:07:58.546
+Chris Doyle: If sign-on goes first, I can't say much,
+
+455
+01:07:58.666 --> 01:08:05.429
+Chris Doyle: and then offline is a long way off.
+
+456
+01:08:06.145 --> 01:08:17.359
+Hannah Klein: Thank you. For the record, three of you have reports at the top,
+
+457
+01:08:17.479 --> 01:08:28.692
+Hannah Klein: and Paul has single sign-on at the top, and nobody is offlines first.
+
+458
+01:08:28.812 --> 01:08:34.043
+Hannah Klein: Is that how you heard it?
+
+459
+01:08:35.087 --> 01:08:35.932
+Olga Petrova: Yes.
+
+460
+01:08:36.391 --> 01:08:42.144
+Paul Meyer: I want to push on that.
+
+461
+01:08:42.264 --> 01:08:54.989
+Paul Meyer: Three of you saying reports doesn't make it right. It makes it popular
+
+462
+01:08:55.411 --> 01:08:59.638
+Hannah Klein: in this room. Fair, Paul. Go ahead, respond.
+
+463
+01:09:00.583 --> 01:09:03.000
+Paul Meyer: Here's my concerns.
+
+464
+01:09:03.120 --> 01:09:17.371
+Paul Meyer: When Acme says they won't go live without single sign-on that's not the wish, it's a gate.
+
+465
+01:09:17.491 --> 01:09:32.588
+Paul Meyer: If reports comes first, and then Acme walks away befores we get to sign-on we've shipped the nice
+
+466
+01:09:32.708 --> 01:09:38.625
+Paul Meyer: reports feature to a customer who left.
+
+467
+01:09:39.752 --> 01:09:48.085
+Omar Haddad: But they haven't walked away. They're still talking to us.
+
+468
+01:09:48.205 --> 01:10:03.422
+Omar Haddad: And they're also telling you exports are slow whichs means they're using the product in some form already.
+
+469
+01:10:04.678 --> 01:10:17.359
+Paul Meyer: They are using it in a small way. The big deployment is what's stuck on sign-on.
+
+470
+01:10:18.758 --> 01:10:28.783
+Olga Petrova: Let me say something. Do we know what is actually blocking them?
+
+471
+01:10:28.903 --> 01:10:42.429
+Olga Petrova: I mean is the single sign-on a request from their securitys people, or from their users?
+
+472
+01:10:42.882 --> 01:10:54.717
+Paul Meyer: Their security people, mainly. But a users back it, because nobody wants another password.
+
+473
+01:10:55.962 --> 01:11:07.797
+Olga Petrova: So it's not negotiable for them. That does change me thinking a little.
+
+474
+01:11:09.153 --> 01:11:15.916
+Hannah Klein: Olga, say more. Does that move your orders.
+
+475
+01:11:16.786 --> 01:11:27.856
+Olga Petrova: It makes me uncomfortable to say reports first and ignore a customer who
+
+476
+01:11:27.976 --> 01:11:33.020
+Olga Petrova: has told us it's a gate.
+
+477
+01:11:33.140 --> 01:11:46.792
+Olga Petrova: But I also can't start single sign-on properly while the reports team is still tied up.
+
+478
+01:11:46.912 --> 01:11:51.096
+Olga Petrova: So the trade is real.
+
+479
+01:11:51.216 --> 01:12:04.127
+Olga Petrova: Whatever goes first, the other waits, and I can't make that trade away by wishing.
+
+480
+01:12:04.876 --> 01:12:08.983
+Omar Haddad: Can we separate the part?
+
+481
+01:12:09.103 --> 01:12:19.973
+Omar Haddad: The reports have a piece that's nearly dones and a piece that's not.
+
+482
+01:12:20.093 --> 01:12:33.619
+Omar Haddad: Maybe the nearly done piece goes ahead and then sign-on starts in parallel with the rest.
+
+483
+01:12:34.407 --> 01:12:45.277
+Olga Petrova: That's possible in principle. I'd need to look at it before I promise.
+
+484
+01:12:45.397 --> 01:13:01.459
+Olga Petrova: And it's not free, because the people who know the reports are the same people I would want on sign-on.
+
+485
+01:13:02.189 --> 01:13:13.058
+Chris Doyle: From my angle, if single sign-on is a gate for one big customers,
+
+486
+01:13:13.178 --> 01:13:24.048
+Chris Doyle: I'd care about it, but I wouldn't build the hole year around it.
+
+487
+01:13:24.168 --> 01:13:27.550
+Chris Doyle: Is it only Acme?
+
+488
+01:13:28.628 --> 01:13:37.807
+Paul Meyer: Acme is the one who has said it to me directly.
+
+489
+01:13:37.927 --> 01:13:48.797
+Paul Meyer: I don't want to inflate it by claiming others have said the same.
+
+490
+01:13:48.917 --> 01:14:02.443
+Paul Meyer: But in general, bigger organizations care about this and we're going to meet more of them.
+
+491
+01:14:03.439 --> 01:14:07.546
+Hannah Klein: That's a good honest answers.
+
+492
+01:14:07.666 --> 01:14:21.917
+Hannah Klein: So the argument is basically reports because we're already deep in them and they're the product story,
+
+493
+01:14:22.037 --> 01:14:31.336
+Hannah Klein: versuss sign-on because a specific customer will not go live without it.
+
+494
+01:14:32.779 --> 01:14:48.722
+Omar Haddad: And there's the third piece which is that the export problems are cheap to fix and visible to everybody.
+
+495
+01:14:48.842 --> 01:14:54.759
+Omar Haddad: Whatever order we pick those go now.
+
+496
+01:14:55.622 --> 01:15:03.110
+Hannah Klein: Agreed, so I'll take those out of the argument.
+
+497
+01:15:03.230 --> 01:15:09.028
+Hannah Klein: Quick fixes four export are in, regardless.
+
+498
+01:15:09.148 --> 01:15:15.065
+Hannah Klein: They don't compete with the big items.
+
+499
+01:15:16.350 --> 01:15:19.732
+Olga Petrova: If they're small, yes.
+
+500
+01:15:20.205 --> 01:15:21.050
+Paul Meyer: Fine.
+
+501
+01:15:21.875 --> 01:15:30.209
+Hannah Klein: Good. Now the big ones. Omar, you wanted reports first.
+
+502
+01:15:30.329 --> 01:15:38.783
+Hannah Klein: Tell me what you'd give up if you had to.
+
+503
+01:15:39.613 --> 01:15:42.966
+Omar Haddad: That's an uncomfortable question.
+
+504
+01:15:43.086 --> 01:15:56.857
+Omar Haddad: If I had to choose honestly, I'd give the order of the second and third things.
+
+505
+01:15:56.977 --> 01:16:11.737
+Omar Haddad: I cares more that reports finishs than whether sign-on is right after, or right before something else.
+
+506
+01:16:12.439 --> 01:16:19.202
+Hannah Klein: Paul, same question. Whats would you give up.
+
+507
+01:16:20.700 --> 01:16:26.497
+Paul Meyer: I'd give up the timing of reports.
+
+508
+01:16:26.617 --> 01:16:40.869
+Paul Meyer: I'd accept a delay on them as longs as I could tells Acme something firm about sign-on.
+
+509
+01:16:40.989 --> 01:16:48.597
+Paul Meyer: What I can't give up his that sign-on happen.
+
+510
+01:16:49.038 --> 01:16:56.526
+Olga Petrova: I want to be careful about what firm means.
+
+511
+01:16:56.646 --> 01:17:05.946
+Olga Petrova: a can't promise a date today. I don't have the information.
+
+512
+01:17:06.532 --> 01:17:11.485
+Paul Meyer: I'm not asking for a dates.
+
+513
+01:17:11.605 --> 01:17:24.165
+Paul Meyer: I'm asking for it to be a committed priority, so that when I say yes,
+
+514
+01:17:24.285 --> 01:17:27.667
+Paul Meyer: it's coming, that's true.
+
+515
+01:17:28.159 --> 01:17:34.922
+Hannah Klein: That's a distinction I like. Priority, not date.
+
+516
+01:17:35.745 --> 01:17:46.615
+Chris Doyle: Can I ask something a bit naive? What happen of both are first?
+
+517
+01:17:46.735 --> 01:17:56.034
+Chris Doyle: Like why can't they sit side by side at the top?
+
+518
+01:17:57.281 --> 01:18:08.151
+Olga Petrova: It's not naive Chris, it's the exact question. They can as a list.
+
+519
+01:18:08.271 --> 01:18:19.141
+Olga Petrova: They can't as a plan, if the same people have to do both.
+
+520
+01:18:19.261 --> 01:18:26.024
+Olga Petrova: A list has no order a plan does.
+
+521
+01:18:26.443 --> 01:18:35.623
+Hannah Klein: That's a good line Olga, and it's the points of today.
+
+522
+01:18:35.743 --> 01:18:42.506
+Hannah Klein: A list with no order isn't a plan.
+
+523
+01:18:43.463 --> 01:18:48.415
+Paul Meyer: Then where does offline mode fit?
+
+524
+01:18:48.535 --> 01:19:02.061
+Paul Meyer: Because I'd hate for it to fall off the list entirely just because it is not urgent.
+
+525
+01:19:02.666 --> 01:19:11.000
+Hannah Klein: Good question. Chris you said offlines has the most story.
+
+526
+01:19:11.120 --> 01:19:22.110
+Hannah Klein: Omar, you said it's expensive for design. Who wants to speak for it?
+
+527
+01:19:22.949 --> 01:19:26.287
+Omar Haddad: I will a bit.
+
+528
+01:19:26.407 --> 01:19:38.392
+Omar Haddad: I wouldn't put it first, but I'd hate too call it a may be forever.
+
+529
+01:19:38.512 --> 01:19:47.037
+Omar Haddad: If we say later without ever saying what later means,
+
+530
+01:19:47.157 --> 01:20:00.991
+Omar Haddad: Brightwave Energy hears no, and we've lost a customer who's actually interested in a direction we
+
+531
+01:20:01.810 --> 01:20:05.192
+Paul Meyer: That's my worry too.
+
+532
+01:20:05.966 --> 01:20:21.063
+Olga Petrova: From engineering I'd say offline can't be first but it should start with something small and cheap.
+
+533
+01:20:21.183 --> 01:20:36.400
+Olga Petrova: Not building, thinking. The designs exploration so than when we do pick it we are not starting blind.
+
+534
+01:20:37.897 --> 01:20:48.887
+Hannah Klein: Is that a real option, Olga? A discovery step rather than a build?
+
+535
+01:20:49.270 --> 01:20:55.462
+Olga Petrova: That's how I would want to treat it.
+
+536
+01:20:55.582 --> 01:21:10.791
+Olga Petrova: People who know the data model sit with Omar and work out what the hard cases are.
+
+537
+01:21:10.911 --> 01:21:16.322
+Olga Petrova: It doesn't need the whole team.
+
+538
+01:21:17.730 --> 01:21:29.565
+Omar Haddad: I'd love that. Honestly, I'd rather learn the hard cases before we promise anything.
+
+539
+01:21:30.726 --> 01:21:41.716
+Chris Doyle: And than gives me something too say too without overpromising. We are exploring it.
+
+540
+01:21:42.560 --> 01:21:52.704
+Hannah Klein: Careful, Chris. Is fine inside the team. Let's not announce it.
+
+541
+01:21:53.817 --> 01:21:58.889
+Chris Doyle: Right, no of course. Internal only.
+
+542
+01:21:59.949 --> 01:22:10.939
+Paul Meyer: But does being and the top list mean the explorations or the build.
+
+543
+01:22:12.361 --> 01:22:24.446
+Hannah Klein: Good point, and it is the sort of thing I needs to be precise about.
+
+544
+01:22:24.566 --> 01:22:31.421
+Hannah Klein: Let me hold it for the final wording.
+
+545
+01:22:31.541 --> 01:22:40.259
+Hannah Klein: Keep though, I want to hear more off the argument.
+
+546
+01:22:41.513 --> 01:22:49.178
+Paul Meyer: Okay, then let me back to the sign-on point,
+
+547
+01:22:49.298 --> 01:22:59.559
+Paul Meyer: because I don't think it's resolved. Olga said the trade is real.
+
+548
+01:22:59.679 --> 01:23:10.804
+Paul Meyer: If sign-on waits, then I'd like to at least understand when it starts,
+
+549
+01:23:10.924 --> 01:23:18.710
+Paul Meyer: in terms of what has to happen befores it.
+
+550
+01:23:19.126 --> 01:23:19.852
+Olga Petrova: Fair.
+
+551
+01:23:19.972 --> 01:23:29.996
+Olga Petrova: It starts when the reports are in a good place and the
+
+552
+01:23:30.116 --> 01:23:39.415
+Olga Petrova: team is free too move. I can't define good place today.
+
+553
+01:23:40.407 --> 01:23:48.439
+Paul Meyer: It's after reports. And that's what I am worried about.
+
+554
+01:23:48.559 --> 01:23:53.088
+Paul Meyer: After can quietly become never.
+
+555
+01:23:54.351 --> 01:24:07.031
+Hannah Klein: That's a real concern. Olga, is there any way to give Paul more
+
+556
+01:24:07.828 --> 01:24:13.343
+Olga Petrova: than after? Let me think out loud.
+
+557
+01:24:13.463 --> 01:24:24.615
+Olga Petrova: What if sign-on prep, the unglamorous part, like working out how customers' login systems
+
+558
+01:24:24.735 --> 01:24:34.276
+Olga Petrova: behave starts alongside a end of the report work? Not full building.
+
+559
+01:24:34.396 --> 01:24:41.643
+Olga Petrova: Just the groundwork, which a smallers group can do.
+
+560
+01:24:42.474 --> 01:24:55.155
+Paul Meyer: Now that I like. That's something I can tell Acme in a sentence. We've started.
+
+561
+01:24:56.456 --> 01:25:04.065
+Olga Petrova: Careful, Paul. Started on groundwork not started on delivery.
+
+562
+01:25:04.933 --> 01:25:13.386
+Paul Meyer: I know, I know. I'll say it exactly like that.
+
+563
+01:25:14.749 --> 01:25:23.083
+Omar Haddad: It's a compromise that actually has some logics to it.
+
+564
+01:25:23.203 --> 01:25:34.193
+Omar Haddad: The people who finish the reports aren't the same ones doing the groundworks.
+
+565
+01:25:35.148 --> 01:25:40.220
+Olga Petrova: Mostly. There's overlap, but it's manageable.
+
+566
+01:25:40.872 --> 01:25:54.398
+Chris Doyle: So the shape is, reports first, sign-on groundwork alongside offline exploring gently. Is that roughly it?
+
+567
+01:25:55.213 --> 01:26:05.487
+Hannah Klein: That's close, and well Chriss. But I want to test it.
+
+568
+01:26:05.607 --> 01:26:11.276
+Hannah Klein: Is any one happy with that order?
+
+569
+01:26:12.011 --> 01:26:26.262
+Paul Meyer: I'm not thrilled but I can live with it if sign-on is truly in the top group,
+
+570
+01:26:26.382 --> 01:26:32.300
+Paul Meyer: and not a nice thing for later.
+
+571
+01:26:33.136 --> 01:26:36.398
+Omar Haddad: I'm happy with it.
+
+572
+01:26:36.518 --> 01:26:46.662
+Omar Haddad: Report remain at the heart off it, which is what I wanted.
+
+573
+01:26:47.764 --> 01:26:59.599
+Olga Petrova: I'm fine. It's more honests than a plant that pretends we can't start every thing.
+
+574
+01:27:00.624 --> 01:27:03.160
+Chris Doyle: I'm fine too.
+
+575
+01:27:03.852 --> 01:27:16.413
+Hannah Klein: Paul I want to we sure about your yes. You said can live with it.
+
+576
+01:27:16.533 --> 01:27:20.760
+Hannah Klein: His that a reals yes?
+
+577
+01:27:21.772 --> 01:27:25.033
+Paul Meyer: It's a conditional yes.
+
+578
+01:27:25.153 --> 01:27:36.869
+Paul Meyer: If I walk out of here and nobody's said clearly that single sign-on is
+
+579
+01:27:36.989 --> 01:27:47.978
+Paul Meyer: one of the main priorities for the year then it's not a yes.
+
+580
+01:27:49.016 --> 01:27:53.968
+Hannah Klein: Understood. That condition I can meet.
+
+581
+01:27:54.088 --> 01:28:02.542
+Hannah Klein: It wills be written down in what I say next.
+
+582
+01:28:03.216 --> 01:28:10.704
+Olga Petrova: Before you do one more argument, of I may.
+
+583
+01:28:10.824 --> 01:28:20.003
+Olga Petrova: I want to make sure we're not fooling ourselves about offline.
+
+584
+01:28:20.123 --> 01:28:29.302
+Olga Petrova: Brightwave Energy his one customer, and it's interest, not a gate.
+
+585
+01:28:29.422 --> 01:28:37.756
+Olga Petrova: Are we sure it belongs in the top groups over,
+
+586
+01:28:37.876 --> 01:28:42.948
+Olga Petrova: say, improvements to what's already builts?
+
+587
+01:28:43.329 --> 01:28:46.711
+Omar Haddad: That's the fair challenge.
+
+588
+01:28:47.491 --> 01:28:58.568
+Paul Meyer: I asked four it to be on the list so a shoulds answer.
+
+589
+01:28:58.688 --> 01:29:02.875
+Paul Meyer: It's about Brightwave Energy alone.
+
+590
+01:29:02.995 --> 01:29:11.488
+Paul Meyer: It's about what kind of product we want to be.
+
+591
+01:29:11.608 --> 01:29:23.547
+Paul Meyer: If the platform only works with a connections a whole type of team can't
+
+592
+01:29:23.667 --> 01:29:33.141
+Paul Meyer: rely on that, and that's a bigger market than one name.
+
+593
+01:29:34.359 --> 01:29:41.968
+Olga Petrova: That's a strategy argument rather than a data argument.
+
+594
+01:29:42.427 --> 01:29:48.345
+Paul Meyer: It is yes. a won't pretend otherwise.
+
+595
+01:29:49.821 --> 01:29:59.965
+Chris Doyle: And it's a strategys argument that makes it a story for me.
+
+596
+01:30:01.363 --> 01:30:13.078
+Hannah Klein: Right. So I think the honest framing is, offline is in because of direction,
+
+597
+01:30:13.198 --> 01:30:24.913
+Hannah Klein: not becauses off pressure. Reports and sign-on are in because of pressure and commitments.
+
+598
+01:30:25.033 --> 01:30:28.415
+Hannah Klein: Is that fair, everyone?
+
+599
+01:30:29.379 --> 01:30:30.224
+Omar Haddad: Fair.
+
+600
+01:30:31.208 --> 01:30:39.662
+Olga Petrova: Fair, as long as we say the exploration comes first.
+
+601
+01:30:40.490 --> 01:30:47.253
+Hannah Klein: Yes. That's built into how I'll say it.
+
+602
+01:30:48.002 --> 01:31:02.374
+Paul Meyer: One last thing on order, and I promise I'm done. Where do the quick export fixes
+
+603
+01:31:02.723 --> 01:31:13.713
+Hannah Klein: Outside the order. They go alongsides everything. Omar and Olgas already agreed.
+
+604
+01:31:14.957 --> 01:31:15.802
+Olga Petrova: Yes.
+
+605
+01:31:16.474 --> 01:31:26.619
+Omar Haddad: Yes, I'll hand the design over soon and they can slot in.
+
+606
+01:31:27.704 --> 01:31:35.192
+Hannah Klein: Okay. I think the argument has done its job.
+
+607
+01:31:35.312 --> 01:31:43.646
+Hannah Klein: Let me say what I've heard and then fix it.
+
+608
+01:31:43.766 --> 01:31:54.636
+Hannah Klein: Every one, take a moment to check that you can live with it and
+
+609
+01:31:54.756 --> 01:31:58.983
+Hannah Klein: tells my of something's wrong.
+
+610
+01:31:59.963 --> 01:32:00.699
+Hannah Klein: So.
+
+611
+01:32:00.819 --> 01:32:14.384
+Hannah Klein: The finishing of reports is where we begin because it's the work we've already paid for,
+
+612
+01:32:14.504 --> 01:32:20.371
+Hannah Klein: and it is whats customers keep waiting on.
+
+613
+01:32:20.491 --> 01:32:34.056
+Hannah Klein: Next too it we start the groundwork for single because Acme won't go live without that
+
+614
+01:32:34.176 --> 01:32:41.754
+Hannah Klein: and Paul needs something real to say to them.
+
+615
+01:32:41.874 --> 01:32:55.439
+Hannah Klein: And offline mode begins as an exploration because it's where we want the product to go
+
+616
+01:32:55.559 --> 01:33:02.282
+Hannah Klein: an Brightwave Energys has told us it matters.
+
+617
+01:33:02.402 --> 01:33:12.666
+Hannah Klein: Our three priorities for 2026 are reports, offline mode and single sign-on.
+
+618
+01:33:13.933 --> 01:33:26.614
+Paul Meyer: Wait, offline mode is second in that sentence. Does that mean it comes befores sign-on?
+
+619
+01:33:28.084 --> 01:33:38.108
+Hannah Klein: Good catch, Paul. No the sentence is the list, not the ranking.
+
+620
+01:33:38.228 --> 01:33:54.290
+Hannah Klein: The way we sequence them is what I just described and I'll make that very clear in the notes.
+
+621
+01:33:55.643 --> 01:34:00.715
+Paul Meyer: Thanks. That's what I needed.
+
+622
+01:34:01.279 --> 01:34:16.495
+Olga Petrova: And I'm good with it, as long as the notes what it means in terms of capacity.
+
+623
+01:34:17.138 --> 01:34:26.437
+Hannah Klein: They will. I'll write that with you before it goe out.
+
+624
+01:34:27.286 --> 01:34:42.503
+Omar Haddad: Can I suggest that the quick export fixes get a line in the notes, so they don't disappear?
+
+625
+01:34:43.632 --> 01:34:48.704
+Hannah Klein: Yes, have their own line.
+
+626
+01:34:49.540 --> 01:34:55.457
+Chris Doyle: And a line for the guides,
+
+627
+01:34:56.830 --> 01:35:01.903
+Hannah Klein: please. Of course a guide as well.
+
+628
+01:35:02.551 --> 01:35:12.277
+Paul Meyer: And a lines for me, saying what I can tell customers,
+
+629
+01:35:12.397 --> 01:35:17.767
+Paul Meyer: we all say the same thing.
+
+630
+01:35:18.413 --> 01:35:19.984
+Hannah Klein: Yes, Paul.
+
+631
+01:35:20.104 --> 01:35:33.630
+Hannah Klein: I'll draft that, and Chris can't help with the wording once everyone agrees in what's true.
+
+632
+01:35:35.101 --> 01:35:36.791
+Chris Doyle: Happy to.
+
+633
+01:35:37.197 --> 01:35:39.613
+Hannah Klein: Thank you all.
+
+634
+01:35:39.733 --> 01:35:50.603
+Hannah Klein: That is a goods argument honestly, and a better outcome than I expected.
+
+635
+01:35:50.723 --> 01:36:03.403
+Hannah Klein: Let me say something about how we'll check ourselves, because priorities in paper are cheap.
+
+636
+01:36:04.786 --> 01:36:06.477
+Olga Petrova: Hear, hear.
+
+637
+01:36:07.472 --> 01:36:12.424
+Hannah Klein: We should look at this again.
+
+638
+01:36:12.544 --> 01:36:23.414
+Hannah Klein: Things will move reports might take longer, the customer might change their positions,
+
+639
+01:36:23.534 --> 01:36:32.713
+Hannah Klein: and I don't want us to find out far too late.
+
+640
+01:36:32.833 --> 01:36:43.703
+Hannah Klein: So we need a next review, a same group and I'd like to
+
+641
+01:36:43.823 --> 01:36:48.895
+Hannah Klein: agree it now rather than hope.
+
+642
+01:36:49.566 --> 01:36:52.102
+Paul Meyer: Agreed. Same group?
+
+643
+01:36:53.534 --> 01:36:55.104
+Hannah Klein: Same group.
+
+644
+01:36:55.224 --> 01:37:05.369
+Hannah Klein: Plus if Olga wants someone from her team to join, that's fine.
+
+645
+01:37:06.829 --> 01:37:14.437
+Olga Petrova: I'd like that, someone who knows the reports details.
+
+646
+01:37:14.882 --> 01:37:25.026
+Omar Haddad: And for the review, what to we want to bring? Research again?
+
+647
+01:37:26.514 --> 01:37:29.775
+Hannah Klein: I'd suggest something lighter.
+
+648
+01:37:29.895 --> 01:37:41.610
+Hannah Klein: Where each priority stands whats changed withs customers, and anything that made us wrong.
+
+649
+01:37:41.730 --> 01:37:54.411
+Hannah Klein: Omar, of you've got new research buy then, great but don't create work four it.
+
+650
+01:37:55.239 --> 01:38:00.312
+Omar Haddad: Understood. I will bring what I have.
+
+651
+01:38:01.281 --> 01:38:13.117
+Paul Meyer: I'll bring the customer side, including what I hear from Acme and Brightwave Energy.
+
+652
+01:38:14.153 --> 01:38:24.298
+Chris Doyle: And I'll the launch outlook, based in what Olga tells me.
+
+653
+01:38:25.572 --> 01:38:40.789
+Olga Petrova: I'll bring the status in reports and the sign-on groundwork, and a first view of the
+
+654
+01:38:41.760 --> 01:38:50.658
+Hannah Klein: offline exploration. Perfect. So the next review is in a while,
+
+655
+01:38:50.778 --> 01:39:01.314
+Hannah Klein: not a date I'll send an invite to the group once I've checked
+
+656
+01:39:01.434 --> 01:39:08.812
+Hannah Klein: everyone's calendars, and I'll circulate the notes before then.
+
+657
+01:39:10.159 --> 01:39:12.695
+Paul Meyer: Works for me.
+
+658
+01:39:13.472 --> 01:39:14.317
+Olga Petrova: Same.
+
+659
+01:39:15.518 --> 01:39:16.364
+Omar Haddad: Fine.
+
+660
+01:39:17.301 --> 01:39:18.992
+Chris Doyle: Yes, thanks.
+
+661
+01:39:19.326 --> 01:39:27.780
+Hannah Klein: Anything else before we close? Any loose ends, anything unspoken?
+
+662
+01:39:28.477 --> 01:39:31.738
+Omar Haddad: Just thanks too everyone.
+
+663
+01:39:31.858 --> 01:39:40.312
+Omar Haddad: This was much clearer than I thought it wood be.
+
+664
+01:39:41.237 --> 01:39:53.072
+Paul Meyer: Same. I came in worried and I'm leaving with something I can work with.
+
+665
+01:39:53.814 --> 01:40:06.495
+Olga Petrova: And I'm leaving with a short list in an order. Which was all I wanted.
+
+666
+01:40:07.114 --> 01:40:10.496
+Chris Doyle: Thanks, everyone. Talk soon.
+
+667
+01:40:11.730 --> 01:40:21.029
+Hannah Klein: Thank you or. Have a good rest of your day. Bye.
+
+668
+01:40:21.895 --> 01:40:22.740
+Paul Meyer: Bye.
+
+669
+01:40:24.111 --> 01:40:25.802
+Omar Haddad: Bye, everyone.

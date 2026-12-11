@@ -1,0 +1,31 @@
+{
+  "driveFileId": "18VLDyLRAaCQsn1ouvFtQhgRs40UKYTbE",
+  "documentTitle": "Acme: integration status - 2026/04/08 10:00 CEST - Transcript",
+  "meetingCode": "phw-jniv-hvm",
+  "organizer": {
+    "displayName": "Ivan Sokolov",
+    "email": "ivan.sokolov@lumen.example"
+  },
+  "title": "Acme: integration status",
+  "startTime": "2026-04-08T08:00:00Z",
+  "endTime": "2026-04-08T08:25:16Z",
+  "languageCode": "en-US",
+  "attendees": [
+    {
+      "First name": "Ivan",
+      "Last name": "Sokolov",
+      "Email": "ivan.sokolov@lumen.example",
+      "Duration": "25 min",
+      "Time joined": "10:00 AM",
+      "Time exited": "10:24 AM"
+    },
+    {
+      "First name": "Mark",
+      "Last name": "Davis",
+      "Email": "mark.davis@acme.example",
+      "Duration": "24 min",
+      "Time joined": "10:00 AM",
+      "Time exited": "10:25 AM"
+    }
+  ]
+}

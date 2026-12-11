@@ -1,0 +1,47 @@
+{
+  "id": "MSoiVk6XmYbPanAUPMyCcJ7A4uIaRGSzUHvbBj/Jke2dEtMQ9LGK26OGaJo77X1/sMFI7GBCr/CNy4i",
+  "subject": "Tidemark Clinics discovery",
+  "organizer": {
+    "upn": "julia.weber@lumen.example",
+    "identity": {
+      "user": {
+        "displayName": "Julia Weber"
+      }
+    }
+  },
+  "startDateTime": "2025-03-11T13:00:00Z",
+  "endDateTime": "2025-03-11T13:35:35Z",
+  "spokenLanguage": "en-US",
+  "attendanceRecords": [
+    {
+      "identity": {
+        "displayName": "Julia Weber"
+      },
+      "emailAddress": "julia.weber@lumen.example",
+      "role": "Organizer",
+      "totalAttendanceInSeconds": 2132,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2025-03-11T13:00:02Z",
+          "leaveDateTime": "2025-03-11T13:35:34Z",
+          "durationInSeconds": 2132
+        }
+      ]
+    },
+    {
+      "identity": {
+        "displayName": "Amara Okoye"
+      },
+      "emailAddress": "amara.okoye@tidemark-clinics.example",
+      "role": "Attendee",
+      "totalAttendanceInSeconds": 2085,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2025-03-11T13:00:41Z",
+          "leaveDateTime": "2025-03-11T13:35:26Z",
+          "durationInSeconds": 2085
+        }
+      ]
+    }
+  ]
+}

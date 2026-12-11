@@ -1,0 +1,47 @@
+{
+  "id": "MSogu9fAW8o3+xvcIUCw34Yjv3dl83d7USWxbGutlNve9kqacIdN2O8BJ7Q4j+Z2zUTzrTvmLrMiT20",
+  "subject": "Tidemark Freight: contract renewal",
+  "organizer": {
+    "upn": "paul.meyer@lumen.example",
+    "identity": {
+      "user": {
+        "displayName": "Paul Meyer"
+      }
+    }
+  },
+  "startDateTime": "2025-12-03T14:00:06Z",
+  "endDateTime": "2025-12-03T14:35:06Z",
+  "spokenLanguage": "en-US",
+  "attendanceRecords": [
+    {
+      "identity": {
+        "displayName": "Paul Meyer"
+      },
+      "emailAddress": "paul.meyer@lumen.example",
+      "role": "Organizer",
+      "totalAttendanceInSeconds": 2088,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2025-12-03T14:00:08Z",
+          "leaveDateTime": "2025-12-03T14:34:56Z",
+          "durationInSeconds": 2088
+        }
+      ]
+    },
+    {
+      "identity": {
+        "displayName": "Ingrid Solberg"
+      },
+      "emailAddress": "ingrid.solberg@tidemark-freight.example",
+      "role": "Attendee",
+      "totalAttendanceInSeconds": 2045,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2025-12-03T14:00:45Z",
+          "leaveDateTime": "2025-12-03T14:34:51Z",
+          "durationInSeconds": 2045
+        }
+      ]
+    }
+  ]
+}

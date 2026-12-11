@@ -1,0 +1,28 @@
+# dependencies
+node_modules/
+.pnp
+.pnp.*
+
+# next.js
+.next/
+out/
+next-env.d.ts
+
+# typescript
+*.tsbuildinfo
+
+# env files (only the example is committed)
+.env
+.env.*
+!.env.example
+
+# run logs (chat journal, statement and Voyage runs)
+app/logs/
+
+# debug
+npm-debug.log*
+
+# misc
+.DS_Store
+__pycache__/
+*.pem

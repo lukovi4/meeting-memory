@@ -1,0 +1,62 @@
+{
+  "id": "MSoYPOsvLPKTjhTmIayty9JNMUN342klUyVfTBkDpcl6EIBmbgzMnYwkuEEx66Bh6M1+/wrn3+mTlRU",
+  "subject": "Interview: Backend Engineer — Hugo Laurent",
+  "organizer": {
+    "upn": "tim.fischer@lumen.example",
+    "identity": {
+      "user": {
+        "displayName": "Tim Fischer"
+      }
+    }
+  },
+  "startDateTime": "2024-06-12T08:00:00Z",
+  "endDateTime": "2024-06-12T08:45:21Z",
+  "spokenLanguage": "en-US",
+  "attendanceRecords": [
+    {
+      "identity": {
+        "displayName": "Tim Fischer"
+      },
+      "emailAddress": "tim.fischer@lumen.example",
+      "role": "Organizer",
+      "totalAttendanceInSeconds": 2713,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2024-06-12T08:00:03Z",
+          "leaveDateTime": "2024-06-12T08:45:16Z",
+          "durationInSeconds": 2713
+        }
+      ]
+    },
+    {
+      "identity": {
+        "displayName": "Ivan Sokolov"
+      },
+      "emailAddress": "ivan.sokolov@lumen.example",
+      "role": "Presenter",
+      "totalAttendanceInSeconds": 2654,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2024-06-12T08:00:48Z",
+          "leaveDateTime": "2024-06-12T08:45:03Z",
+          "durationInSeconds": 2654
+        }
+      ]
+    },
+    {
+      "identity": {
+        "displayName": "Hugo Laurent"
+      },
+      "emailAddress": "hugo.laurent@mail.example",
+      "role": "Attendee",
+      "totalAttendanceInSeconds": 2668,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2024-06-12T08:00:41Z",
+          "leaveDateTime": "2024-06-12T08:45:09Z",
+          "durationInSeconds": 2668
+        }
+      ]
+    }
+  ]
+}

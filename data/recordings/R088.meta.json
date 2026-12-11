@@ -1,0 +1,31 @@
+{
+  "driveFileId": "1lFe9LqgIM8wuJJqwrg6nT0sAe7lRZ5yi",
+  "documentTitle": "Синк по данным - 2026/02/11 11:00 CET - Transcript",
+  "meetingCode": "umd-jucc-iep",
+  "organizer": {
+    "displayName": "Elena Popova",
+    "email": "elena.popova@lumen.example"
+  },
+  "title": "Синк по данным",
+  "startTime": "2026-02-11T10:00:02Z",
+  "endTime": "2026-02-11T10:30:36Z",
+  "languageCode": "ru-RU",
+  "attendees": [
+    {
+      "First name": "Elena",
+      "Last name": "Popova",
+      "Email": "elena.popova@lumen.example",
+      "Duration": "30 min",
+      "Time joined": "11:00 AM",
+      "Time exited": "11:30 AM"
+    },
+    {
+      "First name": "Sergei",
+      "Last name": "Volkov",
+      "Email": "sergei.volkov@lumen.example",
+      "Duration": "30 min",
+      "Time joined": "11:00 AM",
+      "Time exited": "11:30 AM"
+    }
+  ]
+}

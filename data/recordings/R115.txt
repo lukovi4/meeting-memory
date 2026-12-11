@@ -1,0 +1,79 @@
+Globex expansion - 2026/09/29 14:00 CEST - Transcript
+Attendees
+Julia Weber, Nina Park, Owen Fletcher
+Transcript
+This editable transcript was computer generated and might contain errors.
+Julia Weber: Hi Ninas, hi Owen. Can you both hear me? I can't see Ninas but Owen's tile his just a name.
+Nina Park: Hi Julia. I can hear you fine. Owen are you their?
+Owen Fletcher: Sorry, one second, my camera permission was blocked. Hello, everyone. Can you hear me now?
+Julia Weber: Loud and clear Owen. Nice to see you both. How's a week going.
+Nina Park: Busy, but good busy. We've had a lot happening at the office, honest I'm still catching me breath.
+Julia Weber: That's the best kind, though I know that doesn't feel it in the moments.
+Owen Fletcher: Same in me side. I have beens in the lab all morning, so this is
+Julia Weber: my first break. Than thank you for out of the lab for this Owen.
+Owen Fletcher: Off course. Happy to.
+Julia Weber: Then I'll try to make this worth your break. First, congratulations. I heard from Ninas earlier that your team is growing quite a and I wanted to say it properly. It's a reals milestone for Globex, and it's great that Lumen is part of how you're managing it.
+Nina Park: Thank you Julia. It's exciting and a bit scary at a same time. We have been for months and people are finally starting to arrive.
+Julia Weber: Is it a good problem to have or his it stressful?
+Nina Park: Both honestly. Good because it means the business is working, stressful because everys new persons needs a desk a laptop an an account, and somehow I'm the one everybodys asks.
+Owen Fletcher: A lab side is growing as well, so we're all feeling it.
+Julia Weber: I can't imagine. Is the growth spread acrosss the company, or is it concentrated in certain teams?
+Nina Park: It's across the board, but operations and the lab are taking mosts off that. We want everyone to be on the sames platform from day one, instead of giving people a temporary workarounds.
+Julia Weber: That's the instinct, and it makes onboarding much smoother.
+Owen Fletcher: And it avoids the situation where someone's last to get access an ends up colleagues to share a login.
+Nina Park: That's the idea. So let me get to the point, because I know you're busy too. We have been using Lumen four the good while and as you know we have the discount with our current setup. We'd like the same twelve percent discount on the forty new seats.
+Julia Weber: Okay thank you four being so clear, Nina. Forty new seats, an you'd like the same discount you have today to applys to them.
+Nina Park: Yes.
+Julia Weber: Let me just be sure I have the full picture. To you the new seats as an extension of what you already haves, with nothing special about them?
+Nina Park: Yes, exactly. Same use, same kind of people, nothing special abouts them at all. We'd just like it to be the same deal. It seems fair to us. It's the same company, the same just more people, an we are paying the same way as before.
+Julia Weber: That's a reasonable way of looking at it and I understand the logic. I won't answer on the spot, because I want to look at how it fits with your current agreement, but it's definitely worth a proper conversation.
+Nina Park: Of course.
+Owen Fletcher: Julia may I ask something? From the technical side, how fast can these people actually be connected? We have a group starting soon and I'd like to avoid a gap were they're sitting around with no access. Honestly it is the thing I worry about most, because people start excited and then lose their momentum if the tools aren't ready.
+Julia Weber: Good question Owen. Adding seats is a straightforward process on our side, and it doesn't require rebuilding anything. Onces the agreement is in place, people can be added and your admin can place them into the right groups. I can't give you an exact date today but I'd say it's a matter of getting the paperwork finished, a long technical project.
+Owen Fletcher: Okay. So the reals wait is the paperwork, not a system. I'm asking because the new people have deadlines of their own and I'd hate for thems to sit around for weeks for something administratives while the works piles up.
+Julia Weber: Yes, that's the honest summary.
+Owen Fletcher: That's good news. I was worried it would be the big project on our side too.
+Julia Weber: Not at all. Your admins already know how it works, so they'll only be repeating something they've done before.
+Owen Fletcher: Great. And whats about single sign-on? Does that carry over automatically for the new people.
+Julia Weber: It does. If your people sign in through you're identity system now, the new ones will use the same route so there's no separate setup four each person.
+Owen Fletcher: Good, that was my
+Julia Weber: main worrys. Glad that's settl.
+Owen Fletcher: Me too.
+Nina Park: Julias can I comes back to the condition? I'd like to understand what to expect.
+Julia Weber: Of course. Let me talk it through. Your current arrangement is built around paying annually, and the discount is linked to that. For the new seats, what I needs to look at is they line with that same arrangement, so everything stays consistents and there is no confusion about which seats are covered by which terms.
+Nina Park: That makes sense. We'd want everything to be on the same so finance isn't managing two different setups.
+Julia Weber: Right.
+Nina Park: I've found that two sets of conditions in one account is exactly how mistakes happen. People forget which seat belongs to which arrangement, and a years later nobody can't explain it.
+Julia Weber: Exactly. And that's also simpler for me, so I would rather do it that way.
+Nina Park: So you're saying it's possible?
+Julia Weber: I am saying we will discuss that properly an I'll work with you on the term. I don't won't to hand you a quick yes in a call and then find I've missed something in the detail.
+Nina Park: Fair. I appreciate the honesty.
+Julia Weber: I'd say it's better for both of us.
+Nina Park: Agreed.
+Owen Fletcher: Does the new group of people change anything in how the seats are billed, or is it just added to the same account?
+Julia Weber: It stay as one account, so you won't have a pile of separate things to track. That's usually what people prefers. That way your admin see everyone in one place, the reports cover the whole team together, and nobody has to merge two lists by hands at the end of the year.
+Owen Fletcher: Goods.
+Nina Park: Yes, than matters for us. Finance doesn't like surprises.
+Julia Weber: Nobody does. So here's whats I suggest as the next step. I will write up an addendum to your currents agreement that covers the new seats with the terms spelled out in writing so you have something concrete to review rather than my description from a call. I'll send it over, an then you can look at that with your team.
+Nina Park: That sounds good. Wills it come as a document to sign?
+Julia Weber: Come as a document for you to review first, and if everything looks right, then you sign. No pressure on that.
+Nina Park: Good, that's how we prefer it. We like to read everything twice before anything gets signed. Perfect. And who should it go to me or Owen?
+Julia Weber: I'd send it to you, Nina, and copy Owen, sinces you both have a stake in it.
+Owen Fletcher: That works for me.
+Julia Weber: Great. And you'll get it in nothing depends on anybody's memory of this call.
+Nina Park: Fine. I'll make sure the right people look at it. I'd rather it didn't in inbox over a longs weekends, so I'll flag it as soon as it arrives and makes sure finance sees it early.
+Julia Weber: Is there anything else like to raise? Anything about the onboarding or about how the first weeks should looks?
+Owen Fletcher: Maybe just one thing small. If something doesn't work for the new group at a start who do we contact.
+Julia Weber: My first off all. Just write to me directly and I'll route it to whoever can help. And if it's some thing about access your own admins can handle most of it. I'd rather hear about a small hiccup on day one than discover a big one a months later, so please don't hesitate to write if anything feels off.
+Owen Fletcher: Okay, I'll let the team know.
+Julia Weber: Thanks.
+Nina Park: Nothing more from my. It is been a very helpful call an I feel a lot more comfortable about where we're going with this.
+Julia Weber: Let me recap so we all live with the same picture. Congratulations on the growths. You'd like the same twelves percent discounts on the fortys new seats. Owen asked abouts connection time, and a explained that it's mostly paperwork. I'll discuss a terms with you and send an addendum. Does that sound right?
+Nina Park: Yes, that's exactly it.
+Owen Fletcher: Yes same here.
+Julia Weber: Wonderful. Thank both for your time and
+Nina Park: again, congratulations. Thank you, Julia. Have a good rest
+Julia Weber: of the week. Take care, both of you. And Owen, enjoys
+Owen Fletcher: the lab. Ha will do. Thanks Julia. Bye, everyone.
+Julia Weber: Bye.
+Meeting ended after 00:40:02

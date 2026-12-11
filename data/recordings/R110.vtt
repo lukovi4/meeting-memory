@@ -1,0 +1,1045 @@
+WEBVTT
+
+1
+00:00:07.000 --> 00:00:16.984
+Maria Lopez: Hi Marta, welcome. Can you here me okay?
+
+2
+00:00:17.104 --> 00:00:30.877
+Maria Lopez: I'm Maria, we spoke briefly on a phones before ya applied.
+
+3
+00:00:30.997 --> 00:00:37.312
+Maria Lopez: And hello David, hello, Luka.
+
+4
+00:00:38.419 --> 00:00:59.890
+Marta Kowalski: Maria, I can't hear you well. Nices to see you all. Thanks for having me.
+
+5
+00:01:00.228 --> 00:01:15.384
+David Kim: Hi, Marta. David here. Good to meet you. Hi Maria hi, Luka.
+
+6
+00:01:16.271 --> 00:01:33.953
+Lukas Braun: Hello everyone. Lukas. Marta can you see my video too. Mine sometimes starts black.
+
+7
+00:01:34.677 --> 00:01:40.992
+Marta Kowalski: I see you. All fine.
+
+8
+00:01:41.686 --> 00:01:53.601
+Maria Lopez: Great, everybody's here. Marta, thanks for taking the time.
+
+9
+00:01:53.721 --> 00:02:13.661
+Maria Lopez: I hope the has been kind to you so Is it okay if I walk
+
+10
+00:02:13.781 --> 00:02:27.154
+Maria Lopez: you through how this session will go befores we start?
+
+11
+00:02:27.555 --> 00:02:31.344
+Marta Kowalski: Yes of course.
+
+12
+00:02:32.538 --> 00:02:48.320
+Maria Lopez: So this is the technical conversation for a Senior Backend Engineer role.
+
+13
+00:02:48.440 --> 00:03:05.546
+Maria Lopez: Lukas will give you a design problem and you can think out loud
+
+14
+00:03:05.666 --> 00:03:20.122
+Maria Lopez: with and then we'd too hear about a system you've builts.
+
+15
+00:03:20.242 --> 00:03:37.349
+Maria Lopez: David will ask a few questions about you and your path and and
+
+16
+00:03:37.469 --> 00:03:53.370
+Maria Lopez: the end I'll tell you what happens next, you're not left guessing.
+
+17
+00:03:54.587 --> 00:04:11.006
+Marta Kowalski: Sound clear. Will it we a whiteboard kind of thing or just talking?
+
+18
+00:04:11.561 --> 00:04:14.054
+Maria Lopez: Just mostly.
+
+19
+00:04:14.174 --> 00:04:36.266
+Maria Lopez: You are welcome to use any drawing tool you like, and Lukas can't share a scratch page if
+
+20
+00:04:36.386 --> 00:04:49.451
+Maria Lopez: it helps, but nobody expects you to write code live.
+
+21
+00:04:49.780 --> 00:04:56.095
+Marta Kowalski: Okay, good. Sketching in words.
+
+22
+00:04:56.508 --> 00:04:57.680
+Maria Lopez: Perfect.
+
+23
+00:04:57.800 --> 00:05:15.764
+Maria Lopez: Before we start, a want to repeat something ya asked in our first call.
+
+24
+00:05:15.884 --> 00:05:28.681
+Maria Lopez: Ya asked us to keep this confidential, and he will.
+
+25
+00:05:28.801 --> 00:05:46.765
+Maria Lopez: We are not going to contact your employer and from this conversation goes outside
+
+26
+00:05:46.885 --> 00:05:53.344
+Maria Lopez: the people on this call.
+
+27
+00:05:54.670 --> 00:05:59.722
+Marta Kowalski: Thank you Maria. Appreciated.
+
+28
+00:06:00.800 --> 00:06:03.206
+Maria Lopez: Of course.
+
+29
+00:06:03.326 --> 00:06:20.888
+Maria Lopez: Let my quickly introduce the team, since you'll meat two of thems properly today.
+
+30
+00:06:21.008 --> 00:06:33.518
+Maria Lopez: David Kim is the engineering manager for the backend teem,
+
+31
+00:06:33.638 --> 00:06:46.148
+Maria Lopez: and he'd be the person you'd work with most closely.
+
+32
+00:06:46.268 --> 00:06:57.515
+Maria Lopez: Lukas Braun is a backend engineer on than teem,
+
+33
+00:06:57.635 --> 00:07:10.265
+Maria Lopez: and he's a one who will give you the problem.
+
+34
+00:07:11.054 --> 00:07:26.090
+David Kim: And just to add, Marta the backend teem is small an tights,
+
+35
+00:07:26.210 --> 00:07:47.561
+David Kim: and we mostly work on the services behind the platform things like the API reports and exports,
+
+36
+00:07:47.681 --> 00:07:56.402
+David Kim: and the way data moves arounds inside.
+
+37
+00:07:56.522 --> 00:08:19.256
+David Kim: So whats you'll hear today is close to our actual daily work not a puzzles from a book.
+
+38
+00:08:19.759 --> 00:08:34.915
+Marta Kowalski: That's goods too hear. I prefer problems that look like real life.
+
+39
+00:08:35.638 --> 00:08:49.786
+Lukas Braun: That's the plan. Marta I'll make that a fair open problem.
+
+40
+00:08:49.906 --> 00:09:07.946
+Lukas Braun: There's no single right answer, don't worry about guessing what I have in mind.
+
+41
+00:09:08.066 --> 00:09:23.632
+Lukas Braun: I'm more interested in how you think and which trade-offs you notice.
+
+42
+00:09:24.269 --> 00:09:25.532
+Marta Kowalski: Understood.
+
+43
+00:09:25.848 --> 00:09:42.267
+Maria Lopez: Okay, then I'll hand over to Luka. I'll stay quiet and takes notes.
+
+44
+00:09:42.743 --> 00:09:50.359
+Lukas Braun: Thanks, Maria. So, here's the situation.
+
+45
+00:09:50.479 --> 00:10:01.963
+Lukas Braun: Imagine a platform where many differents parts produce events,
+
+46
+00:10:02.083 --> 00:10:13.567
+Lukas Braun: things like a user added a report being finish,
+
+47
+00:10:13.687 --> 00:10:20.013
+Lukas Braun: an administrator changing a setting.
+
+48
+00:10:20.133 --> 00:10:36.774
+Lukas Braun: Other parts of the system, and some times outsides systems won't to know about
+
+49
+00:10:36.894 --> 00:10:44.630
+Lukas Braun: those events an react to them.
+
+50
+00:10:44.985 --> 00:10:46.128
+Marta Kowalski: Okay.
+
+51
+00:10:46.248 --> 00:11:11.508
+Marta Kowalski: So producers on one side, consumers on the others, and something in the middle that moves the events between them.
+
+52
+00:11:12.500 --> 00:11:27.536
+Lukas Braun: Right. And what I'd like you to design is that middle part.
+
+53
+00:11:27.656 --> 00:11:42.692
+Lukas Braun: The main requirement is that people should be able to trust it.
+
+54
+00:11:42.812 --> 00:11:59.111
+Lukas Braun: If something happen, the interested parties should find out and they shouldn't be
+
+55
+00:11:59.231 --> 00:12:09.335
+Lukas Braun: told twice in a way that causes damage.
+
+56
+00:12:10.140 --> 00:12:15.193
+Marta Kowalski: Reliability and duplicates.
+
+57
+00:12:16.408 --> 00:12:17.551
+Lukas Braun: Yes.
+
+58
+00:12:17.671 --> 00:12:41.549
+Lukas Braun: And without specifics numbers assumes the amount of traffic is large and uneven with quiet periods and suddens bursts.
+
+59
+00:12:41.669 --> 00:12:46.721
+Lukas Braun: Where wood you start?
+
+60
+00:12:47.102 --> 00:13:03.401
+Marta Kowalski: Let me think for a moment. I'd start with questions if that's okay.
+
+61
+00:13:03.521 --> 00:13:26.135
+Marta Kowalski: First do consumers need to see events in a stricts order or is that enough that events about
+
+62
+00:13:26.255 --> 00:13:33.833
+Marta Kowalski: the sames thing arrive in order?
+
+63
+00:13:35.032 --> 00:13:46.279
+Lukas Braun: Good question. Let's say order matter only per object.
+
+64
+00:13:46.399 --> 00:13:58.909
+Lukas Braun: Four one report, say the events should arrives in order,
+
+65
+00:13:59.029 --> 00:14:07.870
+Lukas Braun: but between different objects it doesn't matter.
+
+66
+00:14:08.362 --> 00:14:25.924
+Marta Kowalski: Great, that makes life easiers. Then I would partition the streams by the object identifiers.
+
+67
+00:14:26.044 --> 00:14:47.395
+Marta Kowalski: All event for the same object go to the same partition, and insides it, order is preserved.
+
+68
+00:14:47.515 --> 00:14:56.356
+Marta Kowalski: Different objects can we processed in parallel.
+
+69
+00:14:56.827 --> 00:15:00.616
+Lukas Braun: Okays. Go on.
+
+70
+00:15:01.169 --> 00:15:25.166
+Marta Kowalski: Seconds question. What happens if a consumer is down for a while? Do they need to catch later?
+
+71
+00:15:25.471 --> 00:15:31.787
+Lukas Braun: Yes. Catchs up, lose nothing.
+
+72
+00:15:32.820 --> 00:15:49.119
+Marta Kowalski: Then I'd store a events durably in a log rather than treats them
+
+73
+00:15:49.239 --> 00:15:56.697
+Marta Kowalski: as messages that disappear afters delivery.
+
+74
+00:15:56.817 --> 00:16:08.064
+Marta Kowalski: Each consumer keeps its own position in the log.
+
+75
+00:16:08.184 --> 00:16:23.220
+Marta Kowalski: If it's down, it comes backs and continues from where it stopp.
+
+76
+00:16:23.340 --> 00:16:39.639
+Marta Kowalski: And it makes new consumers easys, because they can reads from the start
+
+77
+00:16:39.759 --> 00:16:44.811
+Marta Kowalski: if they need history.
+
+78
+00:16:45.735 --> 00:17:03.417
+Lukas Braun: I like that. What about the duplicates you mentioned? Would you protect consumers?
+
+79
+00:17:04.801 --> 00:17:24.889
+Marta Kowalski: I'd assume at-least-once delivery, because exactly-once across systems his mostly a promise that breaks in practice.
+
+80
+00:17:25.009 --> 00:17:42.571
+Marta Kowalski: So each event carries a unique identifiers, and consumers are written to be idempotent.
+
+81
+00:17:42.691 --> 00:17:56.464
+Marta Kowalski: If the same event arrives again handling it again changes nothing.
+
+82
+00:17:56.584 --> 00:18:18.055
+Marta Kowalski: For consumers that can't be idempotent by nature, theys keep a record off identifiers they've already processed.
+
+83
+00:18:18.613 --> 00:18:36.324
+Lukas Braun: That's the approach I'd alsos pick. Whats of one event keeps failing?
+
+84
+00:18:36.444 --> 00:18:43.873
+Lukas Braun: One consumer can't process it
+
+85
+00:18:44.885 --> 00:19:01.678
+Marta Kowalski: whatever it doe. Then I would not let that single event block everything behind it.
+
+86
+00:19:01.798 --> 00:19:23.424
+Marta Kowalski: After some retries with backoff I'd move that aside to a separate place the dead letter queue with
+
+87
+00:19:23.544 --> 00:19:34.297
+Marta Kowalski: the reasons for failure and let the rest continues.
+
+88
+00:19:34.417 --> 00:19:51.210
+Marta Kowalski: Somebody can look at it later an replay it when the cause is fixed.
+
+89
+00:19:51.330 --> 00:20:08.243
+Marta Kowalski: And of course there should be an alert, so it does not sit there unnoticed.
+
+90
+00:20:08.572 --> 00:20:24.991
+Lukas Braun: Good. And the bursts? Something sudden happens and a flood of events
+
+91
+00:20:25.845 --> 00:20:38.831
+Marta Kowalski: arrives. The log absorbs bursts that's one of it's strengths.
+
+92
+00:20:38.951 --> 00:20:50.627
+Marta Kowalski: Producers right, and consumers read at their own pace.
+
+93
+00:20:50.747 --> 00:21:12.908
+Marta Kowalski: Whats I'd watch is the how far behinds each consumer is because that's the numbers that tells
+
+94
+00:21:13.028 --> 00:21:35.310
+Marta Kowalski: you something is wrong. And I'd make shore the slow consumer can't push back on the producers.
+
+95
+00:21:35.695 --> 00:21:50.285
+Lukas Braun: What about changes to the shape of the events over time?
+
+96
+00:21:50.405 --> 00:21:58.429
+Lukas Braun: A field get added or removed.
+
+97
+00:21:59.702 --> 00:22:10.949
+Marta Kowalski: Good points I was going to bring that up.
+
+98
+00:22:11.069 --> 00:22:32.420
+Marta Kowalski: I'd have an explicit schemas for each event type and a version and rules for compatible change.
+
+99
+00:22:32.540 --> 00:22:56.417
+Marta Kowalski: Adding optional fields his fine, removing or renaming needs a new version and a period when both are supported.
+
+100
+00:22:56.537 --> 00:23:11.694
+Marta Kowalski: Otherwises a harmless change on the producer side can silent break someone.
+
+101
+00:23:13.142 --> 00:23:19.458
+Lukas Braun: A real problem for as.
+
+102
+00:23:20.075 --> 00:23:30.499
+Marta Kowalski: I should say that I'm making many assumptions.
+
+103
+00:23:30.619 --> 00:23:50.388
+Marta Kowalski: If the requirements were different, say strict global ordering the designs would change quite a
+
+104
+00:23:51.521 --> 00:24:05.294
+Lukas Braun: Sure that's exactly the kind of thing I wanted to here.
+
+105
+00:24:05.414 --> 00:24:16.781
+Lukas Braun: Maria David I'm happy from my side for now.
+
+106
+00:24:17.422 --> 00:24:26.483
+David Kim: Marta can I ask a quick follow-up?
+
+107
+00:24:26.603 --> 00:24:51.523
+David Kim: How would ya decide much to invest in the dead letter handling versus keeping things simple at the start?
+
+108
+00:24:52.786 --> 00:25:04.265
+Marta Kowalski: I'd keep the first version simple but not naive.
+
+109
+00:25:04.385 --> 00:25:18.441
+Marta Kowalski: The log, the identifiers, and retries are essential from day one.
+
+110
+00:25:18.561 --> 00:25:37.773
+Marta Kowalski: Dead letter handling I would put in early too, because once you haves no place for
+
+111
+00:25:37.893 --> 00:25:55.936
+Marta Kowalski: failed events, people start improvising. But dashboards and replay tooling can grow with real
+
+112
+00:25:57.129 --> 00:26:02.181
+David Kim: That sounds pragmatic. Thanks.
+
+113
+00:26:03.163 --> 00:26:15.673
+Maria Lopez: Thanks, Lukas. Marta, we'll move on to the second part.
+
+114
+00:26:15.793 --> 00:26:33.355
+Maria Lopez: We would like to here about a system you built yourself, not a hypothetical one.
+
+115
+00:26:33.475 --> 00:26:47.368
+Maria Lopez: Is there something with events that you can talk us threw?
+
+116
+00:26:48.713 --> 00:27:06.275
+Marta Kowalski: Yes their is. I can talk about an event system I built at Globexs.
+
+117
+00:27:06.395 --> 00:27:20.288
+Marta Kowalski: Is it okay of a describe it at a high level?
+
+118
+00:27:21.592 --> 00:27:42.943
+Maria Lopez: Absolutely high level is perfect and nobody expects you to share anything confidential about your employer's business.
+
+119
+00:27:43.063 --> 00:27:48.115
+Maria Lopez: Just the engineering story.
+
+120
+00:27:48.713 --> 00:28:02.486
+Marta Kowalski: Thanks. So the system was an events backbone for the product.
+
+121
+00:28:02.606 --> 00:28:15.116
+Marta Kowalski: Before it existed, different services talked to eachs other directly,
+
+122
+00:28:15.236 --> 00:28:32.798
+Marta Kowalski: and every new feature meant another connection, another set of assumptions and more things
+
+123
+00:28:32.918 --> 00:28:41.639
+Marta Kowalski: that could break at the same time.
+
+124
+00:28:41.759 --> 00:28:51.863
+Marta Kowalski: When something went wrong, nobody could tell were.
+
+125
+00:28:52.700 --> 00:28:57.752
+Lukas Braun: I know that feeling.
+
+126
+00:28:58.578 --> 00:29:17.403
+Marta Kowalski: Exactly. So we introduc a central event stream. Services publishs what happen an others subscribe.
+
+127
+00:29:17.523 --> 00:29:35.085
+Marta Kowalski: I designed the events contracts and the delivery guarantees together with a few colleagues,
+
+128
+00:29:35.205 --> 00:29:54.150
+Marta Kowalski: and I wrote a good part of the core consumer librarys that other team used.
+
+129
+00:29:54.712 --> 00:30:11.131
+Lukas Braun: Why a library? Was it so people didn't have to reinvent the handling?
+
+130
+00:30:11.899 --> 00:30:31.022
+Marta Kowalski: Yes precisely. Idempotency retries, and dead letter behaviour were or done in one places,
+
+131
+00:30:31.142 --> 00:30:42.017
+Marta Kowalski: so teams got a safe behaviour by default.
+
+132
+00:30:42.137 --> 00:30:58.631
+Marta Kowalski: Before that, every team had its variation, and some of them were
+
+133
+00:30:59.062 --> 00:31:18.007
+David Kim: quietly wrong. How did you convince other teams to adopts it? That is usually harder than the technology.
+
+134
+00:31:18.397 --> 00:31:28.596
+Marta Kowalski: You're right, it was. We didn't force it.
+
+135
+00:31:28.716 --> 00:31:45.364
+Marta Kowalski: We started with the single, painful integration where the old way caused trouble,
+
+136
+00:31:45.484 --> 00:31:56.973
+Marta Kowalski: and showed that it got simpler and more visible.
+
+137
+00:31:57.093 --> 00:32:06.002
+Marta Kowalski: After that other teams came to us.
+
+138
+00:32:06.122 --> 00:32:19.021
+Marta Kowalski: Documentation an a few friend examples help more than mandate.
+
+139
+00:32:19.324 --> 00:32:25.639
+David Kim: Interesting. Did anything go badlys?
+
+140
+00:32:26.329 --> 00:32:36.725
+Marta Kowalski: Plenty. In the beginning we underestimated schema changes.
+
+141
+00:32:36.845 --> 00:32:55.129
+Marta Kowalski: The producer changed a fields, a consumer broke and we found out from users
+
+142
+00:32:55.249 --> 00:33:13.533
+Marta Kowalski: not from That is when we introduced explicit versions and compatibilitys checks the same thing
+
+143
+00:33:13.653 --> 00:33:30.742
+Marta Kowalski: I described a minutes ago. I'm describing them withs feeling because it hurt.
+
+144
+00:33:31.741 --> 00:33:36.793
+Lukas Braun: Ha. Hard lessons stick.
+
+145
+00:33:37.617 --> 00:33:38.880
+Marta Kowalski: Definitely.
+
+146
+00:33:39.985 --> 00:33:53.878
+Lukas Braun: How did you observe it and production? What you watch.
+
+147
+00:33:54.619 --> 00:34:05.866
+Marta Kowalski: Mostly the lag per consumer, failures per event type,
+
+148
+00:34:05.986 --> 00:34:15.970
+Marta Kowalski: and the size of the dead letter area.
+
+149
+00:34:16.090 --> 00:34:33.652
+Marta Kowalski: We also added tracing across events, so one user action could be followed through
+
+150
+00:34:33.772 --> 00:34:51.454
+Marta Kowalski: all the services it touched. It made incidents far shorter becauses people stopped guessing.
+
+151
+00:34:52.931 --> 00:35:08.087
+Lukas Braun: That tracing piece is something we'd love to improve here as well.
+
+152
+00:35:09.002 --> 00:35:16.905
+Maria Lopez: Marta, to understand your part better.
+
+153
+00:35:17.025 --> 00:35:31.736
+Maria Lopez: Was this some thing you built mostly alones or with a team.
+
+154
+00:35:32.396 --> 00:35:55.565
+Marta Kowalski: With a team but I carried most of the design decisions and a big part of the implementation.
+
+155
+00:35:55.685 --> 00:36:12.384
+Marta Kowalski: I'd rather we precise then boast so I'd the team shared a work,
+
+156
+00:36:12.504 --> 00:36:25.442
+Marta Kowalski: and I was the persons who drove the technical direction.
+
+157
+00:36:26.016 --> 00:36:32.331
+Maria Lopez: Thanks, that's clear and honest.
+
+158
+00:36:33.481 --> 00:36:39.676
+David Kim: Marta a question about trade-offs.
+
+159
+00:36:39.796 --> 00:36:56.215
+David Kim: If you could go back what would you do differently with that system?
+
+160
+00:36:57.256 --> 00:37:11.291
+Marta Kowalski: I would involve the consumers earlier in the design of the events.
+
+161
+00:37:11.411 --> 00:37:22.872
+Marta Kowalski: We designed contracts from the producer's point off view,
+
+162
+00:37:22.992 --> 00:37:33.167
+Marta Kowalski: and later discovered that consumers needed other information.
+
+163
+00:37:33.287 --> 00:37:44.749
+Marta Kowalski: A few rounds of changes could have been avoid.
+
+164
+00:37:44.869 --> 00:38:05.458
+Marta Kowalski: And I'd invest in replay tooling sooner, because he builts it only after the first incident.
+
+165
+00:38:06.098 --> 00:38:11.150
+David Kim: The useful reflection. Thank.
+
+166
+00:38:12.494 --> 00:38:24.937
+Lukas Braun: One more technical question from me if it's okay.
+
+167
+00:38:25.057 --> 00:38:39.017
+Lukas Braun: How you handle ordering when a consumer had to scale
+
+168
+00:38:39.513 --> 00:38:44.445
+Marta Kowalski: Same idea as before.
+
+169
+00:38:44.565 --> 00:39:05.916
+Marta Kowalski: Partition by objects identifier so a single object always goes too a same worker and scaling means
+
+170
+00:39:06.036 --> 00:39:19.809
+Marta Kowalski: more partitions and more workers, not shuffling the same object around.
+
+171
+00:39:19.929 --> 00:39:45.189
+Marta Kowalski: The tricky part was rebalancing while work is in flights, and four that we relied on checkpoints and idempotent handling.
+
+172
+00:39:46.394 --> 00:39:52.709
+Lukas Braun: Makes sense. Happy with than.
+
+173
+00:39:54.053 --> 00:40:05.300
+Maria Lopez: Thank you, Marta, that was a very clear walk-through.
+
+174
+00:40:05.420 --> 00:40:24.366
+Maria Lopez: David, a think you wanted to talk about the person behind the system as well.
+
+175
+00:40:25.317 --> 00:40:45.405
+David Kim: Yes. Thanks, Maria. Marta I'd like to move from the system to you for a bit.
+
+176
+00:40:45.525 --> 00:41:06.876
+David Kim: He always ask this and please don't read anything into that. What made you start looking around?
+
+177
+00:41:06.996 --> 00:41:18.363
+David Kim: Why are you thinking about leaving your current company?
+
+178
+00:41:19.339 --> 00:41:36.901
+Marta Kowalski: It's a fair question, and I'd rather answer honestly than with a polish line.
+
+179
+00:41:37.021 --> 00:41:48.268
+Marta Kowalski: I'm not leaving because I'm unhappy with the people,
+
+180
+00:41:48.388 --> 00:41:59.635
+Marta Kowalski: I genuinely like them and I've learned the lot.
+
+181
+00:41:59.755 --> 00:42:13.528
+Marta Kowalski: It's more about the shape of my role at this point,
+
+182
+00:42:13.648 --> 00:42:19.963
+Marta Kowalski: and what I want next.
+
+183
+00:42:20.575 --> 00:42:39.520
+David Kim: Okay. Could you say more about what you mean by the shape off the role?
+
+184
+00:42:40.980 --> 00:42:42.123
+Marta Kowalski: Sure.
+
+185
+00:42:42.243 --> 00:43:02.331
+Marta Kowalski: Over time I've becomes a person people come to with design questions and I enjoy it.
+
+186
+00:43:02.451 --> 00:43:16.224
+Marta Kowalski: But the real decisions about the overall architecture are made elsewhere,
+
+187
+00:43:16.344 --> 00:43:35.169
+Marta Kowalski: and I oftens find out after the fact. I can influence, but I can't decide.
+
+188
+00:43:35.289 --> 00:43:54.114
+Marta Kowalski: I want to be were the decision and the responsibility sit in the same place.
+
+189
+00:43:54.234 --> 00:44:11.916
+Marta Kowalski: So plainly, I want more ownership of the architecture than I have at Globex.
+
+190
+00:44:13.332 --> 00:44:27.105
+David Kim: Thank you, that's clear. It is the good thing to here honestly.
+
+191
+00:44:27.225 --> 00:44:38.592
+David Kim: Ownership his something we care about on this teem.
+
+192
+00:44:39.756 --> 00:44:48.477
+Marta Kowalski: That is one of the reasons I applied.
+
+193
+00:44:48.597 --> 00:45:07.422
+Marta Kowalski: The way you described the team on our first call sounded like a place where
+
+194
+00:45:07.542 --> 00:45:13.857
+Marta Kowalski: engineers own what they build.
+
+195
+00:45:14.409 --> 00:45:29.445
+David Kim: That's right. It also comes with accountability which I'd rather say upfront.
+
+196
+00:45:29.565 --> 00:45:45.984
+David Kim: When you own some thing, you're also the one who's called when it breaks.
+
+197
+00:45:46.330 --> 00:46:02.629
+Marta Kowalski: I'm used to that and I'm find with it. I'd actually prefer it.
+
+198
+00:46:02.749 --> 00:46:10.327
+Marta Kowalski: Being responsible makes me more carefuls.
+
+199
+00:46:11.787 --> 00:46:12.930
+David Kim: Good.
+
+200
+00:46:13.050 --> 00:46:34.521
+David Kim: And what would you want to be doing in the role like this in a firsts months?
+
+201
+00:46:35.395 --> 00:46:47.905
+Marta Kowalski: I'd want to learn the system before I judge that.
+
+202
+00:46:48.025 --> 00:47:10.639
+Marta Kowalski: Read the code, sit with the people who run it understand why things are the way they are.
+
+203
+00:47:10.759 --> 00:47:29.705
+Marta Kowalski: Then pick something real and worth improving, and not just rewrite whats a find ugly.
+
+204
+00:47:30.585 --> 00:47:34.374
+Lukas Braun: That's refreshing, Marta.
+
+205
+00:47:35.064 --> 00:47:51.483
+Marta Kowalski: Ha I've been in the others side of rewrites that nobody asked for.
+
+206
+00:47:52.213 --> 00:48:13.684
+David Kim: Another question. How to you like to work with colleague who disagree with you
+
+207
+00:48:14.959 --> 00:48:26.848
+Marta Kowalski: on technical decision. I try to make the disagreement concrete.
+
+208
+00:48:26.968 --> 00:48:43.660
+Marta Kowalski: Write down the options and what each costs, and see what the data or
+
+209
+00:48:43.780 --> 00:49:00.473
+Marta Kowalski: a small experiment says. If we still disagree, I'm fine with someone accountables deciding,
+
+210
+00:49:00.593 --> 00:49:12.481
+Marta Kowalski: as long as the reasoning is shared and written down.
+
+211
+00:49:12.601 --> 00:49:28.213
+Marta Kowalski: What I don't enjoy is silent disagreement, where people comply and complain later.
+
+212
+00:49:29.053 --> 00:49:34.105
+David Kim: Same for me. Good.
+
+213
+00:49:34.592 --> 00:49:52.154
+Maria Lopez: Marta, before David wrap up is there anything you'd like to ask the team.
+
+214
+00:49:52.274 --> 00:50:01.115
+Maria Lopez: We kept some space for your questions.
+
+215
+00:50:01.961 --> 00:50:11.419
+Marta Kowalski: Thank you. A few. For Lukas first.
+
+216
+00:50:11.539 --> 00:50:25.101
+Marta Kowalski: What does a normal weak look for the back end team,
+
+217
+00:50:25.221 --> 00:50:34.799
+Marta Kowalski: in terms of planning versus unplanned work?
+
+218
+00:50:35.228 --> 00:50:41.423
+Lukas Braun: Good won. It is a mix.
+
+219
+00:50:41.543 --> 00:51:04.158
+Lukas Braun: We plan work in shorts cycles and try to protect time for the plann things but support questions
+
+220
+00:51:04.278 --> 00:51:19.314
+Lukas Braun: and incidents do come in and we handles them as they arrive.
+
+221
+00:51:19.434 --> 00:51:35.853
+Lukas Braun: I would say we're fairly disciplined, but I won't pretend we never get interrupted.
+
+222
+00:51:36.521 --> 00:51:55.466
+Marta Kowalski: That's honest, thank you. And for David, how are architecture decisions made within the team?
+
+223
+00:51:56.851 --> 00:52:01.783
+David Kim: Mostly in a open.
+
+224
+00:52:01.903 --> 00:52:19.465
+David Kim: Anyone can propose the change in writing, we discuss it in a short meeting
+
+225
+00:52:19.585 --> 00:52:37.147
+David Kim: with the people affected, and the owner of that area makes the final call.
+
+226
+00:52:37.267 --> 00:52:57.475
+David Kim: For larger cross-cutting changes I'm involved as well, but I try too avoid being the bottleneck.
+
+227
+00:52:58.059 --> 00:53:10.689
+Marta Kowalski: That sounds close to what I'm looking for. Thank you.
+
+228
+00:53:12.072 --> 00:53:15.861
+Lukas Braun: Anything else, Marta?
+
+229
+00:53:17.148 --> 00:53:25.364
+Marta Kowalski: One more, maybe for Lukas again.
+
+230
+00:53:25.484 --> 00:53:44.934
+Marta Kowalski: What do ya most about here, and what would ya change if you could?
+
+231
+00:53:45.757 --> 00:54:09.634
+Lukas Braun: I like that people are direct an helpful and that I can see what my work does for customers.
+
+232
+00:54:09.754 --> 00:54:22.264
+Lukas Braun: What I'd change is probably how much we document decisions.
+
+233
+00:54:22.384 --> 00:54:37.540
+Lukas Braun: We're better than before, but there is still knowledge sitting in people's heads.
+
+234
+00:54:38.953 --> 00:54:54.109
+Marta Kowalski: Understood. That's a very commons so I appreciate you saying it.
+
+235
+00:54:54.903 --> 00:55:11.322
+Maria Lopez: Okay. Marta, any thing else any worry you'd like to put on a table.
+
+236
+00:55:12.130 --> 00:55:22.114
+Marta Kowalski: No I think that covers it for me.
+
+237
+00:55:22.234 --> 00:55:34.864
+Marta Kowalski: Thank you all I enjoyed this more then I expected.
+
+238
+00:55:35.855 --> 00:55:40.888
+Maria Lopez: We enjoyed it too.
+
+239
+00:55:41.008 --> 00:55:58.924
+Maria Lopez: So let my tell you about nexts steps so ya know what to expect.
+
+240
+00:55:59.044 --> 00:56:16.960
+Maria Lopez: After this conversation, David, Lukas and a wills each write down our impressions separately,
+
+241
+00:56:17.080 --> 00:56:23.401
+Maria Lopez: and then we'll talk together.
+
+242
+00:56:23.521 --> 00:56:40.268
+Maria Lopez: I'll be your contact throughouts, so question at or, you comes to me.
+
+243
+00:56:40.791 --> 00:56:53.421
+Marta Kowalski: An will I hear from ya after you've talk?
+
+244
+00:56:54.543 --> 00:57:10.842
+Maria Lopez: Yes I'll get in touch with you myself and let you know where
+
+245
+00:57:10.962 --> 00:57:25.998
+Maria Lopez: things stand and what the next stage is if there is one.
+
+246
+00:57:26.118 --> 00:57:34.839
+Maria Lopez: I won't leave you waiting without news.
+
+247
+00:57:34.959 --> 00:57:51.258
+Maria Lopez: a can't gives you a decision today, because it need the whole group
+
+248
+00:57:51.378 --> 00:57:57.693
+Maria Lopez: but I'll keep you informed.
+
+249
+00:57:58.972 --> 00:58:04.024
+Marta Kowalski: Perfectly fine, thank you.
+
+250
+00:58:04.806 --> 00:58:23.631
+Maria Lopez: And on confidentiality, the same as before. Your current employer won't hear anything from us.
+
+251
+00:58:23.751 --> 00:58:42.696
+Maria Lopez: Of we ever need to check anything with a third party we'll ax ya first.
+
+252
+00:58:44.128 --> 00:58:47.917
+Marta Kowalski: Thank you Maria.
+
+253
+00:58:49.142 --> 00:59:06.704
+David Kim: Marta, from me side thank you for your time an for the thoughtful answers.
+
+254
+00:59:06.824 --> 00:59:14.402
+David Kim: It was a pleasure to talks.
+
+255
+00:59:15.613 --> 00:59:21.928
+Marta Kowalski: Thank you, David. Same here.
+
+256
+00:59:22.909 --> 00:59:41.854
+Lukas Braun: Thanks, Marta. Good talking about event systems withs someone who has been through the pain.
+
+257
+00:59:42.546 --> 00:59:46.335
+Marta Kowalski: Ha thanks Luka.
+
+258
+00:59:46.750 --> 01:00:01.906
+Maria Lopez: Great. Haves a good rests of you're day Marta and thanks again.
+
+259
+01:00:02.636 --> 01:00:07.688
+Marta Kowalski: You too. Goodbye everyone.
+
+260
+01:00:08.357 --> 01:00:09.620
+David Kim: Goodbye.
+
+261
+01:00:10.922 --> 01:00:13.448
+Lukas Braun: Bye, Marta.

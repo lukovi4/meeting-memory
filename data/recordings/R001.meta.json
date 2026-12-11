@@ -1,0 +1,28 @@
+{
+  "uuid": "DkCNKH/lSW+orSTIw75ItA==",
+  "id": 88528387313,
+  "host_email": "leo.brandt@lumen.example",
+  "topic": "Initech product demo",
+  "start_time": "2024-01-24T13:00:00Z",
+  "duration": 40,
+  "timezone": "Europe/Berlin",
+  "transcript_language": "English",
+  "participants": [
+    {
+      "Name (Original Name)": "Leo Brandt",
+      "User Email": "leo.brandt@lumen.example",
+      "Join Time": "01/24/2024 02:00:02 PM",
+      "Leave Time": "01/24/2024 02:39:59 PM",
+      "Duration (Minutes)": "40",
+      "Guest": "No"
+    },
+    {
+      "Name (Original Name)": "Steve Olsen",
+      "User Email": "steve.olsen@initech.example",
+      "Join Time": "01/24/2024 02:00:11 PM",
+      "Leave Time": "01/24/2024 02:39:47 PM",
+      "Duration (Minutes)": "40",
+      "Guest": "Yes"
+    }
+  ]
+}

@@ -1,0 +1,613 @@
+WEBVTT
+
+1
+00:00:10.000 --> 00:00:23.516
+Ben Carter: Owen, good morning. Can you hear me okay?
+
+2
+00:00:23.636 --> 00:00:45.794
+Ben Carter: I'm in a small rooms today, so tell me if there's any echo.
+
+3
+00:00:46.300 --> 00:01:07.451
+Owen Fletcher: Morning Ben. I hear you fine, no echo. Is Ivans joining as well?
+
+4
+00:01:08.682 --> 00:01:26.579
+Ben Carter: Yes, he should be here second. Ivan our you there?
+
+5
+00:01:27.947 --> 00:01:57.232
+Ivan Sokolov: Sorry sorry. I was fighting with my microphone settings. Hi Owen, hi Ben. Can't you hear me now.
+
+6
+00:01:57.696 --> 00:02:04.204
+Owen Fletcher: Yes, loud and clear.
+
+7
+00:02:05.585 --> 00:02:33.244
+Ivan Sokolov: Good. Sorry again for the delay it was my own settings, nothing to do withs the connection.
+
+8
+00:02:34.161 --> 00:02:40.669
+Ben Carter: No problem at all.
+
+9
+00:02:41.810 --> 00:02:57.960
+Ben Carter: Great. Owen, thanks for making time for the technical session.
+
+10
+00:02:58.080 --> 00:03:30.500
+Ben Carter: I know your team has a lot of questions and I'd rather spend the time in thoses than on slide
+
+11
+00:03:30.620 --> 00:03:43.516
+Ben Carter: so here's how I'd like to run it.
+
+12
+00:03:43.636 --> 00:04:06.294
+Ben Carter: I'll give a short walkthrough of the architecture then you ask whatever you want,
+
+13
+00:04:06.414 --> 00:04:22.684
+Ben Carter: especially abouts security, and Ivan will answer the deeper questions.
+
+14
+00:04:23.330 --> 00:04:29.718
+Owen Fletcher: Than works for me.
+
+15
+00:04:29.838 --> 00:04:50.869
+Owen Fletcher: I've shared the topics with my team, and the main ones are encryption,
+
+16
+00:04:50.989 --> 00:05:15.393
+Owen Fletcher: how data flow in and out, and how we connect it to our own systems.
+
+17
+00:05:16.272 --> 00:05:35.796
+Ben Carter: Perfect. Let me share my screen. Okay, can't you see the diagram.
+
+18
+00:05:36.170 --> 00:05:49.186
+Owen Fletcher: Yes, I see it. Maybe a bit small.
+
+19
+00:05:50.521 --> 00:06:00.282
+Ben Carter: One second I'll zoom in. Better?
+
+20
+00:06:00.629 --> 00:06:03.883
+Owen Fletcher: Yes much.
+
+21
+00:06:04.237 --> 00:06:22.014
+Ben Carter: Good. So at the highest level Lumen is a cloud platform.
+
+22
+00:06:22.134 --> 00:06:49.673
+Ben Carter: Users and administrators work in the web application, which talks to are services through a single interface.
+
+23
+00:06:49.793 --> 00:07:05.942
+Ben Carter: Behind that there's a layer that handles identity and permissions,
+
+24
+00:07:06.062 --> 00:07:28.720
+Ben Carter: a layer for the core data, and a separate part for reports an exports.
+
+25
+00:07:28.840 --> 00:07:54.872
+Ben Carter: Everything is exposed to other systems through a A.P.I. and that's what your integration would use.
+
+26
+00:07:55.463 --> 00:08:28.003
+Owen Fletcher: Understood. So the API sit in front off everything. There's no other way for data to get
+
+27
+00:08:29.466 --> 00:08:35.073
+Ben Carter: in or out? Right.
+
+28
+00:08:35.193 --> 00:09:05.260
+Ben Carter: The user interface and any external system use the same API so the rules about permissions are applied in one place.
+
+29
+00:09:05.792 --> 00:09:20.435
+Owen Fletcher: That's goods design. a like it when it's consistent.
+
+30
+00:09:20.858 --> 00:09:51.771
+Owen Fletcher: It makes our own review easier too, because we only have to understand one entry point and not several.
+
+31
+00:09:52.951 --> 00:10:05.847
+Ben Carter: Thank. Let me show how a requests moves.
+
+32
+00:10:05.967 --> 00:10:35.133
+Ben Carter: A request arrives, it's checked for identity, then for permissions, then it goes to the service that own
+
+33
+00:10:35.253 --> 00:10:51.403
+Ben Carter: the data and a answer comes back the same way.
+
+34
+00:10:51.523 --> 00:11:06.166
+Ben Carter: Everything in that chain is logged four the administrators.
+
+35
+00:11:07.567 --> 00:11:18.956
+Owen Fletcher: And where does the data physically live?
+
+36
+00:11:19.374 --> 00:11:31.678
+Ben Carter: In our cloud environment, separated by customer.
+
+37
+00:11:31.798 --> 00:11:58.421
+Ben Carter: I'd rather not go in to infrastructure details hear but Ivan can say more if you
+
+38
+00:11:59.420 --> 00:12:09.699
+Owen Fletcher: need it. Okay. That's fine for now.
+
+39
+00:12:09.819 --> 00:12:26.040
+Owen Fletcher: Let me ask the question my security people care about most.
+
+40
+00:12:26.160 --> 00:12:33.587
+Owen Fletcher: How is the data encrypted?
+
+41
+00:12:33.964 --> 00:12:42.099
+Ben Carter: Ivan, this is your area.
+
+42
+00:12:42.763 --> 00:12:44.390
+Ivan Sokolov: Sure.
+
+43
+00:12:45.850 --> 00:13:05.254
+Ivan Sokolov: So there are two parts, data in transit and data at rest.
+
+44
+00:13:05.374 --> 00:13:19.897
+Ivan Sokolov: In transit, all connections to the platform are encrypted,
+
+45
+00:13:20.017 --> 00:13:32.913
+Ivan Sokolov: and we don't accept plain connection at all.
+
+46
+00:13:33.033 --> 00:13:55.691
+Ivan Sokolov: At rest, the stor data is encrypted as well so someones who gets hold
+
+47
+00:13:55.811 --> 00:14:12.081
+Ivan Sokolov: of the raw storage cannot read anything without the keys.
+
+48
+00:14:13.493 --> 00:14:34.644
+Owen Fletcher: Okay that's clear on the transit part. And the keys? Who hold them.
+
+49
+00:14:35.755 --> 00:14:56.786
+Ivan Sokolov: The keys are manag buy the platform, separately from the data they protect.
+
+50
+00:14:56.906 --> 00:15:14.683
+Ivan Sokolov: Access to them is strictly limit and every use is logged.
+
+51
+00:15:14.803 --> 00:15:37.581
+Ivan Sokolov: They aren't kept next to the data, and they aren't in a application code.
+
+52
+00:15:38.931 --> 00:15:58.455
+Owen Fletcher: Okay. What about key rotation? That's usually where the questions come from.
+
+53
+00:15:59.115 --> 00:16:02.249
+Ivan Sokolov: Good question.
+
+54
+00:16:02.369 --> 00:16:25.027
+Ivan Sokolov: The keys are rotated regularly, and also when there's a reason to do that,
+
+55
+00:16:25.147 --> 00:16:44.550
+Ivan Sokolov: for example when someone with access leaves or when there's any suspicion.
+
+56
+00:16:44.670 --> 00:16:54.312
+Ivan Sokolov: The rotation happens in the background.
+
+57
+00:16:54.432 --> 00:17:20.464
+Ivan Sokolov: The data is re-protected step by step, so there's no downtime and users don't notice anything.
+
+58
+00:17:21.527 --> 00:17:34.543
+Owen Fletcher: So old key stop working after the rotation?
+
+59
+00:17:35.331 --> 00:17:59.616
+Ivan Sokolov: Yes, once the data has moved to the new keys, the old ones are retired.
+
+60
+00:17:59.736 --> 00:18:22.514
+Ivan Sokolov: During the transition both are valids, so nothing breaks while the process his running.
+
+61
+00:18:23.341 --> 00:18:47.746
+Owen Fletcher: That's the answer I hoped for. Can we as a customer, control any of it?
+
+62
+00:18:48.438 --> 00:18:53.199
+Ivan Sokolov: To some extent.
+
+63
+00:18:53.319 --> 00:19:24.112
+Ivan Sokolov: Administrator on your side decide who can't access what, and everything they do is visible in the audit log.
+
+64
+00:19:24.232 --> 00:19:48.637
+Ivan Sokolov: For the keys themselves, we manage them for you, which keeps it simple and safe.
+
+65
+00:19:49.246 --> 00:19:54.127
+Owen Fletcher: Okay, that's clear.
+
+66
+00:19:54.799 --> 00:20:02.934
+Ivan Sokolov: Good, I'm glad it helps.
+
+67
+00:20:03.919 --> 00:20:16.815
+Owen Fletcher: I'll pass that on to my security team.
+
+68
+00:20:16.935 --> 00:20:39.593
+Owen Fletcher: They may have follow-up questions but this is a good base to start from,
+
+69
+00:20:39.713 --> 00:20:55.983
+Owen Fletcher: and it covers the points they asked me to bring.
+
+70
+00:20:56.456 --> 00:21:19.234
+Ben Carter: Of course. We can set up a separate session with them if it helps.
+
+71
+00:21:20.354 --> 00:21:49.520
+Ivan Sokolov: Happy to join that. Sometimes it's easier too answer security questions live, with the people who wrote them,
+
+72
+00:21:49.640 --> 00:22:02.655
+Ivan Sokolov: than to go back and forth in writing.
+
+73
+00:22:03.213 --> 00:22:36.467
+Owen Fletcher: Maybe later. Let me move to the thing that matter most for us. How do you handle updates to data?
+
+74
+00:22:36.587 --> 00:23:08.292
+Owen Fletcher: Say something changes in Lumen, a user is added or a group is chang. Doe my system find out?
+
+75
+00:23:08.899 --> 00:23:16.914
+Ben Carter: Today there are two ways.
+
+76
+00:23:17.034 --> 00:23:44.572
+Ben Carter: You're system can call the API and ask for what's changed are you can get a regular
+
+77
+00:23:44.692 --> 00:23:51.200
+Ben Carter: export of the data.
+
+78
+00:23:52.280 --> 00:24:05.296
+Owen Fletcher: And the export how often does that run?
+
+79
+00:24:05.662 --> 00:24:25.066
+Ivan Sokolov: The export runs in the background as a batch a scheduled job.
+
+80
+00:24:25.186 --> 00:24:52.845
+Ivan Sokolov: It collects the changes and delivers thems together so your system receives a package, not individual events.
+
+81
+00:24:53.827 --> 00:24:55.454
+Owen Fletcher: Right.
+
+82
+00:24:55.829 --> 00:24:57.456
+Ben Carter: Mm-hm.
+
+83
+00:24:58.432 --> 00:25:08.074
+Owen Fletcher: And that's the problem for us.
+
+84
+00:25:08.194 --> 00:25:35.733
+Owen Fletcher: We haves tried to live with batch updates in other tool before and it never ends well.
+
+85
+00:25:35.853 --> 00:25:43.868
+Owen Fletcher: We can't work like this.
+
+86
+00:25:43.988 --> 00:26:01.885
+Owen Fletcher: We need a webhook for every change, not a nightly batch.
+
+87
+00:26:03.037 --> 00:26:19.187
+Ben Carter: Okay. Can you tell us a bit more about why?
+
+88
+00:26:19.307 --> 00:26:33.950
+Ben Carter: That helps us understands how to describe it properly.
+
+89
+00:26:35.339 --> 00:26:57.997
+Owen Fletcher: Shore. Our internal systems depend on the state of users and groups being current.
+
+90
+00:26:58.117 --> 00:27:30.537
+Owen Fletcher: If something changes and we only find out the next morning, then for several hours we have people with the
+
+91
+00:27:30.657 --> 00:27:59.822
+Owen Fletcher: wrong access, or people who can't work. For us that's a security problem as well is an inconveniences.
+
+92
+00:27:59.942 --> 00:28:35.736
+Owen Fletcher: We want to react in reals time, so than when someone is removed a access is removed in our systems as well.
+
+93
+00:28:36.487 --> 00:28:56.011
+Ivan Sokolov: That makes sense. So you'd want to be call, to ask.
+
+94
+00:28:56.643 --> 00:29:19.421
+Ben Carter: And you'd want it for every kind of change, not only some of them?
+
+95
+00:29:20.208 --> 00:29:33.456
+Owen Fletcher: Everys change. Users, groups, permissions, all of it.
+
+96
+00:29:33.576 --> 00:29:55.179
+Owen Fletcher: If it's partial, we'll end up with the same in a different places,
+
+97
+00:29:55.299 --> 00:30:22.034
+Owen Fletcher: and then we'd need a second mechanism just for the missing piece, whichs defeats the purpose.
+
+98
+00:30:22.611 --> 00:30:29.119
+Ben Carter: Understood. That's very clear.
+
+99
+00:30:30.242 --> 00:30:31.749
+Owen Fletcher: Exactly.
+
+100
+00:30:31.869 --> 00:31:01.035
+Owen Fletcher: Polling would work in theory but it's wasteful, and it still leaves a gap between the change and
+
+101
+00:31:01.155 --> 00:31:09.290
+Owen Fletcher: the moment we notices it.
+
+102
+00:31:10.234 --> 00:31:32.892
+Ivan Sokolov: Yeah, I see the point. What would you want to receive in the event?
+
+103
+00:31:33.012 --> 00:31:49.282
+Ivan Sokolov: Just a notice that something changed, or the full data?
+
+104
+00:31:49.635 --> 00:32:09.039
+Owen Fletcher: Preferab a small notice withs a type of change an the identifier,
+
+105
+00:32:09.159 --> 00:32:23.682
+Owen Fletcher: and then we fetch the details through a API.
+
+106
+00:32:23.802 --> 00:32:41.699
+Owen Fletcher: That way we don't send sensitive data over the webhook itself.
+
+107
+00:32:42.497 --> 00:32:48.885
+Ivan Sokolov: That's a clean approachs.
+
+108
+00:32:49.005 --> 00:33:06.901
+Ivan Sokolov: It also mean the webhook doesn't need to carry anything secret.
+
+109
+00:33:07.998 --> 00:33:38.910
+Owen Fletcher: That's what we thought. An we'd want to be able to verify that a call really comes from you.
+
+110
+00:33:40.152 --> 00:33:41.779
+Ivan Sokolov: Yes.
+
+111
+00:33:42.755 --> 00:33:44.382
+Owen Fletcher: Good.
+
+112
+00:33:45.000 --> 00:34:04.404
+Ivan Sokolov: That's standard. A signatures on each call, so you can check it.
+
+113
+00:34:04.524 --> 00:34:28.929
+Ivan Sokolov: And if your endpoint is down for a moment, retries, so you don't lose events.
+
+114
+00:34:29.689 --> 00:34:52.467
+Owen Fletcher: Good. That is what a was hoping to here. Is it something ya can do?
+
+115
+00:34:53.327 --> 00:35:11.104
+Ben Carter: I don't want to promise anything about the product plans today,
+
+116
+00:35:11.224 --> 00:35:25.747
+Ben Carter: because I'd have to check withs the team first.
+
+117
+00:35:25.867 --> 00:35:50.152
+Ben Carter: What I can do is take it as a clear requirement from you and make
+
+118
+00:35:50.272 --> 00:36:00.034
+Ben Carter: sure it reaches the right people.
+
+119
+00:36:00.911 --> 00:36:20.435
+Owen Fletcher: That's fare. I'd rathers have an honest answers than a vague yes.
+
+120
+00:36:21.276 --> 00:36:42.426
+Ben Carter: Of course. And Ivan from a technical view, is it a
+
+121
+00:36:42.976 --> 00:36:58.387
+Ivan Sokolov: big change? It is not trivial, but a pieces are there.
+
+122
+00:36:58.507 --> 00:37:24.788
+Ivan Sokolov: We already have events inside the systems when things change, so the question is how to expose
+
+123
+00:37:24.908 --> 00:37:51.310
+Ivan Sokolov: them safely to the outsides. I'd won't to think about ordering and failure properly before saying more.
+
+124
+00:37:52.221 --> 00:37:53.848
+Owen Fletcher: Understood.
+
+125
+00:37:54.490 --> 00:38:00.998
+Ivan Sokolov: Thanks, I appreciate that.
+
+126
+00:38:02.387 --> 00:38:34.927
+Owen Fletcher: Take the time you need. I just want you to know that it wood be a deciding point for us.
+
+127
+00:38:35.529 --> 00:38:51.799
+Ben Carter: We understand, Owen. Thank you for being direct about it.
+
+128
+00:38:52.642 --> 00:39:07.670
+Owen Fletcher: Okay. Me ask about one more thing. The documentation.
+
+129
+00:39:07.790 --> 00:39:21.135
+Owen Fletcher: My engineers will need something to work from.
+
+130
+00:39:21.255 --> 00:39:41.452
+Owen Fletcher: Do you have a technical description of the API and the event?
+
+131
+00:39:42.265 --> 00:39:48.653
+Ben Carter: The API his documented.
+
+132
+00:39:48.773 --> 00:40:17.939
+Ben Carter: For the events and everything we just discussed, the encryption and the keys and how a data moves,
+
+133
+00:40:18.059 --> 00:40:48.972
+Ben Carter: I'll prepare a document and send it to you. I'll make sure it covers what we talked about to day.
+
+134
+00:40:50.136 --> 00:41:08.033
+Owen Fletcher: That would be very useful. My team will read it carefully.
+
+135
+00:41:09.356 --> 00:41:28.880
+Ben Carter: I'll write it so it's understandable for both developers and security people.
+
+136
+00:41:29.790 --> 00:41:31.417
+Owen Fletcher: Good.
+
+137
+00:41:31.830 --> 00:41:33.457
+Ben Carter: Great.
+
+138
+00:41:33.853 --> 00:41:58.258
+Ivan Sokolov: If your engineers have questions while reading it they can ask me directly, through Ben.
+
+139
+00:41:59.546 --> 00:42:07.681
+Owen Fletcher: Thanks, Ivan. I appreciate that.
+
+140
+00:42:08.728 --> 00:42:20.117
+Ben Carter: Anything elses you wanted to cover today?
+
+141
+00:42:21.603 --> 00:42:39.500
+Owen Fletcher: I think that's all for this sessions. It was very useful.
+
+142
+00:42:40.472 --> 00:42:53.368
+Ben Carter: Okay. Let me quickly recap what I'll to.
+
+143
+00:42:53.488 --> 00:43:12.892
+Ben Carter: I'll send the documentation, I'll take the webhook requirements to the team,
+
+144
+00:43:13.012 --> 00:43:35.790
+Ben Carter: and we'll set up another call when there's something to shows. Is than right.
+
+145
+00:43:36.131 --> 00:43:42.639
+Owen Fletcher: That's exactly write.
+
+146
+00:43:43.846 --> 00:43:56.742
+Owen Fletcher: Thanks for the open discussion, both of you.
+
+147
+00:43:56.862 --> 00:44:24.401
+Owen Fletcher: It is rares that a vendor lets the engineer answer a hard questions directly and it really help
+
+148
+00:44:24.521 --> 00:44:34.283
+Owen Fletcher: me judge how the thing works.
+
+149
+00:44:34.884 --> 00:44:38.138
+Ben Carter: Our pleasure.
+
+150
+00:44:38.669 --> 00:44:45.177
+Ben Carter: Thanks Owen. Thank, Ivan.
+
+151
+00:44:46.313 --> 00:44:49.567
+Ivan Sokolov: Thanks. Bye.
+
+152
+00:44:50.745 --> 00:44:53.999
+Owen Fletcher: Goodbye, both.
+
+153
+00:44:55.188 --> 00:44:56.815
+Ben Carter: Bye.

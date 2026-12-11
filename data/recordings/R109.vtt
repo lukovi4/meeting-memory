@@ -1,0 +1,645 @@
+WEBVTT
+
+3c98076c-0115-45fb-9212-f8870fa1097a/26-0
+00:00:15.000 --> 00:00:45.312
+<v Maria Lopez>Hi Marta, welcome. Can you hear me okay? I'm Maria, we spoke briefly on the phone before you applied. And hello, David, hello, Lukas.</v>
+
+a40c0aeb-7689-4e2c-9c32-59212ecffb94/18-0
+00:00:46.419 --> 00:01:07.890
+<v Marta Kowalski>Hi Maria, yes, I can hear you well. Nice to see you all. Thanks for having me.</v>
+
+ad3bd000-68c4-4afb-9cfa-dd1aa45738fa/24-0
+00:01:08.228 --> 00:01:23.384
+<v David Kim>Hi, Marta. David here. Good to meet you. Hi, Maria, hi, Lukas.</v>
+
+eee278ec-2070-4e37-9cb7-207a44e895be/17-0
+00:01:24.271 --> 00:01:41.953
+<v Lukas Braun>Hello, everyone. Lukas. Marta, can you see my video too? Mine sometimes starts black.</v>
+
+a40c0aeb-7689-4e2c-9c32-59212ecffb94/19-0
+00:01:42.677 --> 00:01:48.992
+<v Marta Kowalski>I see you. All fine.</v>
+
+3c98076c-0115-45fb-9212-f8870fa1097a/27-0
+00:01:49.686 --> 00:02:14.826
+<v Maria Lopez>Great, everybody's here. Marta, thanks for taking the time. I hope the day has been kind to you so far.</v>
+
+3c98076c-0115-45fb-9212-f8870fa1097a/27-1
+00:02:14.946 --> 00:02:35.154
+<v Maria Lopez>Is it okay if I walk you through how this session will go before we start?</v>
+
+a40c0aeb-7689-4e2c-9c32-59212ecffb94/20-0
+00:02:35.555 --> 00:02:39.344
+<v Marta Kowalski>Yes, of course.</v>
+
+3c98076c-0115-45fb-9212-f8870fa1097a/28-0
+00:02:40.538 --> 00:02:55.574
+<v Maria Lopez>So, this is the technical conversation for the Senior Backend Engineer role.</v>
+
+3c98076c-0115-45fb-9212-f8870fa1097a/28-1
+00:02:55.694 --> 00:03:28.412
+<v Maria Lopez>Lukas will give you a design problem and you can think out loud with him, and then we'd like to hear about a system you've built.</v>
+
+3c98076c-0115-45fb-9212-f8870fa1097a/28-2
+00:03:28.532 --> 00:04:01.370
+<v Maria Lopez>David will ask a few questions about you and your path, and in the end I'll tell you what happens next, so you're not left guessing.</v>
+
+a40c0aeb-7689-4e2c-9c32-59212ecffb94/21-0
+00:04:02.587 --> 00:04:19.006
+<v Marta Kowalski>Sounds clear. Will it be a whiteboard kind of thing, or just talking?</v>
+
+3c98076c-0115-45fb-9212-f8870fa1097a/29-0
+00:04:19.561 --> 00:04:57.451
+<v Maria Lopez>Just talking, mostly. You're welcome to use any drawing tool you like, and Lukas can share a scratch page if it helps, but nobody expects you to write code live.</v>
+
+a40c0aeb-7689-4e2c-9c32-59212ecffb94/22-0
+00:04:57.780 --> 00:05:04.095
+<v Marta Kowalski>Okay, good. Sketching in words.</v>
+
+3c98076c-0115-45fb-9212-f8870fa1097a/30-0
+00:05:04.508 --> 00:05:35.964
+<v Maria Lopez>Perfect. Before we start, I want to repeat something you asked on our first call. You asked us to keep this confidential, and we will.</v>
+
+3c98076c-0115-45fb-9212-f8870fa1097a/30-1
+00:05:36.084 --> 00:06:01.344
+<v Maria Lopez>We are not going to contact your employer, and nothing from this conversation goes outside the people on this call.</v>
+
+a40c0aeb-7689-4e2c-9c32-59212ecffb94/23-0
+00:06:02.670 --> 00:06:07.722
+<v Marta Kowalski>Thank you, Maria. Appreciated.</v>
+
+3c98076c-0115-45fb-9212-f8870fa1097a/31-0
+00:06:08.800 --> 00:06:28.888
+<v Maria Lopez>Of course. Let me quickly introduce the team, since you'll meet two of them properly today.</v>
+
+3c98076c-0115-45fb-9212-f8870fa1097a/31-1
+00:06:29.008 --> 00:06:54.148
+<v Maria Lopez>David Kim is the engineering manager for the backend team, and he'd be the person you'd work with most closely.</v>
+
+3c98076c-0115-45fb-9212-f8870fa1097a/31-2
+00:06:54.268 --> 00:07:18.265
+<v Maria Lopez>Lukas Braun is a backend engineer on that team, and he's the one who will give you the problem.</v>
+
+ad3bd000-68c4-4afb-9cfa-dd1aa45738fa/25-0
+00:07:19.054 --> 00:07:46.720
+<v David Kim>And just to add, Marta, the backend team is small and tight, and we mostly work on the services behind the platform,</v>
+
+ad3bd000-68c4-4afb-9cfa-dd1aa45738fa/25-1
+00:07:46.840 --> 00:08:27.256
+<v David Kim>things like the API, reports and exports, and the way data moves around inside. So what you'll hear today is close to our actual daily work, not a puzzle from a book.</v>
+
+a40c0aeb-7689-4e2c-9c32-59212ecffb94/24-0
+00:08:27.759 --> 00:08:42.915
+<v Marta Kowalski>That's good to hear. I prefer problems that look like real life.</v>
+
+eee278ec-2070-4e37-9cb7-207a44e895be/18-0
+00:08:43.638 --> 00:09:16.356
+<v Lukas Braun>That's the plan. Marta, I'll make it a fairly open problem. There's no single right answer, so don't worry about guessing what I have in mind.</v>
+
+eee278ec-2070-4e37-9cb7-207a44e895be/18-1
+00:09:16.476 --> 00:09:31.632
+<v Lukas Braun>I'm more interested in how you think and which trade-offs you notice.</v>
+
+a40c0aeb-7689-4e2c-9c32-59212ecffb94/25-0
+00:09:32.269 --> 00:09:33.532
+<v Marta Kowalski>Understood.</v>
+
+3c98076c-0115-45fb-9212-f8870fa1097a/32-0
+00:09:33.848 --> 00:09:50.267
+<v Maria Lopez>Okay, then I'll hand over to Lukas. I'll stay quiet and take notes.</v>
+
+eee278ec-2070-4e37-9cb7-207a44e895be/19-0
+00:09:50.743 --> 00:09:58.201
+<v Lukas Braun>Thanks, Maria. So, here's the situation.</v>
+
+eee278ec-2070-4e37-9cb7-207a44e895be/19-1
+00:09:58.321 --> 00:10:28.513
+<v Lukas Braun>Imagine a platform where many different parts produce events, things like a user being added, a report being finished, an administrator changing a setting.</v>
+
+eee278ec-2070-4e37-9cb7-207a44e895be/19-2
+00:10:28.633 --> 00:10:52.630
+<v Lukas Braun>Other parts of the system, and sometimes outside systems, want to know about those events and react to them.</v>
+
+a40c0aeb-7689-4e2c-9c32-59212ecffb94/26-0
+00:10:52.985 --> 00:11:19.508
+<v Marta Kowalski>Okay. So producers on one side, consumers on the other, and something in the middle that moves the events between them.</v>
+
+eee278ec-2070-4e37-9cb7-207a44e895be/20-0
+00:11:20.500 --> 00:11:50.692
+<v Lukas Braun>Right. And what I'd like you to design is that middle part. The main requirement is that people should be able to trust it.</v>
+
+eee278ec-2070-4e37-9cb7-207a44e895be/20-1
+00:11:50.812 --> 00:12:17.335
+<v Lukas Braun>If something happened, the interested parties should find out, and they shouldn't be told twice in a way that causes damage.</v>
+
+a40c0aeb-7689-4e2c-9c32-59212ecffb94/27-0
+00:12:18.140 --> 00:12:23.193
+<v Marta Kowalski>Mm-hm. Reliability and duplicates.</v>
+
+eee278ec-2070-4e37-9cb7-207a44e895be/21-0
+00:12:24.408 --> 00:12:54.721
+<v Lukas Braun>Yes. And without specific numbers, assume the amount of traffic is large and uneven, with quiet periods and sudden bursts. Where would you start?</v>
+
+a40c0aeb-7689-4e2c-9c32-59212ecffb94/28-0
+00:12:55.102 --> 00:13:11.401
+<v Marta Kowalski>Let me think for a moment. I'd start with questions, if that's okay.</v>
+
+a40c0aeb-7689-4e2c-9c32-59212ecffb94/28-1
+00:13:11.521 --> 00:13:41.833
+<v Marta Kowalski>First, do consumers need to see events in a strict order, or is it enough that events about the same thing arrive in order?</v>
+
+eee278ec-2070-4e37-9cb7-207a44e895be/22-0
+00:13:43.032 --> 00:14:15.870
+<v Lukas Braun>Good question. Let's say order matters only per object. For one report, say, the events should arrive in order, but between different objects it doesn't matter.</v>
+
+a40c0aeb-7689-4e2c-9c32-59212ecffb94/29-0
+00:14:16.362 --> 00:14:55.395
+<v Marta Kowalski>Great, that makes life easier. Then I'd partition the stream by the object identifier. All events for the same object go to the same partition, and inside it, order is preserved.</v>
+
+a40c0aeb-7689-4e2c-9c32-59212ecffb94/29-1
+00:14:55.515 --> 00:15:04.356
+<v Marta Kowalski>Different objects can be processed in parallel.</v>
+
+eee278ec-2070-4e37-9cb7-207a44e895be/23-0
+00:15:04.827 --> 00:15:08.616
+<v Lukas Braun>Okay. Go on.</v>
+
+a40c0aeb-7689-4e2c-9c32-59212ecffb94/30-0
+00:15:09.169 --> 00:15:33.166
+<v Marta Kowalski>Second question. What happens if a consumer is down for a while? Do they need to catch up later?</v>
+
+eee278ec-2070-4e37-9cb7-207a44e895be/24-0
+00:15:33.471 --> 00:15:39.787
+<v Lukas Braun>Yes. Catch up, lose nothing.</v>
+
+a40c0aeb-7689-4e2c-9c32-59212ecffb94/31-0
+00:15:40.820 --> 00:16:16.064
+<v Marta Kowalski>Then I'd store the events durably in a log rather than treat them as messages that disappear after delivery. Each consumer keeps its own position in the log.</v>
+
+a40c0aeb-7689-4e2c-9c32-59212ecffb94/31-1
+00:16:16.184 --> 00:16:52.811
+<v Marta Kowalski>If it's down, it comes back and continues from where it stopped. And it makes new consumers easy, because they can read from the start if they need history.</v>
+
+eee278ec-2070-4e37-9cb7-207a44e895be/25-0
+00:16:53.735 --> 00:17:11.417
+<v Lukas Braun>I like that. What about the duplicates you mentioned? How would you protect consumers?</v>
+
+a40c0aeb-7689-4e2c-9c32-59212ecffb94/32-0
+00:17:12.801 --> 00:17:50.571
+<v Marta Kowalski>I'd assume at-least-once delivery, because exactly-once across systems is mostly a promise that breaks in practice. So each event carries a unique identifier, and consumers are written to be idempotent.</v>
+
+a40c0aeb-7689-4e2c-9c32-59212ecffb94/32-1
+00:17:50.691 --> 00:18:26.055
+<v Marta Kowalski>If the same event arrives again, handling it again changes nothing. For consumers that can't be idempotent by nature, they keep a record of identifiers they've already processed.</v>
+
+eee278ec-2070-4e37-9cb7-207a44e895be/26-0
+00:18:26.613 --> 00:18:51.873
+<v Lukas Braun>That's the approach I'd also pick. What if one event keeps failing? One consumer can't process it, whatever it does.</v>
+
+a40c0aeb-7689-4e2c-9c32-59212ecffb94/33-0
+00:18:52.885 --> 00:19:06.658
+<v Marta Kowalski>Then I wouldn't let that single event block everything behind it.</v>
+
+a40c0aeb-7689-4e2c-9c32-59212ecffb94/33-1
+00:19:06.778 --> 00:19:40.759
+<v Marta Kowalski>After some retries with backoff, I'd move it aside to a separate place, a dead letter queue, with the reason for failure, and let the rest continue.</v>
+
+a40c0aeb-7689-4e2c-9c32-59212ecffb94/33-2
+00:19:40.879 --> 00:20:16.243
+<v Marta Kowalski>Somebody can look at it later and replay it when the cause is fixed. And of course there should be an alert, so it doesn't sit there unnoticed.</v>
+
+eee278ec-2070-4e37-9cb7-207a44e895be/27-0
+00:20:16.572 --> 00:20:32.991
+<v Lukas Braun>Good. And the bursts? Something sudden happens and a flood of events arrives.</v>
+
+a40c0aeb-7689-4e2c-9c32-59212ecffb94/34-0
+00:20:33.845 --> 00:20:57.722
+<v Marta Kowalski>The log absorbs bursts, that's one of its strengths. Producers just write, and consumers read at their own pace.</v>
+
+a40c0aeb-7689-4e2c-9c32-59212ecffb94/34-1
+00:20:57.842 --> 00:21:26.771
+<v Marta Kowalski>What I'd watch is the lag, meaning how far behind each consumer is, because that's the number that tells you something is wrong.</v>
+
+a40c0aeb-7689-4e2c-9c32-59212ecffb94/34-2
+00:21:26.891 --> 00:21:43.310
+<v Marta Kowalski>And I'd make sure a slow consumer can't push back on the producers.</v>
+
+eee278ec-2070-4e37-9cb7-207a44e895be/28-0
+00:21:43.695 --> 00:22:06.429
+<v Lukas Braun>Okay. What about changes to the shape of the events over time? A field gets added or removed.</v>
+
+a40c0aeb-7689-4e2c-9c32-59212ecffb94/35-0
+00:22:07.702 --> 00:22:40.420
+<v Marta Kowalski>Good point, I was going to bring that up. I'd have an explicit schema for each event type and a version, and rules for compatible changes.</v>
+
+a40c0aeb-7689-4e2c-9c32-59212ecffb94/35-1
+00:22:40.540 --> 00:23:19.694
+<v Marta Kowalski>Adding optional fields is fine, removing or renaming needs a new version and a period when both are supported. Otherwise a harmless change on the producer side can silently break someone.</v>
+
+eee278ec-2070-4e37-9cb7-207a44e895be/29-0
+00:23:21.142 --> 00:23:27.458
+<v Lukas Braun>A real problem for us.</v>
+
+a40c0aeb-7689-4e2c-9c32-59212ecffb94/36-0
+00:23:28.075 --> 00:23:58.388
+<v Marta Kowalski>I should say that I'm making many assumptions. If the requirements were different, say strict global ordering, the design would change quite a lot.</v>
+
+eee278ec-2070-4e37-9cb7-207a44e895be/30-0
+00:23:59.521 --> 00:24:24.781
+<v Lukas Braun>Sure, that's exactly the kind of thing I wanted to hear. Maria, David, I'm happy from my side for now.</v>
+
+ad3bd000-68c4-4afb-9cfa-dd1aa45738fa/26-0
+00:24:25.422 --> 00:24:59.523
+<v David Kim>Marta, can I ask a quick follow-up? How would you decide how much to invest in the dead letter handling versus keeping things simple at the start?</v>
+
+a40c0aeb-7689-4e2c-9c32-59212ecffb94/37-0
+00:25:00.786 --> 00:25:25.926
+<v Marta Kowalski>I'd keep the first version simple but not naive. The log, the identifiers, and retries are essential from day one.</v>
+
+a40c0aeb-7689-4e2c-9c32-59212ecffb94/37-1
+00:25:26.046 --> 00:26:03.936
+<v Marta Kowalski>Dead letter handling I'd put in early too, because once you have no place for failed events, people start improvising. But dashboards and replay tooling can grow with real use.</v>
+
+ad3bd000-68c4-4afb-9cfa-dd1aa45738fa/27-0
+00:26:05.129 --> 00:26:10.181
+<v David Kim>That sounds pragmatic. Thanks.</v>
+
+3c98076c-0115-45fb-9212-f8870fa1097a/33-0
+00:26:11.163 --> 00:26:41.355
+<v Maria Lopez>Thanks, Lukas. Marta, we'll move on to the second part. We'd like to hear about a system you built yourself, not a hypothetical one.</v>
+
+3c98076c-0115-45fb-9212-f8870fa1097a/33-1
+00:26:41.475 --> 00:26:55.368
+<v Maria Lopez>Is there something with events that you can talk us through?</v>
+
+a40c0aeb-7689-4e2c-9c32-59212ecffb94/38-0
+00:26:56.713 --> 00:27:28.288
+<v Marta Kowalski>Yes, there is. I can talk about an event system I built at Globex. Is it okay if I describe it at a high level?</v>
+
+3c98076c-0115-45fb-9212-f8870fa1097a/34-0
+00:27:29.592 --> 00:27:56.115
+<v Maria Lopez>Absolutely, high level is perfect, and nobody expects you to share anything confidential about your employer's business. Just the engineering story.</v>
+
+a40c0aeb-7689-4e2c-9c32-59212ecffb94/39-0
+00:27:56.713 --> 00:28:10.486
+<v Marta Kowalski>Thanks. So, the system was an event backbone for the product.</v>
+
+a40c0aeb-7689-4e2c-9c32-59212ecffb94/39-1
+00:28:10.606 --> 00:28:49.639
+<v Marta Kowalski>Before it existed, different services talked to each other directly, and every new feature meant another connection, another set of assumptions, and more things that could break at the same time.</v>
+
+a40c0aeb-7689-4e2c-9c32-59212ecffb94/39-2
+00:28:49.759 --> 00:28:59.863
+<v Marta Kowalski>When something went wrong, nobody could tell where.</v>
+
+eee278ec-2070-4e37-9cb7-207a44e895be/31-0
+00:29:00.700 --> 00:29:05.752
+<v Lukas Braun>I know that feeling.</v>
+
+a40c0aeb-7689-4e2c-9c32-59212ecffb94/40-0
+00:29:06.578 --> 00:29:25.403
+<v Marta Kowalski>Exactly. So we introduced a central event stream. Services publish what happened, and others subscribe.</v>
+
+a40c0aeb-7689-4e2c-9c32-59212ecffb94/40-1
+00:29:25.523 --> 00:30:02.150
+<v Marta Kowalski>I designed the event contracts and the delivery guarantees together with a few colleagues, and I wrote a good part of the core consumer library that other teams used.</v>
+
+eee278ec-2070-4e37-9cb7-207a44e895be/32-0
+00:30:02.712 --> 00:30:19.131
+<v Lukas Braun>Why a library? Was it so people didn't have to reinvent the handling?</v>
+
+a40c0aeb-7689-4e2c-9c32-59212ecffb94/41-0
+00:30:19.899 --> 00:30:47.566
+<v Marta Kowalski>Yes, precisely. Idempotency, retries, and dead letter behaviour were all done in one place, so teams got the safe behaviour by default.</v>
+
+a40c0aeb-7689-4e2c-9c32-59212ecffb94/41-1
+00:30:47.686 --> 00:31:06.631
+<v Marta Kowalski>Before that, every team had its own variation, and some of them were quietly wrong.</v>
+
+ad3bd000-68c4-4afb-9cfa-dd1aa45738fa/28-0
+00:31:07.062 --> 00:31:26.007
+<v David Kim>How did you convince other teams to adopt it? That's usually harder than the technology.</v>
+
+a40c0aeb-7689-4e2c-9c32-59212ecffb94/42-0
+00:31:26.397 --> 00:32:04.167
+<v Marta Kowalski>You're right, it was. We didn't force it. We started with a single, painful integration where the old way caused trouble, and showed that it got simpler and more visible.</v>
+
+a40c0aeb-7689-4e2c-9c32-59212ecffb94/42-1
+00:32:04.287 --> 00:32:27.021
+<v Marta Kowalski>After that, other teams came to us. Documentation and a few friendly examples helped more than any mandate.</v>
+
+ad3bd000-68c4-4afb-9cfa-dd1aa45738fa/29-0
+00:32:27.324 --> 00:32:33.639
+<v David Kim>Interesting. Did anything go badly?</v>
+
+a40c0aeb-7689-4e2c-9c32-59212ecffb94/43-0
+00:32:34.329 --> 00:33:05.784
+<v Marta Kowalski>Plenty. In the beginning we underestimated schema changes. A producer changed a field, a consumer broke, and we found out from users, not from monitoring.</v>
+
+a40c0aeb-7689-4e2c-9c32-59212ecffb94/43-1
+00:33:05.904 --> 00:33:38.742
+<v Marta Kowalski>That's when we introduced explicit versions and compatibility checks, the same things I described a few minutes ago. I'm describing them with feeling because it hurt.</v>
+
+eee278ec-2070-4e37-9cb7-207a44e895be/33-0
+00:33:39.741 --> 00:33:44.793
+<v Lukas Braun>Ha. Hard lessons stick.</v>
+
+a40c0aeb-7689-4e2c-9c32-59212ecffb94/44-0
+00:33:45.617 --> 00:33:46.880
+<v Marta Kowalski>Definitely.</v>
+
+eee278ec-2070-4e37-9cb7-207a44e895be/34-0
+00:33:47.985 --> 00:34:01.878
+<v Lukas Braun>How did you observe it in production? What did you watch?</v>
+
+a40c0aeb-7689-4e2c-9c32-59212ecffb94/45-0
+00:34:02.619 --> 00:34:23.970
+<v Marta Kowalski>Mostly the lag per consumer, failures per event type, and the size of the dead letter area.</v>
+
+a40c0aeb-7689-4e2c-9c32-59212ecffb94/45-1
+00:34:24.090 --> 00:34:59.454
+<v Marta Kowalski>We also added tracing across events, so one user action could be followed through all the services it touched. It made incidents far shorter, because people stopped guessing.</v>
+
+eee278ec-2070-4e37-9cb7-207a44e895be/35-0
+00:35:00.931 --> 00:35:16.087
+<v Lukas Braun>That tracing piece is something we'd love to improve here as well.</v>
+
+3c98076c-0115-45fb-9212-f8870fa1097a/35-0
+00:35:17.002 --> 00:35:39.736
+<v Maria Lopez>Marta, just to understand your part better. Was this something you built mostly alone, or with a team?</v>
+
+a40c0aeb-7689-4e2c-9c32-59212ecffb94/46-0
+00:35:40.396 --> 00:36:03.010
+<v Marta Kowalski>With a team, but I carried most of the design decisions and a big part of the implementation.</v>
+
+a40c0aeb-7689-4e2c-9c32-59212ecffb94/46-1
+00:36:03.130 --> 00:36:33.442
+<v Marta Kowalski>I'd rather be precise than boast, so I'd say the team shared the work, and I was the person who drove the technical direction.</v>
+
+3c98076c-0115-45fb-9212-f8870fa1097a/36-0
+00:36:34.016 --> 00:36:40.331
+<v Maria Lopez>Thanks, that's clear and honest.</v>
+
+ad3bd000-68c4-4afb-9cfa-dd1aa45738fa/30-0
+00:36:41.481 --> 00:37:04.215
+<v David Kim>Marta, a question about trade-offs. If you could go back, what would you do differently with that system?</v>
+
+a40c0aeb-7689-4e2c-9c32-59212ecffb94/47-0
+00:37:05.256 --> 00:37:40.500
+<v Marta Kowalski>I'd involve the consumers earlier in the design of the events. We designed contracts from the producer's point of view, and later discovered that consumers needed other information.</v>
+
+a40c0aeb-7689-4e2c-9c32-59212ecffb94/47-1
+00:37:40.620 --> 00:38:13.458
+<v Marta Kowalski>A few rounds of changes could have been avoided. And I'd invest in replay tooling sooner, because we built it only after the first big incident.</v>
+
+ad3bd000-68c4-4afb-9cfa-dd1aa45738fa/31-0
+00:38:14.098 --> 00:38:19.150
+<v David Kim>A useful reflection. Thanks.</v>
+
+eee278ec-2070-4e37-9cb7-207a44e895be/36-0
+00:38:20.494 --> 00:38:47.017
+<v Lukas Braun>One more technical question from me, if it's okay. How did you handle ordering when a consumer had to scale out?</v>
+
+a40c0aeb-7689-4e2c-9c32-59212ecffb94/48-0
+00:38:47.513 --> 00:38:52.445
+<v Marta Kowalski>Same idea as before.</v>
+
+a40c0aeb-7689-4e2c-9c32-59212ecffb94/48-1
+00:38:52.565 --> 00:39:27.809
+<v Marta Kowalski>Partition by object identifier, so a single object always goes to the same worker, and scaling means more partitions and more workers, not shuffling the same object around.</v>
+
+a40c0aeb-7689-4e2c-9c32-59212ecffb94/48-2
+00:39:27.929 --> 00:39:53.189
+<v Marta Kowalski>The tricky part was rebalancing while work is in flight, and for that we relied on checkpoints and idempotent handling.</v>
+
+eee278ec-2070-4e37-9cb7-207a44e895be/37-0
+00:39:54.394 --> 00:40:00.709
+<v Lukas Braun>Makes sense. Happy with that.</v>
+
+3c98076c-0115-45fb-9212-f8870fa1097a/37-0
+00:40:02.053 --> 00:40:32.366
+<v Maria Lopez>Thank you, Marta, that was a very clear walk-through. David, I think you wanted to talk about the person behind the system as well.</v>
+
+ad3bd000-68c4-4afb-9cfa-dd1aa45738fa/32-0
+00:40:33.317 --> 00:41:14.876
+<v David Kim>Yes. Thanks, Maria. Marta, I'd like to move from the system to you for a bit. We always ask this, and please don't read anything into it. What made you start looking around?</v>
+
+ad3bd000-68c4-4afb-9cfa-dd1aa45738fa/32-1
+00:41:14.996 --> 00:41:26.363
+<v David Kim>Why are you thinking about leaving your current company?</v>
+
+a40c0aeb-7689-4e2c-9c32-59212ecffb94/49-0
+00:41:27.339 --> 00:42:07.635
+<v Marta Kowalski>It's a fair question, and I'd rather answer honestly than with a polished line. I'm not leaving because I'm unhappy with the people, I genuinely like them, and I've learned a lot.</v>
+
+a40c0aeb-7689-4e2c-9c32-59212ecffb94/49-1
+00:42:07.755 --> 00:42:27.963
+<v Marta Kowalski>It's more about the shape of my role at this point, and what I want next.</v>
+
+ad3bd000-68c4-4afb-9cfa-dd1aa45738fa/33-0
+00:42:28.575 --> 00:42:47.520
+<v David Kim>Okay. Could you say more about what you mean by the shape of the role?</v>
+
+a40c0aeb-7689-4e2c-9c32-59212ecffb94/50-0
+00:42:48.980 --> 00:43:10.331
+<v Marta Kowalski>Sure. Over time I've become the person people come to with design questions, and I enjoy it.</v>
+
+a40c0aeb-7689-4e2c-9c32-59212ecffb94/50-1
+00:43:10.451 --> 00:43:43.169
+<v Marta Kowalski>But the real decisions about the overall architecture are made elsewhere, and I often find out after the fact. I can influence, but I can't decide.</v>
+
+a40c0aeb-7689-4e2c-9c32-59212ecffb94/50-2
+00:43:43.289 --> 00:44:19.916
+<v Marta Kowalski>I want to be where the decision and the responsibility sit in the same place. So, plainly, I want more ownership of the architecture than I have at Globex.</v>
+
+ad3bd000-68c4-4afb-9cfa-dd1aa45738fa/34-0
+00:44:21.332 --> 00:44:46.592
+<v David Kim>Thank you, that's clear. It's a good thing to hear, honestly. Ownership is something we care about on this team.</v>
+
+a40c0aeb-7689-4e2c-9c32-59212ecffb94/51-0
+00:44:47.756 --> 00:45:21.857
+<v Marta Kowalski>That's one of the reasons I applied. The way you described the team on our first call sounded like a place where engineers own what they build.</v>
+
+ad3bd000-68c4-4afb-9cfa-dd1aa45738fa/35-0
+00:45:22.409 --> 00:45:53.984
+<v David Kim>That's right. It also comes with accountability, which I'd rather say upfront. When you own something, you're also the one who's called when it breaks.</v>
+
+a40c0aeb-7689-4e2c-9c32-59212ecffb94/52-0
+00:45:54.330 --> 00:46:18.327
+<v Marta Kowalski>I'm used to that and I'm fine with it. I'd actually prefer it. Being responsible makes me more careful.</v>
+
+ad3bd000-68c4-4afb-9cfa-dd1aa45738fa/36-0
+00:46:19.787 --> 00:46:42.521
+<v David Kim>Good. And what would you want to be doing in a role like this in the first months?</v>
+
+a40c0aeb-7689-4e2c-9c32-59212ecffb94/53-0
+00:46:43.395 --> 00:47:18.639
+<v Marta Kowalski>I'd want to learn the system before I judge it. Read the code, sit with the people who run it, understand why things are the way they are.</v>
+
+a40c0aeb-7689-4e2c-9c32-59212ecffb94/53-1
+00:47:18.759 --> 00:47:37.705
+<v Marta Kowalski>Then pick something real and worth improving, and not just rewrite what I find ugly.</v>
+
+eee278ec-2070-4e37-9cb7-207a44e895be/38-0
+00:47:38.585 --> 00:47:42.374
+<v Lukas Braun>That's refreshing, Marta.</v>
+
+a40c0aeb-7689-4e2c-9c32-59212ecffb94/54-0
+00:47:43.064 --> 00:47:59.483
+<v Marta Kowalski>Ha, I've been on the other side of rewrites that nobody asked for.</v>
+
+ad3bd000-68c4-4afb-9cfa-dd1aa45738fa/37-0
+00:48:00.213 --> 00:48:21.684
+<v David Kim>Another question. How do you like to work with colleagues who disagree with you on technical decisions?</v>
+
+a40c0aeb-7689-4e2c-9c32-59212ecffb94/55-0
+00:48:22.959 --> 00:48:54.414
+<v Marta Kowalski>I try to make the disagreement concrete. Write down the options and what each costs, and see what the data or a small experiment says.</v>
+
+a40c0aeb-7689-4e2c-9c32-59212ecffb94/55-1
+00:48:54.534 --> 00:49:19.674
+<v Marta Kowalski>If we still disagree, I'm fine with someone accountable deciding, as long as the reasoning is shared and written down.</v>
+
+a40c0aeb-7689-4e2c-9c32-59212ecffb94/55-2
+00:49:19.794 --> 00:49:36.213
+<v Marta Kowalski>What I don't enjoy is silent disagreement, where people comply and complain later.</v>
+
+ad3bd000-68c4-4afb-9cfa-dd1aa45738fa/38-0
+00:49:37.053 --> 00:49:42.105
+<v David Kim>Same for me. Good.</v>
+
+3c98076c-0115-45fb-9212-f8870fa1097a/38-0
+00:49:42.592 --> 00:50:09.115
+<v Maria Lopez>Marta, before David wraps up, is there anything you'd like to ask the team? We kept some space for your questions.</v>
+
+a40c0aeb-7689-4e2c-9c32-59212ecffb94/56-0
+00:50:09.961 --> 00:50:42.799
+<v Marta Kowalski>Yes, thank you. A few. For Lukas first. What does a normal week look like for the backend team, in terms of planning versus unplanned work?</v>
+
+eee278ec-2070-4e37-9cb7-207a44e895be/39-0
+00:50:43.228 --> 00:50:49.423
+<v Lukas Braun>Good one. It's a mix.</v>
+
+eee278ec-2070-4e37-9cb7-207a44e895be/39-1
+00:50:49.543 --> 00:51:27.314
+<v Lukas Braun>We plan work in short cycles and try to protect time for the planned things, but support questions and incidents do come in, and we handle them as they arrive.</v>
+
+eee278ec-2070-4e37-9cb7-207a44e895be/39-2
+00:51:27.434 --> 00:51:43.853
+<v Lukas Braun>I'd say we're fairly disciplined, but I won't pretend we never get interrupted.</v>
+
+a40c0aeb-7689-4e2c-9c32-59212ecffb94/57-0
+00:51:44.521 --> 00:52:03.466
+<v Marta Kowalski>That's honest, thank you. And for David, how are architecture decisions made within the team?</v>
+
+ad3bd000-68c4-4afb-9cfa-dd1aa45738fa/39-0
+00:52:04.851 --> 00:52:09.783
+<v David Kim>Mostly in the open.</v>
+
+ad3bd000-68c4-4afb-9cfa-dd1aa45738fa/39-1
+00:52:09.903 --> 00:52:45.147
+<v David Kim>Anyone can propose a change in writing, we discuss it in a short meeting with the people affected, and the owner of that area makes the final call.</v>
+
+ad3bd000-68c4-4afb-9cfa-dd1aa45738fa/39-2
+00:52:45.267 --> 00:53:05.475
+<v David Kim>For larger, cross-cutting changes, I'm involved as well, but I try to avoid being the bottleneck.</v>
+
+a40c0aeb-7689-4e2c-9c32-59212ecffb94/58-0
+00:53:06.059 --> 00:53:18.689
+<v Marta Kowalski>That sounds close to what I'm looking for. Thank you.</v>
+
+eee278ec-2070-4e37-9cb7-207a44e895be/40-0
+00:53:20.072 --> 00:53:23.861
+<v Lukas Braun>Anything else, Marta?</v>
+
+a40c0aeb-7689-4e2c-9c32-59212ecffb94/59-0
+00:53:25.148 --> 00:53:52.934
+<v Marta Kowalski>One more, maybe for Lukas again. What do you like most about working here, and what would you change if you could?</v>
+
+eee278ec-2070-4e37-9cb7-207a44e895be/41-0
+00:53:53.757 --> 00:54:30.264
+<v Lukas Braun>I like that people are direct and helpful, and that I can see what my work does for customers. What I'd change is probably how much we document decisions.</v>
+
+eee278ec-2070-4e37-9cb7-207a44e895be/41-1
+00:54:30.384 --> 00:54:45.540
+<v Lukas Braun>We're better than before, but there's still knowledge sitting in people's heads.</v>
+
+a40c0aeb-7689-4e2c-9c32-59212ecffb94/60-0
+00:54:46.953 --> 00:55:02.109
+<v Marta Kowalski>Understood. That's a very common thing, so I appreciate you saying it.</v>
+
+3c98076c-0115-45fb-9212-f8870fa1097a/39-0
+00:55:02.903 --> 00:55:19.322
+<v Maria Lopez>Okay. Marta, anything else, any worry you'd like to put on the table?</v>
+
+a40c0aeb-7689-4e2c-9c32-59212ecffb94/61-0
+00:55:20.130 --> 00:55:42.864
+<v Marta Kowalski>No, I think that covers it for me. Thank you all, I enjoyed this more than I expected.</v>
+
+3c98076c-0115-45fb-9212-f8870fa1097a/40-0
+00:55:43.855 --> 00:56:06.469
+<v Maria Lopez>We enjoyed it too. So, let me tell you about next steps, so you know what to expect.</v>
+
+3c98076c-0115-45fb-9212-f8870fa1097a/40-1
+00:56:06.589 --> 00:56:30.466
+<v Maria Lopez>After this conversation, David, Lukas, and I will each write down our impressions separately, and then we'll talk together.</v>
+
+3c98076c-0115-45fb-9212-f8870fa1097a/40-2
+00:56:30.586 --> 00:56:48.268
+<v Maria Lopez>I'll be your contact throughout, so any question at all, you come to me.</v>
+
+a40c0aeb-7689-4e2c-9c32-59212ecffb94/62-0
+00:56:48.791 --> 00:57:01.421
+<v Marta Kowalski>Okay. And will I hear from you after you've talked?</v>
+
+3c98076c-0115-45fb-9212-f8870fa1097a/41-0
+00:57:02.543 --> 00:57:42.839
+<v Maria Lopez>Yes, I'll get in touch with you myself and let you know where things stand and what the next stage is, if there is one. I won't leave you waiting without news.</v>
+
+3c98076c-0115-45fb-9212-f8870fa1097a/41-1
+00:57:42.959 --> 00:58:05.693
+<v Maria Lopez>I can't give you a decision today, because it needs the whole group, but I'll keep you informed.</v>
+
+a40c0aeb-7689-4e2c-9c32-59212ecffb94/63-0
+00:58:06.972 --> 00:58:12.024
+<v Marta Kowalski>Perfectly fine, thank you.</v>
+
+3c98076c-0115-45fb-9212-f8870fa1097a/42-0
+00:58:12.806 --> 00:58:50.696
+<v Maria Lopez>And on confidentiality, the same as before. Your current employer won't hear anything from us. If we ever need to check anything with a third party, we'll ask you first.</v>
+
+a40c0aeb-7689-4e2c-9c32-59212ecffb94/64-0
+00:58:52.128 --> 00:58:55.917
+<v Marta Kowalski>Thank you, Maria.</v>
+
+ad3bd000-68c4-4afb-9cfa-dd1aa45738fa/40-0
+00:58:57.142 --> 00:59:22.402
+<v David Kim>Marta, from my side, thank you for your time and for the thoughtful answers. It was a pleasure to talk.</v>
+
+a40c0aeb-7689-4e2c-9c32-59212ecffb94/65-0
+00:59:23.613 --> 00:59:29.928
+<v Marta Kowalski>Thank you, David. Same here.</v>
+
+eee278ec-2070-4e37-9cb7-207a44e895be/42-0
+00:59:30.909 --> 00:59:49.854
+<v Lukas Braun>Thanks, Marta. Good talking about event systems with someone who has been through the pain.</v>
+
+a40c0aeb-7689-4e2c-9c32-59212ecffb94/66-0
+00:59:50.546 --> 00:59:54.335
+<v Marta Kowalski>Ha, thanks, Lukas.</v>
+
+3c98076c-0115-45fb-9212-f8870fa1097a/43-0
+00:59:54.750 --> 01:00:09.906
+<v Maria Lopez>Great. Have a good rest of your day, Marta, and thanks again.</v>
+
+a40c0aeb-7689-4e2c-9c32-59212ecffb94/67-0
+01:00:10.636 --> 01:00:15.688
+<v Marta Kowalski>You too. Goodbye, everyone.</v>
+
+ad3bd000-68c4-4afb-9cfa-dd1aa45738fa/41-0
+01:00:16.357 --> 01:00:17.620
+<v David Kim>Goodbye.</v>
+
+eee278ec-2070-4e37-9cb7-207a44e895be/43-0
+01:00:18.922 --> 01:00:21.448
+<v Lukas Braun>Bye, Marta.</v>

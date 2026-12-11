@@ -1,0 +1,77 @@
+{
+  "id": "MSoEkkQ4aMOST5MWdOKTf0HmhIVs9MZr5l0MrHTM2bkW7ckhrowhx1CDIrCvyjG8zoAPnwU3uIHaqaO",
+  "subject": "Acme contract signing call",
+  "organizer": {
+    "upn": "anna.smith@lumen.example",
+    "identity": {
+      "user": {
+        "displayName": "Anna Smith"
+      }
+    }
+  },
+  "startDateTime": "2024-06-18T09:00:00Z",
+  "endDateTime": "2024-06-18T09:40:15Z",
+  "spokenLanguage": "en-US",
+  "attendanceRecords": [
+    {
+      "identity": {
+        "displayName": "Anna Smith"
+      },
+      "emailAddress": "anna.smith@lumen.example",
+      "role": "Organizer",
+      "totalAttendanceInSeconds": 2407,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2024-06-18T09:00:04Z",
+          "leaveDateTime": "2024-06-18T09:40:10Z",
+          "durationInSeconds": 2407
+        }
+      ]
+    },
+    {
+      "identity": {
+        "displayName": "Ben Carter"
+      },
+      "emailAddress": "ben.carter@lumen.example",
+      "role": "Presenter",
+      "totalAttendanceInSeconds": 2368,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2024-06-18T09:00:46Z",
+          "leaveDateTime": "2024-06-18T09:40:14Z",
+          "durationInSeconds": 2368
+        }
+      ]
+    },
+    {
+      "identity": {
+        "displayName": "Tom Reed"
+      },
+      "emailAddress": "tom.reed@acme.example",
+      "role": "Attendee",
+      "totalAttendanceInSeconds": 2384,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2024-06-18T09:00:20Z",
+          "leaveDateTime": "2024-06-18T09:40:04Z",
+          "durationInSeconds": 2384
+        }
+      ]
+    },
+    {
+      "identity": {
+        "displayName": "Laura Chen"
+      },
+      "emailAddress": "laura.chen@acme.example",
+      "role": "Attendee",
+      "totalAttendanceInSeconds": 2365,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2024-06-18T09:00:47Z",
+          "leaveDateTime": "2024-06-18T09:40:13Z",
+          "durationInSeconds": 2365
+        }
+      ]
+    }
+  ]
+}

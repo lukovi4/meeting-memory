@@ -1,0 +1,122 @@
+{
+  "id": "MSoiJjkjjl8PFJZ9GNE9rShx1GRWCK2musRbf5J6WG/Pvb0V1a6pcRVh7qWklwmeWkGDKj3ESN5/zka",
+  "subject": "Harbor demo day",
+  "organizer": {
+    "upn": "hannah.klein@lumen.example",
+    "identity": {
+      "user": {
+        "displayName": "Hannah Klein"
+      }
+    }
+  },
+  "startDateTime": "2026-10-14T12:00:04Z",
+  "endDateTime": "2026-10-14T13:30:20Z",
+  "spokenLanguage": "en-US",
+  "attendanceRecords": [
+    {
+      "identity": {
+        "displayName": "Hannah Klein"
+      },
+      "emailAddress": "hannah.klein@lumen.example",
+      "role": "Organizer",
+      "totalAttendanceInSeconds": 5414,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2026-10-14T12:00:04Z",
+          "leaveDateTime": "2026-10-14T13:30:18Z",
+          "durationInSeconds": 5414
+        }
+      ]
+    },
+    {
+      "identity": {
+        "displayName": "Olga Petrova"
+      },
+      "emailAddress": "olga.petrova@lumen.example",
+      "role": "Presenter",
+      "totalAttendanceInSeconds": 5369,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2026-10-14T12:00:30Z",
+          "leaveDateTime": "2026-10-14T13:30:00Z",
+          "durationInSeconds": 5369
+        }
+      ]
+    },
+    {
+      "identity": {
+        "displayName": "Ivan Sokolov"
+      },
+      "emailAddress": "ivan.sokolov@lumen.example",
+      "role": "Presenter",
+      "totalAttendanceInSeconds": 5353,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2026-10-14T12:01:03Z",
+          "leaveDateTime": "2026-10-14T13:30:16Z",
+          "durationInSeconds": 5353
+        }
+      ]
+    },
+    {
+      "identity": {
+        "displayName": "Anna Smith"
+      },
+      "emailAddress": "anna.smith@lumen.example",
+      "role": "Presenter",
+      "totalAttendanceInSeconds": 5377,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2026-10-14T12:00:24Z",
+          "leaveDateTime": "2026-10-14T13:30:01Z",
+          "durationInSeconds": 5377
+        }
+      ]
+    },
+    {
+      "identity": {
+        "displayName": "Ben Carter"
+      },
+      "emailAddress": "ben.carter@lumen.example",
+      "role": "Presenter",
+      "totalAttendanceInSeconds": 5358,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2026-10-14T12:00:47Z",
+          "leaveDateTime": "2026-10-14T13:30:04Z",
+          "durationInSeconds": 5358
+        }
+      ]
+    },
+    {
+      "identity": {
+        "displayName": "Elena Popova"
+      },
+      "emailAddress": "elena.popova@lumen.example",
+      "role": "Presenter",
+      "totalAttendanceInSeconds": 5350,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2026-10-14T12:01:00Z",
+          "leaveDateTime": "2026-10-14T13:30:10Z",
+          "durationInSeconds": 5350
+        }
+      ]
+    },
+    {
+      "identity": {
+        "displayName": "Sergei Volkov"
+      },
+      "emailAddress": "sergei.volkov@lumen.example",
+      "role": "Presenter",
+      "totalAttendanceInSeconds": 5375,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2026-10-14T12:00:37Z",
+          "leaveDateTime": "2026-10-14T13:30:13Z",
+          "durationInSeconds": 5375
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,365 @@
+WEBVTT
+
+7be93469-97ee-4271-9443-c4c0aac2dc10/12-0
+00:00:20.000 --> 00:01:00.337
+<v Felix Wagner>Okay, I think we're recording. Can you both hear me? Priya, you look a bit pixelated, is your connection fine?</v>
+
+baf54776-2b73-45ba-9b1b-942d450f58e5/20-0
+00:01:00.773 --> 00:01:51.195
+<v Priya Raman>I can hear you, Felix. Yeah, my internet has been weird since this morning, but I think it'll hold. If I disappear, just keep going.</v>
+
+79bccbc5-3d7b-447c-ab8b-a119c627d507/25-0
+00:01:52.044 --> 00:02:26.331
+<v Nora Schmidt>Hi, Felix, hi, Priya. I can hear you both, and I've got my coffee, so I'm ready.</v>
+
+7be93469-97ee-4271-9443-c4c0aac2dc10/13-0
+00:02:26.812 --> 00:03:23.165
+<v Felix Wagner>Great. Thanks for making time, I know everyone is busy before the end of the year. So this is the internal security awareness session. Nothing scary, I promise.</v>
+
+7be93469-97ee-4271-9443-c4c0aac2dc10/13-1
+00:03:23.285 --> 00:04:05.639
+<v Felix Wagner>The idea is to look at how attacks actually reach people like us, and what small habits stop most of them.</v>
+
+baf54776-2b73-45ba-9b1b-942d450f58e5/21-0
+00:04:06.404 --> 00:04:10.438
+<v Priya Raman>Sounds good.</v>
+
+7be93469-97ee-4271-9443-c4c0aac2dc10/14-0
+00:04:11.772 --> 00:04:43.922
+<v Felix Wagner>Most of the incidents I see in my job don't start with some clever technical break-in.</v>
+
+7be93469-97ee-4271-9443-c4c0aac2dc10/14-1
+00:04:44.042 --> 00:05:22.243
+<v Felix Wagner>They start with a person getting a message that looks normal, and clicking or approving something because they're busy.</v>
+
+7be93469-97ee-4271-9443-c4c0aac2dc10/14-2
+00:05:22.363 --> 00:05:56.649
+<v Felix Wagner>So today we go through a few examples, and then you can ask me whatever you like.</v>
+
+79bccbc5-3d7b-447c-ab8b-a119c627d507/26-0
+00:05:57.630 --> 00:06:37.967
+<v Nora Schmidt>Is this going to be like the mandatory course we did last year? Because that one put me to sleep.</v>
+
+7be93469-97ee-4271-9443-c4c0aac2dc10/15-0
+00:06:38.988 --> 00:07:17.309
+<v Felix Wagner>No, Nora, much more practical, and much shorter. Let me share my screen. Can you see the first example?</v>
+
+79bccbc5-3d7b-447c-ab8b-a119c627d507/27-0
+00:07:18.383 --> 00:07:46.619
+<v Nora Schmidt>Yes, I see a message that looks like it's from our own IT team.</v>
+
+7be93469-97ee-4271-9443-c4c0aac2dc10/16-0
+00:07:47.184 --> 00:08:43.537
+<v Felix Wagner>Right. Look at how it's written. It says your account will be locked today, and you need to confirm your details straight away. That's the classic pressure trick.</v>
+
+7be93469-97ee-4271-9443-c4c0aac2dc10/16-1
+00:08:43.657 --> 00:09:01.809
+<v Felix Wagner>The sender wants you to act before you think.</v>
+
+baf54776-2b73-45ba-9b1b-942d450f58e5/22-0
+00:09:02.860 --> 00:09:04.877
+<v Priya Raman>Mm-hm.</v>
+
+7be93469-97ee-4271-9443-c4c0aac2dc10/17-0
+00:09:06.374 --> 00:09:20.373
+<v Felix Wagner>The second thing is the sender name.</v>
+
+7be93469-97ee-4271-9443-c4c0aac2dc10/17-1
+00:09:20.493 --> 00:10:08.777
+<v Felix Wagner>It looks like a colleague, but when you actually open the details, the address behind the name has nothing to do with our company.</v>
+
+7be93469-97ee-4271-9443-c4c0aac2dc10/17-2
+00:10:08.897 --> 00:10:39.151
+<v Felix Wagner>I'm not going to read it out, but you'd see it immediately if you looked.</v>
+
+79bccbc5-3d7b-447c-ab8b-a119c627d507/28-0
+00:10:39.602 --> 00:11:01.788
+<v Nora Schmidt>I never look at that. I just look at the name.</v>
+
+7be93469-97ee-4271-9443-c4c0aac2dc10/18-0
+00:11:03.202 --> 00:11:55.521
+<v Felix Wagner>Most people don't, and that's exactly what attackers count on. Okay, example two. This one is a message that pretends to be from a delivery company.</v>
+
+7be93469-97ee-4271-9443-c4c0aac2dc10/18-1
+00:11:55.641 --> 00:12:21.860
+<v Felix Wagner>It says a parcel couldn't be delivered, and there's a button to reschedule.</v>
+
+baf54776-2b73-45ba-9b1b-942d450f58e5/23-0
+00:12:22.741 --> 00:12:40.892
+<v Priya Raman>I get those on my phone all the time.</v>
+
+7be93469-97ee-4271-9443-c4c0aac2dc10/19-0
+00:12:41.665 --> 00:13:34.104
+<v Felix Wagner>Yes, and on phones it's worse, because you can't hover over the button to see where it leads. Shorter screen, less information, and people tap quickly.</v>
+
+79bccbc5-3d7b-447c-ab8b-a119c627d507/29-0
+00:13:34.728 --> 00:13:50.863
+<v Nora Schmidt>So what's the rule there? Just never tap?</v>
+
+7be93469-97ee-4271-9443-c4c0aac2dc10/20-0
+00:13:51.545 --> 00:14:09.576
+<v Felix Wagner>Not never, but go to the real place yourself.</v>
+
+7be93469-97ee-4271-9443-c4c0aac2dc10/20-1
+00:14:09.696 --> 00:15:02.135
+<v Felix Wagner>If you were really expecting a parcel, open the delivery app or the website by typing it in, rather than using the button in the message.</v>
+
+79bccbc5-3d7b-447c-ab8b-a119c627d507/30-0
+00:15:03.165 --> 00:15:11.232
+<v Nora Schmidt>Okay, that makes sense.</v>
+
+7be93469-97ee-4271-9443-c4c0aac2dc10/21-0
+00:15:12.146 --> 00:16:00.431
+<v Felix Wagner>Example three is my favourite, because it's the one that fooled a smart person I know. A message arrives that looks like your manager.</v>
+
+7be93469-97ee-4271-9443-c4c0aac2dc10/21-1
+00:16:00.551 --> 00:16:38.871
+<v Felix Wagner>It's short, it's casual, and it asks you to do a quick favour and keep it between you two.</v>
+
+baf54776-2b73-45ba-9b1b-942d450f58e5/24-0
+00:16:39.834 --> 00:16:45.884
+<v Priya Raman>Oh, that's nasty.</v>
+
+7be93469-97ee-4271-9443-c4c0aac2dc10/22-0
+00:16:47.051 --> 00:17:39.369
+<v Felix Wagner>It is. The tone is the trick. Real managers do sometimes ask for favours, but if the request is odd, secret, and urgent all at once,</v>
+
+7be93469-97ee-4271-9443-c4c0aac2dc10/22-1
+00:17:39.489 --> 00:18:11.759
+<v Felix Wagner>stop and check with the person using a different channel, like calling them or walking over.</v>
+
+79bccbc5-3d7b-447c-ab8b-a119c627d507/31-0
+00:18:12.297 --> 00:18:24.398
+<v Nora Schmidt>And if you can't reach them?</v>
+
+7be93469-97ee-4271-9443-c4c0aac2dc10/23-0
+00:18:25.277 --> 00:18:59.564
+<v Felix Wagner>Then you wait. Nothing good has ever come out of being fast on a message like that.</v>
+
+baf54776-2b73-45ba-9b1b-942d450f58e5/25-0
+00:19:00.207 --> 00:19:30.340
+<v Priya Raman>Felix, can I ask about passwords? Because this is where I never know what's right.</v>
+
+baf54776-2b73-45ba-9b1b-942d450f58e5/25-1
+00:19:30.460 --> 00:20:06.763
+<v Priya Raman>We're told to use long ones, and different ones everywhere, but I can't possibly remember all of that.</v>
+
+7be93469-97ee-4271-9443-c4c0aac2dc10/24-0
+00:20:07.562 --> 00:20:39.712
+<v Felix Wagner>Good question, and you're not supposed to remember them. That's why we have a password manager.</v>
+
+7be93469-97ee-4271-9443-c4c0aac2dc10/24-1
+00:20:39.832 --> 00:21:28.116
+<v Felix Wagner>You remember one strong phrase, and the manager remembers everything else, and it also fills in the site only if it's the real one,</v>
+
+7be93469-97ee-4271-9443-c4c0aac2dc10/24-2
+00:21:28.236 --> 00:21:44.371
+<v Felix Wagner>which is a nice bonus against fake pages.</v>
+
+baf54776-2b73-45ba-9b1b-942d450f58e5/26-0
+00:21:45.711 --> 00:22:01.846
+<v Priya Raman>Oh, I hadn't thought about that last part.</v>
+
+7be93469-97ee-4271-9443-c4c0aac2dc10/25-0
+00:22:02.257 --> 00:22:48.646
+<v Felix Wagner>Yeah, if the manager doesn't offer to fill in your login, that's a warning sign in itself. Treat it as a little alarm.</v>
+
+baf54776-2b73-45ba-9b1b-942d450f58e5/27-0
+00:22:50.054 --> 00:23:22.324
+<v Priya Raman>And what about changing passwords regularly? Somebody told me we don't need to do that anymore.</v>
+
+7be93469-97ee-4271-9443-c4c0aac2dc10/26-0
+00:23:23.312 --> 00:24:13.614
+<v Felix Wagner>The advice has shifted. Changing a good password on a schedule doesn't help much, and people just make small changes that are easy to guess.</v>
+
+7be93469-97ee-4271-9443-c4c0aac2dc10/26-1
+00:24:13.734 --> 00:24:56.088
+<v Felix Wagner>Change it when there's a reason, like if you think it leaked, and never reuse it between work and private things.</v>
+
+baf54776-2b73-45ba-9b1b-942d450f58e5/28-0
+00:24:57.305 --> 00:24:59.322
+<v Priya Raman>Okay.</v>
+
+79bccbc5-3d7b-447c-ab8b-a119c627d507/32-0
+00:24:59.825 --> 00:25:32.095
+<v Nora Schmidt>What if somebody asks you for your password over the phone? Like someone from IT calling?</v>
+
+7be93469-97ee-4271-9443-c4c0aac2dc10/27-0
+00:25:32.914 --> 00:26:07.201
+<v Felix Wagner>IT never needs your password, Nora. Never. If someone asks, that alone tells you it's not IT.</v>
+
+79bccbc5-3d7b-447c-ab8b-a119c627d507/33-0
+00:26:08.163 --> 00:26:18.247
+<v Nora Schmidt>Good, I'll remember that one.</v>
+
+baf54776-2b73-45ba-9b1b-942d450f58e5/29-0
+00:26:19.228 --> 00:26:43.430
+<v Priya Raman>And a second factor? We use the prompt on the phone, right?</v>
+
+7be93469-97ee-4271-9443-c4c0aac2dc10/28-0
+00:26:44.856 --> 00:27:23.056
+<v Felix Wagner>Yes, and that brings me to something I want to stress, because it's the most common trick right now.</v>
+
+7be93469-97ee-4271-9443-c4c0aac2dc10/28-1
+00:27:23.176 --> 00:28:11.461
+<v Felix Wagner>The attacker already has your password, maybe from a leak, and they try to log in. You then get a request on your phone.</v>
+
+7be93469-97ee-4271-9443-c4c0aac2dc10/28-2
+00:28:11.581 --> 00:28:39.817
+<v Felix Wagner>If you're tired or distracted, you tap approve just to make it go away.</v>
+
+79bccbc5-3d7b-447c-ab8b-a119c627d507/34-0
+00:28:40.831 --> 00:29:01.000
+<v Nora Schmidt>I've definitely done that, tapped something to stop the buzzing.</v>
+
+7be93469-97ee-4271-9443-c4c0aac2dc10/29-0
+00:29:02.185 --> 00:29:34.455
+<v Felix Wagner>Everybody has. That's why this is dangerous, and I'll come back to it at the end.</v>
+
+79bccbc5-3d7b-447c-ab8b-a119c627d507/35-0
+00:29:35.305 --> 00:30:17.540
+<v Nora Schmidt>Can I ask about access keys now? I work with the interface code, and sometimes I need keys to test things.</v>
+
+79bccbc5-3d7b-447c-ab8b-a119c627d507/35-1
+00:30:17.660 --> 00:30:55.980
+<v Nora Schmidt>I've seen people paste them into chat or into the code, and I wasn't sure how bad that is.</v>
+
+7be93469-97ee-4271-9443-c4c0aac2dc10/30-0
+00:30:56.854 --> 00:31:29.004
+<v Felix Wagner>It's bad, Nora, and it's really common. A key is like a password for a program.</v>
+
+7be93469-97ee-4271-9443-c4c0aac2dc10/30-1
+00:31:29.124 --> 00:32:11.358
+<v Felix Wagner>If it ends up in a shared chat or in the repository, anyone who can see that place can use it,</v>
+
+7be93469-97ee-4271-9443-c4c0aac2dc10/30-2
+00:32:11.478 --> 00:32:37.697
+<v Felix Wagner>and repositories live a long time, even if you delete the line later.</v>
+
+79bccbc5-3d7b-447c-ab8b-a119c627d507/36-0
+00:32:38.027 --> 00:32:50.128
+<v Nora Schmidt>So where should I keep them?</v>
+
+7be93469-97ee-4271-9443-c4c0aac2dc10/31-0
+00:32:50.695 --> 00:33:32.930
+<v Felix Wagner>In the secret storage we have for the team, and the code should read them from the environment when it runs.</v>
+
+7be93469-97ee-4271-9443-c4c0aac2dc10/31-1
+00:33:33.050 --> 00:34:15.404
+<v Felix Wagner>If you're not sure how to set that up, ask me and we'll do it together, it takes a few minutes.</v>
+
+79bccbc5-3d7b-447c-ab8b-a119c627d507/37-0
+00:34:15.979 --> 00:34:36.148
+<v Nora Schmidt>Okay, and what if I already pasted one by mistake?</v>
+
+7be93469-97ee-4271-9443-c4c0aac2dc10/32-0
+00:34:36.497 --> 00:35:30.952
+<v Felix Wagner>Tell me straight away, and don't be embarrassed. We simply replace the key, and then it's harmless. The worst case is when somebody stays quiet for weeks.</v>
+
+79bccbc5-3d7b-447c-ab8b-a119c627d507/38-0
+00:35:32.332 --> 00:35:34.349
+<v Nora Schmidt>Right.</v>
+
+7be93469-97ee-4271-9443-c4c0aac2dc10/33-0
+00:35:35.649 --> 00:35:37.666
+<v Felix Wagner>Good.</v>
+
+79bccbc5-3d7b-447c-ab8b-a119c627d507/39-0
+00:35:38.439 --> 00:36:00.625
+<v Nora Schmidt>I think I did it once in a test, I'll check.</v>
+
+7be93469-97ee-4271-9443-c4c0aac2dc10/34-0
+00:36:01.494 --> 00:36:15.612
+<v Felix Wagner>Please do, and thanks for being honest.</v>
+
+baf54776-2b73-45ba-9b1b-942d450f58e5/30-0
+00:36:17.017 --> 00:36:37.186
+<v Priya Raman>Should keys have limited rights too? Or is that overkill?</v>
+
+7be93469-97ee-4271-9443-c4c0aac2dc10/35-0
+00:36:37.959 --> 00:37:18.296
+<v Felix Wagner>Not overkill. Give a key only what it needs for the job. If something goes wrong, the damage stays small.</v>
+
+79bccbc5-3d7b-447c-ab8b-a119c627d507/40-0
+00:37:19.024 --> 00:37:31.125
+<v Nora Schmidt>That's the least privilege idea, right?</v>
+
+7be93469-97ee-4271-9443-c4c0aac2dc10/36-0
+00:37:32.491 --> 00:37:44.593
+<v Felix Wagner>Exactly. You've clearly heard of it.</v>
+
+baf54776-2b73-45ba-9b1b-942d450f58e5/31-0
+00:37:45.982 --> 00:38:14.218
+<v Priya Raman>One more thing, how often do we replace keys even when nothing has happened?</v>
+
+7be93469-97ee-4271-9443-c4c0aac2dc10/37-0
+00:38:14.638 --> 00:39:02.923
+<v Felix Wagner>From time to time, and we have a routine for it, I'll put it on the team page so you don't need to guess.</v>
+
+7be93469-97ee-4271-9443-c4c0aac2dc10/37-1
+00:39:03.043 --> 00:39:29.263
+<v Felix Wagner>The important thing is that you know it's normal and not a drama.</v>
+
+79bccbc5-3d7b-447c-ab8b-a119c627d507/41-0
+00:39:30.156 --> 00:39:32.173
+<v Nora Schmidt>Good.</v>
+
+baf54776-2b73-45ba-9b1b-942d450f58e5/32-0
+00:39:33.437 --> 00:39:35.454
+<v Priya Raman>Okay.</v>
+
+7be93469-97ee-4271-9443-c4c0aac2dc10/38-0
+00:39:35.871 --> 00:40:20.122
+<v Felix Wagner>Okay, let me wrap up, because we're nearly out of time. Three small habits. First, slow down when a message creates pressure.</v>
+
+7be93469-97ee-4271-9443-c4c0aac2dc10/38-1
+00:40:20.242 --> 00:41:06.631
+<v Felix Wagner>Second, use the password manager and keep keys out of chats and code. And third, the one I promised to come back to.</v>
+
+baf54776-2b73-45ba-9b1b-942d450f58e5/33-0
+00:41:07.601 --> 00:41:15.669
+<v Priya Raman>Right, the phone one.</v>
+
+7be93469-97ee-4271-9443-c4c0aac2dc10/39-0
+00:41:17.140 --> 00:41:37.308
+<v Felix Wagner>Never approve a login request you did not start yourself.</v>
+
+baf54776-2b73-45ba-9b1b-942d450f58e5/34-0
+00:41:38.541 --> 00:41:52.659
+<v Priya Raman>Even if it comes again and again?</v>
+
+7be93469-97ee-4271-9443-c4c0aac2dc10/40-0
+00:41:53.783 --> 00:42:44.204
+<v Felix Wagner>Especially then, Priya. If your phone keeps asking and you didn't try to sign in, someone else is trying, so deny it and tell me.</v>
+
+79bccbc5-3d7b-447c-ab8b-a119c627d507/42-0
+00:42:45.104 --> 00:43:03.256
+<v Nora Schmidt>Got it. I'll put that on a sticky note.</v>
+
+baf54776-2b73-45ba-9b1b-942d450f58e5/35-0
+00:43:03.792 --> 00:43:05.809
+<v Priya Raman>Same.</v>
+
+7be93469-97ee-4271-9443-c4c0aac2dc10/41-0
+00:43:06.571 --> 00:43:44.892
+<v Felix Wagner>Perfect. And that's really all. If you remember only that sentence, the session did its job. Any last questions?</v>
+
+79bccbc5-3d7b-447c-ab8b-a119c627d507/43-0
+00:43:46.318 --> 00:44:00.436
+<v Nora Schmidt>No, this was actually useful, thanks, Felix.</v>
+
+baf54776-2b73-45ba-9b1b-942d450f58e5/36-0
+00:44:01.776 --> 00:44:17.911
+<v Priya Raman>Thanks. And thanks for not making it boring.</v>
+
+7be93469-97ee-4271-9443-c4c0aac2dc10/42-0
+00:44:19.059 --> 00:45:09.481
+<v Felix Wagner>Ha, that was the goal. I'll send the notes from today to both of you after the call. Have a good rest of the day.</v>
+
+baf54776-2b73-45ba-9b1b-942d450f58e5/37-0
+00:45:10.060 --> 00:45:16.111
+<v Priya Raman>You too, bye.</v>
+
+79bccbc5-3d7b-447c-ab8b-a119c627d507/44-0
+00:45:17.129 --> 00:45:21.163
+<v Nora Schmidt>Bye, everyone.</v>

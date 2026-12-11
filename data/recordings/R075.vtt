@@ -1,0 +1,721 @@
+WEBVTT
+
+1
+00:00:10.000 --> 00:00:25.957
+Paul Meyer: Good morning, everyone. Can you hear me? Yuki, Hanna, welcome.
+
+2
+00:00:26.077 --> 00:00:40.547
+Paul Meyer: I think we have everyone, Ben is here too.
+
+3
+00:00:41.935 --> 00:00:56.404
+Ben Carter: Morning. Yes, I'm here, can everybody hear me properly?
+
+4
+00:00:57.464 --> 00:01:16.757
+Yuki Tanaka: Good morning, Paul. I can hear you both. Hanna, are you there?
+
+5
+00:01:17.610 --> 00:01:33.687
+Hanna Lund: Yes, I'm here. Sorry, I was muted. Good morning, everyone.
+
+6
+00:01:34.122 --> 00:01:43.769
+Yuki Tanaka: No problem, it happens to everyone.
+
+7
+00:01:44.999 --> 00:01:57.741
+Paul Meyer: Perfect. Thank you all for making the time.
+
+8
+00:01:57.861 --> 00:02:20.249
+Paul Meyer: I know this is a slightly unusual meeting, because normally I talk to each
+
+9
+00:02:20.369 --> 00:02:42.757
+Paul Meyer: of you separately, and today I have both of you on the same call.
+
+10
+00:02:42.877 --> 00:02:50.916
+Paul Meyer: So let me explain why.
+
+11
+00:02:52.372 --> 00:03:05.234
+Yuki Tanaka: I was curious about that, to be honest.
+
+12
+00:03:05.696 --> 00:03:08.791
+Paul Meyer: Of course.
+
+13
+00:03:08.911 --> 00:03:36.122
+Paul Meyer: So, I work with both Brightwave and Kestrel, and over the last months I noticed that your
+
+14
+00:03:36.242 --> 00:03:45.769
+Paul Meyer: teams have a few similar needs.
+
+15
+00:03:45.889 --> 00:04:09.884
+Paul Meyer: Both of you want to make it easier for people to work together across groups,
+
+16
+00:04:10.004 --> 00:04:32.392
+Paul Meyer: with clear access, simple reporting, and an easy way to manage who sees what.
+
+17
+00:04:32.512 --> 00:04:54.900
+Paul Meyer: And it occurred to me that it could make sense to try this together,
+
+18
+00:04:55.020 --> 00:05:09.490
+Paul Meyer: as one joint pilot, instead of two separate ones.
+
+19
+00:05:10.651 --> 00:05:28.336
+Hanna Lund: A joint pilot between two different companies? That's new for me.
+
+20
+00:05:29.411 --> 00:05:35.722
+Ben Carter: It is unusual, yes.
+
+21
+00:05:35.842 --> 00:05:59.837
+Ben Carter: I haven't seen many of them, but I can see why Paul thinks the two
+
+22
+00:05:59.957 --> 00:06:22.466
+Ben Carter: situations fit together, since the setup would be quite similar for both of you.
+
+23
+00:06:23.759 --> 00:06:52.578
+Paul Meyer: It is a bit new for us too, Hanna, which is why I wanted to talk it through
+
+24
+00:06:52.698 --> 00:07:21.517
+Paul Meyer: openly before we put anything on paper. The idea is that the pilot would be a shared effort.
+
+25
+00:07:21.637 --> 00:07:45.633
+Paul Meyer: We'd test the platform on a small scale with a few teams from each side,
+
+26
+00:07:45.753 --> 00:08:11.476
+Paul Meyer: learn what works, and then each of you decides what to do next on your own.
+
+27
+00:08:11.799 --> 00:08:26.269
+Yuki Tanaka: And what is the benefit of doing it together?
+
+28
+00:08:27.004 --> 00:08:38.258
+Hanna Lund: Yes, I'd like to hear that too.
+
+29
+00:08:38.651 --> 00:09:01.039
+Paul Meyer: Mainly two things. One, you share the effort and the cost of running it,
+
+30
+00:09:01.159 --> 00:09:25.155
+Paul Meyer: and two, you can compare notes, because your use cases are similar enough that the
+
+31
+00:09:25.275 --> 00:09:31.586
+Paul Meyer: lessons apply to both.
+
+32
+00:09:31.706 --> 00:09:54.214
+Paul Meyer: For Lumen it's also simpler to run one pilot properly than two half-hearted ones.
+
+33
+00:09:55.208 --> 00:10:01.639
+Yuki Tanaka: I see. That's reasonable.
+
+34
+00:10:02.263 --> 00:10:16.613
+Hanna Lund: Can I ask the question that worries me first?
+
+35
+00:10:16.733 --> 00:10:39.241
+Hanna Lund: Because I think it decides whether I should be on this call at all.
+
+36
+00:10:40.324 --> 00:10:45.147
+Paul Meyer: Please, go ahead.
+
+37
+00:10:46.461 --> 00:11:08.849
+Hanna Lund: I'm the security officer at Kestrel, so my first thought isn't about the benefit,
+
+38
+00:11:08.969 --> 00:11:15.280
+Hanna Lund: it's about the data.
+
+39
+00:11:15.400 --> 00:11:37.788
+Hanna Lund: When you say sharing the cost, I need to be clear about our position.
+
+40
+00:11:37.908 --> 00:12:00.416
+Hanna Lund: Kestrel will share the pilot cost only if the data stays in the EU.
+
+41
+00:12:01.250 --> 00:12:17.327
+Paul Meyer: Understood, and thank you for saying it so plainly, Hanna.
+
+42
+00:12:18.038 --> 00:12:29.292
+Yuki Tanaka: Yes, it's helpful to hear it early.
+
+43
+00:12:30.652 --> 00:12:48.216
+Hanna Lund: It's not a negotiation tactic, it's simply a rule we follow.
+
+44
+00:12:48.336 --> 00:13:15.548
+Hanna Lund: Our own policies and our obligations don't allow us to put this kind of data anywhere else,
+
+45
+00:13:15.668 --> 00:13:28.529
+Hanna Lund: so for me there's no flexibility on that.
+
+46
+00:13:29.962 --> 00:13:53.957
+Ben Carter: That's very clear, Hanna. Can I ask what kind of data you have in mind?
+
+47
+00:13:54.077 --> 00:14:14.978
+Ben Carter: Just so I know how strict we need to be in the setup.
+
+48
+00:14:16.428 --> 00:14:33.993
+Hanna Lund: Mostly information about our people and how they work, accounts, groups,
+
+49
+00:14:34.113 --> 00:15:03.052
+Hanna Lund: and reports that come out of the platform. Nothing extreme, but we treat all of it with care.
+
+50
+00:15:03.599 --> 00:15:11.637
+Ben Carter: Okay, that helps, thank you.
+
+51
+00:15:12.363 --> 00:15:15.578
+Hanna Lund: Of course.
+
+52
+00:15:16.857 --> 00:15:29.599
+Paul Meyer: Yuki, how does that sound from your side?
+
+53
+00:15:29.719 --> 00:15:42.581
+Paul Meyer: I don't want to assume anything about Brightwave.
+
+54
+00:15:42.998 --> 00:15:52.524
+Yuki Tanaka: It doesn't bother me at all.
+
+55
+00:15:52.644 --> 00:16:11.817
+Yuki Tanaka: In fact, I think it helps, because we have a similar preference,
+
+56
+00:16:11.937 --> 00:16:27.894
+Yuki Tanaka: and I've been thinking about something while Hanna was speaking.
+
+57
+00:16:28.014 --> 00:16:44.091
+Yuki Tanaka: Brightwave can host the pilot in our Frankfurt data centre.
+
+58
+00:16:45.481 --> 00:16:50.304
+Hanna Lund: Oh, that's interesting.
+
+59
+00:16:51.083 --> 00:17:18.295
+Yuki Tanaka: Yes. We already run our own systems there, so the location satisfies the requirement Hanna just described,
+
+60
+00:17:18.415 --> 00:17:40.803
+Yuki Tanaka: and it also means we are not asking Lumen to carry that part alone.
+
+61
+00:17:40.923 --> 00:18:01.823
+Yuki Tanaka: We'd be bringing something to the table, not only asking for a favour.
+
+62
+00:18:03.264 --> 00:18:16.005
+Paul Meyer: That's a very generous offer, Yuki, thank you.
+
+63
+00:18:16.125 --> 00:18:33.690
+Paul Meyer: Ben, you're the one who knows how this would work technically.
+
+64
+00:18:33.810 --> 00:18:43.457
+Paul Meyer: What does that mean for us?
+
+65
+00:18:44.223 --> 00:19:01.788
+Ben Carter: Well, first, it's good news, because it removes the first obstacle.
+
+66
+00:19:01.908 --> 00:19:17.865
+Ben Carter: I'd need to check the details with our infrastructure side,
+
+67
+00:19:17.985 --> 00:19:35.550
+Ben Carter: but in principle the platform can run in a customer-chosen environment,
+
+68
+00:19:35.670 --> 00:19:46.924
+Ben Carter: so that's not a surprise for us.
+
+69
+00:19:48.140 --> 00:20:05.825
+Hanna Lund: And would the Kestrel data also sit there? In Brightwave's centre?
+
+70
+00:20:06.164 --> 00:20:20.514
+Ben Carter: That's exactly the question I wanted to come to.
+
+71
+00:20:20.634 --> 00:20:44.629
+Ben Carter: Hanna, I understand why you'd ask that, because it means Kestrel data would physically be
+
+72
+00:20:44.749 --> 00:20:56.003
+Ben Carter: on a system run by another company.
+
+73
+00:20:56.425 --> 00:21:05.952
+Hanna Lund: Yes, that's what I'm concerned about.
+
+74
+00:21:06.072 --> 00:21:30.067
+Hanna Lund: I don't have a problem with the location itself, because Frankfurt is inside the EU.
+
+75
+00:21:30.187 --> 00:21:49.480
+Hanna Lund: My problem would be if somebody from Brightwave could see our information.
+
+76
+00:21:50.145 --> 00:22:04.494
+Yuki Tanaka: And I'd say the same the other way round.
+
+77
+00:22:04.614 --> 00:22:23.907
+Yuki Tanaka: I wouldn't want Kestrel looking into our data either, to be fair.
+
+78
+00:22:24.634 --> 00:22:35.768
+Ben Carter: Absolutely, and that's how it should be.
+
+79
+00:22:35.888 --> 00:23:03.219
+Ben Carter: So let me explain how the separation works, and then tell me if it's enough for you.
+
+80
+00:23:03.682 --> 00:23:05.290
+Hanna Lund: Please.
+
+81
+00:23:06.256 --> 00:23:30.252
+Ben Carter: The basic principle is that each company gets its own separate space inside the pilot.
+
+82
+00:23:30.372 --> 00:23:49.545
+Ben Carter: Think of two rooms in the same building with two different locks.
+
+83
+00:23:49.665 --> 00:24:13.661
+Ben Carter: Each has its own administrators, its own groups of users, its own reports and exports,
+
+84
+00:24:13.781 --> 00:24:31.466
+Ben Carter: and nobody from the other company has any access to them.
+
+85
+00:24:32.928 --> 00:24:50.613
+Yuki Tanaka: So I couldn't see Kestrel's users in any list, for example?
+
+86
+00:24:51.166 --> 00:25:11.946
+Ben Carter: No. Not in a list, not in a report, not in a search.
+
+87
+00:25:12.066 --> 00:25:39.397
+Ben Carter: From inside Brightwave's space, Kestrel simply doesn't exist, and the same is true the other way round.
+
+88
+00:25:40.445 --> 00:25:42.053
+Yuki Tanaka: Good.
+
+89
+00:25:43.201 --> 00:25:57.550
+Hanna Lund: And what about the people who run the infrastructure?
+
+90
+00:25:57.670 --> 00:26:13.747
+Hanna Lund: They would technically be able to touch everything underneath, no?
+
+91
+00:26:15.096 --> 00:26:35.876
+Ben Carter: That's a fair point, and I'd rather not give you a vague answer.
+
+92
+00:26:35.996 --> 00:26:51.953
+Ben Carter: Access at that level needs to be restricted and logged,
+
+93
+00:26:52.073 --> 00:27:08.030
+Ben Carter: and we would document exactly who has it and why.
+
+94
+00:27:08.150 --> 00:27:37.089
+Ben Carter: I'd suggest we write that down in the pilot description so Hanna can review it before anything starts.
+
+95
+00:27:38.018 --> 00:27:44.329
+Hanna Lund: Yes, I'd like that.
+
+96
+00:27:44.449 --> 00:28:10.172
+Hanna Lund: A written description of who can access what, and how the two spaces are kept apart.
+
+97
+00:28:10.552 --> 00:28:16.983
+Ben Carter: Absolutely. I'll prepare it.
+
+98
+00:28:18.309 --> 00:28:21.524
+Hanna Lund: Thank you.
+
+99
+00:28:22.348 --> 00:28:38.305
+Paul Meyer: And that's something we can also share with Yuki's team,
+
+100
+00:28:38.425 --> 00:28:49.679
+Paul Meyer: so both sides see the same document.
+
+101
+00:28:51.045 --> 00:29:05.514
+Yuki Tanaka: That would be fine with us. Transparency suits me.
+
+102
+00:29:06.649 --> 00:29:22.606
+Hanna Lund: Then my main concern is addressed, at least on paper.
+
+103
+00:29:22.726 --> 00:29:45.235
+Hanna Lund: I'd still want to read it carefully before I confirm anything on our side.
+
+104
+00:29:45.637 --> 00:29:56.891
+Paul Meyer: Of course, nobody expects a decision today.
+
+105
+00:29:57.367 --> 00:29:58.854
+Hanna Lund: Good.
+
+106
+00:29:58.974 --> 00:30:29.401
+Hanna Lund: I appreciate that, Paul, and I should say that I'm saying all this not because I doubt the idea,
+
+107
+00:30:29.521 --> 00:31:00.068
+Hanna Lund: but because I'd rather be direct at the start than raise objections later when everyone has already invested time.
+
+108
+00:31:00.398 --> 00:31:35.768
+Paul Meyer: Let me ask about how the single sign-on would work, because I imagine each company will want to use its own login.
+
+109
+00:31:37.261 --> 00:31:45.179
+Ben Carter: Yes, that's the normal approach.
+
+110
+00:31:45.299 --> 00:32:07.687
+Ben Carter: Each company connects its own sign-in system, so the people from Kestrel log in
+
+111
+00:32:07.807 --> 00:32:30.315
+Ben Carter: with Kestrel's credentials and those from Brightwave with theirs. Nothing is shared there either.
+
+112
+00:32:31.426 --> 00:32:47.503
+Yuki Tanaka: That's reassuring, because we're strict about who can log in.
+
+113
+00:32:48.031 --> 00:32:51.247
+Hanna Lund: Same here.
+
+114
+00:32:52.184 --> 00:32:53.792
+Paul Meyer: Good.
+
+115
+00:32:54.179 --> 00:33:10.136
+Ben Carter: And for the shared learning part, Paul mentioned comparing notes.
+
+116
+00:33:10.256 --> 00:33:32.644
+Ben Carter: That would happen outside the data, just through conversations and summaries that each side
+
+117
+00:33:32.764 --> 00:33:52.057
+Ben Carter: is happy to share. There's no technical bridge between the two spaces.
+
+118
+00:33:52.753 --> 00:34:03.887
+Paul Meyer: Right, and that's how I'd keep it.
+
+119
+00:34:04.007 --> 00:34:24.787
+Paul Meyer: If something is going to be shared, it's a decision made by people,
+
+120
+00:34:24.907 --> 00:34:34.554
+Paul Meyer: and not something that happens automatically.
+
+121
+00:34:35.682 --> 00:34:40.386
+Yuki Tanaka: I like that.
+
+122
+00:34:40.506 --> 00:35:04.501
+Yuki Tanaka: It makes it easier to explain internally, because people always ask whether a pilot means
+
+123
+00:35:04.621 --> 00:35:28.617
+Yuki Tanaka: that their information leaks to someone else, and now I can answer that it doesn't,
+
+124
+00:35:28.737 --> 00:35:38.383
+Yuki Tanaka: and explain why in plain words.
+
+125
+00:35:39.226 --> 00:35:58.518
+Hanna Lund: Yes, that's the kind of sentence I can take to my management.
+
+126
+00:35:59.172 --> 00:36:23.168
+Paul Meyer: Good. Let me try to summarise where we are. We have a joint pilot idea.
+
+127
+00:36:23.288 --> 00:36:42.461
+Paul Meyer: Kestrel will join the cost only with the data in the EU,
+
+128
+00:36:42.581 --> 00:37:13.007
+Paul Meyer: Brightwave offers to host in Frankfurt, and Ben has explained that each company will have its own separated space.
+
+129
+00:37:13.127 --> 00:37:24.381
+Paul Meyer: Is that a fair summary, Hanna, Yuki?
+
+130
+00:37:24.693 --> 00:37:29.517
+Hanna Lund: Yes, that's accurate.
+
+131
+00:37:31.012 --> 00:37:32.620
+Yuki Tanaka: Agreed.
+
+132
+00:37:33.799 --> 00:37:35.407
+Paul Meyer: Great.
+
+133
+00:37:36.082 --> 00:37:37.690
+Ben Carter: Good.
+
+134
+00:37:39.099 --> 00:38:01.487
+Paul Meyer: Great. So now maybe we can talk about how to plan the pilot itself,
+
+135
+00:38:01.607 --> 00:38:23.995
+Paul Meyer: without going into numbers or dates today, because I'd like each of you to
+
+136
+00:38:24.115 --> 00:38:30.546
+Paul Meyer: check things internally first.
+
+137
+00:38:31.212 --> 00:38:37.523
+Yuki Tanaka: Yes, that makes sense.
+
+138
+00:38:37.643 --> 00:39:06.582
+Yuki Tanaka: I need to talk to our infrastructure people about the data centre and make sure nothing blocks us.
+
+139
+00:39:07.077 --> 00:39:08.685
+Paul Meyer: Perfect.
+
+140
+00:39:09.715 --> 00:39:16.146
+Yuki Tanaka: It shouldn't take long.
+
+141
+00:39:17.319 --> 00:39:35.004
+Paul Meyer: Perfect. And what would you want to see from us, Yuki?
+
+142
+00:39:35.771 --> 00:39:59.767
+Yuki Tanaka: A clear outline, please. What the pilot is supposed to prove, which teams take part,
+
+143
+00:39:59.887 --> 00:40:12.628
+Yuki Tanaka: and how we judge afterwards whether it worked.
+
+144
+00:40:12.748 --> 00:40:25.610
+Yuki Tanaka: I don't want a pilot that just drifts.
+
+145
+00:40:25.946 --> 00:40:42.023
+Paul Meyer: That's a very good point. Ben, can you prepare that?
+
+146
+00:40:43.225 --> 00:40:55.967
+Ben Carter: Yes, I'll write an outline with the goals,
+
+147
+00:40:56.087 --> 00:41:21.690
+Ben Carter: the groups taking part from each side, and the way we'll evaluate it, in simple language.
+
+148
+00:41:21.810 --> 00:41:44.318
+Ben Carter: And together with it the description of the data separation that Hanna asked for.
+
+149
+00:41:45.073 --> 00:42:02.638
+Hanna Lund: And I'll review the security part and tell you what's missing.
+
+150
+00:42:02.758 --> 00:42:20.443
+Hanna Lund: I'd like to include somebody from our IT, if that's fine.
+
+151
+00:42:21.759 --> 00:42:31.286
+Paul Meyer: Of course, bring whoever you need.
+
+152
+00:42:31.406 --> 00:42:47.363
+Paul Meyer: The more people from the technical side see it early,
+
+153
+00:42:47.483 --> 00:43:11.479
+Paul Meyer: the fewer surprises we'll have later, and honestly that's the part I care about most,
+
+154
+00:43:11.599 --> 00:43:29.284
+Paul Meyer: because a pilot like this lives or dies on the details.
+
+155
+00:43:30.408 --> 00:43:51.188
+Yuki Tanaka: From our side I'll confirm the Frankfurt option with our infrastructure team and
+
+156
+00:43:51.308 --> 00:44:00.834
+Yuki Tanaka: let you know what they say.
+
+157
+00:44:00.954 --> 00:44:21.735
+Yuki Tanaka: I don't expect a problem, but I'd rather ask them properly than promise
+
+158
+00:44:21.855 --> 00:44:34.596
+Yuki Tanaka: something and then come back with an exception,
+
+159
+00:44:34.716 --> 00:44:52.401
+Yuki Tanaka: because that would only make everyone's work harder, including yours, Ben.
+
+160
+00:44:53.208 --> 00:45:13.988
+Paul Meyer: Excellent. And I'll coordinate, collect everyone's comments, and set up the next call,
+
+161
+00:45:14.108 --> 00:45:26.970
+Paul Meyer: so we can go through the outline together.
+
+162
+00:45:27.359 --> 00:45:51.475
+Hanna Lund: Could the next call be a bit more technical? With Ben and my IT colleague.
+
+163
+00:45:52.858 --> 00:45:59.169
+Ben Carter: Yes, I'd welcome that.
+
+164
+00:45:59.289 --> 00:46:24.892
+Ben Carter: It would save time, because the technical questions are easier to answer live than by message,
+
+165
+00:46:25.012 --> 00:46:52.344
+Ben Carter: and then I can adjust the description right after the call instead of guessing what is missing.
+
+166
+00:46:53.552 --> 00:47:01.470
+Paul Meyer: Then that's what we'll do.
+
+167
+00:47:01.590 --> 00:47:24.098
+Paul Meyer: I'll send invitations once everyone has had a chance to look at the documents.
+
+168
+00:47:25.235 --> 00:47:28.450
+Yuki Tanaka: Sounds good.
+
+169
+00:47:29.255 --> 00:47:30.862
+Hanna Lund: Okay.
+
+170
+00:47:31.485 --> 00:47:36.308
+Ben Carter: Fine by me.
+
+171
+00:47:37.172 --> 00:47:51.641
+Paul Meyer: Anything else anyone wants to raise today? Questions, concerns?
+
+172
+00:47:52.852 --> 00:48:16.968
+Hanna Lund: Only that I'd like to see the security document before any decisions, as I said.
+
+173
+00:48:17.456 --> 00:48:25.494
+Paul Meyer: Understood, and that's the plan.
+
+174
+00:48:26.948 --> 00:48:30.164
+Ben Carter: Noted, Hanna.
+
+175
+00:48:30.929 --> 00:48:56.653
+Yuki Tanaka: Nothing from me. Thank you, Paul, and thanks, Hanna, it's nice to see this working out.
+
+176
+00:48:57.634 --> 00:49:15.319
+Hanna Lund: Yes, thank you, everyone. It was more constructive than I expected.
+
+177
+00:49:16.298 --> 00:49:29.160
+Ben Carter: Thanks, all. I'll get started on the documents.
+
+178
+00:49:29.871 --> 00:49:57.202
+Paul Meyer: Thank you both for your openness, it really helps. Have a good rest of the day, everyone.
+
+179
+00:49:58.199 --> 00:50:03.022
+Yuki Tanaka: You too. Goodbye.
+
+180
+00:50:03.822 --> 00:50:05.430
+Hanna Lund: Goodbye.

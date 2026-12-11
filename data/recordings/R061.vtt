@@ -1,0 +1,1777 @@
+WEBVTT
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/9-0
+00:00:13.000 --> 00:00:33.289
+<v Hannah Klein>Okay, I think we're all here now. Hi everyone, thanks for joining. Can you all hear me alright, and can you see my screen?</v>
+
+10eff070-c042-4e52-ac50-956c85930a0a/10-0
+00:00:34.157 --> 00:00:44.302
+<v Olga Petrova>I can hear you fine. The screen is just your desktop though.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/10-0
+00:00:44.994 --> 00:00:55.984
+<v Hannah Klein>Right, sorry, one second. Let me share the right window instead. There. Better?</v>
+
+58504ddd-dfa3-4ae7-9486-1e8bd72086d5/5-0
+00:00:56.449 --> 00:01:00.676
+<v Paul Meyer>Yep, now we've got slides.</v>
+
+e8b159f1-2e5e-4979-8e66-992c20600b03/16-0
+00:01:01.062 --> 00:01:04.443
+<v Chris Doyle>Looks good here too.</v>
+
+a7b41e52-5985-4ad7-a05f-3be00f3d079d/24-0
+00:01:04.869 --> 00:01:14.893
+<v Omar Haddad>Hi everyone. Sorry, I was fighting with my microphone for a minute.</v>
+
+a7b41e52-5985-4ad7-a05f-3be00f3d079d/24-1
+00:01:15.013 --> 00:01:33.612
+<v Omar Haddad>It kept switching to the laptop one, which sounds like a tin can, so I gave up and plugged in my headset.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/11-0
+00:01:34.185 --> 00:01:45.055
+<v Hannah Klein>No problem, Omar, you sound fine now. Quick word on what today is.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/11-1
+00:01:45.175 --> 00:02:01.117
+<v Hannah Klein>It's the roadmap session for next year, the big one, so I booked a lot of room on purpose,</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/11-2
+00:02:01.237 --> 00:02:13.073
+<v Hannah Klein>because I know we'll want to go back and forth on a few things.</v>
+
+10eff070-c042-4e52-ac50-956c85930a0a/11-0
+00:02:13.474 --> 00:02:31.107
+<v Olga Petrova>Good. Last time we tried to squeeze this into a short slot and we ended up arguing in the corridor afterwards,</v>
+
+10eff070-c042-4e52-ac50-956c85930a0a/11-1
+00:02:31.227 --> 00:02:38.835
+<v Olga Petrova>which is not a great way to make decisions.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/12-0
+00:02:40.240 --> 00:02:49.419
+<v Hannah Klein>Ha, yes, I remember that. Not again. So here's the plan.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/12-1
+00:02:49.539 --> 00:03:05.481
+<v Hannah Klein>I start with a look back at the year so far, then Omar takes us through the user research,</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/12-2
+00:03:05.601 --> 00:03:27.461
+<v Hannah Klein>then Paul brings what sales keeps hearing from customers, then Olga tells us what engineering can realistically carry, and Chris walks us through the launch side.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/12-3
+00:03:27.581 --> 00:03:47.870
+<v Hannah Klein>After that we argue about the order, which is the fun part, and I'll try to land us on something concrete at the end.</v>
+
+58504ddd-dfa3-4ae7-9486-1e8bd72086d5/6-0
+00:03:48.503 --> 00:03:56.111
+<v Paul Meyer>I'm ready to argue. I've been saving things up.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/13-0
+00:03:57.411 --> 00:04:15.044
+<v Hannah Klein>I figured you had. Okay, let me start. This is meant to be a quick look back, not a victory lap.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/13-1
+00:04:15.164 --> 00:04:27.000
+<v Hannah Klein>The point is to see what we shipped and what we learned from it.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/14-0
+00:04:27.365 --> 00:04:49.225
+<v Hannah Klein>And one thing I should say first, because it changes how we read everything else. When I say the year, I really mean the first half.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/14-1
+00:04:49.345 --> 00:05:04.562
+<v Hannah Klein>We're only part way through, so this is where we are standing right now, not a full wrap-up.</v>
+
+e8b159f1-2e5e-4979-8e66-992c20600b03/17-0
+00:05:05.810 --> 00:05:19.336
+<v Chris Doyle>That makes sense. So nothing on the slides is final, it's more of a progress check.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/15-0
+00:05:20.537 --> 00:05:36.479
+<v Hannah Klein>Exactly, Chris. So, the headline. The biggest thing we did is Harbor, the new service for reports and exports.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/15-1
+00:05:36.599 --> 00:05:54.352
+<v Hannah Klein>It took most of the first half, and honestly it changed how we think about that whole area of the product.</v>
+
+10eff070-c042-4e52-ac50-956c85930a0a/12-0
+00:05:54.682 --> 00:06:18.353
+<v Olga Petrova>Just to be clear for anyone who wasn't deep in it, the export side of Harbor came out first. The reporting side is still being built behind it.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/16-0
+00:06:18.783 --> 00:06:38.952
+<v Hannah Klein>Thank you, Olga, yes. The export service went out at the start of the summer, and the fuller reports are still ahead of us.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/16-1
+00:06:39.072 --> 00:06:54.289
+<v Hannah Klein>So it's a partial release, and I want us to be honest about that and not pretend otherwise.</v>
+
+58504ddd-dfa3-4ae7-9486-1e8bd72086d5/7-0
+00:06:54.895 --> 00:07:01.658
+<v Paul Meyer>And customers noticed it was partial, believe me.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/17-0
+00:07:02.405 --> 00:07:17.502
+<v Hannah Klein>We'll get to that, Paul. Let me go through the slide. On the left is what went out.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/17-1
+00:07:17.622 --> 00:07:40.447
+<v Hannah Klein>The export service in Harbor, plus a round of smaller fixes in the admin area and around user groups, which people had been asking about for ages.</v>
+
+a7b41e52-5985-4ad7-a05f-3be00f3d079d/25-0
+00:07:41.736 --> 00:07:54.416
+<v Omar Haddad>The group fixes were mostly small, right? Things like making the list easier to scan?</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/18-0
+00:07:55.299 --> 00:08:10.516
+<v Hannah Klein>Mostly, yes. Small things, but they add up for the admins who live in that screen all day.</v>
+
+10eff070-c042-4e52-ac50-956c85930a0a/13-0
+00:08:11.661 --> 00:08:12.507
+<v Olga Petrova>Yeah.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/19-0
+00:08:13.159 --> 00:08:28.256
+<v Hannah Klein>On the right is what slipped. Reports, the proper reporting part of Harbor, moved later than we wanted.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/19-1
+00:08:28.376 --> 00:08:49.510
+<v Hannah Klein>And we had talked about starting a couple of other bigger items, but honestly we never touched them, because Harbor ate the capacity we had.</v>
+
+e8b159f1-2e5e-4979-8e66-992c20600b03/18-0
+00:08:50.351 --> 00:09:04.722
+<v Chris Doyle>Is that a problem for marketing? We had talked about telling people more about reports earlier on.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/20-0
+00:09:06.211 --> 00:09:24.689
+<v Hannah Klein>A bit, Chris, and I'll come back to that when you get your turn. For now I just want to flag it.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/20-1
+00:09:24.809 --> 00:09:38.335
+<v Hannah Klein>We said one thing and delivered a smaller thing, and I'd rather say that out loud.</v>
+
+10eff070-c042-4e52-ac50-956c85930a0a/14-0
+00:09:39.034 --> 00:09:54.131
+<v Olga Petrova>I'd put it a little differently, if I may. We delivered what we said for the export piece.</v>
+
+10eff070-c042-4e52-ac50-956c85930a0a/14-1
+00:09:54.251 --> 00:10:14.540
+<v Olga Petrova>The reports slipped because the data underneath needed more work than we'd planned. That's an estimate problem, it's not that the team slowed down.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/21-0
+00:10:15.412 --> 00:10:34.010
+<v Hannah Klein>Fair point, Olga. I'll write it that way in the notes. The estimate was off, and it isn't a question of effort.</v>
+
+58504ddd-dfa3-4ae7-9486-1e8bd72086d5/8-0
+00:10:34.846 --> 00:10:49.097
+<v Paul Meyer>Can I ask something? When people say the export is out, do they mean everyone has it?</v>
+
+58504ddd-dfa3-4ae7-9486-1e8bd72086d5/8-1
+00:10:49.217 --> 00:10:59.362
+<v Paul Meyer>Because some of my customers act like they've never even seen it.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/22-0
+00:11:00.600 --> 00:11:20.889
+<v Hannah Klein>It's out for everyone. Which, funny enough, ties straight into what Omar is going to show in a minute. So hold that thought, Paul.</v>
+
+58504ddd-dfa3-4ae7-9486-1e8bd72086d5/9-0
+00:11:22.187 --> 00:11:25.568
+<v Paul Meyer>Holding it. Go on.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/23-0
+00:11:26.609 --> 00:11:37.479
+<v Hannah Klein>Next is the part I'm genuinely proud of, which is how we worked.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/23-1
+00:11:37.599 --> 00:11:56.923
+<v Hannah Klein>Design, engineering and I sat down together much earlier on Harbor than we usually do. That cut down the late surprises a lot.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/23-2
+00:11:57.043 --> 00:12:11.414
+<v Hannah Klein>Not to zero, as Olga said, but a lot, and I'd like us to keep doing it.</v>
+
+a7b41e52-5985-4ad7-a05f-3be00f3d079d/26-0
+00:12:12.457 --> 00:12:15.718
+<v Omar Haddad>I agree with that.</v>
+
+a7b41e52-5985-4ad7-a05f-3be00f3d079d/26-1
+00:12:15.838 --> 00:12:39.509
+<v Omar Haddad>It was the first project where I understood the technical limits before I'd drawn anything, and that saved me from a few ideas that would never have worked.</v>
+
+10eff070-c042-4e52-ac50-956c85930a0a/15-0
+00:12:40.858 --> 00:12:56.920
+<v Olga Petrova>And we saw the designs before we'd locked the structure. So it cuts both ways, which is the point.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/24-0
+00:12:57.414 --> 00:13:12.511
+<v Hannah Klein>Good. Last piece of the look back, the learning side. A couple of things stand out for me.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/24-1
+00:13:12.631 --> 00:13:32.800
+<v Hannah Klein>Usage of the export is real, people do use it. But people struggle at the entry point, getting to it in the first place.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/24-2
+00:13:32.920 --> 00:13:37.992
+<v Hannah Klein>Omar will explain what I mean.</v>
+
+e8b159f1-2e5e-4979-8e66-992c20600b03/19-0
+00:13:38.792 --> 00:13:55.699
+<v Chris Doyle>From the marketing side, I'll just say people did notice the export release, even though we kept the announcement quiet.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/25-0
+00:13:56.246 --> 00:14:00.473
+<v Hannah Klein>Good to know, Chris, thanks.</v>
+
+58504ddd-dfa3-4ae7-9486-1e8bd72086d5/10-0
+00:14:00.903 --> 00:14:14.429
+<v Paul Meyer>So the short version is, shipped export, reports late, team worked better together. That about right?</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/26-0
+00:14:15.601 --> 00:14:19.708
+<v Hannah Klein>That's a fair summary, yes.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/26-1
+00:14:19.828 --> 00:14:42.533
+<v Hannah Klein>And what we carry into the rest of the year is the unfinished reports, plus a pile of requests that landed while we were busy with Harbor.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/26-2
+00:14:42.653 --> 00:14:49.416
+<v Hannah Klein>That's what the rest of today is about.</v>
+
+a7b41e52-5985-4ad7-a05f-3be00f3d079d/27-0
+00:14:50.295 --> 00:15:08.894
+<v Omar Haddad>Just one question. Are we calling this half a success or not? Because I've heard it described both ways in the corridor.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/27-0
+00:15:09.406 --> 00:15:27.884
+<v Hannah Klein>Honestly, mixed. A real release, a real lesson, and a real delay. I'd call it a decent half, not a great one.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/27-1
+00:15:28.004 --> 00:15:42.375
+<v Hannah Klein>I don't want to oversell it, but I don't want us to be gloomy about it either.</v>
+
+10eff070-c042-4e52-ac50-956c85930a0a/16-0
+00:15:42.910 --> 00:15:45.446
+<v Olga Petrova>Mixed is accurate.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/28-0
+00:15:45.896 --> 00:16:00.267
+<v Hannah Klein>Alright. Omar, over to you. Do you want to take the screen, or should I keep it?</v>
+
+a7b41e52-5985-4ad7-a05f-3be00f3d079d/28-0
+00:16:01.240 --> 00:16:18.993
+<v Omar Haddad>I'll share, give me a second. Okay, sharing now. Can you see it? It's a bit small, let me zoom in.</v>
+
+58504ddd-dfa3-4ae7-9486-1e8bd72086d5/11-0
+00:16:20.257 --> 00:16:22.793
+<v Paul Meyer>Now it's readable.</v>
+
+a7b41e52-5985-4ad7-a05f-3be00f3d079d/29-0
+00:16:24.012 --> 00:16:36.573
+<v Omar Haddad>Okay. So these are the user research sessions from the first half of the year.</v>
+
+a7b41e52-5985-4ad7-a05f-3be00f3d079d/29-1
+00:16:36.693 --> 00:17:00.363
+<v Omar Haddad>We watched people use the platform with real tasks, mostly around Harbor, and I'll try to keep it short, although honestly there's quite a lot of material here.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/29-0
+00:17:01.396 --> 00:17:09.004
+<v Hannah Klein>Take your time, Omar, that's what we're here for.</v>
+
+a7b41e52-5985-4ad7-a05f-3be00f3d079d/30-0
+00:17:10.369 --> 00:17:15.321
+<v Omar Haddad>Thanks. How we did it, briefly.</v>
+
+a7b41e52-5985-4ad7-a05f-3be00f3d079d/30-1
+00:17:15.441 --> 00:17:41.528
+<v Omar Haddad>We sat with people one by one, gave them a task like get this data out of the platform and into a file you can share, and then we just watched.</v>
+
+a7b41e52-5985-4ad7-a05f-3be00f3d079d/30-2
+00:17:41.648 --> 00:17:57.710
+<v Omar Haddad>No hints from us. We asked them to think aloud, so we could hear what they expected to see.</v>
+
+10eff070-c042-4e52-ac50-956c85930a0a/17-0
+00:17:58.143 --> 00:18:03.216
+<v Olga Petrova>Were these admins or regular members?</v>
+
+a7b41e52-5985-4ad7-a05f-3be00f3d079d/31-0
+00:18:04.622 --> 00:18:22.255
+<v Omar Haddad>Both, on purpose. Admins and everyday users, because they come at exports from different angles. Admins usually know what they want.</v>
+
+a7b41e52-5985-4ad7-a05f-3be00f3d079d/31-1
+00:18:22.375 --> 00:18:33.365
+<v Omar Haddad>Regular people are just trying to get their task done and move on.</v>
+
+a7b41e52-5985-4ad7-a05f-3be00f3d079d/32-0
+00:18:34.720 --> 00:18:48.246
+<v Omar Haddad>Okay, the headline finding, and I'll put it plainly. People could not find the export button.</v>
+
+58504ddd-dfa3-4ae7-9486-1e8bd72086d5/12-0
+00:18:48.967 --> 00:18:55.730
+<v Paul Meyer>Wait, really? It's right there on the page.</v>
+
+a7b41e52-5985-4ad7-a05f-3be00f3d079d/33-0
+00:18:57.011 --> 00:19:17.180
+<v Omar Haddad>It is there, Paul, but not where people look. It sits in a menu behind an icon that looks like a general settings thing.</v>
+
+a7b41e52-5985-4ad7-a05f-3be00f3d079d/33-1
+00:19:17.300 --> 00:19:25.753
+<v Omar Haddad>Almost nobody opened that menu while looking for an export.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/30-0
+00:19:26.993 --> 00:19:38.828
+<v Hannah Klein>Can you show the recording clip? The one where it takes a long time.</v>
+
+a7b41e52-5985-4ad7-a05f-3be00f3d079d/34-0
+00:19:39.338 --> 00:19:45.981
+<v Omar Haddad>Yes, playing the clip now. Watch this person.</v>
+
+a7b41e52-5985-4ad7-a05f-3be00f3d079d/34-1
+00:19:46.101 --> 00:20:07.961
+<v Omar Haddad>They scroll the whole page, check the top bar, check the side panel, and then they start looking for a way to print the screen. Print!</v>
+
+a7b41e52-5985-4ad7-a05f-3be00f3d079d/34-2
+00:20:08.081 --> 00:20:12.308
+<v Omar Haddad>In a modern web product.</v>
+
+e8b159f1-2e5e-4979-8e66-992c20600b03/20-0
+00:20:13.686 --> 00:20:17.067
+<v Chris Doyle>That's painful to watch.</v>
+
+a7b41e52-5985-4ad7-a05f-3be00f3d079d/35-0
+00:20:17.766 --> 00:20:32.017
+<v Omar Haddad>It is. And that's the normal case, not the odd one. Several people did something like that.</v>
+
+a7b41e52-5985-4ad7-a05f-3be00f3d079d/35-1
+00:20:32.137 --> 00:20:50.736
+<v Omar Haddad>Some asked a colleague, some took screenshots of the table, and some just gave up and said the platform couldn't do it.</v>
+
+10eff070-c042-4e52-ac50-956c85930a0a/18-0
+00:20:51.090 --> 00:21:04.616
+<v Olga Petrova>Gave up and said it couldn't? So they believe we don't have the feature at all.</v>
+
+a7b41e52-5985-4ad7-a05f-3be00f3d079d/36-0
+00:21:05.561 --> 00:21:24.159
+<v Omar Haddad>Exactly, Olga. That's the real danger. It's not that the feature is bad. It's invisible, so for them it simply doesn't exist.</v>
+
+58504ddd-dfa3-4ae7-9486-1e8bd72086d5/13-0
+00:21:24.548 --> 00:21:38.800
+<v Paul Meyer>That explains the calls I get. Customers ask me when we're adding exports, and it's already there.</v>
+
+58504ddd-dfa3-4ae7-9486-1e8bd72086d5/13-1
+00:21:38.920 --> 00:21:52.446
+<v Paul Meyer>I keep telling them to go and look, which is not a great look for us.</v>
+
+a7b41e52-5985-4ad7-a05f-3be00f3d079d/37-0
+00:21:53.257 --> 00:22:12.581
+<v Omar Haddad>Yes, that's exactly it. The next thing I saw is the label. Even when people did open the menu, the wording was unclear.</v>
+
+a7b41e52-5985-4ad7-a05f-3be00f3d079d/37-1
+00:22:12.701 --> 00:22:30.453
+<v Omar Haddad>They weren't sure whether export meant a file on their computer, an email, or something that sends the data somewhere else.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/31-0
+00:22:31.556 --> 00:22:40.010
+<v Hannah Klein>So it's where the button is, and what it says.</v>
+
+a7b41e52-5985-4ad7-a05f-3be00f3d079d/38-0
+00:22:40.772 --> 00:22:54.178
+<v Omar Haddad>Right. And a further problem, less obvious. After they pressed it, there was no clear feedback.</v>
+
+a7b41e52-5985-4ad7-a05f-3be00f3d079d/38-1
+00:22:54.298 --> 00:23:12.051
+<v Omar Haddad>The export runs in the background, and people couldn't tell if anything was happening, so some pressed it again and again.</v>
+
+10eff070-c042-4e52-ac50-956c85930a0a/19-0
+00:23:13.361 --> 00:23:32.804
+<v Olga Petrova>That one is partly on engineering. The service takes its time and we didn't surface the progress properly. I'm not hiding from it.</v>
+
+a7b41e52-5985-4ad7-a05f-3be00f3d079d/39-0
+00:23:33.930 --> 00:23:46.611
+<v Omar Haddad>It's a joint thing, I'd say. I could have designed a clearer waiting state too.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/32-0
+00:23:47.329 --> 00:23:58.319
+<v Hannah Klein>Let's not hand out blame. What did people say they actually wanted, Omar?</v>
+
+a7b41e52-5985-4ad7-a05f-3be00f3d079d/40-0
+00:23:59.684 --> 00:24:16.471
+<v Omar Haddad>Mostly simple things. A visible button, in the place where the data already is, with a plain word on it.</v>
+
+a7b41e52-5985-4ad7-a05f-3be00f3d079d/40-1
+00:24:16.591 --> 00:24:36.035
+<v Omar Haddad>Quicker results, because waiting felt long to them. And a clear message when it's finished. Nothing exotic, really, just the basics done properly.</v>
+
+58504ddd-dfa3-4ae7-9486-1e8bd72086d5/14-0
+00:24:37.255 --> 00:24:47.400
+<v Paul Meyer>Quicker is going to come up in my part too. Hold that.</v>
+
+a7b41e52-5985-4ad7-a05f-3be00f3d079d/41-0
+00:24:48.125 --> 00:25:14.332
+<v Omar Haddad>Good, because it connects. People weren't only annoyed by the hunt, they were annoyed by the wait. Those two feelings blend together, so they're hard to pull apart in the recordings.</v>
+
+e8b159f1-2e5e-4979-8e66-992c20600b03/21-0
+00:25:15.172 --> 00:25:23.626
+<v Chris Doyle>Did anyone actually like the feature once they found it?</v>
+
+a7b41e52-5985-4ad7-a05f-3be00f3d079d/42-0
+00:25:24.995 --> 00:25:48.545
+<v Omar Haddad>Yes, good question, Chris. Once people found it and it worked, they were happy. The output looked right to them and they said it saved them manual work.</v>
+
+a7b41e52-5985-4ad7-a05f-3be00f3d079d/42-1
+00:25:48.665 --> 00:25:57.119
+<v Omar Haddad>So the idea is sound, the entry is the problem.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/33-0
+00:25:57.477 --> 00:26:11.848
+<v Hannah Klein>That's what I wanted the room to hear. The idea is sound, the entry is the problem.</v>
+
+10eff070-c042-4e52-ac50-956c85930a0a/20-0
+00:26:12.298 --> 00:26:27.515
+<v Olga Petrova>Is it a quick fix, though? The button location, I mean. Can I plan on that being small?</v>
+
+a7b41e52-5985-4ad7-a05f-3be00f3d079d/43-0
+00:26:27.881 --> 00:26:45.514
+<v Omar Haddad>Moving the button and fixing the label is small from the design side. The feedback state needs a bit more thought.</v>
+
+a7b41e52-5985-4ad7-a05f-3be00f3d079d/43-1
+00:26:45.634 --> 00:26:57.469
+<v Omar Haddad>I wouldn't treat it as a big project, but it shouldn't be forgotten either.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/34-0
+00:26:57.810 --> 00:27:13.026
+<v Hannah Klein>Noted. I'd like to keep it on the list as a quick improvement, whatever order we pick later.</v>
+
+a7b41e52-5985-4ad7-a05f-3be00f3d079d/44-0
+00:27:13.476 --> 00:27:28.693
+<v Omar Haddad>Anything else you want from me? I have a few smaller notes about tables, but they're not urgent.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/35-0
+00:27:29.656 --> 00:27:39.800
+<v Hannah Klein>Park the tables, we can pick those up in a different session.</v>
+
+a7b41e52-5985-4ad7-a05f-3be00f3d079d/45-0
+00:27:40.191 --> 00:27:41.036
+<v Omar Haddad>Okay.</v>
+
+58504ddd-dfa3-4ae7-9486-1e8bd72086d5/15-0
+00:27:41.531 --> 00:27:58.439
+<v Paul Meyer>One question on research. Did anyone mention working without a connection? I'm asking because of something I'll bring up later.</v>
+
+a7b41e52-5985-4ad7-a05f-3be00f3d079d/46-0
+00:27:59.514 --> 00:28:16.301
+<v Omar Haddad>Not in the sessions I ran. None of the tasks touched that area, so I can't tell you either way.</v>
+
+a7b41e52-5985-4ad7-a05f-3be00f3d079d/46-1
+00:28:16.421 --> 00:28:24.029
+<v Omar Haddad>If it matters, we'd need to ask people directly.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/36-0
+00:28:24.704 --> 00:28:39.076
+<v Hannah Klein>That's useful. Absent from the research doesn't mean absent from reality. Paul, I think that's your cue.</v>
+
+58504ddd-dfa3-4ae7-9486-1e8bd72086d5/16-0
+00:28:40.343 --> 00:28:47.952
+<v Paul Meyer>Yep, one second, let me get my notes up.</v>
+
+58504ddd-dfa3-4ae7-9486-1e8bd72086d5/17-0
+00:28:48.394 --> 00:29:07.717
+<v Paul Meyer>Okay, I'm ready. So, what I bring today is not my opinion, it's what keeps coming up in calls with customers and prospects.</v>
+
+58504ddd-dfa3-4ae7-9486-1e8bd72086d5/17-1
+00:29:07.837 --> 00:29:19.673
+<v Paul Meyer>I've tried to boil it down to the few things that repeat the most.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/37-0
+00:29:21.071 --> 00:29:24.452
+<v Hannah Klein>Great, go ahead, Paul.</v>
+
+58504ddd-dfa3-4ae7-9486-1e8bd72086d5/18-0
+00:29:25.173 --> 00:29:37.734
+<v Paul Meyer>Number one by a distance is fast exports. Acme asks for it more than anybody.</v>
+
+58504ddd-dfa3-4ae7-9486-1e8bd72086d5/18-1
+00:29:37.854 --> 00:29:53.916
+<v Paul Meyer>Every conversation with them, sooner or later, comes back to how long it takes to get the data out.</v>
+
+a7b41e52-5985-4ad7-a05f-3be00f3d079d/47-0
+00:29:54.728 --> 00:30:01.491
+<v Omar Haddad>That matches the research. The waiting, I mean.</v>
+
+58504ddd-dfa3-4ae7-9486-1e8bd72086d5/19-0
+00:30:02.466 --> 00:30:09.109
+<v Paul Meyer>Right, and for Acme it's not a nice-to-have.</v>
+
+58504ddd-dfa3-4ae7-9486-1e8bd72086d5/19-1
+00:30:09.229 --> 00:30:26.137
+<v Paul Meyer>Their people pull data out all day, so a slow export is a daily irritation for them, not a one-off.</v>
+
+10eff070-c042-4e52-ac50-956c85930a0a/21-0
+00:30:26.515 --> 00:30:50.186
+<v Olga Petrova>When they say fast, do they mean the export itself runs faster, or that they get the result sooner in the screen? Those are different problems for us.</v>
+
+58504ddd-dfa3-4ae7-9486-1e8bd72086d5/20-0
+00:30:50.979 --> 00:31:08.612
+<v Paul Meyer>Good question, and honestly I'm not sure they separate them. What they say is, I click, and I wait too long.</v>
+
+58504ddd-dfa3-4ae7-9486-1e8bd72086d5/20-1
+00:31:08.732 --> 00:31:20.567
+<v Paul Meyer>I can go back and ask them directly if it matters for the plan.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/38-0
+00:31:21.627 --> 00:31:28.390
+<v Hannah Klein>Please do. That would help Olga size it.</v>
+
+58504ddd-dfa3-4ae7-9486-1e8bd72086d5/21-0
+00:31:29.167 --> 00:31:49.336
+<v Paul Meyer>Will do. Second thing, and this one is bigger. Acme will not launch without single sign-on. I want to be very clear about that.</v>
+
+58504ddd-dfa3-4ae7-9486-1e8bd72086d5/21-1
+00:31:49.456 --> 00:31:55.373
+<v Paul Meyer>It isn't a preference, it's a condition.</v>
+
+e8b159f1-2e5e-4979-8e66-992c20600b03/22-0
+00:31:56.061 --> 00:32:01.133
+<v Chris Doyle>Wait, they won't launch at all?</v>
+
+58504ddd-dfa3-4ae7-9486-1e8bd72086d5/22-0
+00:32:02.501 --> 00:32:18.444
+<v Paul Meyer>They won't go live across their organization. Their people are not going to remember another password for another tool.</v>
+
+58504ddd-dfa3-4ae7-9486-1e8bd72086d5/22-1
+00:32:18.564 --> 00:32:34.626
+<v Paul Meyer>Their security side wants everyone to come in through their own login, and that's the end of the discussion.</v>
+
+10eff070-c042-4e52-ac50-956c85930a0a/22-0
+00:32:35.191 --> 00:32:45.335
+<v Olga Petrova>And they've said that in so many words? That it blocks them?</v>
+
+58504ddd-dfa3-4ae7-9486-1e8bd72086d5/23-0
+00:32:45.972 --> 00:33:07.952
+<v Paul Meyer>Yes, Olga, repeatedly. It's not me reading between the lines. They've said it to me, they've said it to our onboarding people, it's on every call.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/39-0
+00:33:08.852 --> 00:33:18.151
+<v Hannah Klein>Okay. I'm writing that down as a hard requirement from Acme.</v>
+
+58504ddd-dfa3-4ae7-9486-1e8bd72086d5/24-0
+00:33:18.915 --> 00:33:32.321
+<v Paul Meyer>Good. Because I've seen how it goes when a big customer waits on one missing thing.</v>
+
+58504ddd-dfa3-4ae7-9486-1e8bd72086d5/24-1
+00:33:32.441 --> 00:33:50.193
+<v Paul Meyer>They stay polite for a while, and then suddenly the conversation changes. I'd rather not find out how patient they are.</v>
+
+a7b41e52-5985-4ad7-a05f-3be00f3d079d/48-0
+00:33:50.902 --> 00:33:57.665
+<v Omar Haddad>Is that a fear or something you've seen?</v>
+
+58504ddd-dfa3-4ae7-9486-1e8bd72086d5/25-0
+00:33:58.265 --> 00:34:19.400
+<v Paul Meyer>It's something I've seen with other deals over the years, in general terms. Not here, not with them. But you can feel the same shape.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/40-0
+00:34:20.468 --> 00:34:28.077
+<v Hannah Klein>Noted, thanks. What's the third one on your list?</v>
+
+58504ddd-dfa3-4ae7-9486-1e8bd72086d5/26-0
+00:34:29.145 --> 00:34:46.778
+<v Paul Meyer>Third is offline mode. And I'll be honest, this one has the least pressure behind it. Brightwave Energy asked about it.</v>
+
+58504ddd-dfa3-4ae7-9486-1e8bd72086d5/26-1
+00:34:46.898 --> 00:34:57.042
+<v Paul Meyer>They asked whether people could keep working when they have no connection.</v>
+
+10eff070-c042-4e52-ac50-956c85930a0a/23-0
+00:34:58.288 --> 00:35:05.896
+<v Olga Petrova>Asked as in curious, or asked as in required?</v>
+
+58504ddd-dfa3-4ae7-9486-1e8bd72086d5/27-0
+00:35:06.201 --> 00:35:24.680
+<v Paul Meyer>Asked as in interested. They didn't say it was a blocker, they said it would matter for their people in the field.</v>
+
+58504ddd-dfa3-4ae7-9486-1e8bd72086d5/27-1
+00:35:24.800 --> 00:35:35.790
+<v Paul Meyer>I'd call it a strong signal from one customer, not a pattern yet.</v>
+
+a7b41e52-5985-4ad7-a05f-3be00f3d079d/49-0
+00:35:36.734 --> 00:35:52.796
+<v Omar Haddad>That fits with what I said earlier. Nobody in our sessions raised it, but we weren't looking for it.</v>
+
+58504ddd-dfa3-4ae7-9486-1e8bd72086d5/28-0
+00:35:53.486 --> 00:36:17.157
+<v Paul Meyer>Right. So I'd put it as a real question that I can't prove is a trend. It could be bigger than it looks, or it could be nothing.</v>
+
+e8b159f1-2e5e-4979-8e66-992c20600b03/23-0
+00:36:18.220 --> 00:36:23.292
+<v Chris Doyle>Do other prospects bring it up?</v>
+
+58504ddd-dfa3-4ae7-9486-1e8bd72086d5/29-0
+00:36:24.358 --> 00:36:41.266
+<v Paul Meyer>Occasionally, in passing. Nothing I'd write down as a request. Brightwave Energy is the one that came back to it.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/41-0
+00:36:42.564 --> 00:36:52.709
+<v Hannah Klein>Okay. That's fair, Paul, and I like that you're not overselling it.</v>
+
+58504ddd-dfa3-4ae7-9486-1e8bd72086d5/30-0
+00:36:53.053 --> 00:37:03.923
+<v Paul Meyer>I'm trying. Look, let me say the thing I really care about here.</v>
+
+58504ddd-dfa3-4ae7-9486-1e8bd72086d5/30-1
+00:37:04.043 --> 00:37:14.913
+<v Paul Meyer>Whatever we decide, I need to be able to tell Acme something honest.</v>
+
+58504ddd-dfa3-4ae7-9486-1e8bd72086d5/30-2
+00:37:15.033 --> 00:37:26.023
+<v Paul Meyer>Either yes, this is coming, or no, and here's what we'll do instead.</v>
+
+10eff070-c042-4e52-ac50-956c85930a0a/24-0
+00:37:26.547 --> 00:37:37.537
+<v Olga Petrova>Understood. But I'd rather not promise anything to customers until we've finished today.</v>
+
+58504ddd-dfa3-4ae7-9486-1e8bd72086d5/31-0
+00:37:38.149 --> 00:37:54.211
+<v Paul Meyer>Totally. I'm not asking to promise. I'm asking that we leave this room with a position I can defend.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/42-0
+00:37:55.138 --> 00:37:58.519
+<v Hannah Klein>That's a fair ask.</v>
+
+58504ddd-dfa3-4ae7-9486-1e8bd72086d5/32-0
+00:37:59.471 --> 00:38:19.640
+<v Paul Meyer>There's also a general thing I keep hearing about reports. Customers want to see the data inside the platform, not only pull it out.</v>
+
+58504ddd-dfa3-4ae7-9486-1e8bd72086d5/32-1
+00:38:19.760 --> 00:38:32.441
+<v Paul Meyer>So when they hear about Harbor, the first question is, when do the reports arrive?</v>
+
+a7b41e52-5985-4ad7-a05f-3be00f3d079d/50-0
+00:38:32.918 --> 00:38:39.681
+<v Omar Haddad>And that's the part still behind the export.</v>
+
+58504ddd-dfa3-4ae7-9486-1e8bd72086d5/33-0
+00:38:40.560 --> 00:39:05.076
+<v Paul Meyer>Exactly. So people hear a new reports service, they look, they find the export only, and they feel a little let down. That's the partial release thing Hannah mentioned.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/43-0
+00:39:05.666 --> 00:39:14.120
+<v Hannah Klein>Yes, I heard that from a few places as well.</v>
+
+58504ddd-dfa3-4ae7-9486-1e8bd72086d5/34-0
+00:39:14.667 --> 00:39:35.802
+<v Paul Meyer>One more, smaller. The export discoverability Omar showed. My customers confirm it. I've been the person telling them where the button is, which is embarrassing.</v>
+
+a7b41e52-5985-4ad7-a05f-3be00f3d079d/51-0
+00:39:36.623 --> 00:39:40.005
+<v Omar Haddad>I'm sorry about that.</v>
+
+58504ddd-dfa3-4ae7-9486-1e8bd72086d5/35-0
+00:39:41.246 --> 00:39:53.927
+<v Paul Meyer>Don't be, it's not on you. But please fix it soon, because it's free goodwill.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/44-0
+00:39:54.665 --> 00:40:10.727
+<v Hannah Klein>Hold on, free is not quite right, but I get your point. It's cheap relative to the other items.</v>
+
+58504ddd-dfa3-4ae7-9486-1e8bd72086d5/36-0
+00:40:11.230 --> 00:40:14.611
+<v Paul Meyer>Cheap, that's the word.</v>
+
+10eff070-c042-4e52-ac50-956c85930a0a/25-0
+00:40:15.990 --> 00:40:37.849
+<v Olga Petrova>Can I clarify one thing for planning? Of the things you listed, which of them do customers describe as blocking, and which as nice to have?</v>
+
+10eff070-c042-4e52-ac50-956c85930a0a/25-1
+00:40:37.969 --> 00:40:41.351
+<v Olga Petrova>I need that distinction.</v>
+
+58504ddd-dfa3-4ae7-9486-1e8bd72086d5/37-0
+00:40:41.709 --> 00:41:04.414
+<v Paul Meyer>Straight answer. Single sign-on from Acme is blocking. Fast exports from Acme is a strong complaint, but they're using it today. Offline from Brightwave Energy is interest.</v>
+
+58504ddd-dfa3-4ae7-9486-1e8bd72086d5/37-1
+00:41:04.534 --> 00:41:10.451
+<v Paul Meyer>The reports are expectation more than demand.</v>
+
+10eff070-c042-4e52-ac50-956c85930a0a/26-0
+00:41:11.141 --> 00:41:14.523
+<v Olga Petrova>That's very helpful. Thanks.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/45-0
+00:41:15.516 --> 00:41:18.053
+<v Hannah Klein>Anything else, Paul?</v>
+
+58504ddd-dfa3-4ae7-9486-1e8bd72086d5/38-0
+00:41:19.236 --> 00:41:28.535
+<v Paul Meyer>That's the list. I'll stop here before I start repeating myself.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/46-0
+00:41:29.014 --> 00:41:51.839
+<v Hannah Klein>Great. Thank you. Let me capture it. Olga, I think you want to respond, so you're up. Can you take us through what the team looks like?</v>
+
+10eff070-c042-4e52-ac50-956c85930a0a/27-0
+00:41:52.818 --> 00:42:01.152
+<v Olga Petrova>Sure. Give me a moment, I'll pull up my notes.</v>
+
+10eff070-c042-4e52-ac50-956c85930a0a/27-1
+00:42:01.272 --> 00:42:19.025
+<v Olga Petrova>I'll try to be useful rather than gloomy, but fair warning, I'm going to say some things nobody wants to hear.</v>
+
+e8b159f1-2e5e-4979-8e66-992c20600b03/24-0
+00:42:20.252 --> 00:42:24.479
+<v Chris Doyle>We love hearing those, Olga.</v>
+
+10eff070-c042-4e52-ac50-956c85930a0a/28-0
+00:42:25.463 --> 00:42:33.796
+<v Olga Petrova>Ha. Okay. So first, how I think about our capacity.</v>
+
+10eff070-c042-4e52-ac50-956c85930a0a/28-1
+00:42:33.916 --> 00:42:49.858
+<v Olga Petrova>I won't give you a number, because every number I could give you would be wrong the day after.</v>
+
+10eff070-c042-4e52-ac50-956c85930a0a/28-2
+00:42:49.978 --> 00:42:56.741
+<v Olga Petrova>What I can give you is the shape.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/47-0
+00:42:57.076 --> 00:43:00.458
+<v Hannah Klein>The shape is perfect.</v>
+
+10eff070-c042-4e52-ac50-956c85930a0a/29-0
+00:43:00.919 --> 00:43:07.562
+<v Olga Petrova>The shape is this. The team is stretched.</v>
+
+10eff070-c042-4e52-ac50-956c85930a0a/29-1
+00:43:07.682 --> 00:43:24.469
+<v Olga Petrova>Harbor took more than we expected, and the people who built it are still partly pulled into finishing the reports.</v>
+
+10eff070-c042-4e52-ac50-956c85930a0a/29-2
+00:43:24.589 --> 00:43:41.497
+<v Olga Petrova>So when you ask what we can start right now, the honest answer is, not much without stopping something else.</v>
+
+a7b41e52-5985-4ad7-a05f-3be00f3d079d/52-0
+00:43:42.279 --> 00:43:49.042
+<v Omar Haddad>So the reports are still eating capacity today?</v>
+
+10eff070-c042-4e52-ac50-956c85930a0a/30-0
+00:43:49.775 --> 00:44:07.528
+<v Olga Petrova>Yes. They're the biggest thing on our plate. Until they are done properly, I can't treat those same people as free.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/48-0
+00:44:08.319 --> 00:44:09.164
+<v Hannah Klein>Understood.</v>
+
+10eff070-c042-4e52-ac50-956c85930a0a/31-0
+00:44:10.143 --> 00:44:32.848
+<v Olga Petrova>Second thing, what each of the three items Paul described would cost us, in plain words, not in weeks. Start with the export speed. It's the cheapest.</v>
+
+10eff070-c042-4e52-ac50-956c85930a0a/31-1
+00:44:32.968 --> 00:44:50.721
+<v Olga Petrova>We understand the code, we know where the slowness is, and it's work our own team can do without outside help.</v>
+
+58504ddd-dfa3-4ae7-9486-1e8bd72086d5/39-0
+00:44:51.464 --> 00:44:56.536
+<v Paul Meyer>Good, that's good news for Acme.</v>
+
+10eff070-c042-4e52-ac50-956c85930a0a/32-0
+00:44:57.274 --> 00:45:11.525
+<v Olga Petrova>Don't repeat that to Acme yet. It's cheap compared to the others, not cheap in absolute terms.</v>
+
+10eff070-c042-4e52-ac50-956c85930a0a/32-1
+00:45:11.645 --> 00:45:23.480
+<v Olga Petrova>And the progress feedback Omar mentioned would be on top of that, but small.</v>
+
+58504ddd-dfa3-4ae7-9486-1e8bd72086d5/40-0
+00:45:24.944 --> 00:45:27.480
+<v Paul Meyer>Fine, I won't.</v>
+
+a7b41e52-5985-4ad7-a05f-3be00f3d079d/53-0
+00:45:27.870 --> 00:45:31.252
+<v Omar Haddad>And the button location?</v>
+
+10eff070-c042-4e52-ac50-956c85930a0a/33-0
+00:45:32.197 --> 00:45:44.877
+<v Olga Petrova>That's trivial from my side. A very small change once you've decided what you want.</v>
+
+a7b41e52-5985-4ad7-a05f-3be00f3d079d/54-0
+00:45:45.998 --> 00:45:53.606
+<v Omar Haddad>Great, I'll send you the design and it's ready.</v>
+
+10eff070-c042-4e52-ac50-956c85930a0a/34-0
+00:45:54.166 --> 00:46:00.809
+<v Olga Petrova>Now, single sign-on. This is the heavy one.</v>
+
+10eff070-c042-4e52-ac50-956c85930a0a/34-1
+00:46:00.929 --> 00:46:16.871
+<v Olga Petrova>It touches how everybody logs in, so it affects every part of the product, and it needs careful testing,</v>
+
+10eff070-c042-4e52-ac50-956c85930a0a/34-2
+00:46:16.991 --> 00:46:38.971
+<v Olga Petrova>because if we get it wrong, people can't get in at all. It also tends to uncover surprises, because every customer's setup is a little different.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/49-0
+00:46:39.936 --> 00:46:53.462
+<v Hannah Klein>So when you say heavy, is that a lot of people or a lot of time?</v>
+
+10eff070-c042-4e52-ac50-956c85930a0a/35-0
+00:46:54.251 --> 00:46:59.203
+<v Olga Petrova>Both, and a lot of care.</v>
+
+10eff070-c042-4e52-ac50-956c85930a0a/35-1
+00:46:59.323 --> 00:47:17.801
+<v Olga Petrova>It needs a few of our strongest people for a good stretch, and they'd be unavailable for other things during that time.</v>
+
+10eff070-c042-4e52-ac50-956c85930a0a/35-2
+00:47:17.921 --> 00:47:31.447
+<v Olga Petrova>And I want to say clearly, I can't do it quickly just because it's a blocker.</v>
+
+58504ddd-dfa3-4ae7-9486-1e8bd72086d5/41-0
+00:47:32.246 --> 00:47:44.081
+<v Paul Meyer>I'm not asking you to rush it. I'm asking that it's on the list.</v>
+
+10eff070-c042-4e52-ac50-956c85930a0a/36-0
+00:47:44.399 --> 00:47:56.234
+<v Olga Petrova>Understood. I'm just setting expectations, because I know how sales hears the word blocker.</v>
+
+58504ddd-dfa3-4ae7-9486-1e8bd72086d5/42-0
+00:47:56.942 --> 00:47:58.633
+<v Paul Meyer>That's fair.</v>
+
+e8b159f1-2e5e-4979-8e66-992c20600b03/25-0
+00:47:59.179 --> 00:48:07.632
+<v Chris Doyle>Does it also need security review, or our side only?</v>
+
+10eff070-c042-4e52-ac50-956c85930a0a/37-0
+00:48:08.755 --> 00:48:22.161
+<v Olga Petrova>Both. It would need us to check it carefully with whoever looks after security for us.</v>
+
+10eff070-c042-4e52-ac50-956c85930a0a/37-1
+00:48:22.281 --> 00:48:34.962
+<v Olga Petrova>I'm not going to invent a process now, but yes, it's more than writing code.</v>
+
+10eff070-c042-4e52-ac50-956c85930a0a/38-0
+00:48:35.709 --> 00:48:55.878
+<v Olga Petrova>Third, offline mode. This is different in kind. It's not a feature you add, it's a change in how the platform thinks about data.</v>
+
+10eff070-c042-4e52-ac50-956c85930a0a/38-1
+00:48:55.998 --> 00:49:01.795
+<v Olga Petrova>Right now everything lives on the server.</v>
+
+10eff070-c042-4e52-ac50-956c85930a0a/38-2
+00:49:01.915 --> 00:49:19.548
+<v Olga Petrova>Offline means a copy on the user's device, changes made without a connection, and then reconciling everything when they come back.</v>
+
+10eff070-c042-4e52-ac50-956c85930a0a/38-3
+00:49:19.668 --> 00:49:28.967
+<v Olga Petrova>That is a big design question before it's a big build.</v>
+
+a7b41e52-5985-4ad7-a05f-3be00f3d079d/55-0
+00:49:30.442 --> 00:49:50.731
+<v Omar Haddad>And it touches design as well, honestly. What does the user see when something can't be saved yet? That's a new set of states.</v>
+
+10eff070-c042-4e52-ac50-956c85930a0a/39-0
+00:49:51.582 --> 00:50:13.561
+<v Olga Petrova>Right, so it's expensive for both of us. And the risk is high, because data conflicts are the sort of bug that is painful and visible.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/50-0
+00:50:14.156 --> 00:50:36.135
+<v Hannah Klein>So, ranking by cost. Export speed is smallest, then reports to finish, then single sign-on, then offline mode, as the biggest and riskiest. Is that fair?</v>
+
+10eff070-c042-4e52-ac50-956c85930a0a/40-0
+00:50:37.149 --> 00:50:54.782
+<v Olga Petrova>I'd put offline and single sign-on close together, honestly. Offline is more uncertain, single sign-on is more predictable but still heavy.</v>
+
+10eff070-c042-4e52-ac50-956c85930a0a/40-1
+00:50:54.902 --> 00:51:03.356
+<v Olga Petrova>I wouldn't claim one is clearly cheaper than the other.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/51-0
+00:51:04.481 --> 00:51:12.935
+<v Hannah Klein>Okay, that's useful, thanks. I'll note them as both heavy.</v>
+
+10eff070-c042-4e52-ac50-956c85930a0a/41-0
+00:51:13.519 --> 00:51:35.378
+<v Olga Petrova>Last point on resources. I can't run everything in parallel. If you give me a very long list, the honest outcome is that everything is delayed.</v>
+
+10eff070-c042-4e52-ac50-956c85930a0a/41-1
+00:51:35.498 --> 00:51:56.633
+<v Olga Petrova>If you give me a short list in a clear order, I can plan around it. That's really the only thing I'm asking from today.</v>
+
+e8b159f1-2e5e-4979-8e66-992c20600b03/26-0
+00:51:57.279 --> 00:52:04.888
+<v Chris Doyle>Understood. That's easy to relate to from marketing, too.</v>
+
+10eff070-c042-4e52-ac50-956c85930a0a/42-0
+00:52:06.216 --> 00:52:10.443
+<v Olga Petrova>I'm done for now. Questions?</v>
+
+a7b41e52-5985-4ad7-a05f-3be00f3d079d/56-0
+00:52:11.452 --> 00:52:34.277
+<v Omar Haddad>Quick one. If we do the small stuff, the button and the label, can that go alongside the big work, or does it block the same people?</v>
+
+10eff070-c042-4e52-ac50-956c85930a0a/43-0
+00:52:35.180 --> 00:52:49.551
+<v Olga Petrova>It can go alongside. It's small enough that I can slot it in without really disturbing anything.</v>
+
+a7b41e52-5985-4ad7-a05f-3be00f3d079d/57-0
+00:52:50.826 --> 00:52:52.517
+<v Omar Haddad>Good. Thanks.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/52-0
+00:52:53.510 --> 00:53:07.881
+<v Hannah Klein>Thank you, Olga, that's a really clear picture. Okay, let's move to Chris. Chris, are you ready?</v>
+
+e8b159f1-2e5e-4979-8e66-992c20600b03/27-0
+00:53:09.005 --> 00:53:35.212
+<v Chris Doyle>Yes, I'm here. Sorry, I was just finishing a note. Okay, so launch plans. I'll keep this short, because most of what I'd normally plan depends on what you decide today.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/53-0
+00:53:36.627 --> 00:53:50.998
+<v Hannah Klein>That's fine, Chris. Give us the outline and how you'd want to work with whatever we choose.</v>
+
+e8b159f1-2e5e-4979-8e66-992c20600b03/28-0
+00:53:51.545 --> 00:54:10.868
+<v Chris Doyle>Right. The way I think about launches is, there's the product moment and there's the story moment, and they don't always arrive together.</v>
+
+e8b159f1-2e5e-4979-8e66-992c20600b03/28-1
+00:54:10.988 --> 00:54:27.776
+<v Chris Doyle>The product moment is when something is really available. The story moment is when customers understand why they should care.</v>
+
+e8b159f1-2e5e-4979-8e66-992c20600b03/28-2
+00:54:27.896 --> 00:54:42.267
+<v Chris Doyle>My worry from the first half is that the export shipped and the story never really happened.</v>
+
+a7b41e52-5985-4ad7-a05f-3be00f3d079d/58-0
+00:54:43.128 --> 00:54:52.427
+<v Omar Haddad>That's fair. The export went out and nobody could find it.</v>
+
+e8b159f1-2e5e-4979-8e66-992c20600b03/29-0
+00:54:53.790 --> 00:55:13.959
+<v Chris Doyle>Exactly, Omar. And that's partly on us in marketing, not just on design. We kept it quiet and we didn't explain where to look.</v>
+
+e8b159f1-2e5e-4979-8e66-992c20600b03/29-1
+00:55:14.079 --> 00:55:33.522
+<v Chris Doyle>So one small thing I'd like to do is a short guide for existing customers on how to get at exports. Nothing big.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/54-0
+00:55:35.015 --> 00:55:40.933
+<v Hannah Klein>That works well alongside Omar's button fix.</v>
+
+e8b159f1-2e5e-4979-8e66-992c20600b03/30-0
+00:55:41.852 --> 00:56:06.368
+<v Chris Doyle>Yes, and I'd rather wait for the button fix, so the guide matches what people see. Otherwise we write a guide for a screen that is about to change.</v>
+
+a7b41e52-5985-4ad7-a05f-3be00f3d079d/59-0
+00:56:06.877 --> 00:56:18.712
+<v Omar Haddad>I can tell you early when the design is settled, so you're not guessing.</v>
+
+e8b159f1-2e5e-4979-8e66-992c20600b03/31-0
+00:56:19.548 --> 00:56:24.620
+<v Chris Doyle>Thanks, that would help a lot.</v>
+
+58504ddd-dfa3-4ae7-9486-1e8bd72086d5/43-0
+00:56:26.065 --> 00:56:36.210
+<v Paul Meyer>Would the guide go out to prospects too, or only to customers?</v>
+
+e8b159f1-2e5e-4979-8e66-992c20600b03/32-0
+00:56:37.265 --> 00:57:00.090
+<v Chris Doyle>Mainly customers. For prospects it's a different message, which is more like how the platform deals with reporting and data, and that depends on reports being finished.</v>
+
+10eff070-c042-4e52-ac50-956c85930a0a/44-0
+00:57:00.784 --> 00:57:21.919
+<v Olga Petrova>Which brings me to something I want to flag. Chris, please don't plan a big announcement on reports until we give you a firm signal.</v>
+
+e8b159f1-2e5e-4979-8e66-992c20600b03/33-0
+00:57:23.271 --> 00:57:37.522
+<v Chris Doyle>I wouldn't. I've learned that lesson. I'd rather announce late with confidence than early with an apology.</v>
+
+e8b159f1-2e5e-4979-8e66-992c20600b03/33-1
+00:57:37.642 --> 00:57:56.121
+<v Chris Doyle>For reports, my plan is to prepare the story in the background, collect a couple of early users who'll say something honest,</v>
+
+e8b159f1-2e5e-4979-8e66-992c20600b03/33-2
+00:57:56.241 --> 00:58:04.694
+<v Chris Doyle>and go out only when you tell me it's ready.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/55-0
+00:58:05.344 --> 00:58:14.643
+<v Hannah Klein>I like that. Use the preparation time well, but don't commit.</v>
+
+e8b159f1-2e5e-4979-8e66-992c20600b03/34-0
+00:58:15.441 --> 00:58:37.301
+<v Chris Doyle>Right. And for single sign-on, honestly, I wouldn't make a launch out of it. It's a feature people need, but you don't announce it with fireworks.</v>
+
+e8b159f1-2e5e-4979-8e66-992c20600b03/34-1
+00:58:37.421 --> 00:58:54.329
+<v Chris Doyle>I'd tell the customers who've been asking, personally, through Paul's people, and then add it to the general product notes.</v>
+
+58504ddd-dfa3-4ae7-9486-1e8bd72086d5/44-0
+00:58:54.665 --> 00:59:09.036
+<v Paul Meyer>That suits me. The customers who need it will want a direct message anyway, not a banner.</v>
+
+e8b159f1-2e5e-4979-8e66-992c20600b03/35-0
+00:59:09.652 --> 00:59:29.821
+<v Chris Doyle>Good. Offline mode is the opposite. If it comes, it could be a real story, because it changes what kind of tool this is,</v>
+
+e8b159f1-2e5e-4979-8e66-992c20600b03/35-1
+00:59:29.941 --> 00:59:45.158
+<v Chris Doyle>especially for teams that work away from a desk. That's the kind of feature that opens new conversations.</v>
+
+a7b41e52-5985-4ad7-a05f-3be00f3d079d/60-0
+00:59:46.079 --> 00:59:56.224
+<v Omar Haddad>Be careful there, because it's also the riskiest one, as Olga said.</v>
+
+e8b159f1-2e5e-4979-8e66-992c20600b03/36-0
+00:59:57.399 --> 01:00:07.423
+<v Chris Doyle>I know, and that's why I'm not planning anything around it yet.</v>
+
+e8b159f1-2e5e-4979-8e66-992c20600b03/36-1
+01:00:07.543 --> 01:00:19.379
+<v Chris Doyle>I'm only saying it has the most story in it, if it ever happens.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/56-0
+01:00:20.387 --> 01:00:39.710
+<v Hannah Klein>Noted. So the launch picture is, a small guide for exports now, reports story prepared but held, single sign-on told directly to customers,</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/56-1
+01:00:39.830 --> 01:00:45.748
+<v Hannah Klein>offline as a possible bigger story later.</v>
+
+e8b159f1-2e5e-4979-8e66-992c20600b03/37-0
+01:00:46.161 --> 01:00:49.543
+<v Chris Doyle>Yes, that's exactly it.</v>
+
+10eff070-c042-4e52-ac50-956c85930a0a/45-0
+01:00:50.944 --> 01:00:57.707
+<v Olga Petrova>Do you need anything from engineering for that?</v>
+
+e8b159f1-2e5e-4979-8e66-992c20600b03/38-0
+01:00:59.084 --> 01:01:17.562
+<v Chris Doyle>Mostly a heads-up. If you can tell me early when something is about to be ready, I can have the words ready,</v>
+
+e8b159f1-2e5e-4979-8e66-992c20600b03/38-1
+01:01:17.682 --> 01:01:27.826
+<v Chris Doyle>and I don't want to learn about a release from a changelog.</v>
+
+10eff070-c042-4e52-ac50-956c85930a0a/46-0
+01:01:28.988 --> 01:01:35.751
+<v Olga Petrova>Fair. I'll make sure you're in the loop.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/57-0
+01:01:36.678 --> 01:01:51.050
+<v Hannah Klein>Anything about the way we communicate internally on launches? Anything that went wrong during the first half?</v>
+
+e8b159f1-2e5e-4979-8e66-992c20600b03/39-0
+01:01:51.520 --> 01:02:12.535
+<v Chris Doyle>A little. For the export, I heard about it quite late. By the time I was ready, the release had been out for a while.</v>
+
+e8b159f1-2e5e-4979-8e66-992c20600b03/39-1
+01:02:12.655 --> 01:02:23.644
+<v Chris Doyle>It wasn't anyone's fault, it's just that we hadn't set up the habit.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/58-0
+01:02:24.351 --> 01:02:37.032
+<v Hannah Klein>Good point, I'll take that. I'll make sure marketing is part of the loop earlier.</v>
+
+e8b159f1-2e5e-4979-8e66-992c20600b03/40-0
+01:02:37.406 --> 01:02:46.705
+<v Chris Doyle>Thank you. That's honestly most of what I wanted to say.</v>
+
+58504ddd-dfa3-4ae7-9486-1e8bd72086d5/45-0
+01:02:47.279 --> 01:03:05.878
+<v Paul Meyer>Chris, one thing. Is there room in your plans to help me with customer messages, in case I need something for Acme?</v>
+
+e8b159f1-2e5e-4979-8e66-992c20600b03/41-0
+01:03:07.056 --> 01:03:19.617
+<v Chris Doyle>Sure. If you tell me what the message should say, I can help shape it.</v>
+
+e8b159f1-2e5e-4979-8e66-992c20600b03/41-1
+01:03:19.737 --> 01:03:29.881
+<v Chris Doyle>I just need to know what is true before I write anything.</v>
+
+58504ddd-dfa3-4ae7-9486-1e8bd72086d5/46-0
+01:03:30.692 --> 01:03:39.146
+<v Paul Meyer>Understood. That's why I'm asking today's group for a position.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/59-0
+01:03:40.557 --> 01:03:59.881
+<v Hannah Klein>And that is a perfect handover to the next part. I think we have the full picture now. Let me put it up.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/59-1
+01:04:00.001 --> 01:04:15.218
+<v Hannah Klein>These are the candidates: finishing reports, export improvements, single sign-on, offline mode. Now we argue about the order.</v>
+
+58504ddd-dfa3-4ae7-9486-1e8bd72086d5/47-0
+01:04:16.502 --> 01:04:17.347
+<v Paul Meyer>Finally.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/60-0
+01:04:18.424 --> 01:04:27.603
+<v Hannah Klein>Let me start by saying how I'd like to do this.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/60-1
+01:04:27.723 --> 01:04:48.738
+<v Hannah Klein>Everyone gets to say what they would put first, and why, in a sentence or two. And no one gets interrupted for the first round.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/60-2
+01:04:48.858 --> 01:04:53.930
+<v Hannah Klein>After that, anyone can respond. Okay?</v>
+
+10eff070-c042-4e52-ac50-956c85930a0a/47-0
+01:04:55.005 --> 01:04:57.541
+<v Olga Petrova>Fine by me.</v>
+
+a7b41e52-5985-4ad7-a05f-3be00f3d079d/61-0
+01:04:58.224 --> 01:04:59.069
+<v Omar Haddad>Sure.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/61-0
+01:05:00.567 --> 01:05:06.485
+<v Hannah Klein>Paul, you've been waiting, so go first.</v>
+
+58504ddd-dfa3-4ae7-9486-1e8bd72086d5/48-0
+01:05:07.158 --> 01:05:27.327
+<v Paul Meyer>Single sign-on first. Without hesitation. It's a condition for Acme going live, and Acme is the loudest customer we have on exports as well.</v>
+
+58504ddd-dfa3-4ae7-9486-1e8bd72086d5/48-1
+01:05:27.447 --> 01:05:48.581
+<v Paul Meyer>If we don't do it, the whole relationship stalls. Everything else is secondary to me, including the reports, as painful as that is to say.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/62-0
+01:05:48.961 --> 01:05:50.652
+<v Hannah Klein>Okay. Omar?</v>
+
+a7b41e52-5985-4ad7-a05f-3be00f3d079d/62-0
+01:05:51.847 --> 01:06:14.553
+<v Omar Haddad>I'd put reports first, together with the export fixes. We've put a lot into Harbor, and right now the customer experience of it is incomplete and confusing.</v>
+
+a7b41e52-5985-4ad7-a05f-3be00f3d079d/62-1
+01:06:14.673 --> 01:06:35.687
+<v Omar Haddad>If we leave it half done and move on to something else, people will keep walking away with a bad impression of the new service,</v>
+
+a7b41e52-5985-4ad7-a05f-3be00f3d079d/62-2
+01:06:35.807 --> 01:06:42.570
+<v Omar Haddad>and that hurts everything we build after it.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/63-0
+01:06:43.195 --> 01:06:44.040
+<v Hannah Klein>Olga?</v>
+
+10eff070-c042-4e52-ac50-956c85930a0a/48-0
+01:06:45.196 --> 01:07:05.365
+<v Olga Petrova>I'd put it differently still. The reports are mostly built, so finishing them is the cheapest way to turn work already done into value.</v>
+
+10eff070-c042-4e52-ac50-956c85930a0a/48-1
+01:07:05.485 --> 01:07:28.310
+<v Olga Petrova>I'd finish them first, because starting anything big while they're still open is how we end up with three half-done things. Then single sign-on, then let's see.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/64-0
+01:07:29.671 --> 01:07:30.516
+<v Hannah Klein>Chris?</v>
+
+e8b159f1-2e5e-4979-8e66-992c20600b03/42-0
+01:07:31.078 --> 01:07:53.783
+<v Chris Doyle>I'm the least strong on this, but from the story side, reports first. It's the cleanest story, and it gives me something to say in the market.</v>
+
+e8b159f1-2e5e-4979-8e66-992c20600b03/42-1
+01:07:53.903 --> 01:08:07.429
+<v Chris Doyle>If sign-on goes first, I can't say much, and then offline is a long way off.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/65-0
+01:08:08.145 --> 01:08:30.850
+<v Hannah Klein>Thank you. So, for the record, three of you have reports at the top, and Paul has single sign-on at the top, and nobody has offline first.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/65-1
+01:08:30.970 --> 01:08:36.043
+<v Hannah Klein>Is that how you heard it?</v>
+
+10eff070-c042-4e52-ac50-956c85930a0a/49-0
+01:08:37.087 --> 01:08:37.932
+<v Olga Petrova>Yes.</v>
+
+58504ddd-dfa3-4ae7-9486-1e8bd72086d5/49-0
+01:08:38.391 --> 01:08:56.989
+<v Paul Meyer>I want to push on that. Three of you saying reports doesn't make it right. It makes it popular in this room.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/66-0
+01:08:57.411 --> 01:09:01.638
+<v Hannah Klein>Fair, Paul. Go ahead, respond.</v>
+
+58504ddd-dfa3-4ae7-9486-1e8bd72086d5/50-0
+01:09:02.583 --> 01:09:19.371
+<v Paul Meyer>Here's my concern. When Acme says they won't go live without single sign-on, that's not a wish, it's a gate.</v>
+
+58504ddd-dfa3-4ae7-9486-1e8bd72086d5/50-1
+01:09:19.491 --> 01:09:40.625
+<v Paul Meyer>If reports come first, and then Acme walks away before we get to sign-on, we've shipped a nice reports feature to a customer who left.</v>
+
+a7b41e52-5985-4ad7-a05f-3be00f3d079d/63-0
+01:09:41.752 --> 01:10:05.422
+<v Omar Haddad>But they haven't walked away. They're still talking to us. And they're also telling you exports are slow, which means they're using the product in some form already.</v>
+
+58504ddd-dfa3-4ae7-9486-1e8bd72086d5/51-0
+01:10:06.678 --> 01:10:19.359
+<v Paul Meyer>They're using it in a small way. The big deployment is what's stuck on sign-on.</v>
+
+10eff070-c042-4e52-ac50-956c85930a0a/50-0
+01:10:20.758 --> 01:10:30.783
+<v Olga Petrova>Let me say something. Do we know what is actually blocking them?</v>
+
+10eff070-c042-4e52-ac50-956c85930a0a/50-1
+01:10:30.903 --> 01:10:44.429
+<v Olga Petrova>I mean, is the single sign-on a request from their security people, or from their users?</v>
+
+58504ddd-dfa3-4ae7-9486-1e8bd72086d5/52-0
+01:10:44.882 --> 01:10:56.717
+<v Paul Meyer>Their security people, mainly. But the users back it, because nobody wants another password.</v>
+
+10eff070-c042-4e52-ac50-956c85930a0a/51-0
+01:10:57.962 --> 01:11:09.797
+<v Olga Petrova>Okay. So it's not negotiable for them. That does change my thinking a little.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/67-0
+01:11:11.153 --> 01:11:17.916
+<v Hannah Klein>Olga, say more. Does that move your order?</v>
+
+10eff070-c042-4e52-ac50-956c85930a0a/52-0
+01:11:18.786 --> 01:11:34.728
+<v Olga Petrova>It makes me uncomfortable to say reports first and ignore a customer who has told us it's a gate.</v>
+
+10eff070-c042-4e52-ac50-956c85930a0a/52-1
+01:11:34.848 --> 01:11:52.481
+<v Olga Petrova>But I also can't start single sign-on properly while the reports team is still tied up. So the trade is real.</v>
+
+10eff070-c042-4e52-ac50-956c85930a0a/52-2
+01:11:52.601 --> 01:12:06.127
+<v Olga Petrova>Whatever goes first, the other waits, and I can't make that trade go away by wishing.</v>
+
+a7b41e52-5985-4ad7-a05f-3be00f3d079d/64-0
+01:12:06.876 --> 01:12:21.973
+<v Omar Haddad>Can we separate the parts? The reports have a piece that's nearly done and a piece that's not.</v>
+
+a7b41e52-5985-4ad7-a05f-3be00f3d079d/64-1
+01:12:22.093 --> 01:12:35.619
+<v Omar Haddad>Maybe the nearly done piece goes ahead, and then sign-on starts in parallel with the rest.</v>
+
+10eff070-c042-4e52-ac50-956c85930a0a/53-0
+01:12:36.407 --> 01:12:47.277
+<v Olga Petrova>That's possible in principle. I'd need to look at it before I promise.</v>
+
+10eff070-c042-4e52-ac50-956c85930a0a/53-1
+01:12:47.397 --> 01:13:03.459
+<v Olga Petrova>And it's not free, because the people who know the reports are the same people I'd want on sign-on.</v>
+
+e8b159f1-2e5e-4979-8e66-992c20600b03/43-0
+01:13:04.189 --> 01:13:26.048
+<v Chris Doyle>From my angle, if single sign-on is a gate for one big customer, I'd care about it, but I wouldn't build the whole year around it.</v>
+
+e8b159f1-2e5e-4979-8e66-992c20600b03/43-1
+01:13:26.168 --> 01:13:29.550
+<v Chris Doyle>Is it only Acme?</v>
+
+58504ddd-dfa3-4ae7-9486-1e8bd72086d5/53-0
+01:13:30.628 --> 01:13:50.797
+<v Paul Meyer>Acme is the one who has said it to me directly. I don't want to inflate it by claiming others have said the same.</v>
+
+58504ddd-dfa3-4ae7-9486-1e8bd72086d5/53-1
+01:13:50.917 --> 01:14:04.443
+<v Paul Meyer>But in general, bigger organizations care about this, and we're going to meet more of them.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/68-0
+01:14:05.439 --> 01:14:23.917
+<v Hannah Klein>That's a good, honest answer. So the argument is basically, reports because we're already deep in them and they're the product story,</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/68-1
+01:14:24.037 --> 01:14:33.336
+<v Hannah Klein>versus sign-on because a specific customer won't go live without it.</v>
+
+a7b41e52-5985-4ad7-a05f-3be00f3d079d/65-0
+01:14:34.779 --> 01:14:56.759
+<v Omar Haddad>And there's the third piece, which is that the export problems are cheap to fix and visible to everybody. Whatever order we pick, those go now.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/69-0
+01:14:57.622 --> 01:15:17.065
+<v Hannah Klein>Agreed, so I'll take those out of the argument. Quick fixes for export are in, regardless. They don't compete with the big items.</v>
+
+10eff070-c042-4e52-ac50-956c85930a0a/54-0
+01:15:18.350 --> 01:15:21.732
+<v Olga Petrova>If they're small, yes.</v>
+
+58504ddd-dfa3-4ae7-9486-1e8bd72086d5/54-0
+01:15:22.205 --> 01:15:23.050
+<v Paul Meyer>Fine.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/70-0
+01:15:23.875 --> 01:15:40.783
+<v Hannah Klein>Good. Now the big ones. Omar, you wanted reports first. Tell me what you'd give up, if you had to.</v>
+
+a7b41e52-5985-4ad7-a05f-3be00f3d079d/66-0
+01:15:41.613 --> 01:15:59.246
+<v Omar Haddad>That's an uncomfortable question. If I had to choose, honestly, I'd give up the order of the second and third things.</v>
+
+a7b41e52-5985-4ad7-a05f-3be00f3d079d/66-1
+01:15:59.366 --> 01:16:13.737
+<v Omar Haddad>I care more that reports finish than whether sign-on is right after, or right before something else.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/71-0
+01:16:14.439 --> 01:16:21.202
+<v Hannah Klein>Paul, same question. What would you give up?</v>
+
+58504ddd-dfa3-4ae7-9486-1e8bd72086d5/55-0
+01:16:22.700 --> 01:16:42.869
+<v Paul Meyer>I'd give up the timing of reports. I'd accept a delay on them, as long as I could tell Acme something firm about sign-on.</v>
+
+58504ddd-dfa3-4ae7-9486-1e8bd72086d5/55-1
+01:16:42.989 --> 01:16:50.597
+<v Paul Meyer>What I can't give up is that sign-on happens.</v>
+
+10eff070-c042-4e52-ac50-956c85930a0a/55-0
+01:16:51.038 --> 01:17:07.946
+<v Olga Petrova>I want to be careful about what firm means. I can't promise a date today. I don't have the information.</v>
+
+58504ddd-dfa3-4ae7-9486-1e8bd72086d5/56-0
+01:17:08.532 --> 01:17:29.667
+<v Paul Meyer>I'm not asking for a date. I'm asking for it to be a committed priority, so that when I say yes, it's coming, that's true.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/72-0
+01:17:30.159 --> 01:17:36.922
+<v Hannah Klein>That's a distinction I like. Priority, not date.</v>
+
+e8b159f1-2e5e-4979-8e66-992c20600b03/44-0
+01:17:37.745 --> 01:17:58.034
+<v Chris Doyle>Can I ask something a bit naive? What happens if both are first? Like, why can't they sit side by side at the top?</v>
+
+10eff070-c042-4e52-ac50-956c85930a0a/56-0
+01:17:59.281 --> 01:18:21.141
+<v Olga Petrova>It's not naive, Chris, it's the exact question. They can, as a list. They can't as a plan, if the same people have to do both.</v>
+
+10eff070-c042-4e52-ac50-956c85930a0a/56-1
+01:18:21.261 --> 01:18:28.024
+<v Olga Petrova>A list has no order, a plan does.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/73-0
+01:18:28.443 --> 01:18:44.506
+<v Hannah Klein>That's a good line, Olga, and it's the point of today. A list with no order isn't a plan.</v>
+
+58504ddd-dfa3-4ae7-9486-1e8bd72086d5/57-0
+01:18:45.463 --> 01:19:04.061
+<v Paul Meyer>Then where does offline mode fit? Because I'd hate for it to fall off the list entirely just because it's not urgent.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/74-0
+01:19:04.666 --> 01:19:24.110
+<v Hannah Klein>Good question. Chris, you said offline has the most story. Omar, you said it's expensive for design. Who wants to speak for it?</v>
+
+a7b41e52-5985-4ad7-a05f-3be00f3d079d/67-0
+01:19:24.949 --> 01:19:40.046
+<v Omar Haddad>I will, a bit. I wouldn't put it first, but I'd hate to call it a maybe forever.</v>
+
+a7b41e52-5985-4ad7-a05f-3be00f3d079d/67-1
+01:19:40.166 --> 01:20:02.991
+<v Omar Haddad>If we say later without ever saying what later means, Brightwave Energy hears no, and we've lost a customer who's actually interested in a direction we like.</v>
+
+58504ddd-dfa3-4ae7-9486-1e8bd72086d5/58-0
+01:20:03.810 --> 01:20:07.192
+<v Paul Meyer>That's my worry too.</v>
+
+10eff070-c042-4e52-ac50-956c85930a0a/57-0
+01:20:07.966 --> 01:20:25.599
+<v Olga Petrova>From engineering, I'd say offline can't be first, but it should start with something small and cheap. Not building, just thinking.</v>
+
+10eff070-c042-4e52-ac50-956c85930a0a/57-1
+01:20:25.719 --> 01:20:38.400
+<v Olga Petrova>A design exploration, so that when we do pick it up, we're not starting blind.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/75-0
+01:20:39.897 --> 01:20:50.887
+<v Hannah Klein>Is that a real option, Olga? A discovery step rather than a build?</v>
+
+10eff070-c042-4e52-ac50-956c85930a0a/58-0
+01:20:51.270 --> 01:21:13.130
+<v Olga Petrova>Yes. That's how I'd want to treat it. Let people who know the data model sit with Omar and work out what the hard cases are.</v>
+
+10eff070-c042-4e52-ac50-956c85930a0a/58-1
+01:21:13.250 --> 01:21:18.322
+<v Olga Petrova>It doesn't need the whole team.</v>
+
+a7b41e52-5985-4ad7-a05f-3be00f3d079d/68-0
+01:21:19.730 --> 01:21:31.565
+<v Omar Haddad>I'd love that. Honestly, I'd rather learn the hard cases before we promise anything.</v>
+
+e8b159f1-2e5e-4979-8e66-992c20600b03/45-0
+01:21:32.726 --> 01:21:43.716
+<v Chris Doyle>And that gives me something to say, too, without overpromising. We're exploring it.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/76-0
+01:21:44.560 --> 01:21:54.704
+<v Hannah Klein>Careful, Chris. Exploring is fine inside the team. Let's not announce it.</v>
+
+e8b159f1-2e5e-4979-8e66-992c20600b03/46-0
+01:21:55.817 --> 01:22:00.889
+<v Chris Doyle>Right, no, of course. Internal only.</v>
+
+58504ddd-dfa3-4ae7-9486-1e8bd72086d5/59-0
+01:22:01.949 --> 01:22:12.939
+<v Paul Meyer>But does being in the top list mean the exploration, or the build?</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/77-0
+01:22:14.361 --> 01:22:32.840
+<v Hannah Klein>Good point, and it's the sort of thing I need to be precise about. Let me hold it for the final wording.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/77-1
+01:22:32.960 --> 01:22:42.259
+<v Hannah Klein>Keep going though, I want to hear more of the argument.</v>
+
+58504ddd-dfa3-4ae7-9486-1e8bd72086d5/60-0
+01:22:43.513 --> 01:23:01.991
+<v Paul Meyer>Okay, then let me go back to the sign-on point, because I don't think it's resolved. Olga said the trade is real.</v>
+
+58504ddd-dfa3-4ae7-9486-1e8bd72086d5/60-1
+01:23:02.111 --> 01:23:20.710
+<v Paul Meyer>If sign-on waits, then I'd like to at least understand when it starts, in terms of what has to happen before it.</v>
+
+10eff070-c042-4e52-ac50-956c85930a0a/59-0
+01:23:21.126 --> 01:23:41.415
+<v Olga Petrova>Fair. It starts when the reports are in a good place and the team is free to move. I can't define good place today.</v>
+
+58504ddd-dfa3-4ae7-9486-1e8bd72086d5/61-0
+01:23:42.407 --> 01:23:55.088
+<v Paul Meyer>So it's after reports. And that's what I'm worried about. After can quietly become never.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/78-0
+01:23:56.351 --> 01:24:09.031
+<v Hannah Klein>That's a real concern. Olga, is there any way to give Paul more than after?</v>
+
+10eff070-c042-4e52-ac50-956c85930a0a/60-0
+01:24:09.828 --> 01:24:33.378
+<v Olga Petrova>Let me think out loud. What if sign-on prep, the unglamorous part, like working out how customers' login systems behave, starts alongside the end of the reports work?</v>
+
+10eff070-c042-4e52-ac50-956c85930a0a/60-1
+01:24:33.498 --> 01:24:43.643
+<v Olga Petrova>Not full building. Just the groundwork, which a smaller group can do.</v>
+
+58504ddd-dfa3-4ae7-9486-1e8bd72086d5/62-0
+01:24:44.474 --> 01:24:57.155
+<v Paul Meyer>Now that I like. That's something I can tell Acme in a sentence. We've started.</v>
+
+10eff070-c042-4e52-ac50-956c85930a0a/61-0
+01:24:58.456 --> 01:25:06.065
+<v Olga Petrova>Careful, Paul. Started on groundwork, not started on delivery.</v>
+
+58504ddd-dfa3-4ae7-9486-1e8bd72086d5/63-0
+01:25:06.933 --> 01:25:15.386
+<v Paul Meyer>I know, I know. I'll say it exactly like that.</v>
+
+a7b41e52-5985-4ad7-a05f-3be00f3d079d/69-0
+01:25:16.749 --> 01:25:36.193
+<v Omar Haddad>It's a compromise that actually has some logic to it. The people who finish the reports aren't the same ones doing the groundwork.</v>
+
+10eff070-c042-4e52-ac50-956c85930a0a/62-0
+01:25:37.148 --> 01:25:42.220
+<v Olga Petrova>Mostly. There's overlap, but it's manageable.</v>
+
+e8b159f1-2e5e-4979-8e66-992c20600b03/47-0
+01:25:42.872 --> 01:25:56.398
+<v Chris Doyle>So the shape is, reports first, sign-on groundwork alongside, offline exploring gently. Is that roughly it?</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/79-0
+01:25:57.213 --> 01:26:13.276
+<v Hannah Klein>That's close, and well put, Chris. But I want to test it. Is anyone not happy with that order?</v>
+
+58504ddd-dfa3-4ae7-9486-1e8bd72086d5/64-0
+01:26:14.011 --> 01:26:34.300
+<v Paul Meyer>I'm not thrilled, but I can live with it if sign-on is truly in the top group, and not a nice thing for later.</v>
+
+a7b41e52-5985-4ad7-a05f-3be00f3d079d/70-0
+01:26:35.136 --> 01:26:48.662
+<v Omar Haddad>I'm happy with it. Reports remain at the heart of it, which is what I wanted.</v>
+
+10eff070-c042-4e52-ac50-956c85930a0a/63-0
+01:26:49.764 --> 01:27:01.599
+<v Olga Petrova>I'm fine. It's more honest than a plan that pretends we can start everything.</v>
+
+e8b159f1-2e5e-4979-8e66-992c20600b03/48-0
+01:27:02.624 --> 01:27:05.160
+<v Chris Doyle>I'm fine too.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/80-0
+01:27:05.852 --> 01:27:22.760
+<v Hannah Klein>Paul, I want to be sure about your yes. You said can live with it. Is that a real yes?</v>
+
+58504ddd-dfa3-4ae7-9486-1e8bd72086d5/65-0
+01:27:23.772 --> 01:27:27.033
+<v Paul Meyer>It's a conditional yes.</v>
+
+58504ddd-dfa3-4ae7-9486-1e8bd72086d5/65-1
+01:27:27.153 --> 01:27:49.978
+<v Paul Meyer>If I walk out of here and nobody's said clearly that single sign-on is one of the main priorities for the year, then it's not a yes.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/81-0
+01:27:51.016 --> 01:28:04.542
+<v Hannah Klein>Understood. That condition I can meet. It will be written down in what I say next.</v>
+
+10eff070-c042-4e52-ac50-956c85930a0a/64-0
+01:28:05.216 --> 01:28:22.003
+<v Olga Petrova>Before you do, one more argument, if I may. I want to make sure we're not fooling ourselves about offline.</v>
+
+10eff070-c042-4e52-ac50-956c85930a0a/64-1
+01:28:22.123 --> 01:28:44.948
+<v Olga Petrova>Brightwave Energy is one customer, and it's interest, not a gate. Are we sure it belongs in the top group over, say, improvements to what's already built?</v>
+
+a7b41e52-5985-4ad7-a05f-3be00f3d079d/71-0
+01:28:45.329 --> 01:28:48.711
+<v Omar Haddad>That's a fair challenge.</v>
+
+58504ddd-dfa3-4ae7-9486-1e8bd72086d5/66-0
+01:28:49.491 --> 01:29:13.887
+<v Paul Meyer>I asked for it to be on the list, so I should answer. It's not about Brightwave Energy alone. It's about what kind of product we want to be.</v>
+
+58504ddd-dfa3-4ae7-9486-1e8bd72086d5/66-1
+01:29:14.007 --> 01:29:35.141
+<v Paul Meyer>If the platform only works with a connection, a whole type of team can't rely on it, and that's a bigger market than one name.</v>
+
+10eff070-c042-4e52-ac50-956c85930a0a/65-0
+01:29:36.359 --> 01:29:43.968
+<v Olga Petrova>That's a strategy argument rather than a data argument.</v>
+
+58504ddd-dfa3-4ae7-9486-1e8bd72086d5/67-0
+01:29:44.427 --> 01:29:50.345
+<v Paul Meyer>It is, yes. I won't pretend otherwise.</v>
+
+e8b159f1-2e5e-4979-8e66-992c20600b03/49-0
+01:29:51.821 --> 01:30:01.965
+<v Chris Doyle>And it's the strategy argument that makes it a story for me.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/82-0
+01:30:03.363 --> 01:30:18.459
+<v Hannah Klein>Right. So I think the honest framing is, offline is in because of direction, not because of pressure.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/82-1
+01:30:18.579 --> 01:30:30.415
+<v Hannah Klein>Reports and sign-on are in because of pressure and commitments. Is that fair, everyone?</v>
+
+a7b41e52-5985-4ad7-a05f-3be00f3d079d/72-0
+01:30:31.379 --> 01:30:32.224
+<v Omar Haddad>Fair.</v>
+
+10eff070-c042-4e52-ac50-956c85930a0a/66-0
+01:30:33.208 --> 01:30:41.662
+<v Olga Petrova>Fair, as long as we say the exploration comes first.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/83-0
+01:30:42.490 --> 01:30:49.253
+<v Hannah Klein>Yes. That's built into how I'll say it.</v>
+
+58504ddd-dfa3-4ae7-9486-1e8bd72086d5/68-0
+01:30:50.002 --> 01:31:04.374
+<v Paul Meyer>One last thing on order, and I promise I'm done. Where do the quick export fixes sit?</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/84-0
+01:31:04.723 --> 01:31:15.713
+<v Hannah Klein>Outside the order. They go now, alongside everything. Omar and Olga already agreed.</v>
+
+10eff070-c042-4e52-ac50-956c85930a0a/67-0
+01:31:16.957 --> 01:31:17.802
+<v Olga Petrova>Yes.</v>
+
+a7b41e52-5985-4ad7-a05f-3be00f3d079d/73-0
+01:31:18.474 --> 01:31:28.619
+<v Omar Haddad>Yes, I'll hand the designs over soon and they can slot in.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/85-0
+01:31:29.704 --> 01:31:45.646
+<v Hannah Klein>Okay. I think the argument has done its job. Let me say what I've heard and then fix it.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/85-1
+01:31:45.766 --> 01:32:00.983
+<v Hannah Klein>Everyone, take a moment to check that you can live with it, and tell me if something's wrong.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/86-0
+01:32:01.963 --> 01:32:22.132
+<v Hannah Klein>So. The finishing of reports is where we begin, because it's the work we've already paid for, and it's what customers keep waiting on.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/86-1
+01:32:22.252 --> 01:32:44.112
+<v Hannah Klein>Next to it, we start the groundwork for single sign-on, because Acme won't go live without it and Paul needs something real to say to them.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/86-2
+01:32:44.232 --> 01:33:04.401
+<v Hannah Klein>And offline mode begins as an exploration, because it's where we want the product to go, and Brightwave Energy has told us it matters.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/86-3
+01:33:04.521 --> 01:33:14.666
+<v Hannah Klein>Our three priorities for 2026 are reports, offline mode and single sign-on.</v>
+
+58504ddd-dfa3-4ae7-9486-1e8bd72086d5/69-0
+01:33:15.933 --> 01:33:28.614
+<v Paul Meyer>Wait, offline mode is second in that sentence. Does that mean it comes before sign-on?</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/87-0
+01:33:30.084 --> 01:33:40.108
+<v Hannah Klein>Good catch, Paul. No, the sentence is the list, not the ranking.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/87-1
+01:33:40.228 --> 01:33:56.290
+<v Hannah Klein>The way we sequence them is what I just described, and I'll make that very clear in the notes.</v>
+
+58504ddd-dfa3-4ae7-9486-1e8bd72086d5/70-0
+01:33:57.643 --> 01:34:02.715
+<v Paul Meyer>Okay, thanks. That's what I needed.</v>
+
+10eff070-c042-4e52-ac50-956c85930a0a/68-0
+01:34:03.279 --> 01:34:18.495
+<v Olga Petrova>And I'm good with it, as long as the notes say what it means in terms of capacity.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/88-0
+01:34:19.138 --> 01:34:28.437
+<v Hannah Klein>They will. I'll write it with you before it goes out.</v>
+
+a7b41e52-5985-4ad7-a05f-3be00f3d079d/74-0
+01:34:29.286 --> 01:34:44.503
+<v Omar Haddad>Can I suggest that the quick export fixes get a line in the notes, so they don't disappear?</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/89-0
+01:34:45.632 --> 01:34:50.704
+<v Hannah Klein>Yes, they'll have their own line.</v>
+
+e8b159f1-2e5e-4979-8e66-992c20600b03/50-0
+01:34:51.540 --> 01:34:57.457
+<v Chris Doyle>And a line for the guide, please.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/90-0
+01:34:58.830 --> 01:35:03.903
+<v Hannah Klein>Of course, the guide as well.</v>
+
+58504ddd-dfa3-4ae7-9486-1e8bd72086d5/71-0
+01:35:04.551 --> 01:35:19.767
+<v Paul Meyer>And a line for me, saying what I can tell customers, so we all say the same thing.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/91-0
+01:35:20.413 --> 01:35:35.630
+<v Hannah Klein>Yes, Paul. I'll draft that, and Chris can help with the wording once everyone agrees on what's true.</v>
+
+e8b159f1-2e5e-4979-8e66-992c20600b03/51-0
+01:35:37.101 --> 01:35:38.791
+<v Chris Doyle>Happy to.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/92-0
+01:35:39.197 --> 01:35:52.603
+<v Hannah Klein>Thank you all. That was a good argument, honestly, and a better outcome than I expected.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/92-1
+01:35:52.723 --> 01:36:05.403
+<v Hannah Klein>Let me say something about how we'll check ourselves, because priorities on paper are cheap.</v>
+
+10eff070-c042-4e52-ac50-956c85930a0a/69-0
+01:36:06.786 --> 01:36:08.477
+<v Olga Petrova>Hear, hear.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/93-0
+01:36:09.472 --> 01:36:14.424
+<v Hannah Klein>We should look at this again.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/93-1
+01:36:14.544 --> 01:36:34.713
+<v Hannah Klein>Things will move, reports might take longer, a customer might change their position, and I don't want us to find out far too late.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/93-2
+01:36:34.833 --> 01:36:50.895
+<v Hannah Klein>So we need a next review, the same group, and I'd like to agree it now rather than hope.</v>
+
+58504ddd-dfa3-4ae7-9486-1e8bd72086d5/72-0
+01:36:51.566 --> 01:36:54.102
+<v Paul Meyer>Agreed. Same group?</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/94-0
+01:36:55.534 --> 01:37:07.369
+<v Hannah Klein>Same group. Plus, if Olga wants someone from her team to join, that's fine.</v>
+
+10eff070-c042-4e52-ac50-956c85930a0a/70-0
+01:37:08.829 --> 01:37:16.437
+<v Olga Petrova>I'd like that, someone who knows the reports details.</v>
+
+a7b41e52-5985-4ad7-a05f-3be00f3d079d/75-0
+01:37:16.882 --> 01:37:27.026
+<v Omar Haddad>And for the review, what do we want to bring? Research again?</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/95-0
+01:37:28.514 --> 01:37:43.610
+<v Hannah Klein>I'd suggest something lighter. Where each priority stands, what changed with customers, and anything that made us wrong.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/95-1
+01:37:43.730 --> 01:37:56.411
+<v Hannah Klein>Omar, if you've got new research by then, great, but don't create work for it.</v>
+
+a7b41e52-5985-4ad7-a05f-3be00f3d079d/76-0
+01:37:57.239 --> 01:38:02.312
+<v Omar Haddad>Understood. I'll bring what I have.</v>
+
+58504ddd-dfa3-4ae7-9486-1e8bd72086d5/73-0
+01:38:03.281 --> 01:38:15.117
+<v Paul Meyer>I'll bring the customer side, including what I hear from Acme and Brightwave Energy.</v>
+
+e8b159f1-2e5e-4979-8e66-992c20600b03/52-0
+01:38:16.153 --> 01:38:26.298
+<v Chris Doyle>And I'll bring the launch outlook, based on what Olga tells me.</v>
+
+10eff070-c042-4e52-ac50-956c85930a0a/71-0
+01:38:27.572 --> 01:38:42.789
+<v Olga Petrova>I'll bring the status on reports and the sign-on groundwork, and a first view of the offline exploration.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/96-0
+01:38:43.760 --> 01:38:54.630
+<v Hannah Klein>Perfect. So the next review is in a while, not a date yet.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/96-1
+01:38:54.750 --> 01:39:10.812
+<v Hannah Klein>I'll send an invite to the group once I've checked everyone's calendars, and I'll circulate the notes before then.</v>
+
+58504ddd-dfa3-4ae7-9486-1e8bd72086d5/74-0
+01:39:12.159 --> 01:39:14.695
+<v Paul Meyer>Works for me.</v>
+
+10eff070-c042-4e52-ac50-956c85930a0a/72-0
+01:39:15.472 --> 01:39:16.317
+<v Olga Petrova>Same.</v>
+
+a7b41e52-5985-4ad7-a05f-3be00f3d079d/77-0
+01:39:17.518 --> 01:39:18.364
+<v Omar Haddad>Fine.</v>
+
+e8b159f1-2e5e-4979-8e66-992c20600b03/53-0
+01:39:19.301 --> 01:39:20.992
+<v Chris Doyle>Yes, thanks.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/97-0
+01:39:21.326 --> 01:39:29.780
+<v Hannah Klein>Anything else before we close? Any loose ends, anything unspoken?</v>
+
+a7b41e52-5985-4ad7-a05f-3be00f3d079d/78-0
+01:39:30.477 --> 01:39:42.312
+<v Omar Haddad>Just thanks to everyone. This was much clearer than I thought it would be.</v>
+
+58504ddd-dfa3-4ae7-9486-1e8bd72086d5/75-0
+01:39:43.237 --> 01:39:55.072
+<v Paul Meyer>Same. I came in worried and I'm leaving with something I can work with.</v>
+
+10eff070-c042-4e52-ac50-956c85930a0a/73-0
+01:39:55.814 --> 01:40:08.495
+<v Olga Petrova>And I'm leaving with a short list in an order. Which was all I wanted.</v>
+
+e8b159f1-2e5e-4979-8e66-992c20600b03/54-0
+01:40:09.114 --> 01:40:12.496
+<v Chris Doyle>Thanks, everyone. Talk soon.</v>
+
+44f29a12-ad20-4c61-a2f4-f54d9eb0ee9e/98-0
+01:40:13.730 --> 01:40:23.029
+<v Hannah Klein>Thank you all. Have a good rest of your day. Bye.</v>
+
+58504ddd-dfa3-4ae7-9486-1e8bd72086d5/76-0
+01:40:23.895 --> 01:40:24.740
+<v Paul Meyer>Bye.</v>
+
+a7b41e52-5985-4ad7-a05f-3be00f3d079d/79-0
+01:40:26.111 --> 01:40:27.802
+<v Omar Haddad>Bye, everyone.</v>

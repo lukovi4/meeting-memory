@@ -1,0 +1,39 @@
+{
+  "driveFileId": "10I6bVjd8cZYmr0nPG5U4EpZA4740pTG4",
+  "documentTitle": "Acme support escalation - 2025/06/05 10:00 CEST - Transcript",
+  "meetingCode": "reg-cbvg-ifu",
+  "organizer": {
+    "displayName": "Jonas Berg",
+    "email": "jonas.berg@lumen.example"
+  },
+  "title": "Acme support escalation",
+  "startTime": "2025-06-05T08:00:00Z",
+  "endTime": "2025-06-05T08:30:07Z",
+  "languageCode": "en-US",
+  "attendees": [
+    {
+      "First name": "Jonas",
+      "Last name": "Berg",
+      "Email": "jonas.berg@lumen.example",
+      "Duration": "30 min",
+      "Time joined": "10:00 AM",
+      "Time exited": "10:29 AM"
+    },
+    {
+      "First name": "Sara",
+      "Last name": "Costa",
+      "Email": "sara.costa@lumen.example",
+      "Duration": "29 min",
+      "Time joined": "10:00 AM",
+      "Time exited": "10:29 AM"
+    },
+    {
+      "First name": "Diana",
+      "Last name": "Frost",
+      "Email": "diana.frost@acme.example",
+      "Duration": "29 min",
+      "Time joined": "10:00 AM",
+      "Time exited": "10:30 AM"
+    }
+  ]
+}

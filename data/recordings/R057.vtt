@@ -1,0 +1,777 @@
+WEBVTT
+
+1
+00:00:19.000 --> 00:00:36.218
+Hannah Klein: Hi everyone, thanks for joining. Tom, Mark, can you hear me okay?
+
+2
+00:00:36.338 --> 00:00:59.456
+Hannah Klein: I'm on a new laptop today and the audio settings are a bit of a mystery.
+
+3
+00:01:00.919 --> 00:01:15.367
+Tom Reed: Hi, Hannah. I can hear you fine. Good afternoon, Olga.
+
+4
+00:01:16.694 --> 00:01:32.588
+Olga Petrova: Hello, Tom. Hello, everybody. Hannah, you're coming through clearly, don't worry.
+
+5
+00:01:33.976 --> 00:01:43.970
+Mark Davis: Hi all. Yes, I can hear you.
+
+6
+00:01:44.090 --> 00:02:05.763
+Mark Davis: Sorry, I'm in a different room than usual, so if there's an echo, tell me.
+
+7
+00:02:06.714 --> 00:02:16.707
+Hannah Klein: No echo so far. Great. So, welcome.
+
+8
+00:02:16.827 --> 00:02:28.266
+Hannah Klein: Today is the roadmap session we talked about,
+
+9
+00:02:28.386 --> 00:02:45.724
+Hannah Klein: and I'd like to keep it conversational rather than a slide marathon.
+
+10
+00:02:46.586 --> 00:02:53.810
+Tom Reed: Good. I'd much prefer that.
+
+11
+00:02:55.157 --> 00:02:56.482
+Hannah Klein: Right.
+
+12
+00:02:56.602 --> 00:03:13.820
+Hannah Klein: I'll show you the roadmap first, just as a picture of where
+
+13
+00:03:13.940 --> 00:03:31.158
+Hannah Klein: the product is heading, and then I'll stop and we can talk
+
+14
+00:03:31.278 --> 00:03:39.827
+Hannah Klein: about what matters most to you.
+
+15
+00:03:39.947 --> 00:03:55.840
+Hannah Klein: Olga is here to go deeper wherever you want technical detail.
+
+16
+00:03:56.305 --> 00:04:12.078
+Olga Petrova: And Mark, I know you're especially interested in the API side,
+
+17
+00:04:12.198 --> 00:04:25.082
+Olga Petrova: so feel free to jump in at any time,
+
+18
+00:04:25.202 --> 00:04:32.426
+Olga Petrova: don't wait for the end.
+
+19
+00:04:33.291 --> 00:04:39.070
+Mark Davis: Thanks, Olga. I will.
+
+20
+00:04:40.381 --> 00:04:57.599
+Hannah Klein: Okay, let me share my screen. One second. Can you see it?
+
+21
+00:04:57.719 --> 00:05:09.278
+Hannah Klein: It should say product roadmap at the top.
+
+22
+00:05:10.718 --> 00:05:16.498
+Tom Reed: Yes, I see it.
+
+23
+00:05:17.658 --> 00:05:20.548
+Mark Davis: Same here.
+
+24
+00:05:20.931 --> 00:05:29.480
+Hannah Klein: Perfect. So, how I've organised this.
+
+25
+00:05:29.600 --> 00:05:49.707
+Hannah Klein: There are a few broad lanes, and I'll walk through them one by one.
+
+26
+00:05:49.827 --> 00:05:56.932
+Hannah Klein: Platform foundations, integrations, and reporting.
+
+27
+00:05:57.052 --> 00:06:11.380
+Hannah Klein: Nothing in here is a promise about a specific date,
+
+28
+00:06:11.500 --> 00:06:28.838
+Hannah Klein: it's about direction and the order in which we think about things.
+
+29
+00:06:30.106 --> 00:06:45.999
+Tom Reed: That's fine. We're not looking for dates, we're looking for direction.
+
+30
+00:06:46.476 --> 00:06:47.801
+Hannah Klein: Good.
+
+31
+00:06:47.921 --> 00:07:06.584
+Hannah Klein: So the first lane is the foundations, the things you don't see directly
+
+32
+00:07:06.704 --> 00:07:15.253
+Hannah Klein: but that make everything else steadier.
+
+33
+00:07:15.373 --> 00:07:28.257
+Hannah Klein: Performance, stability, the administrator experience, that kind of work,
+
+34
+00:07:28.377 --> 00:07:41.380
+Hannah Klein: which is continuing in the background all the time.
+
+35
+00:07:41.769 --> 00:07:43.094
+Mark Davis: Okay.
+
+36
+00:07:43.214 --> 00:08:01.997
+Mark Davis: Is the single sign-on part of that lane, or is it somewhere else?
+
+37
+00:08:03.472 --> 00:08:19.245
+Hannah Klein: It's part of it, yes, mostly polish rather than anything new.
+
+38
+00:08:19.365 --> 00:08:32.368
+Hannah Klein: You wouldn't have to change anything on your side.
+
+39
+00:08:32.770 --> 00:08:34.215
+Mark Davis: Good.
+
+40
+00:08:35.559 --> 00:08:42.664
+Hannah Klein: The second lane is integrations.
+
+41
+00:08:42.784 --> 00:09:04.336
+Hannah Klein: This is about connecting Lumen with more of the tools that teams use around us,
+
+42
+00:09:04.456 --> 00:09:21.794
+Hannah Klein: and making the existing connections easier to set up and more robust.
+
+43
+00:09:22.945 --> 00:09:24.389
+Tom Reed: Okay.
+
+44
+00:09:24.968 --> 00:09:33.517
+Hannah Klein: And the third lane is reporting.
+
+45
+00:09:33.637 --> 00:09:53.745
+Hannah Klein: Reports and exports, the ability to look at how your teams use the platform,
+
+46
+00:09:53.865 --> 00:10:19.872
+Hannah Klein: and to get that data out in a form that's useful to people outside the platform as well.
+
+47
+00:10:21.275 --> 00:10:31.269
+Tom Reed: Right. Can I stop you there, Hannah?
+
+48
+00:10:31.389 --> 00:10:42.948
+Tom Reed: That's the lane I wanted to talk about.
+
+49
+00:10:43.683 --> 00:10:50.907
+Hannah Klein: Of course. Please, go ahead.
+
+50
+00:10:51.296 --> 00:11:11.404
+Tom Reed: So, I'll tell you how we see it from the procurement side, and why.
+
+51
+00:11:11.524 --> 00:11:30.186
+Tom Reed: Our leadership asks us regularly to show what we get out of the
+
+52
+00:11:30.306 --> 00:11:51.859
+Tom Reed: tools we use, and at the moment pulling that together is quite manual for us.
+
+53
+00:11:51.979 --> 00:12:03.418
+Tom Reed: We lose a lot of time on it.
+
+54
+00:12:03.538 --> 00:12:14.976
+Tom Reed: So, to put it simply for your planning.
+
+55
+00:12:15.096 --> 00:12:29.545
+Tom Reed: Reporting matters more to us this year than new integrations.
+
+56
+00:12:30.757 --> 00:12:50.985
+Hannah Klein: That's very clear, Tom, and very helpful. Thank you for saying it so directly.
+
+57
+00:12:51.335 --> 00:12:59.884
+Olga Petrova: Can I ask a follow-up, Tom?
+
+58
+00:13:00.004 --> 00:13:12.887
+Olga Petrova: When you say reporting, what is the main frustration?
+
+59
+00:13:13.007 --> 00:13:27.336
+Olga Petrova: Is it that the reports don't have what you need,
+
+60
+00:13:27.456 --> 00:13:40.459
+Olga Petrova: or that it's hard to get the data out?
+
+61
+00:13:41.698 --> 00:14:00.361
+Tom Reed: Both, honestly. Some of the things we need simply aren't in the reports,
+
+62
+00:14:00.481 --> 00:14:13.365
+Tom Reed: and then what is there is awkward to export.
+
+63
+00:14:13.485 --> 00:14:29.258
+Tom Reed: We end up copying things by hand into our own documents,
+
+64
+00:14:29.378 --> 00:14:43.826
+Tom Reed: which is exactly what a platform should save us from.
+
+65
+00:14:45.160 --> 00:14:49.374
+Olga Petrova: Yes, I understand.
+
+66
+00:14:49.494 --> 00:15:12.611
+Olga Petrova: That's a very common pattern, and it's useful for me to hear it in your words.
+
+67
+00:15:13.425 --> 00:15:32.208
+Hannah Klein: And Tom, new integrations aren't unimportant for you, right? It's more about order?
+
+68
+00:15:32.535 --> 00:15:35.305
+Tom Reed: Exactly. Order.
+
+69
+00:15:35.425 --> 00:15:54.088
+Tom Reed: We'd still like those, but if I have to choose where your team
+
+70
+00:15:54.208 --> 00:16:02.877
+Tom Reed: puts its energy first, it's reporting.
+
+71
+00:16:03.858 --> 00:16:24.086
+Hannah Klein: Understood. I'll note that down, because it affects how I talk about priorities internally.
+
+72
+00:16:24.997 --> 00:16:26.442
+Tom Reed: Good.
+
+73
+00:16:27.202 --> 00:16:35.751
+Mark Davis: Hannah, can I come in here?
+
+74
+00:16:35.871 --> 00:16:47.430
+Mark Davis: It's a bit related, from the technical side.
+
+75
+00:16:47.860 --> 00:16:50.750
+Hannah Klein: Sure, Mark.
+
+76
+00:16:51.872 --> 00:17:09.090
+Mark Davis: So, we use the API at the moment for the nightly synchronisation,
+
+77
+00:17:09.210 --> 00:17:17.759
+Mark Davis: and it's been stable for us.
+
+78
+00:17:17.879 --> 00:17:37.987
+Mark Davis: But as we talk about more reporting and more data going in and out,
+
+79
+00:17:38.107 --> 00:17:49.546
+Mark Davis: I'm wondering about the limits on the API.
+
+80
+00:17:49.666 --> 00:18:07.004
+Mark Davis: How strict are they, and could they become a problem for us?
+
+81
+00:18:07.684 --> 00:18:19.243
+Hannah Klein: Good question. Olga, that's really one for you.
+
+82
+00:18:20.160 --> 00:18:35.934
+Olga Petrova: Yes. So, Mark, in general terms, the API does have limits,
+
+83
+00:18:36.054 --> 00:18:59.051
+Olga Petrova: as any shared platform does, because we need to protect it so that one customer's heavy
+
+84
+00:18:59.171 --> 00:19:07.720
+Olga Petrova: use doesn't slow down everybody else.
+
+85
+00:19:07.840 --> 00:19:30.837
+Olga Petrova: For a nightly synchronisation like yours, the way you use it today fits nicely within what
+
+86
+00:19:30.957 --> 00:19:38.182
+Olga Petrova: the platform is designed for.
+
+87
+00:19:38.514 --> 00:20:01.632
+Mark Davis: Okay. And if we wanted to do a lot more, say, pull more data more often?
+
+88
+00:20:02.401 --> 00:20:21.064
+Olga Petrova: Then we'd want to talk about it properly, together, before you build anything.
+
+89
+00:20:21.184 --> 00:20:42.737
+Olga Petrova: I don't want to give you specific figures off the top of my head and
+
+90
+00:20:42.857 --> 00:20:49.961
+Olga Petrova: have you plan around them.
+
+91
+00:20:50.081 --> 00:21:14.643
+Olga Petrova: The better way is that we look at your real use case and see what makes sense.
+
+92
+00:21:15.662 --> 00:21:38.780
+Mark Davis: That's fair. I'd rather have a conversation than a number that turns out to be wrong.
+
+93
+00:21:39.126 --> 00:21:40.451
+Olga Petrova: Exactly.
+
+94
+00:21:40.571 --> 00:22:03.568
+Olga Petrova: And I can say that the reporting work we're about to discuss is partly about making
+
+95
+00:22:03.688 --> 00:22:19.581
+Olga Petrova: large data pulls easier, so it's relevant for you as well.
+
+96
+00:22:20.501 --> 00:22:34.950
+Mark Davis: Oh, that's interesting. I'd like to hear more about that.
+
+97
+00:22:36.087 --> 00:22:43.191
+Hannah Klein: Great, that's a nice bridge.
+
+98
+00:22:43.311 --> 00:22:59.204
+Hannah Klein: Olga, would you like to tell Tom and Mark about Harbor?
+
+99
+00:22:59.938 --> 00:23:02.708
+Olga Petrova: Happy to.
+
+100
+00:23:02.828 --> 00:23:25.825
+Olga Petrova: So, Harbor is the name we're using for a new service that handles reports and exports.
+
+101
+00:23:25.945 --> 00:23:40.274
+Olga Petrova: At the moment, reports are produced inside the main platform,
+
+102
+00:23:40.394 --> 00:23:59.176
+Olga Petrova: and that works, but it limits what we can do and how quickly.
+
+103
+00:24:00.455 --> 00:24:01.900
+Tom Reed: Okay.
+
+104
+00:24:03.103 --> 00:24:21.766
+Olga Petrova: The idea with Harbor is to separate that work into its own service.
+
+105
+00:24:21.886 --> 00:24:33.324
+Olga Petrova: It's built specifically for reports and for exports,
+
+106
+00:24:33.444 --> 00:24:46.328
+Olga Petrova: so that it can handle bigger, more complex reports,
+
+107
+00:24:46.448 --> 00:25:05.111
+Olga Petrova: and so that heavy export jobs don't compete with the day-to-day use of
+
+108
+00:25:05.231 --> 00:25:12.455
+Olga Petrova: the platform for everyone else.
+
+109
+00:25:13.924 --> 00:25:25.363
+Tom Reed: That sounds like exactly the pain I described.
+
+110
+00:25:25.483 --> 00:25:39.931
+Tom Reed: The manual copying, and the things missing from the reports.
+
+111
+00:25:40.436 --> 00:25:48.985
+Olga Petrova: Yes, it's aimed straight at that.
+
+112
+00:25:49.105 --> 00:26:03.433
+Olga Petrova: More of what you need to see inside the reports,
+
+113
+00:26:03.553 --> 00:26:20.771
+Olga Petrova: and a much easier way to get the data out in a
+
+114
+00:26:20.891 --> 00:26:26.551
+Olga Petrova: form you can reuse.
+
+115
+00:26:26.671 --> 00:26:44.009
+Olga Petrova: So less copying by hand, which I take to be your goal.
+
+116
+00:26:44.450 --> 00:26:51.674
+Tom Reed: That is exactly my goal.
+
+117
+00:26:52.676 --> 00:27:14.349
+Mark Davis: Olga, will Harbor have its own API, or does it go through the existing one?
+
+118
+00:27:14.738 --> 00:27:33.401
+Olga Petrova: That's still being shaped, so I don't want to promise a specific design.
+
+119
+00:27:33.521 --> 00:27:55.073
+Olga Petrova: What I can say is that the aim is for your existing way of working
+
+120
+00:27:55.193 --> 00:28:16.746
+Olga Petrova: to keep functioning, and for the new capabilities to be reachable without a lot of
+
+121
+00:28:16.866 --> 00:28:22.645
+Olga Petrova: rework on your side.
+
+122
+00:28:23.174 --> 00:28:24.498
+Mark Davis: Okay.
+
+123
+00:28:24.618 --> 00:28:41.956
+Mark Davis: I'll take that, as long as I'm involved when it becomes concrete.
+
+124
+00:28:43.005 --> 00:29:00.343
+Olga Petrova: Absolutely. You're exactly the kind of person we'd want to talk to.
+
+125
+00:29:01.425 --> 00:29:22.977
+Hannah Klein: And just to place Harbor on the picture, it sits in the reporting lane here,
+
+126
+00:29:23.097 --> 00:29:40.435
+Hannah Klein: and it's the one we'd bring forward given what Tom told us.
+
+127
+00:29:41.382 --> 00:29:45.716
+Tom Reed: Good, that's reassuring.
+
+128
+00:29:46.523 --> 00:29:56.517
+Mark Davis: Can I ask a more practical thing?
+
+129
+00:29:56.637 --> 00:30:13.855
+Mark Davis: When people use the reports today, is it the same account that
+
+130
+00:30:13.975 --> 00:30:25.534
+Mark Davis: triggers the export, or can it be scheduled?
+
+131
+00:30:26.868 --> 00:30:39.752
+Olga Petrova: Scheduling is part of what we're thinking about, yes.
+
+132
+00:30:39.872 --> 00:30:58.535
+Olga Petrova: A report that runs on its own and lands where you need it,
+
+133
+00:30:58.655 --> 00:31:13.103
+Olga Petrova: so it's not somebody remembering to click on a button.
+
+134
+00:31:13.942 --> 00:31:23.936
+Mark Davis: That would actually save me some effort.
+
+135
+00:31:24.056 --> 00:31:39.949
+Mark Davis: I do a lot of babysitting of exports at the moment.
+
+136
+00:31:40.835 --> 00:31:48.059
+Tom Reed: Ha, so do my people.
+
+137
+00:31:49.370 --> 00:32:02.254
+Hannah Klein: Then it sounds like we have the right focus.
+
+138
+00:32:02.374 --> 00:32:18.147
+Hannah Klein: Tom, Mark, would you like to try some of it yourselves?
+
+139
+00:32:18.267 --> 00:32:26.936
+Hannah Klein: That's what I'd like to suggest.
+
+140
+00:32:27.841 --> 00:32:36.510
+Tom Reed: What do you have in mind?
+
+141
+00:32:37.510 --> 00:32:46.059
+Hannah Klein: A beta test of the reports.
+
+142
+00:32:46.179 --> 00:33:00.508
+Hannah Klein: We'd give your team early access to the new reporting,
+
+143
+00:33:00.628 --> 00:33:20.736
+Hannah Klein: you'd use it on real work, and tell us what's good and what's missing.
+
+144
+00:33:20.856 --> 00:33:42.528
+Hannah Klein: That's the most useful feedback for us, and you'd see the direction before most customers.
+
+145
+00:33:42.931 --> 00:33:57.380
+Tom Reed: I like that. Who from our side would be involved?
+
+146
+00:33:58.608 --> 00:34:14.382
+Hannah Klein: I'd suggest you, Tom, as the person who owns the need,
+
+147
+00:34:14.502 --> 00:34:25.940
+Hannah Klein: and Mark for the technical and data side.
+
+148
+00:34:26.060 --> 00:34:47.733
+Hannah Klein: Maybe a couple of your analysts, if you have people who build these reports regularly.
+
+149
+00:34:48.652 --> 00:35:10.205
+Tom Reed: That sounds right. I'd probably include someone from the team that does the manual copying.
+
+150
+00:35:10.325 --> 00:35:17.549
+Tom Reed: They'd have the strongest opinions.
+
+151
+00:35:17.917 --> 00:35:30.921
+Hannah Klein: Perfect, that's exactly the kind of person we want.
+
+152
+00:35:31.868 --> 00:35:50.531
+Olga Petrova: And from my side, I'd make sure the beta is something we can
+
+153
+00:35:50.651 --> 00:36:06.424
+Olga Petrova: actually support properly, so you're not left alone with unfinished things.
+
+154
+00:36:06.544 --> 00:36:25.327
+Olga Petrova: We'd keep a direct line open, so your feedback reaches the engineers quickly.
+
+155
+00:36:26.566 --> 00:36:38.004
+Tom Reed: That's what I was going to ask for.
+
+156
+00:36:38.124 --> 00:36:56.907
+Tom Reed: A way to say this doesn't work without going through layer after layer.
+
+157
+00:36:58.084 --> 00:37:08.198
+Olga Petrova: No layers. You can reach us directly.
+
+158
+00:37:09.506 --> 00:37:25.280
+Mark Davis: And will it be a separate environment, or the live account?
+
+159
+00:37:25.400 --> 00:37:42.738
+Mark Davis: I'd prefer to try it away from our nightly job at first.
+
+160
+00:37:44.207 --> 00:37:52.756
+Olga Petrova: We'd work that out with you.
+
+161
+00:37:52.876 --> 00:38:13.104
+Olga Petrova: I understand the concern about not disturbing what already works, and we'll respect it.
+
+162
+00:38:14.598 --> 00:38:17.487
+Mark Davis: Good. Thanks.
+
+163
+00:38:18.210 --> 00:38:29.769
+Tom Reed: What about the timing? When would it start?
+
+164
+00:38:30.676 --> 00:38:49.339
+Hannah Klein: I'd rather not name a date today, because I don't want to say
+
+165
+00:38:49.459 --> 00:38:58.008
+Hannah Klein: something and then have it change.
+
+166
+00:38:58.128 --> 00:39:16.791
+Hannah Klein: What I can promise is that I'll follow up in writing with the
+
+167
+00:39:16.911 --> 00:39:31.359
+Hannah Klein: proposed next steps, and then we agree the timing together.
+
+168
+00:39:32.376 --> 00:39:49.714
+Tom Reed: Okay, that's reasonable. I'd prefer an honest answer to a nice date.
+
+169
+00:39:50.282 --> 00:39:51.727
+Hannah Klein: Understood.
+
+170
+00:39:52.343 --> 00:39:59.447
+Tom Reed: Then let's go with that.
+
+171
+00:39:59.567 --> 00:40:18.350
+Tom Reed: We're interested, and I'll get the right people lined up on our side.
+
+172
+00:40:19.005 --> 00:40:24.785
+Hannah Klein: Wonderful. Thank you, Tom.
+
+173
+00:40:25.973 --> 00:40:49.091
+Olga Petrova: And thanks, Mark, for the questions about the API. They made the conversation much more concrete.
+
+174
+00:40:50.106 --> 00:41:08.889
+Mark Davis: Happy to. And I'm glad the nightly synchronisation isn't going to be disrupted.
+
+175
+00:41:09.471 --> 00:41:22.475
+Olga Petrova: It won't, as long as we plan it together.
+
+176
+00:41:23.572 --> 00:41:48.015
+Hannah Klein: Okay, before we wrap up, is there anything on the roadmap that you wanted to look at
+
+177
+00:41:48.135 --> 00:41:55.239
+Hannah Klein: and we didn't get to?
+
+178
+00:41:55.359 --> 00:42:15.587
+Hannah Klein: We've mostly stayed on reporting, which is fine, but I want to make sure.
+
+179
+00:42:16.500 --> 00:42:29.383
+Tom Reed: No, I think we covered what's important for us.
+
+180
+00:42:29.503 --> 00:42:42.387
+Tom Reed: The foundations lane is fine, and the integrations one,
+
+181
+00:42:42.507 --> 00:42:52.621
+Tom Reed: we'll watch from a distance for now.
+
+182
+00:42:53.389 --> 00:43:00.613
+Mark Davis: Same for me. Nothing else.
+
+183
+00:43:01.694 --> 00:43:20.357
+Hannah Klein: Great. Let me recap quickly. Tom said reporting is the priority for Acme.
+
+184
+00:43:20.477 --> 00:43:39.140
+Hannah Klein: Mark raised the API limits, and Olga explained how we'd approach it together.
+
+185
+00:43:39.260 --> 00:44:00.813
+Hannah Klein: Olga told us about Harbor, and we agreed on a beta test of the reports.
+
+186
+00:44:00.933 --> 00:44:02.378
+Hannah Klein: Right?
+
+187
+00:44:03.532 --> 00:44:06.421
+Tom Reed: That's right.
+
+188
+00:44:07.371 --> 00:44:13.151
+Olga Petrova: That matches my notes.
+
+189
+00:44:13.777 --> 00:44:29.670
+Hannah Klein: I'll send the follow-up in writing, and we'll go from there.
+
+190
+00:44:30.267 --> 00:44:49.049
+Tom Reed: Sounds good. Thank you both. This was a good use of our time.
+
+191
+00:44:50.368 --> 00:45:04.817
+Hannah Klein: Thank you, Tom. Thank you, Mark. Olga, thanks for joining.
+
+192
+00:45:05.279 --> 00:45:12.503
+Olga Petrova: My pleasure. Take care, everyone.
+
+193
+00:45:12.861 --> 00:45:15.750
+Mark Davis: Bye, all.
+
+194
+00:45:16.960 --> 00:45:18.405
+Tom Reed: Bye.

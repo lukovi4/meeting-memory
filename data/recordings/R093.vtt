@@ -1,0 +1,609 @@
+WEBVTT
+
+1
+00:00:13.000 --> 00:00:22.362
+Olga Petrova: Hi everyone. Mark, can you hear me?
+
+2
+00:00:23.840 --> 00:00:42.564
+Mark Davis (Acme): Hi Olga, yes, I can hear you. Hey Ivan, good to see you again.
+
+3
+00:00:42.951 --> 00:00:56.325
+Ivan Sokolov: Hi Mark, good to see you too. How are things?
+
+4
+00:00:57.553 --> 00:01:06.794
+Mark Davis (Acme): Busy, but the good kind of busy.
+
+5
+00:01:06.914 --> 00:01:22.963
+Mark Davis (Acme): And it finally stopped raining here, so I'm in a decent mood.
+
+6
+00:01:23.379 --> 00:01:42.103
+Olga Petrova: That's already a win. Here it's grey and windy, so I'm a bit jealous.
+
+7
+00:01:43.262 --> 00:01:53.961
+Mark Davis (Acme): Ha, I'll try not to brag too much.
+
+8
+00:01:55.100 --> 00:02:09.691
+Olga Petrova: Mark, by the way, your video is frozen on my side.
+
+9
+00:02:09.811 --> 00:02:16.498
+Olga Petrova: The audio is fine, though.
+
+10
+00:02:17.408 --> 00:02:25.312
+Mark Davis (Acme): Yeah, my camera does that sometimes.
+
+11
+00:02:25.432 --> 00:02:41.481
+Mark Davis (Acme): Let me turn it off and on again. Is it better now?
+
+12
+00:02:42.738 --> 00:02:49.425
+Olga Petrova: Yes, now you're moving again.
+
+13
+00:02:49.805 --> 00:02:55.155
+Mark Davis (Acme): Great, sorry about that.
+
+14
+00:02:55.530 --> 00:03:11.459
+Olga Petrova: Okay. So, thanks for joining, Mark. The idea for today is simple.
+
+15
+00:03:11.579 --> 00:03:32.857
+Olga Petrova: We have the integration checklist, and I'd like to go through it item by item with
+
+16
+00:03:32.977 --> 00:03:46.231
+Olga Petrova: you, so we all see the same picture: what's done,
+
+17
+00:03:46.351 --> 00:03:56.930
+Olga Petrova: what's blocked, and who has the next step.
+
+18
+00:03:57.050 --> 00:04:15.654
+Olga Petrova: I'd suggest we start with single sign-on, because that one usually blocks everything else,
+
+19
+00:04:15.774 --> 00:04:30.485
+Olga Petrova: and then go on to the API and the data import.
+
+20
+00:04:31.186 --> 00:04:48.572
+Mark Davis (Acme): Sounds good. Single sign-on is actually the easy one from my side today.
+
+21
+00:04:49.905 --> 00:04:59.267
+Olga Petrova: Great, I like easy ones. Go ahead.
+
+22
+00:05:00.474 --> 00:05:08.378
+Mark Davis (Acme): So, our side is basically done.
+
+23
+00:05:08.498 --> 00:05:31.114
+Mark Davis (Acme): Our identity provider is ready. We're only missing the metadata file from you to finish the configuration.
+
+24
+00:05:31.234 --> 00:05:45.825
+Mark Davis (Acme): Everything else we could set up without you, the application entry,
+
+25
+00:05:45.945 --> 00:06:01.874
+Mark Davis (Acme): the user groups that should get access, the attributes we're sending over.
+
+26
+00:06:01.994 --> 00:06:22.055
+Mark Davis (Acme): So I'm kind of sitting there with the form half filled, waiting for that file.
+
+27
+00:06:22.529 --> 00:06:30.554
+Olga Petrova: Okay, good. Ivan, that's yours, right?
+
+28
+00:06:31.690 --> 00:06:42.270
+Ivan Sokolov: Yes, that's mine. I'll upload the file today.
+
+29
+00:06:42.390 --> 00:06:54.306
+Ivan Sokolov: And the return address is in the same file,
+
+30
+00:06:54.426 --> 00:07:14.487
+Ivan Sokolov: so you don't need to ask for it separately or copy it from some email.
+
+31
+00:07:15.944 --> 00:07:30.655
+Mark Davis (Acme): Oh, perfect. That was going to be my next question, actually.
+
+32
+00:07:31.587 --> 00:07:36.817
+Ivan Sokolov: Yes, I thought so.
+
+33
+00:07:36.937 --> 00:07:58.215
+Ivan Sokolov: Just so you know what you're getting: the metadata file has all the settings your provider
+
+34
+00:07:58.335 --> 00:08:07.577
+Ivan Sokolov: needs from our side to trust Lumen.
+
+35
+00:08:07.697 --> 00:08:30.313
+Ivan Sokolov: And the return address is the place your provider sends people back to after they sign in.
+
+36
+00:08:30.433 --> 00:08:51.711
+Ivan Sokolov: If that address is wrong in the configuration, people log in on your side successfully and
+
+37
+00:08:51.831 --> 00:09:17.242
+Ivan Sokolov: then just land nowhere, so it's better to take it from the file than to type it by hand.
+
+38
+00:09:18.179 --> 00:09:28.758
+Mark Davis (Acme): Yeah, I've seen that happen with another tool.
+
+39
+00:09:28.878 --> 00:09:51.614
+Mark Davis (Acme): People log in fine and then get a blank error page, and everyone blames the identity provider.
+
+40
+00:09:52.145 --> 00:09:58.832
+Ivan Sokolov: Exactly. That's the classic case.
+
+41
+00:09:59.407 --> 00:10:10.107
+Mark Davis (Acme): Got it. From the file, not by hand.
+
+42
+00:10:10.446 --> 00:10:26.375
+Olga Petrova: Okay. Anything else on single sign-on we need to talk about, Mark,
+
+43
+00:10:26.495 --> 00:10:37.194
+Olga Petrova: or is the file the only open point?
+
+44
+00:10:38.404 --> 00:10:47.646
+Mark Davis (Acme): The file is the only open point.
+
+45
+00:10:47.766 --> 00:11:03.814
+Mark Davis (Acme): Once I have it, I can finish the configuration on our side.
+
+46
+00:11:04.484 --> 00:11:23.087
+Olga Petrova: Good. So for now it's waiting on us, and once Ivan uploads the file,
+
+47
+00:11:23.207 --> 00:11:31.112
+Olga Petrova: the ball is in your court.
+
+48
+00:11:31.232 --> 00:11:47.280
+Olga Petrova: That's a nice simple status, I wish all items looked like that.
+
+49
+00:11:48.496 --> 00:11:52.508
+Mark Davis (Acme): Works for me.
+
+50
+00:11:52.993 --> 00:12:07.705
+Olga Petrova: Next item, the API. Mark, I think you had questions there?
+
+51
+00:12:08.805 --> 00:12:22.059
+Mark Davis (Acme): Yeah, mainly one. What's the request limit on the API?
+
+52
+00:12:22.179 --> 00:12:35.433
+Mark Davis (Acme): I know Ivan and I talked about this stuff before,
+
+53
+00:12:35.553 --> 00:12:46.132
+Mark Davis (Acme): but I want to hear it once more,
+
+54
+00:12:46.252 --> 00:13:02.181
+Mark Davis (Acme): clearly, because people on our side keep asking me and I'd rather
+
+55
+00:13:02.301 --> 00:13:08.988
+Mark Davis (Acme): give them the exact answer.
+
+56
+00:13:09.448 --> 00:13:18.810
+Ivan Sokolov: Sure. Six hundred per minute per token.
+
+57
+00:13:20.242 --> 00:13:24.254
+Mark Davis (Acme): Per token, okay.
+
+58
+00:13:25.748 --> 00:13:37.664
+Ivan Sokolov: Yes, the limit is counted for each token separately.
+
+59
+00:13:37.784 --> 00:13:55.050
+Ivan Sokolov: And if a token goes over it, the API answers with error 429.
+
+60
+00:13:55.170 --> 00:14:09.762
+Ivan Sokolov: That doesn't mean something is broken, it just means slow down.
+
+61
+00:14:09.882 --> 00:14:27.148
+Ivan Sokolov: The right reaction is to wait a little and then repeat the request.
+
+62
+00:14:27.268 --> 00:14:51.221
+Ivan Sokolov: What you shouldn't do is retry immediately in a loop, because those retries also count against the same
+
+63
+00:14:51.341 --> 00:15:03.378
+Ivan Sokolov: limit, and then you just keep getting 429 back.
+
+64
+00:15:04.599 --> 00:15:16.636
+Mark Davis (Acme): Right. So, back off and retry, not hammer it.
+
+65
+00:15:18.097 --> 00:15:20.772
+Ivan Sokolov: Exactly that.
+
+66
+00:15:21.306 --> 00:15:35.898
+Mark Davis (Acme): Okay. And just so I explain it right to my team.
+
+67
+00:15:36.018 --> 00:15:53.284
+Mark Davis (Acme): Every token has its own limit, so if different jobs use different tokens,
+
+68
+00:15:53.404 --> 00:16:13.345
+Mark Davis (Acme): each of them has its own budget, they don't all eat from the same pot.
+
+69
+00:16:13.465 --> 00:16:14.802
+Mark Davis (Acme): Correct?
+
+70
+00:16:15.832 --> 00:16:26.531
+Ivan Sokolov: Correct. Each token is counted on its own.
+
+71
+00:16:27.182 --> 00:16:40.556
+Mark Davis (Acme): Okay, that's clear. That's exactly the answer I was missing.
+
+72
+00:16:40.948 --> 00:16:52.985
+Olga Petrova: Mark, does that limit work for what you're planning?
+
+73
+00:16:53.595 --> 00:17:02.837
+Mark Davis (Acme): For the nightly sync, yes, that's plenty.
+
+74
+00:17:02.957 --> 00:17:18.886
+Mark Davis (Acme): The nightly sync is the heaviest thing we run against the API,
+
+75
+00:17:19.006 --> 00:17:33.597
+Mark Davis (Acme): and even on a busy night it spreads out over time,
+
+76
+00:17:33.717 --> 00:17:53.658
+Mark Davis (Acme): it's not everything in one burst. And if we ever do bump into a 429,
+
+77
+00:17:53.778 --> 00:18:08.370
+Mark Davis (Acme): the job just has to wait and repeat, like you said.
+
+78
+00:18:08.490 --> 00:18:17.851
+Mark Davis (Acme): So I'm not worried about the limit.
+
+79
+00:18:19.125 --> 00:18:23.137
+Olga Petrova: Good to hear.
+
+80
+00:18:24.381 --> 00:18:41.648
+Mark Davis (Acme): Okay, so the other thing I wanted to ask about is the import.
+
+81
+00:18:41.768 --> 00:19:01.709
+Mark Davis (Acme): What formats can you take for the data, and how does that part actually work?
+
+82
+00:19:01.829 --> 00:19:20.432
+Mark Davis (Acme): Because that's the piece where I honestly have the least idea what to expect,
+
+83
+00:19:20.552 --> 00:19:33.926
+Mark Davis (Acme): and I'd like to plan for it on our side.
+
+84
+00:19:34.556 --> 00:19:58.509
+Olga Petrova: Good, that's the next item on the list anyway. So, for the import, we take CSV or JSON.
+
+85
+00:19:58.629 --> 00:20:19.907
+Olga Petrova: Either is fine, so you can choose whatever is easier to get out of your systems.
+
+86
+00:20:20.027 --> 00:20:41.426
+Olga Petrova: And the first load is done by our team. You don't need to run it yourselves.
+
+87
+00:20:42.099 --> 00:20:54.015
+Mark Davis (Acme): Is there any difference for you between the two?
+
+88
+00:20:54.135 --> 00:21:07.509
+Mark Davis (Acme): Like, does one of them work better on your side?
+
+89
+00:21:08.564 --> 00:21:17.806
+Olga Petrova: Not really, both are fine for us.
+
+90
+00:21:17.926 --> 00:21:28.505
+Olga Petrova: Pick the one your system exports more cleanly,
+
+91
+00:21:28.625 --> 00:21:37.987
+Olga Petrova: that matters more than the format itself.
+
+92
+00:21:38.568 --> 00:21:57.172
+Mark Davis (Acme): Okay, good to know. And the first load being on your side, that's nice.
+
+93
+00:21:57.292 --> 00:22:12.003
+Mark Davis (Acme): I was kind of expecting you to send me a manual.
+
+94
+00:22:12.819 --> 00:22:15.374
+Olga Petrova: No manual.
+
+95
+00:22:15.494 --> 00:22:32.760
+Olga Petrova: The reason we do the first load ourselves is that it's the one
+
+96
+00:22:32.880 --> 00:22:50.146
+Olga Petrova: where most surprises show up. Columns that mean something slightly different than expected,
+
+97
+00:22:50.266 --> 00:23:03.520
+Olga Petrova: empty fields, odd characters, dates written in some creative way.
+
+98
+00:23:03.640 --> 00:23:20.906
+Olga Petrova: If our team runs it, we see those problems immediately and can fix
+
+99
+00:23:21.026 --> 00:23:38.292
+Olga Petrova: the mapping on the spot, instead of you sending us screenshots of error
+
+100
+00:23:38.412 --> 00:23:47.774
+Olga Petrova: messages and us guessing what went wrong.
+
+101
+00:23:49.037 --> 00:24:06.424
+Mark Davis (Acme): That makes a lot of sense. Our data definitely has some creative parts.
+
+102
+00:24:07.108 --> 00:24:11.120
+Olga Petrova: Everybody's data does.
+
+103
+00:24:11.574 --> 00:24:14.249
+Mark Davis (Acme): Ha, fair.
+
+104
+00:24:15.647 --> 00:24:27.564
+Ivan Sokolov: Sorry, Olga, you cut out for a moment there.
+
+105
+00:24:27.684 --> 00:24:37.045
+Ivan Sokolov: I heard "creative parts" and then nothing.
+
+106
+00:24:37.557 --> 00:24:44.244
+Olga Petrova: Can you hear me now?
+
+107
+00:24:44.760 --> 00:24:50.110
+Ivan Sokolov: Yes, now it's fine.
+
+108
+00:24:50.627 --> 00:25:06.676
+Olga Petrova: Okay, I just said that everybody's data has creative parts, nothing important.
+
+109
+00:25:07.028 --> 00:25:16.390
+Mark Davis (Acme): Sorry, hold on, someone's at the door.
+
+110
+00:25:17.165 --> 00:25:21.177
+Olga Petrova: Sure, no rush.
+
+111
+00:25:22.353 --> 00:25:27.583
+Mark Davis (Acme): Okay, I'm back, sorry.
+
+112
+00:25:27.703 --> 00:25:42.294
+Mark Davis (Acme): A delivery, of course right in the middle of a call.
+
+113
+00:25:42.414 --> 00:25:54.331
+Mark Davis (Acme): And very true, by the way, about the data.
+
+114
+00:25:54.451 --> 00:26:15.849
+Mark Davis (Acme): So, for the first load, what do you need from me before you can do it?
+
+115
+00:26:16.661 --> 00:26:28.578
+Olga Petrova: The easiest is to start with a test export.
+
+116
+00:26:28.698 --> 00:26:44.626
+Olga Petrova: Not the full data, just a sample in one of those formats,
+
+117
+00:26:44.746 --> 00:27:03.350
+Olga Petrova: so we can look at the structure and see if anything needs special handling.
+
+118
+00:27:03.470 --> 00:27:27.543
+Olga Petrova: It's much cheaper to find problems on a small file than in the middle of the real load.
+
+119
+00:27:27.953 --> 00:27:42.544
+Mark Davis (Acme): Okay. I can prepare a test export with a thousand records.
+
+120
+00:27:42.664 --> 00:27:55.918
+Mark Davis (Acme): That should be big enough to show the weird cases,
+
+121
+00:27:56.038 --> 00:28:06.617
+Mark Davis (Acme): and small enough that it's quick to pull.
+
+122
+00:28:06.737 --> 00:28:16.099
+Mark Davis (Acme): I can have it ready by Wednesday.
+
+123
+00:28:16.954 --> 00:28:20.967
+Olga Petrova: Wednesday works. Ivan?
+
+124
+00:28:22.237 --> 00:28:44.853
+Ivan Sokolov: Yes. When you send it, I'll check it the same day, so you don't wait for feedback.
+
+125
+00:28:44.973 --> 00:29:03.576
+Ivan Sokolov: I'll look at the structure, which fields are there and how the values look,
+
+126
+00:29:03.696 --> 00:29:19.745
+Ivan Sokolov: and tell you if something needs to change before the first load.
+
+127
+00:29:20.432 --> 00:29:35.144
+Mark Davis (Acme): Perfect. So if something's off, I'd hear about it right away.
+
+128
+00:29:35.549 --> 00:29:39.561
+Ivan Sokolov: Yes, same day.
+
+129
+00:29:40.201 --> 00:29:53.575
+Olga Petrova: Great. Mark, anything else on your side for the import?
+
+130
+00:29:54.560 --> 00:30:14.501
+Mark Davis (Acme): No, I think that's it. Formats are clear, the first load is on your team,
+
+131
+00:30:14.621 --> 00:30:23.983
+Mark Davis (Acme): and the test export is on me.
+
+132
+00:30:24.789 --> 00:30:39.381
+Olga Petrova: Good. Then let me sum up quickly, so we're all aligned.
+
+133
+00:30:39.501 --> 00:30:55.430
+Olga Petrova: Single sign-on: your provider is ready, Ivan uploads the metadata file today,
+
+134
+00:30:55.550 --> 00:31:06.129
+Olga Petrova: and the return address is in that file.
+
+135
+00:31:06.249 --> 00:31:24.852
+Olga Petrova: API: the limit is per token, over it you get 429 and repeat after
+
+136
+00:31:24.972 --> 00:31:36.889
+Olga Petrova: a pause, and for your nightly sync it's enough.
+
+137
+00:31:37.009 --> 00:31:52.938
+Olga Petrova: Import: CSV or JSON, the first load is done by our team,
+
+138
+00:31:53.058 --> 00:32:08.987
+Olga Petrova: and you prepare a test export with a thousand records by Wednesday,
+
+139
+00:32:09.107 --> 00:32:23.818
+Olga Petrova: and Ivan checks it the same day. Did I miss anything?
+
+140
+00:32:24.278 --> 00:32:30.965
+Mark Davis (Acme): No, that's everything I have.
+
+141
+00:32:32.047 --> 00:32:36.059
+Ivan Sokolov: Same for me.
+
+142
+00:32:37.133 --> 00:32:38.350
+Olga Petrova: Great.
+
+143
+00:32:38.470 --> 00:32:54.519
+Olga Petrova: Then I think we're done a bit early, which is always nice.
+
+144
+00:32:55.108 --> 00:33:08.482
+Mark Davis (Acme): Always. I'll take the extra time and get a coffee.
+
+145
+00:33:09.294 --> 00:33:11.968
+Ivan Sokolov: Good plan.
+
+146
+00:33:12.396 --> 00:33:17.626
+Mark Davis (Acme): Thanks, both of you.
+
+147
+00:33:17.746 --> 00:33:33.795
+Mark Davis (Acme): This was really useful, I like having it all in one list.
+
+148
+00:33:35.123 --> 00:33:47.160
+Olga Petrova: Thank you, Mark. Enjoy the sun while it lasts.
+
+149
+00:33:48.033 --> 00:33:52.046
+Ivan Sokolov: And the coffee.
+
+150
+00:33:53.520 --> 00:34:04.219
+Mark Davis (Acme): Ha, I'll enjoy both. Bye, Olga, bye, Ivan.
+
+151
+00:34:04.928 --> 00:34:07.603
+Ivan Sokolov: Bye, Mark.
+
+152
+00:34:08.390 --> 00:34:09.728
+Olga Petrova: Bye!

@@ -1,0 +1,649 @@
+WEBVTT
+
+1
+00:00:19.000 --> 00:00:35.460
+Ben Carter: Morning, everyone. Hans, Diana, can you both hear me?
+
+2
+00:00:35.580 --> 00:00:54.003
+Ben Carter: I'm seeing Hans but Diana is still connecting, I think.
+
+3
+00:00:55.494 --> 00:01:06.427
+Hans Becker: Morning, Ben. I hear you fine.
+
+4
+00:01:06.547 --> 00:01:28.534
+Hans Becker: Diana just texted me that her laptop wants to restart for an
+
+5
+00:01:28.654 --> 00:01:39.708
+Hans Becker: update, so give her a minute.
+
+6
+00:01:40.736 --> 00:02:06.528
+Ben Carter: No worries, we're not in a hurry. How's the week going on your side?
+
+7
+00:02:07.204 --> 00:02:12.610
+Hans Becker: Busy, but normal.
+
+8
+00:02:12.730 --> 00:02:43.928
+Hans Becker: Ever since we started the rollout, my inbox is half questions about logins and half people asking
+
+9
+00:02:44.048 --> 00:02:51.417
+Hans Becker: when they can start.
+
+10
+00:02:51.791 --> 00:03:06.529
+Ben Carter: That's actually a good sign. People want it.
+
+11
+00:03:07.580 --> 00:03:16.791
+Hans Becker: True. Oh, here she is.
+
+12
+00:03:17.780 --> 00:03:43.451
+Diana Frost: Sorry, sorry, I'm here. Good morning, Ben. Good morning, Hans. Can you hear me?
+
+13
+00:03:43.571 --> 00:04:01.993
+Diana Frost: The update decided to happen at the worst possible moment.
+
+14
+00:04:03.275 --> 00:04:29.067
+Ben Carter: Good morning, Diana, we hear you fine. Don't worry, we haven't started anything yet.
+
+15
+00:04:29.636 --> 00:04:31.478
+Diana Frost: Perfect.
+
+16
+00:04:32.740 --> 00:04:45.515
+Ben Carter: So, quick recap of what today is.
+
+17
+00:04:45.635 --> 00:05:03.938
+Ben Carter: This is a training session for the two of you,
+
+18
+00:05:04.058 --> 00:05:24.202
+Ben Carter: since you'll be the administrators of Lumen on the Acme side.
+
+19
+00:05:24.322 --> 00:05:42.625
+Ben Carter: I'll go through the admin panel, then the user import,
+
+20
+00:05:42.745 --> 00:05:57.483
+Ben Carter: and you stop me whenever something isn't clear.
+
+21
+00:05:57.937 --> 00:06:29.255
+Hans Becker: Sounds good. We prepared a few questions, but I'm sure more will come up as we go.
+
+22
+00:06:30.518 --> 00:07:01.836
+Ben Carter: That's exactly what I hope for. Let me share my screen. Can you see the browser window?
+
+23
+00:07:02.391 --> 00:07:09.760
+Diana Frost: Yes, I see it.
+
+24
+00:07:10.599 --> 00:07:30.864
+Hans Becker: Same here, but it's a little small. Could you zoom in?
+
+25
+00:07:31.963 --> 00:07:43.016
+Ben Carter: Sure, let me do that. Better?
+
+26
+00:07:43.584 --> 00:07:49.111
+Hans Becker: Much better, thanks.
+
+27
+00:07:49.907 --> 00:08:02.682
+Ben Carter: Okay. So this is the admin panel.
+
+28
+00:08:02.802 --> 00:08:32.158
+Ben Carter: When you log in with an administrator account, this is the first thing you land on.
+
+29
+00:08:32.278 --> 00:08:57.950
+Ben Carter: On the left is the main menu, in the middle is an overview of
+
+30
+00:08:58.070 --> 00:09:18.214
+Ben Carter: what's happening in your workspace, and on top you have search,
+
+31
+00:09:18.334 --> 00:09:31.230
+Ben Carter: which you'll use more than you expect.
+
+32
+00:09:31.850 --> 00:09:46.588
+Diana Frost: Okay. So everything is in this one place?
+
+33
+00:09:47.275 --> 00:09:50.839
+Ben Carter: Almost everything.
+
+34
+00:09:50.959 --> 00:10:12.946
+Ben Carter: Users, groups, settings for single sign-on, and the reports and exports are
+
+35
+00:10:13.066 --> 00:10:27.684
+Ben Carter: all reachable from this menu on the left.
+
+36
+00:10:27.804 --> 00:10:53.595
+Ben Carter: Let me click through them one by one so you know where they live.
+
+37
+00:10:54.928 --> 00:10:56.770
+Hans Becker: Good.
+
+38
+00:10:57.668 --> 00:11:01.233
+Ben Carter: Users first.
+
+39
+00:11:01.353 --> 00:11:32.551
+Ben Carter: Here you see everyone who has an account, and you can open any person to see their
+
+40
+00:11:32.671 --> 00:11:54.778
+Ben Carter: status, which groups they belong to, and what they're allowed to do.
+
+41
+00:11:55.341 --> 00:12:15.606
+Hans Becker: And if somebody leaves the company, we just deactivate them here?
+
+42
+00:12:16.369 --> 00:12:19.934
+Ben Carter: Yes, exactly.
+
+43
+00:12:20.054 --> 00:12:49.410
+Ben Carter: You deactivate the account, and their history stays in place, so nothing disappears from the reports.
+
+44
+00:12:49.530 --> 00:13:09.794
+Ben Carter: You can bring the account back later if you need to.
+
+45
+00:13:10.241 --> 00:13:19.332
+Hans Becker: Okay, that's important for us.
+
+46
+00:13:19.452 --> 00:13:43.401
+Hans Becker: Our auditors always ask what happened to the records of people who left.
+
+47
+00:13:44.415 --> 00:14:04.679
+Ben Carter: Right, and this way you have a clear answer for them.
+
+48
+00:14:05.760 --> 00:14:35.116
+Diana Frost: Ben, can I ask about roles? I saw in the menu that there's something about permissions,
+
+49
+00:14:35.236 --> 00:14:51.816
+Diana Frost: but I don't really understand how it fits together.
+
+50
+00:14:52.150 --> 00:15:23.348
+Ben Carter: Sure, good question. So let me explain it the way I'd explain it to a new colleague.
+
+51
+00:15:23.468 --> 00:15:49.139
+Ben Carter: A role is basically a set of things a person is allowed to do.
+
+52
+00:15:49.259 --> 00:16:14.931
+Ben Carter: Some people only need to view and download reports, some need to edit records,
+
+53
+00:16:15.051 --> 00:16:38.880
+Ben Carter: and some, like you two, need to manage the users and settings themselves.
+
+54
+00:16:39.000 --> 00:17:12.160
+Ben Carter: You give each person a role, and the role decides what they see and what they can change.
+
+55
+00:17:13.631 --> 00:17:28.368
+Diana Frost: Okay. And can one person have several roles?
+
+56
+00:17:29.221 --> 00:18:05.945
+Ben Carter: Typically a person has one main role, and then access to particular areas comes through the groups they belong to.
+
+57
+00:18:06.065 --> 00:18:37.384
+Ben Carter: So the role says what they can do, and the group says where they can do it.
+
+58
+00:18:38.135 --> 00:19:03.806
+Diana Frost: That makes sense. What's the difference between an administrator and a regular editor, then?
+
+59
+00:19:03.926 --> 00:19:27.875
+Diana Frost: Because I'm coming from procurement, and I don't want to accidentally break something.
+
+60
+00:19:29.222 --> 00:19:38.314
+Ben Carter: That's a very reasonable worry.
+
+61
+00:19:38.434 --> 00:20:07.790
+Ben Carter: An editor can change the content, but cannot touch the users, the groups, or the settings.
+
+62
+00:20:07.910 --> 00:20:42.912
+Ben Carter: Only administrators can do that, and even for administrators, the dangerous actions ask you to confirm before anything happens.
+
+63
+00:20:43.836 --> 00:20:54.889
+Diana Frost: Good, that makes me feel safer.
+
+64
+00:20:56.153 --> 00:21:20.102
+Hans Becker: And I assume there's a record of who changed what in the settings?
+
+65
+00:21:20.821 --> 00:21:44.770
+Ben Carter: Yes, there's an activity log in the same area. Let me show you.
+
+66
+00:21:45.433 --> 00:22:07.540
+Hans Becker: Oh nice, so if somebody changes a role, we can see it.
+
+67
+00:22:08.253 --> 00:22:22.991
+Ben Carter: Exactly, you see who did it, and when.
+
+68
+00:22:24.003 --> 00:22:25.846
+Diana Frost: Okay.
+
+69
+00:22:26.604 --> 00:22:30.168
+Ben Carter: Now, groups.
+
+70
+00:22:30.288 --> 00:22:55.960
+Ben Carter: A group is a collection of users that you can give access to a
+
+71
+00:22:56.080 --> 00:23:25.435
+Ben Carter: particular area together, so you don't have to set up each person one at a time.
+
+72
+00:23:25.555 --> 00:23:51.227
+Ben Carter: Think of it like departments or project teams, although it doesn't have to match
+
+73
+00:23:51.347 --> 00:24:00.558
+Ben Carter: your org chart at all.
+
+74
+00:24:01.623 --> 00:24:29.137
+Hans Becker: Right. Ben, I want to say something about that, so we're on the same page.
+
+75
+00:24:29.257 --> 00:24:47.679
+Hans Becker: We will create the user groups ourselves after the training.
+
+76
+00:24:48.376 --> 00:25:04.837
+Ben Carter: Perfect, that's exactly how I'd hoped it would go.
+
+77
+00:25:04.957 --> 00:25:23.259
+Ben Carter: You know your own structure far better than I do,
+
+78
+00:25:23.379 --> 00:25:38.117
+Ben Carter: so it makes sense that you design it.
+
+79
+00:25:38.434 --> 00:25:58.578
+Hans Becker: Yes, and honestly I'd rather think it through properly than create
+
+80
+00:25:58.698 --> 00:26:13.436
+Hans Becker: something quickly today and redo it next month.
+
+81
+00:26:14.471 --> 00:26:27.247
+Ben Carter: Completely agree. Take your time with it.
+
+82
+00:26:27.367 --> 00:26:49.354
+Ben Carter: If you want a second pair of eyes when you've drafted something,
+
+83
+00:26:49.474 --> 00:27:09.739
+Ben Carter: just tell me, but there's no need to decide anything now.
+
+84
+00:27:10.120 --> 00:27:39.476
+Diana Frost: I'd like to be part of that, Hans, since I know how the departments work with
+
+85
+00:27:39.596 --> 00:27:54.333
+Diana Frost: each other, at least on the purchasing side.
+
+86
+00:27:55.764 --> 00:28:14.187
+Hans Becker: Of course, Diana. We'll sit together and draw it up.
+
+87
+00:28:15.263 --> 00:28:18.828
+Ben Carter: Good plan.
+
+88
+00:28:18.948 --> 00:28:48.304
+Ben Carter: Let me just show you where you will do it, so you know where to look.
+
+89
+00:28:48.424 --> 00:29:15.937
+Ben Carter: Here, under groups, is where you create a new one, name it, and add people.
+
+90
+00:29:16.057 --> 00:29:38.164
+Ben Carter: I won't create anything now, because it would only clutter your workspace.
+
+91
+00:29:38.699 --> 00:29:40.541
+Hans Becker: Understood.
+
+92
+00:29:41.802 --> 00:29:58.382
+Diana Frost: Can a person be in more than one group?
+
+93
+00:29:59.106 --> 00:30:08.317
+Ben Carter: Yes, absolutely. That's very common.
+
+94
+00:30:09.379 --> 00:30:13.063
+Diana Frost: Okay, good.
+
+95
+00:30:13.678 --> 00:30:41.191
+Ben Carter: Alright, let's move on to the import, because I think that's the part that will
+
+96
+00:30:41.311 --> 00:30:55.929
+Ben Carter: save you the most time at the beginning.
+
+97
+00:30:56.049 --> 00:31:14.471
+Ben Carter: Normally you don't want to type every person in manually.
+
+98
+00:31:15.088 --> 00:31:18.652
+Hans Becker: Definitely not.
+
+99
+00:31:18.772 --> 00:31:51.932
+Hans Becker: Our HR system can produce a list, so I was hoping that you could just take that list.
+
+100
+00:31:53.325 --> 00:32:20.838
+Ben Carter: That's the idea. You prepare a file with the people, one row for each person,
+
+101
+00:32:20.958 --> 00:32:44.787
+Ben Carter: with the name and the work email and, if you like, the role.
+
+102
+00:32:44.907 --> 00:33:01.368
+Ben Carter: Then in the panel you choose the import option,
+
+103
+00:33:01.488 --> 00:33:27.279
+Ben Carter: upload the file, and the platform shows you a preview before anything is created.
+
+104
+00:33:27.733 --> 00:33:49.840
+Hans Becker: A preview, that's good. So we can catch mistakes before they happen.
+
+105
+00:33:50.436 --> 00:34:08.738
+Ben Carter: Yes, and it tells you which rows have a problem,
+
+106
+00:34:08.858 --> 00:34:30.845
+Ben Carter: for example an email that's written incorrectly or one that already exists.
+
+107
+00:34:30.965 --> 00:34:47.545
+Ben Carter: You fix them in your file and upload again.
+
+108
+00:34:48.240 --> 00:35:10.346
+Diana Frost: And what happens if the same person is already in the system?
+
+109
+00:35:11.622 --> 00:35:33.609
+Ben Carter: The platform recognizes them by their email and doesn't create a duplicate.
+
+110
+00:35:33.729 --> 00:35:50.189
+Ben Carter: It will tell you that this row already exists,
+
+111
+00:35:50.309 --> 00:36:08.732
+Ben Carter: and you decide whether to skip it or update it.
+
+112
+00:36:09.631 --> 00:36:26.211
+Diana Frost: Okay, that's a relief. I was imagining a mess.
+
+113
+00:36:27.235 --> 00:36:36.326
+Ben Carter: It's quite forgiving, don't worry.
+
+114
+00:36:36.446 --> 00:37:02.117
+Ben Carter: Let me walk through an import with an example file so you can see
+
+115
+00:37:02.237 --> 00:37:26.186
+Ben Carter: the screen at each step. It's only a demonstration file, with made-up names.
+
+116
+00:37:27.682 --> 00:37:29.524
+Hans Becker: Please.
+
+117
+00:37:30.100 --> 00:37:52.087
+Ben Carter: Okay, first I choose the import, then I upload this little file.
+
+118
+00:37:52.207 --> 00:38:14.194
+Ben Carter: See, now the preview shows each row, and here's one that has
+
+119
+00:38:14.314 --> 00:38:27.210
+Ben Carter: a mistake, which is marked in red.
+
+120
+00:38:27.946 --> 00:38:37.157
+Hans Becker: Yes, I can see it.
+
+121
+00:38:37.636 --> 00:39:03.307
+Ben Carter: If I fix this in the file and upload it again, the mark disappears.
+
+122
+00:39:03.427 --> 00:39:23.572
+Ben Carter: And then I confirm, and the people appear in the list.
+
+123
+00:39:23.692 --> 00:39:51.325
+Ben Carter: If I'm doing it for real, they could then receive their invitation to sign in.
+
+124
+00:39:52.126 --> 00:40:12.391
+Hans Becker: And the single sign-on, does that work together with the import?
+
+125
+00:40:13.365 --> 00:40:16.929
+Ben Carter: It does.
+
+126
+00:40:17.049 --> 00:40:46.405
+Ben Carter: If you set up single sign-on first, the people you import just log in with their
+
+127
+00:40:46.525 --> 00:41:04.948
+Ben Carter: usual company account, so you never handle passwords for them.
+
+128
+00:41:06.436 --> 00:41:15.648
+Hans Becker: Excellent. That's what we wanted.
+
+129
+00:41:16.194 --> 00:41:38.181
+Diana Frost: Ben, can I just confirm something about the roles in the file?
+
+130
+00:41:38.301 --> 00:42:02.250
+Diana Frost: If I put a role in the file, it gets assigned right away?
+
+131
+00:42:03.253 --> 00:42:23.397
+Ben Carter: Yes, as long as the role name matches one that exists.
+
+132
+00:42:23.517 --> 00:42:43.662
+Ben Carter: If it doesn't match, the row is flagged in the preview,
+
+133
+00:42:43.782 --> 00:42:56.678
+Ben Carter: so you'll see it before you confirm.
+
+134
+00:42:57.161 --> 00:43:02.687
+Diana Frost: Okay, thank you.
+
+135
+00:43:03.360 --> 00:43:16.255
+Ben Carter: Anything about the import that's still unclear?
+
+136
+00:43:17.613 --> 00:43:28.546
+Hans Becker: No, I think I got it.
+
+137
+00:43:28.666 --> 00:43:48.811
+Hans Becker: We'll try with a small test file first on our side,
+
+138
+00:43:48.931 --> 00:43:56.300
+Hans Becker: just to get comfortable.
+
+139
+00:43:57.475 --> 00:44:08.529
+Ben Carter: That's the best way to start.
+
+140
+00:44:09.447 --> 00:44:11.289
+Diana Frost: Agreed.
+
+141
+00:44:11.647 --> 00:44:42.845
+Ben Carter: So let me summarize what we went through, to make sure we all have the same picture.
+
+142
+00:44:42.965 --> 00:45:03.109
+Ben Carter: I showed you the admin panel and where each part lives,
+
+143
+00:45:03.229 --> 00:45:21.532
+Ben Carter: we talked about roles and how they relate to groups,
+
+144
+00:45:21.652 --> 00:45:41.796
+Ben Carter: you told me you'll create the groups yourselves after this training,
+
+145
+00:45:41.916 --> 00:46:02.181
+Ben Carter: and we looked at the user import with the preview step.
+
+146
+00:46:02.844 --> 00:46:15.740
+Hans Becker: Yes, that's the same as my notes.
+
+147
+00:46:16.479 --> 00:46:38.466
+Ben Carter: And I think it would be useful to have one more session,
+
+148
+00:46:38.586 --> 00:47:02.415
+Ben Carter: so you can come back with your questions after you've tried things yourselves.
+
+149
+00:47:02.535 --> 00:47:11.747
+Ben Carter: Would that work for you?
+
+150
+00:47:12.320 --> 00:47:15.884
+Hans Becker: Yes, definitely.
+
+151
+00:47:16.004 --> 00:47:39.953
+Hans Becker: I think we'll have a lot of questions once we've actually touched it.
+
+152
+00:47:40.678 --> 00:47:44.242
+Diana Frost: I agree.
+
+153
+00:47:44.362 --> 00:48:04.507
+Diana Frost: It's much easier to ask when you've seen the real thing
+
+154
+00:48:04.627 --> 00:48:11.996
+Diana Frost: with your own data.
+
+155
+00:48:12.718 --> 00:48:32.862
+Ben Carter: Great. I'll find a good time with both of your calendars,
+
+156
+00:48:32.982 --> 00:48:58.774
+Ben Carter: and I'll send an invitation, so there's no need to settle it right now.
+
+157
+00:48:59.945 --> 00:49:05.472
+Hans Becker: Fine by us.
+
+158
+00:49:06.012 --> 00:49:13.381
+Ben Carter: Anything else for today?
+
+159
+00:49:14.622 --> 00:49:33.044
+Diana Frost: No, I'm good. Thank you, Ben, this was really clear.
+
+160
+00:49:34.359 --> 00:49:58.308
+Hans Becker: Same here. Thanks, Ben, very helpful. Talk to you at the next session.
+
+161
+00:49:58.897 --> 00:50:22.846
+Ben Carter: My pleasure. Have a good rest of the day, both of you. Bye.
+
+162
+00:50:23.220 --> 00:50:25.062
+Diana Frost: Bye!

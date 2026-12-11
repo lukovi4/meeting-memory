@@ -1,0 +1,28 @@
+{
+  "uuid": "k3xvR41GcP9dvcQ1zWAWvw==",
+  "id": 86222382932,
+  "host_email": "julia.weber@lumen.example",
+  "topic": "Globex discovery call",
+  "start_time": "2024-04-09T12:00:00Z",
+  "duration": 35,
+  "timezone": "Europe/Berlin",
+  "transcript_language": "English",
+  "participants": [
+    {
+      "Name (Original Name)": "Julia Weber",
+      "User Email": "julia.weber@lumen.example",
+      "Join Time": "04/09/2024 02:00:03 PM",
+      "Leave Time": "04/09/2024 02:35:20 PM",
+      "Duration (Minutes)": "36",
+      "Guest": "No"
+    },
+    {
+      "Name (Original Name)": "Nina Park",
+      "User Email": "nina.park@globex.example",
+      "Join Time": "04/09/2024 02:00:33 PM",
+      "Leave Time": "04/09/2024 02:35:20 PM",
+      "Duration (Minutes)": "35",
+      "Guest": "Yes"
+    }
+  ]
+}

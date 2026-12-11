@@ -1,0 +1,31 @@
+{
+  "driveFileId": "1QHEvnqvo4XTyvaVGNMe6tf5yLuznzMFU",
+  "documentTitle": "Catch-up - 2026/11/10 09:30 CET - Transcript",
+  "meetingCode": "evs-jaxu-gyo",
+  "organizer": {
+    "displayName": "Helen Ford",
+    "email": "helen.ford@lumen.example"
+  },
+  "title": "Catch-up",
+  "startTime": "2026-11-10T08:30:00Z",
+  "endTime": "2026-11-10T08:56:31Z",
+  "languageCode": "en-US",
+  "attendees": [
+    {
+      "First name": "Helen",
+      "Last name": "Ford",
+      "Email": "helen.ford@lumen.example",
+      "Duration": "26 min",
+      "Time joined": "9:30 AM",
+      "Time exited": "9:56 AM"
+    },
+    {
+      "First name": "Olga",
+      "Last name": "Petrova",
+      "Email": "olga.petrova@lumen.example",
+      "Duration": "26 min",
+      "Time joined": "9:30 AM",
+      "Time exited": "9:56 AM"
+    }
+  ]
+}

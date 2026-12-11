@@ -1,0 +1,36 @@
+{
+  "uuid": "2JmrlQv+L2ZwWOYCUtoEPw==",
+  "id": 85537496948,
+  "host_email": "grace.liu@lumen.example",
+  "topic": "People team sync",
+  "start_time": "2024-11-13T09:00:00Z",
+  "duration": 31,
+  "timezone": "Europe/Berlin",
+  "transcript_language": "English",
+  "participants": [
+    {
+      "Name (Original Name)": "Grace Liu",
+      "User Email": "grace.liu@lumen.example",
+      "Join Time": "11/13/2024 10:00:03 AM",
+      "Leave Time": "11/13/2024 10:30:19 AM",
+      "Duration (Minutes)": "31",
+      "Guest": "No"
+    },
+    {
+      "Name (Original Name)": "Maria Lopez",
+      "User Email": "maria.lopez@lumen.example",
+      "Join Time": "11/13/2024 10:00:48 AM",
+      "Leave Time": "11/13/2024 10:30:20 AM",
+      "Duration (Minutes)": "30",
+      "Guest": "No"
+    },
+    {
+      "Name (Original Name)": "Tim Fischer",
+      "User Email": "tim.fischer@lumen.example",
+      "Join Time": "11/13/2024 10:00:51 AM",
+      "Leave Time": "11/13/2024 10:30:19 AM",
+      "Duration (Minutes)": "30",
+      "Guest": "No"
+    }
+  ]
+}

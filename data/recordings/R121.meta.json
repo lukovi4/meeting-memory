@@ -1,0 +1,15 @@
+{
+  "id": "MSob9nWE5Kqynbwbhrt1e7KlsfhVrxITkNK6E0YfeCtwMVF6Wwqm2uHc6lXRY4CT3CRZLT8VHW3mdKh",
+  "subject": "Acme <> Lumen: contract renewal",
+  "organizer": {
+    "upn": "anna.smith@lumen.example",
+    "identity": {
+      "user": {
+        "displayName": "Anna Smith"
+      }
+    }
+  },
+  "startDateTime": "2026-11-04T13:00:00Z",
+  "endDateTime": "2026-11-04T13:36:24Z",
+  "spokenLanguage": "en-US"
+}

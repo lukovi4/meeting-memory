@@ -1,0 +1,44 @@
+{
+  "uuid": "GQ1Pwu+rHgEq5p60wWPRfA==",
+  "id": 86833132608,
+  "host_email": "hannah.klein@lumen.example",
+  "topic": "Acme roadmap session",
+  "start_time": "2025-06-24T13:00:00Z",
+  "duration": 45,
+  "timezone": "Europe/Berlin",
+  "transcript_language": "English",
+  "participants": [
+    {
+      "Name (Original Name)": "Hannah Klein",
+      "User Email": "hannah.klein@lumen.example",
+      "Join Time": "06/24/2025 03:00:01 PM",
+      "Leave Time": "06/24/2025 03:45:23 PM",
+      "Duration (Minutes)": "46",
+      "Guest": "No"
+    },
+    {
+      "Name (Original Name)": "Olga Petrova",
+      "User Email": "olga.petrova@lumen.example",
+      "Join Time": "06/24/2025 03:00:36 PM",
+      "Leave Time": "06/24/2025 03:45:10 PM",
+      "Duration (Minutes)": "45",
+      "Guest": "No"
+    },
+    {
+      "Name (Original Name)": "Tom Reed",
+      "User Email": "tom.reed@acme.example",
+      "Join Time": "06/24/2025 03:00:57 PM",
+      "Leave Time": "06/24/2025 03:45:24 PM",
+      "Duration (Minutes)": "45",
+      "Guest": "Yes"
+    },
+    {
+      "Name (Original Name)": "Mark Davis",
+      "User Email": "mark.davis@acme.example",
+      "Join Time": "06/24/2025 03:00:33 PM",
+      "Leave Time": "06/24/2025 03:45:16 PM",
+      "Duration (Minutes)": "45",
+      "Guest": "Yes"
+    }
+  ]
+}

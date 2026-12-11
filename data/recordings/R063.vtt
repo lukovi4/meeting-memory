@@ -1,0 +1,489 @@
+WEBVTT
+
+1
+00:00:17.000 --> 00:00:28.695
+Julia Weber: Hi Zoe, good morning. Can you hear me?
+
+2
+00:00:28.815 --> 00:00:48.014
+Julia Weber: I've just switched headsets and I'm never sure the new one is working.
+
+3
+00:00:48.790 --> 00:01:00.605
+Zoe Hart: Hi Julia, yes, loud and clear. Good morning.
+
+4
+00:01:01.667 --> 00:01:13.362
+Julia Weber: Great. We haven't actually spoken before, have we?
+
+5
+00:01:13.482 --> 00:01:29.608
+Julia Weber: I've worked with your colleagues at Larkspur Studio for a while,
+
+6
+00:01:29.728 --> 00:01:48.927
+Julia Weber: but this is the first time I get to talk to you directly.
+
+7
+00:01:49.951 --> 00:02:06.076
+Zoe Hart: Right, I think we've only been in the same email threads.
+
+8
+00:02:06.196 --> 00:02:19.488
+Zoe Hart: Nice to finally put a voice to the name.
+
+9
+00:02:20.951 --> 00:02:23.784
+Julia Weber: Same here.
+
+10
+00:02:23.904 --> 00:02:38.553
+Julia Weber: So, the reason I wanted this half hour is simple.
+
+11
+00:02:38.673 --> 00:02:54.799
+Julia Weber: The new templates went out recently, and I'd like to hear
+
+12
+00:02:54.919 --> 00:03:08.090
+Julia Weber: from someone who actually designs with them every day,
+
+13
+00:03:08.210 --> 00:03:20.025
+Julia Weber: rather than just reading summaries in a report.
+
+14
+00:03:20.946 --> 00:03:34.238
+Zoe Hart: That's nice of you. Usually nobody asks the designers.
+
+15
+00:03:35.093 --> 00:04:03.034
+Julia Weber: Ha, that's what I hear from a lot of designers, and I think it's a mistake on our side.
+
+16
+00:04:03.154 --> 00:04:25.307
+Julia Weber: You use the product more deeply than anyone, so your view matters more than most.
+
+17
+00:04:26.548 --> 00:04:36.886
+Zoe Hart: Well, thank you. Then I'll be honest.
+
+18
+00:04:38.084 --> 00:04:58.640
+Julia Weber: Well, you're the ones who know. So, let me start with the open question.
+
+19
+00:04:58.760 --> 00:05:13.529
+Julia Weber: How have the new templates been for you so far?
+
+20
+00:05:14.495 --> 00:05:32.097
+Zoe Hart: Okay, so, I've been using them for a couple of weeks now,
+
+21
+00:05:32.217 --> 00:05:52.773
+Zoe Hart: on real client work, not just testing. And my honest overall impression is positive.
+
+22
+00:05:52.893 --> 00:06:10.616
+Zoe Hart: The new templates look great, but exporting to PDF breaks our fonts.
+
+23
+00:06:12.044 --> 00:06:23.739
+Julia Weber: Ah. Okay, so the templates themselves are good,
+
+24
+00:06:23.859 --> 00:06:32.721
+Julia Weber: but the export is the problem.
+
+25
+00:06:34.006 --> 00:06:35.482
+Zoe Hart: Exactly.
+
+26
+00:06:36.449 --> 00:06:54.051
+Julia Weber: Can you tell me more about what you see when it breaks?
+
+27
+00:06:54.171 --> 00:07:14.847
+Julia Weber: I want to make sure I understand it properly before I pass it on.
+
+28
+00:07:16.125 --> 00:07:39.634
+Zoe Hart: Sure. So I build a layout in the editor and it looks exactly right on screen.
+
+29
+00:07:39.754 --> 00:07:58.834
+Zoe Hart: The type is the right style, the spacing is right, everything is balanced.
+
+30
+00:07:58.954 --> 00:08:16.556
+Zoe Hart: Then I export it as a PDF to send to a client,
+
+31
+00:08:16.676 --> 00:08:31.325
+Zoe Hart: and when I open the file, the lettering has changed.
+
+32
+00:08:31.445 --> 00:08:55.075
+Zoe Hart: It's a different look, the spacing shifts, and sometimes lines wrap in places they didn't before.
+
+33
+00:08:55.969 --> 00:09:19.599
+Julia Weber: That sounds really frustrating, especially for a design studio where the typography is the whole point.
+
+34
+00:09:20.935 --> 00:09:35.583
+Zoe Hart: It is. It's the one thing we can't compromise on.
+
+35
+00:09:35.703 --> 00:09:53.426
+Zoe Hart: A client sees the PDF, not the editor, so that's what counts.
+
+36
+00:09:54.624 --> 00:09:57.578
+Julia Weber: Of course.
+
+37
+00:09:59.034 --> 00:10:00.511
+Zoe Hart: Yes.
+
+38
+00:10:00.848 --> 00:10:15.497
+Julia Weber: So just to be sure I repeat it correctly later.
+
+39
+00:10:15.617 --> 00:10:33.219
+Julia Weber: Layout looks right in the editor, the exported PDF changes the lettering,
+
+40
+00:10:33.339 --> 00:10:45.154
+Julia Weber: and it happens each time. Is that fair?
+
+41
+00:10:46.094 --> 00:11:02.219
+Zoe Hart: Yes, that's it exactly. And I don't want to sound negative.
+
+42
+00:11:02.339 --> 00:11:14.034
+Zoe Hart: The templates are honestly a big step up.
+
+43
+00:11:14.154 --> 00:11:28.803
+Zoe Hart: The layouts are cleaner, the sections are easier to rearrange,
+
+44
+00:11:28.923 --> 00:11:45.168
+Zoe Hart: and it saves me time at the start of every project.
+
+45
+00:11:46.546 --> 00:12:02.672
+Julia Weber: I'm glad to hear that, and I'll make sure the team
+
+46
+00:12:02.792 --> 00:12:15.964
+Julia Weber: hears the good part as well as the problem.
+
+47
+00:12:16.084 --> 00:12:30.732
+Julia Weber: Honestly, positive feedback on a release is rare and valuable,
+
+48
+00:12:30.852 --> 00:12:46.978
+Julia Weber: because the people who build the templates only ever hear complaints,
+
+49
+00:12:47.098 --> 00:13:07.774
+Julia Weber: so I'd like them to know what they got right and keep doing it.
+
+50
+00:13:08.752 --> 00:13:13.182
+Zoe Hart: I appreciate that.
+
+51
+00:13:14.232 --> 00:13:30.478
+Julia Weber: Does it happen with every template, or only some of them?
+
+52
+00:13:31.268 --> 00:13:40.009
+Zoe Hart: It's hard to say for sure.
+
+53
+00:13:40.129 --> 00:14:03.639
+Zoe Hart: I've noticed it most with the ones that have a lot of text on the page.
+
+54
+00:14:03.759 --> 00:14:22.838
+Zoe Hart: The simpler layouts seem a bit better, but I haven't tested every single
+
+55
+00:14:22.958 --> 00:14:36.250
+Zoe Hart: one, so I don't want to claim too much.
+
+56
+00:14:36.935 --> 00:14:57.611
+Julia Weber: That's useful, and I'd rather have a careful answer than a confident wrong one.
+
+57
+00:14:58.061 --> 00:15:06.922
+Zoe Hart: Yeah, I try not to guess.
+
+58
+00:15:07.778 --> 00:15:20.950
+Julia Weber: And have you tried anything to work around it?
+
+59
+00:15:21.070 --> 00:15:32.884
+Julia Weber: Even a clumsy workaround is worth knowing about.
+
+60
+00:15:33.485 --> 00:15:42.226
+Zoe Hart: I've tried a couple of things.
+
+61
+00:15:42.346 --> 00:15:59.949
+Zoe Hart: Mostly I just re-check every export by hand and fix what I
+
+62
+00:16:00.069 --> 00:16:07.333
+Zoe Hart: can, which takes extra time.
+
+63
+00:16:07.453 --> 00:16:25.175
+Zoe Hart: It's not a disaster, but it adds up across a whole project.
+
+64
+00:16:26.331 --> 00:16:44.053
+Julia Weber: Right, so it's a cost in time as well as in quality.
+
+65
+00:16:44.804 --> 00:16:47.758
+Zoe Hart: Exactly that.
+
+66
+00:16:48.577 --> 00:16:57.318
+Julia Weber: Okay, here's what I can do.
+
+67
+00:16:57.438 --> 00:17:13.563
+Julia Weber: I'll pass this to our development team as a clear report,
+
+68
+00:17:13.683 --> 00:17:34.240
+Julia Weber: with your description of what you see and the point about the text-heavy layouts.
+
+69
+00:17:34.360 --> 00:17:47.531
+Julia Weber: I can't tell you when it will be fixed,
+
+70
+00:17:47.651 --> 00:18:05.254
+Julia Weber: because that's their decision, but I'll make sure it lands with the
+
+71
+00:18:05.374 --> 00:18:17.189
+Julia Weber: right people and isn't lost in a pile.
+
+72
+00:18:18.140 --> 00:18:31.431
+Zoe Hart: That's all I can ask for, really. Thank you.
+
+73
+00:18:32.802 --> 00:18:35.636
+Julia Weber: Of course.
+
+74
+00:18:35.756 --> 00:18:56.312
+Julia Weber: And I'll tell them straight that it's about the final deliverable your clients see,
+
+75
+00:18:56.432 --> 00:19:11.080
+Julia Weber: because I think that changes how seriously they treat it.
+
+76
+00:19:11.200 --> 00:19:24.372
+Julia Weber: A cosmetic bug in a menu is one thing,
+
+77
+00:19:24.492 --> 00:19:45.048
+Julia Weber: but something that alters a finished client document is a different level of problem
+
+78
+00:19:45.168 --> 00:19:51.076
+Julia Weber: for a design studio.
+
+79
+00:19:52.478 --> 00:20:07.247
+Zoe Hart: Thank you, that's exactly the right way to put it.
+
+80
+00:20:08.083 --> 00:20:22.732
+Julia Weber: Would it help if you could show me an example?
+
+81
+00:20:22.852 --> 00:20:50.912
+Julia Weber: It's much easier for me to explain a problem to developers if I've seen it with my own eyes.
+
+82
+00:20:52.380 --> 00:21:05.552
+Zoe Hart: Yes, absolutely. I actually have one open right now.
+
+83
+00:21:05.672 --> 00:21:17.487
+Zoe Hart: Give me a second, I'll share my screen.
+
+84
+00:21:18.631 --> 00:21:24.539
+Julia Weber: Perfect, take your time.
+
+85
+00:21:25.408 --> 00:21:32.673
+Zoe Hart: Okay, can you see it?
+
+86
+00:21:32.793 --> 00:21:50.515
+Zoe Hart: There's a window with the editor on the left, is that right?
+
+87
+00:21:51.100 --> 00:22:08.822
+Julia Weber: I can see it, yes. It's a little small, but it's readable.
+
+88
+00:22:09.824 --> 00:22:15.611
+Zoe Hart: Let me zoom in.
+
+89
+00:22:15.731 --> 00:22:28.903
+Zoe Hart: Okay, this is the layout as I designed it,
+
+90
+00:22:29.023 --> 00:22:43.672
+Zoe Hart: and this is the PDF that came out of it.
+
+91
+00:22:43.792 --> 00:22:58.560
+Zoe Hart: Look at the heading here, and then the paragraph underneath.
+
+92
+00:22:58.952 --> 00:23:09.170
+Julia Weber: Oh, yes. I can see it now.
+
+93
+00:23:09.290 --> 00:23:29.846
+Julia Weber: The heading has a different feel, and the paragraph looks like it's been replaced
+
+94
+00:23:29.966 --> 00:23:35.873
+Julia Weber: with something else entirely.
+
+95
+00:23:37.267 --> 00:24:02.373
+Zoe Hart: Right? That's what I mean. Nobody on our side changed anything, it just does that on export.
+
+96
+00:24:03.714 --> 00:24:08.025
+Julia Weber: That's very clear.
+
+97
+00:24:08.145 --> 00:24:21.317
+Julia Weber: Could you send me both files after the call,
+
+98
+00:24:21.437 --> 00:24:31.655
+Julia Weber: the original layout and the exported PDF?
+
+99
+00:24:31.775 --> 00:24:52.451
+Julia Weber: Then I can attach them to the report and the developers can compare directly.
+
+100
+00:24:53.161 --> 00:25:03.499
+Zoe Hart: Sure, I'll send them over this morning.
+
+101
+00:25:04.697 --> 00:25:06.054
+Julia Weber: Great.
+
+102
+00:25:06.174 --> 00:25:29.804
+Julia Weber: Is it okay if I also ask you one quick follow-up if the developers have questions?
+
+103
+00:25:31.252 --> 00:25:50.451
+Zoe Hart: Of course, just write to me. I'll answer as fast as I can.
+
+104
+00:25:51.931 --> 00:26:03.746
+Julia Weber: Wonderful, that will make my report much stronger.
+
+105
+00:26:05.114 --> 00:26:18.406
+Zoe Hart: Good. I hope it helps someone figure it out.
+
+106
+00:26:18.755 --> 00:26:24.542
+Julia Weber: I think it will.
+
+107
+00:26:24.662 --> 00:26:39.311
+Julia Weber: Is there anything else about the templates that's bothering you,
+
+108
+00:26:39.431 --> 00:26:55.676
+Julia Weber: apart from the export? Anything small, even if it seems unimportant?
+
+109
+00:26:56.988 --> 00:27:07.206
+Zoe Hart: Not really. Everything else has been smooth.
+
+110
+00:27:07.326 --> 00:27:30.836
+Zoe Hart: Maybe I'd say thank you for listening, because honestly I wasn't sure anyone read the feedback.
+
+111
+00:27:30.956 --> 00:27:51.512
+Zoe Hart: It's one of the few tools where I don't have to fight the layout,
+
+112
+00:27:51.632 --> 00:28:07.878
+Zoe Hart: so I'd hate for this one export problem to overshadow that.
+
+113
+00:28:08.493 --> 00:28:24.619
+Julia Weber: We do, and the fact that you took the time to
+
+114
+00:28:24.739 --> 00:28:33.480
+Julia Weber: show me is a big help.
+
+115
+00:28:33.600 --> 00:28:49.726
+Julia Weber: Let me also say that I'll let you know once I
+
+116
+00:28:49.846 --> 00:29:06.091
+Julia Weber: hear anything back from the developers, so you're not left wondering.
+
+117
+00:29:06.481 --> 00:29:12.388
+Zoe Hart: That would be great.
+
+118
+00:29:12.763 --> 00:29:31.843
+Julia Weber: Okay, I think I have what I need. Thank you very much, Zoe.
+
+119
+00:29:31.963 --> 00:29:42.301
+Julia Weber: It was really nice to finally talk.
+
+120
+00:29:43.095 --> 00:29:56.387
+Zoe Hart: Likewise, Julia. Have a good rest of your day.
+
+121
+00:29:57.476 --> 00:30:04.860
+Julia Weber: You too. Bye for now.
+
+122
+00:30:05.934 --> 00:30:07.411
+Zoe Hart: Bye.

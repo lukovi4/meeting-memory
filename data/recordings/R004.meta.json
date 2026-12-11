@@ -1,0 +1,36 @@
+{
+  "uuid": "Jd9BFmi0WS/RGOkn00SSQg==",
+  "id": 82901992804,
+  "host_email": "tim.fischer@lumen.example",
+  "topic": "Interview: Backend Engineer — Rahul Mehta",
+  "start_time": "2024-03-12T09:00:00Z",
+  "duration": 50,
+  "timezone": "Europe/Berlin",
+  "transcript_language": "English",
+  "participants": [
+    {
+      "Name (Original Name)": "Tim Fischer",
+      "User Email": "tim.fischer@lumen.example",
+      "Join Time": "03/12/2024 10:00:02 AM",
+      "Leave Time": "03/12/2024 10:50:09 AM",
+      "Duration (Minutes)": "51",
+      "Guest": "No"
+    },
+    {
+      "Name (Original Name)": "David Kim",
+      "User Email": "david.kim@lumen.example",
+      "Join Time": "03/12/2024 10:00:27 AM",
+      "Leave Time": "03/12/2024 10:50:00 AM",
+      "Duration (Minutes)": "50",
+      "Guest": "No"
+    },
+    {
+      "Name (Original Name)": "Rahul Mehta",
+      "User Email": "rahul.mehta@inbox.example",
+      "Join Time": "03/12/2024 10:00:18 AM",
+      "Leave Time": "03/12/2024 10:49:55 AM",
+      "Duration (Minutes)": "50",
+      "Guest": "Yes"
+    }
+  ]
+}

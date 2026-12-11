@@ -1,0 +1,31 @@
+{
+  "driveFileId": "1XfMWrUEtvivN6yZBbHLneZPkoJBeJNY4",
+  "documentTitle": "Coffee chat — Ethan Cole - 2026/08/12 12:30 CEST - Transcript",
+  "meetingCode": "cfh-qayi-ogl",
+  "organizer": {
+    "displayName": "David Kim",
+    "email": "david.kim@lumen.example"
+  },
+  "title": "Coffee chat — Ethan Cole",
+  "startTime": "2026-08-12T10:30:00Z",
+  "endTime": "2026-08-12T10:50:12Z",
+  "languageCode": "en-US",
+  "attendees": [
+    {
+      "First name": "David",
+      "Last name": "Kim",
+      "Email": "david.kim@lumen.example",
+      "Duration": "20 min",
+      "Time joined": "12:30 PM",
+      "Time exited": "12:50 PM"
+    },
+    {
+      "First name": "Ethan",
+      "Last name": "Cole",
+      "Email": "ethan.cole@mail.example",
+      "Duration": "20 min",
+      "Time joined": "12:30 PM",
+      "Time exited": "12:50 PM"
+    }
+  ]
+}

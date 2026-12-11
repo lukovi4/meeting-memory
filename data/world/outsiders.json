@@ -1,0 +1,89 @@
+[
+  {
+    "id": "O01",
+    "type": "person",
+    "full_name": "Mark Davis",
+    "email": "mark.davis@acme.example",
+    "organization": "Acme",
+    "role": "Integration Engineer",
+    "note": "С доски (№ 12). Человек клиента не из CRM: открывает домен почты, имя с «(Acme)» даёт вопрос."
+  },
+  {
+    "id": "O02",
+    "type": "person",
+    "full_name": "Greta Holm",
+    "email": "greta.holm@holm-design.example",
+    "organization": "Holm Design (подрядчик)",
+    "role": "UX Consultant",
+    "note": null
+  },
+  {
+    "id": "O03",
+    "type": "person",
+    "full_name": "Raj Patel",
+    "email": "raj.patel@fernlink.example",
+    "organization": "Fernlink Systems (партнёр по интеграциям)",
+    "role": "Partner Manager",
+    "note": null
+  },
+  {
+    "id": "O04",
+    "type": "person",
+    "full_name": "Sven Larsen",
+    "email": "sven.larsen@larsen-audit.example",
+    "organization": "Larsen Audit (аудитор)",
+    "role": "Audit Partner",
+    "note": null
+  },
+  {
+    "id": "O05",
+    "type": "person",
+    "full_name": "Ana Lima",
+    "email": "ana.lima@quillstone.example",
+    "organization": "Quillstone Search (кадровое агентство)",
+    "role": "Executive Search Consultant",
+    "note": "Неизвестный человек во встрече защищённого человека вдвоём."
+  },
+  {
+    "id": "O06",
+    "type": "person",
+    "full_name": "Nils Graf",
+    "email": "nils.graf@graf-it.example",
+    "organization": "Graf IT (подрядчик)",
+    "role": "Contract DevOps Engineer",
+    "note": null
+  },
+  {
+    "id": "O07",
+    "type": "person",
+    "full_name": "Zoe Hart",
+    "email": "zoe.hart@mail.example",
+    "organization": "Larkspur Studio",
+    "role": "Designer",
+    "note": "Человек клиента Larkspur, которого нет в CRM, почта на общем домене: доступ не открывает."
+  },
+  {
+    "id": "O08",
+    "type": "room",
+    "label": "Berlin-3",
+    "email": null,
+    "organization": "Lumen",
+    "note": "Переговорная в офисе Lumen. В записи показывается одной строкой вместо людей (№ 3)."
+  },
+  {
+    "id": "O09",
+    "type": "room",
+    "label": "Acme HQ - Room 4",
+    "email": null,
+    "organization": "Acme",
+    "note": "Переговорная клиента (№ 8)."
+  },
+  {
+    "id": "O10",
+    "type": "device",
+    "label": "Daniel's iPad",
+    "email": null,
+    "belongs_to": "A02",
+    "note": "Устройство вместо имени (№ 6)."
+  }
+]

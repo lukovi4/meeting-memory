@@ -1,0 +1,461 @@
+WEBVTT
+
+7ba43d83-4952-4039-b61b-f9920c696ef8/27-0
+00:00:19.000 --> 00:00:54.794
+<v Ben Carter>Hi Owen, good morning. Can you hear me okay? I'm in a small room today, so tell me if there's any echo.</v>
+
+f090268e-172b-4e58-a9b6-13375c73f8e8/30-0
+00:00:55.300 --> 00:01:16.451
+<v Owen Fletcher>Morning, Ben. I hear you fine, no echo. Is Ivan joining as well?</v>
+
+7ba43d83-4952-4039-b61b-f9920c696ef8/28-0
+00:01:17.682 --> 00:01:35.579
+<v Ben Carter>Yes, he should be here any second. Ivan, are you there?</v>
+
+632b26d0-0d09-4fa7-b428-00f1649eed98/17-0
+00:01:36.947 --> 00:02:06.232
+<v Ivan Sokolov>Sorry, sorry. I was fighting with my microphone settings. Hi Owen, hi Ben. Can you hear me now?</v>
+
+f090268e-172b-4e58-a9b6-13375c73f8e8/31-0
+00:02:06.696 --> 00:02:13.204
+<v Owen Fletcher>Yes, loud and clear.</v>
+
+632b26d0-0d09-4fa7-b428-00f1649eed98/18-0
+00:02:14.585 --> 00:02:42.244
+<v Ivan Sokolov>Good. Sorry again for the delay, it was my own settings, nothing to do with the connection.</v>
+
+7ba43d83-4952-4039-b61b-f9920c696ef8/29-0
+00:02:43.161 --> 00:02:49.669
+<v Ben Carter>No problem at all.</v>
+
+7ba43d83-4952-4039-b61b-f9920c696ef8/30-0
+00:02:50.810 --> 00:03:06.960
+<v Ben Carter>Great. Owen, thanks for making time for the technical session.</v>
+
+7ba43d83-4952-4039-b61b-f9920c696ef8/30-1
+00:03:07.080 --> 00:03:52.516
+<v Ben Carter>I know your team has a lot of questions, and I'd rather spend the time on those than on slides, so here's how I'd like to run it.</v>
+
+7ba43d83-4952-4039-b61b-f9920c696ef8/30-2
+00:03:52.636 --> 00:04:31.684
+<v Ben Carter>I'll give a short walkthrough of the architecture, then you ask whatever you want, especially about security, and Ivan will answer the deeper questions.</v>
+
+f090268e-172b-4e58-a9b6-13375c73f8e8/32-0
+00:04:32.330 --> 00:05:09.630
+<v Owen Fletcher>That works for me. I've shared the topics with my team, and the main ones are encryption, how data flows in and out,</v>
+
+f090268e-172b-4e58-a9b6-13375c73f8e8/32-1
+00:05:09.750 --> 00:05:24.393
+<v Owen Fletcher>and how we connect it to our own systems.</v>
+
+7ba43d83-4952-4039-b61b-f9920c696ef8/31-0
+00:05:25.272 --> 00:05:44.796
+<v Ben Carter>Perfect. Let me share my screen. Okay, can you see the diagram?</v>
+
+f090268e-172b-4e58-a9b6-13375c73f8e8/33-0
+00:05:45.170 --> 00:05:58.186
+<v Owen Fletcher>Yes, I see it. Maybe a bit small.</v>
+
+7ba43d83-4952-4039-b61b-f9920c696ef8/32-0
+00:05:59.521 --> 00:06:09.282
+<v Ben Carter>One second, I'll zoom in. Better?</v>
+
+f090268e-172b-4e58-a9b6-13375c73f8e8/34-0
+00:06:09.629 --> 00:06:12.883
+<v Owen Fletcher>Yes, much.</v>
+
+7ba43d83-4952-4039-b61b-f9920c696ef8/33-0
+00:06:13.237 --> 00:06:58.673
+<v Ben Carter>Good. So at the highest level, Lumen is a cloud platform. Users and administrators work in the web application, which talks to our services through a single interface.</v>
+
+7ba43d83-4952-4039-b61b-f9920c696ef8/33-1
+00:06:58.793 --> 00:07:37.720
+<v Ben Carter>Behind that, there's a layer that handles identity and permissions, a layer for the core data, and a separate part for reports and exports.</v>
+
+7ba43d83-4952-4039-b61b-f9920c696ef8/33-2
+00:07:37.840 --> 00:08:03.872
+<v Ben Carter>Everything is exposed to other systems through the API, and that's what your integration would use.</v>
+
+f090268e-172b-4e58-a9b6-13375c73f8e8/35-0
+00:08:04.463 --> 00:08:37.003
+<v Owen Fletcher>Understood. So the API sits in front of everything. There's no other way for data to get in or out?</v>
+
+7ba43d83-4952-4039-b61b-f9920c696ef8/34-0
+00:08:38.466 --> 00:09:14.260
+<v Ben Carter>Right. The user interface and any external system use the same API, so the rules about permissions are applied in one place.</v>
+
+f090268e-172b-4e58-a9b6-13375c73f8e8/36-0
+00:09:14.792 --> 00:09:29.435
+<v Owen Fletcher>That's good design. I like it when it's consistent.</v>
+
+f090268e-172b-4e58-a9b6-13375c73f8e8/37-0
+00:09:29.858 --> 00:10:00.771
+<v Owen Fletcher>It makes our own review easier too, because we only have to understand one entry point and not several.</v>
+
+7ba43d83-4952-4039-b61b-f9920c696ef8/35-0
+00:10:01.951 --> 00:10:14.847
+<v Ben Carter>Thanks. Let me show how a request moves.</v>
+
+7ba43d83-4952-4039-b61b-f9920c696ef8/35-1
+00:10:14.967 --> 00:11:00.403
+<v Ben Carter>A request arrives, it's checked for identity, then for permissions, then it goes to the service that owns the data, and the answer comes back the same way.</v>
+
+7ba43d83-4952-4039-b61b-f9920c696ef8/35-2
+00:11:00.523 --> 00:11:15.166
+<v Ben Carter>Everything in that chain is logged for the administrators.</v>
+
+f090268e-172b-4e58-a9b6-13375c73f8e8/38-0
+00:11:16.567 --> 00:11:27.956
+<v Owen Fletcher>And where does the data physically live?</v>
+
+7ba43d83-4952-4039-b61b-f9920c696ef8/36-0
+00:11:28.374 --> 00:12:07.421
+<v Ben Carter>In our cloud environment, separated by customer. I'd rather not go into infrastructure details here, but Ivan can say more if you need it.</v>
+
+f090268e-172b-4e58-a9b6-13375c73f8e8/39-0
+00:12:08.420 --> 00:12:42.587
+<v Owen Fletcher>Okay. That's fine for now. Let me ask the question my security people care about most. How is the data encrypted?</v>
+
+7ba43d83-4952-4039-b61b-f9920c696ef8/37-0
+00:12:42.964 --> 00:12:51.099
+<v Ben Carter>Ivan, this is your area.</v>
+
+632b26d0-0d09-4fa7-b428-00f1649eed98/19-0
+00:12:51.763 --> 00:12:53.390
+<v Ivan Sokolov>Sure.</v>
+
+632b26d0-0d09-4fa7-b428-00f1649eed98/20-0
+00:12:54.850 --> 00:13:41.913
+<v Ivan Sokolov>So there are two parts, data in transit and data at rest. In transit, all connections to the platform are encrypted, and we don't accept plain connections at all.</v>
+
+632b26d0-0d09-4fa7-b428-00f1649eed98/20-1
+00:13:42.033 --> 00:14:21.081
+<v Ivan Sokolov>At rest, the stored data is encrypted as well, so someone who gets hold of the raw storage can't read anything without the keys.</v>
+
+f090268e-172b-4e58-a9b6-13375c73f8e8/40-0
+00:14:22.493 --> 00:14:43.644
+<v Owen Fletcher>Okay, that's clear on the transit part. And the keys? Who holds them?</v>
+
+632b26d0-0d09-4fa7-b428-00f1649eed98/21-0
+00:14:44.755 --> 00:15:23.683
+<v Ivan Sokolov>The keys are managed by the platform, separately from the data they protect. Access to them is strictly limited, and every use is logged.</v>
+
+632b26d0-0d09-4fa7-b428-00f1649eed98/21-1
+00:15:23.803 --> 00:15:46.581
+<v Ivan Sokolov>They aren't kept next to the data, and they aren't in the application code.</v>
+
+f090268e-172b-4e58-a9b6-13375c73f8e8/41-0
+00:15:47.931 --> 00:16:07.455
+<v Owen Fletcher>Okay. What about key rotation? That's usually where the questions come from.</v>
+
+632b26d0-0d09-4fa7-b428-00f1649eed98/22-0
+00:16:08.115 --> 00:16:53.550
+<v Ivan Sokolov>Good question. The keys are rotated regularly, and also when there's a reason to do it, for example when someone with access leaves or when there's any suspicion.</v>
+
+632b26d0-0d09-4fa7-b428-00f1649eed98/22-1
+00:16:53.670 --> 00:17:29.464
+<v Ivan Sokolov>The rotation happens in the background. The data is re-protected step by step, so there's no downtime and users don't notice anything.</v>
+
+f090268e-172b-4e58-a9b6-13375c73f8e8/42-0
+00:17:30.527 --> 00:17:43.543
+<v Owen Fletcher>So old keys stop working after the rotation?</v>
+
+632b26d0-0d09-4fa7-b428-00f1649eed98/23-0
+00:17:44.331 --> 00:18:08.616
+<v Ivan Sokolov>Yes, once the data has moved to the new keys, the old ones are retired.</v>
+
+632b26d0-0d09-4fa7-b428-00f1649eed98/23-1
+00:18:08.736 --> 00:18:31.514
+<v Ivan Sokolov>During the transition both are valid, so nothing breaks while the process is running.</v>
+
+f090268e-172b-4e58-a9b6-13375c73f8e8/43-0
+00:18:32.341 --> 00:18:56.746
+<v Owen Fletcher>That's the answer I hoped for. Can we, as a customer, control any of it?</v>
+
+632b26d0-0d09-4fa7-b428-00f1649eed98/24-0
+00:18:57.438 --> 00:19:33.112
+<v Ivan Sokolov>To some extent. Administrators on your side decide who can access what, and everything they do is visible in the audit log.</v>
+
+632b26d0-0d09-4fa7-b428-00f1649eed98/24-1
+00:19:33.232 --> 00:19:57.637
+<v Ivan Sokolov>For the keys themselves, we manage them for you, which keeps it simple and safe.</v>
+
+f090268e-172b-4e58-a9b6-13375c73f8e8/44-0
+00:19:58.246 --> 00:20:03.127
+<v Owen Fletcher>Okay, that's clear.</v>
+
+632b26d0-0d09-4fa7-b428-00f1649eed98/25-0
+00:20:03.799 --> 00:20:11.934
+<v Ivan Sokolov>Good, I'm glad it helps.</v>
+
+f090268e-172b-4e58-a9b6-13375c73f8e8/45-0
+00:20:12.919 --> 00:20:25.815
+<v Owen Fletcher>I'll pass that on to my security team.</v>
+
+f090268e-172b-4e58-a9b6-13375c73f8e8/45-1
+00:20:25.935 --> 00:21:04.983
+<v Owen Fletcher>They may have follow-up questions, but this is a good base to start from, and it covers the points they asked me to bring.</v>
+
+7ba43d83-4952-4039-b61b-f9920c696ef8/38-0
+00:21:05.456 --> 00:21:28.234
+<v Ben Carter>Of course. We can set up a separate session with them if it helps.</v>
+
+632b26d0-0d09-4fa7-b428-00f1649eed98/26-0
+00:21:29.354 --> 00:22:11.655
+<v Ivan Sokolov>Happy to join that. Sometimes it's easier to answer security questions live, with the people who wrote them, than to go back and forth in writing.</v>
+
+f090268e-172b-4e58-a9b6-13375c73f8e8/46-0
+00:22:12.213 --> 00:22:44.632
+<v Owen Fletcher>Maybe later. Let me move to the thing that matters most for us. How do you handle updates to data?</v>
+
+f090268e-172b-4e58-a9b6-13375c73f8e8/46-1
+00:22:44.752 --> 00:23:17.292
+<v Owen Fletcher>Say something changes in Lumen, a user is added or a group is changed. How does my system find out?</v>
+
+7ba43d83-4952-4039-b61b-f9920c696ef8/39-0
+00:23:17.899 --> 00:24:00.200
+<v Ben Carter>Today there are two ways. Your system can call the API and ask for what's changed, or you can get a regular export of the data.</v>
+
+f090268e-172b-4e58-a9b6-13375c73f8e8/47-0
+00:24:01.280 --> 00:24:14.296
+<v Owen Fletcher>And the export, how often does it run?</v>
+
+632b26d0-0d09-4fa7-b428-00f1649eed98/27-0
+00:24:14.662 --> 00:24:34.066
+<v Ivan Sokolov>The export runs in the background as a batch, a scheduled job.</v>
+
+632b26d0-0d09-4fa7-b428-00f1649eed98/27-1
+00:24:34.186 --> 00:25:01.845
+<v Ivan Sokolov>It collects the changes and delivers them together, so your system receives a package, not individual events.</v>
+
+f090268e-172b-4e58-a9b6-13375c73f8e8/48-0
+00:25:02.827 --> 00:25:04.454
+<v Owen Fletcher>Right.</v>
+
+7ba43d83-4952-4039-b61b-f9920c696ef8/40-0
+00:25:04.829 --> 00:25:06.456
+<v Ben Carter>Mm-hm.</v>
+
+f090268e-172b-4e58-a9b6-13375c73f8e8/49-0
+00:25:07.432 --> 00:25:52.868
+<v Owen Fletcher>And that's the problem for us. We have tried to live with batch updates in other tools before and it never ends well. We can't work like this.</v>
+
+f090268e-172b-4e58-a9b6-13375c73f8e8/49-1
+00:25:52.988 --> 00:26:10.885
+<v Owen Fletcher>We need a webhook for every change, not a nightly batch.</v>
+
+7ba43d83-4952-4039-b61b-f9920c696ef8/41-0
+00:26:12.037 --> 00:26:42.950
+<v Ben Carter>Okay. Can you tell us a bit more about why? That helps us understand how to describe it properly.</v>
+
+f090268e-172b-4e58-a9b6-13375c73f8e8/50-0
+00:26:44.339 --> 00:27:06.997
+<v Owen Fletcher>Sure. Our internal systems depend on the state of users and groups being current.</v>
+
+f090268e-172b-4e58-a9b6-13375c73f8e8/50-1
+00:27:07.117 --> 00:27:42.791
+<v Owen Fletcher>If something changes and we only find out the next morning, then for several hours we have people with the wrong access,</v>
+
+f090268e-172b-4e58-a9b6-13375c73f8e8/50-2
+00:27:42.911 --> 00:28:08.822
+<v Owen Fletcher>or people who can't work. For us, that's a security problem as well as an inconvenience.</v>
+
+f090268e-172b-4e58-a9b6-13375c73f8e8/50-3
+00:28:08.942 --> 00:28:44.736
+<v Owen Fletcher>We want to react in real time, so that when someone is removed, the access is removed in our systems as well.</v>
+
+632b26d0-0d09-4fa7-b428-00f1649eed98/28-0
+00:28:45.487 --> 00:29:05.011
+<v Ivan Sokolov>That makes sense. So you'd want to be called, not to ask.</v>
+
+7ba43d83-4952-4039-b61b-f9920c696ef8/42-0
+00:29:05.643 --> 00:29:28.421
+<v Ben Carter>And you'd want it for every kind of change, not only some of them?</v>
+
+f090268e-172b-4e58-a9b6-13375c73f8e8/51-0
+00:29:29.208 --> 00:29:42.104
+<v Owen Fletcher>Every change. Users, groups, permissions, all of it.</v>
+
+f090268e-172b-4e58-a9b6-13375c73f8e8/51-1
+00:29:42.224 --> 00:30:24.406
+<v Owen Fletcher>If it's partial, we'll end up with the same gap in a different place, and then we'd need a second mechanism just for the missing pieces,</v>
+
+f090268e-172b-4e58-a9b6-13375c73f8e8/51-2
+00:30:24.526 --> 00:30:31.034
+<v Owen Fletcher>which defeats the purpose.</v>
+
+7ba43d83-4952-4039-b61b-f9920c696ef8/43-0
+00:30:31.611 --> 00:30:38.119
+<v Ben Carter>Understood. That's very clear.</v>
+
+f090268e-172b-4e58-a9b6-13375c73f8e8/52-0
+00:30:39.242 --> 00:31:18.290
+<v Owen Fletcher>Exactly. Polling would work in theory, but it's wasteful, and it still leaves a gap between the change and the moment we notice it.</v>
+
+632b26d0-0d09-4fa7-b428-00f1649eed98/29-0
+00:31:19.234 --> 00:31:58.282
+<v Ivan Sokolov>Yeah, I see the point. What would you want to receive in the event? Just a notice that something changed, or the full data?</v>
+
+f090268e-172b-4e58-a9b6-13375c73f8e8/53-0
+00:31:58.635 --> 00:32:32.682
+<v Owen Fletcher>Preferably a small notice with the type of change and the identifier, and then we fetch the details through the API.</v>
+
+f090268e-172b-4e58-a9b6-13375c73f8e8/53-1
+00:32:32.802 --> 00:32:50.699
+<v Owen Fletcher>That way we don't send sensitive data over the webhook itself.</v>
+
+632b26d0-0d09-4fa7-b428-00f1649eed98/30-0
+00:32:51.497 --> 00:33:15.901
+<v Ivan Sokolov>That's a clean approach. It also means the webhook doesn't need to carry anything secret.</v>
+
+f090268e-172b-4e58-a9b6-13375c73f8e8/54-0
+00:33:16.998 --> 00:33:47.910
+<v Owen Fletcher>That's what we thought. And we'd want to be able to verify that the call really comes from you.</v>
+
+632b26d0-0d09-4fa7-b428-00f1649eed98/31-0
+00:33:49.152 --> 00:33:50.779
+<v Ivan Sokolov>Yes.</v>
+
+f090268e-172b-4e58-a9b6-13375c73f8e8/55-0
+00:33:51.755 --> 00:33:53.382
+<v Owen Fletcher>Good.</v>
+
+632b26d0-0d09-4fa7-b428-00f1649eed98/32-0
+00:33:54.000 --> 00:34:37.929
+<v Ivan Sokolov>That's standard. A signature on each call, so you can check it. And if your endpoint is down for a moment, retries, so you don't lose events.</v>
+
+f090268e-172b-4e58-a9b6-13375c73f8e8/56-0
+00:34:38.689 --> 00:35:01.467
+<v Owen Fletcher>Good. That's what I was hoping to hear. Is it something you can do?</v>
+
+7ba43d83-4952-4039-b61b-f9920c696ef8/44-0
+00:35:02.327 --> 00:35:34.747
+<v Ben Carter>I don't want to promise anything about the product plans today, because I'd have to check with the team first.</v>
+
+7ba43d83-4952-4039-b61b-f9920c696ef8/44-1
+00:35:34.867 --> 00:36:09.034
+<v Ben Carter>What I can do is take it as a clear requirement from you and make sure it reaches the right people.</v>
+
+f090268e-172b-4e58-a9b6-13375c73f8e8/57-0
+00:36:09.911 --> 00:36:29.435
+<v Owen Fletcher>That's fair. I'd rather have an honest answer than a vague yes.</v>
+
+7ba43d83-4952-4039-b61b-f9920c696ef8/45-0
+00:36:30.276 --> 00:36:51.426
+<v Ben Carter>Of course. And Ivan, from a technical view, is it a big change?</v>
+
+632b26d0-0d09-4fa7-b428-00f1649eed98/33-0
+00:36:51.976 --> 00:37:40.666
+<v Ivan Sokolov>It's not trivial, but the pieces are there. We already have events inside the system when things change, so the question is how to expose them safely to the outside.</v>
+
+632b26d0-0d09-4fa7-b428-00f1649eed98/33-1
+00:37:40.786 --> 00:38:00.310
+<v Ivan Sokolov>I'd want to think about ordering and failures properly before saying more.</v>
+
+f090268e-172b-4e58-a9b6-13375c73f8e8/58-0
+00:38:01.221 --> 00:38:02.848
+<v Owen Fletcher>Understood.</v>
+
+632b26d0-0d09-4fa7-b428-00f1649eed98/34-0
+00:38:03.490 --> 00:38:09.998
+<v Ivan Sokolov>Thanks, I appreciate that.</v>
+
+f090268e-172b-4e58-a9b6-13375c73f8e8/59-0
+00:38:11.387 --> 00:38:43.927
+<v Owen Fletcher>Take the time you need. I just want you to know that it would be a deciding point for us.</v>
+
+7ba43d83-4952-4039-b61b-f9920c696ef8/46-0
+00:38:44.529 --> 00:39:00.799
+<v Ben Carter>We understand, Owen. Thank you for being direct about it.</v>
+
+f090268e-172b-4e58-a9b6-13375c73f8e8/60-0
+00:39:01.642 --> 00:39:30.808
+<v Owen Fletcher>Okay. Let me ask about one more thing. The documentation. My engineers will need something to work from.</v>
+
+f090268e-172b-4e58-a9b6-13375c73f8e8/60-1
+00:39:30.928 --> 00:39:50.452
+<v Owen Fletcher>Do you have a technical description of the API and the events?</v>
+
+7ba43d83-4952-4039-b61b-f9920c696ef8/47-0
+00:39:51.265 --> 00:39:57.653
+<v Ben Carter>The API is documented.</v>
+
+7ba43d83-4952-4039-b61b-f9920c696ef8/47-1
+00:39:57.773 --> 00:40:41.582
+<v Ben Carter>For the events and everything we just discussed, the encryption and the keys and how the data moves, I'll prepare a document and send it to you.</v>
+
+7ba43d83-4952-4039-b61b-f9920c696ef8/47-2
+00:40:41.702 --> 00:40:57.972
+<v Ben Carter>I'll make sure it covers what we talked about today.</v>
+
+f090268e-172b-4e58-a9b6-13375c73f8e8/61-0
+00:40:59.136 --> 00:41:17.033
+<v Owen Fletcher>That would be very useful. My team will read it carefully.</v>
+
+7ba43d83-4952-4039-b61b-f9920c696ef8/48-0
+00:41:18.356 --> 00:41:37.880
+<v Ben Carter>I'll write it so it's understandable for both developers and security people.</v>
+
+f090268e-172b-4e58-a9b6-13375c73f8e8/62-0
+00:41:38.790 --> 00:41:40.417
+<v Owen Fletcher>Good.</v>
+
+7ba43d83-4952-4039-b61b-f9920c696ef8/49-0
+00:41:40.830 --> 00:41:42.457
+<v Ben Carter>Great.</v>
+
+632b26d0-0d09-4fa7-b428-00f1649eed98/35-0
+00:41:42.853 --> 00:42:07.258
+<v Ivan Sokolov>If your engineers have questions while reading it, they can ask me directly, through Ben.</v>
+
+f090268e-172b-4e58-a9b6-13375c73f8e8/63-0
+00:42:08.546 --> 00:42:16.681
+<v Owen Fletcher>Thanks, Ivan. I appreciate that.</v>
+
+7ba43d83-4952-4039-b61b-f9920c696ef8/50-0
+00:42:17.728 --> 00:42:29.117
+<v Ben Carter>Anything else you wanted to cover today?</v>
+
+f090268e-172b-4e58-a9b6-13375c73f8e8/64-0
+00:42:30.603 --> 00:42:48.500
+<v Owen Fletcher>I think that's all for this session. It was very useful.</v>
+
+7ba43d83-4952-4039-b61b-f9920c696ef8/51-0
+00:42:49.472 --> 00:43:02.368
+<v Ben Carter>Okay. Let me quickly recap what I'll do.</v>
+
+7ba43d83-4952-4039-b61b-f9920c696ef8/51-1
+00:43:02.488 --> 00:43:44.790
+<v Ben Carter>I'll send the documentation, I'll take the webhook requirement to the team, and we'll set up another call when there's something to show. Is that right?</v>
+
+f090268e-172b-4e58-a9b6-13375c73f8e8/65-0
+00:43:45.131 --> 00:43:51.639
+<v Owen Fletcher>Yes, that's exactly right.</v>
+
+f090268e-172b-4e58-a9b6-13375c73f8e8/66-0
+00:43:52.846 --> 00:44:05.742
+<v Owen Fletcher>Thanks for the open discussion, both of you.</v>
+
+f090268e-172b-4e58-a9b6-13375c73f8e8/66-1
+00:44:05.862 --> 00:44:43.283
+<v Owen Fletcher>It's rare that a vendor lets the engineer answer the hard questions directly, and it really helps me judge how the thing works.</v>
+
+7ba43d83-4952-4039-b61b-f9920c696ef8/52-0
+00:44:43.884 --> 00:44:47.138
+<v Ben Carter>Our pleasure.</v>
+
+7ba43d83-4952-4039-b61b-f9920c696ef8/53-0
+00:44:47.669 --> 00:44:54.177
+<v Ben Carter>Thanks, Owen. Thanks, Ivan.</v>
+
+632b26d0-0d09-4fa7-b428-00f1649eed98/36-0
+00:44:55.313 --> 00:44:58.567
+<v Ivan Sokolov>Thanks. Bye.</v>
+
+f090268e-172b-4e58-a9b6-13375c73f8e8/67-0
+00:44:59.745 --> 00:45:02.999
+<v Owen Fletcher>Goodbye, both.</v>
+
+7ba43d83-4952-4039-b61b-f9920c696ef8/54-0
+00:45:04.188 --> 00:45:05.815
+<v Ben Carter>Bye.</v>

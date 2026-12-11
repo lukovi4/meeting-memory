@@ -1,0 +1,66 @@
+Catch-up - 2026/11/10 09:30 CET - Transcript
+Attendees
+Helen Ford, Olga Petrova
+Transcript
+This editable transcript was computer generated and might contain errors.
+Helen Ford: Morning, Olga. Can you hear me?
+Olga Petrova: Morning, Helen. Yes, I can. You're a bit dark, though.
+Helen Ford: Hang on, let me open the blinds. Is that better?
+Olga Petrova: Much better. Now I can actually see you.
+Helen Ford: Sorry. I've been in this room since early this morning and didn't even notice it was still gloomy in here.
+Olga Petrova: Coffee helps. I'm on my second already.
+Helen Ford: Only your second? I'm impressed.
+Olga Petrova: The day is young.
+Helen Ford: It is. Okay, before we get into anything, I need to ask you something. What I'm about to tell you needs to stay between the two of us for now. Not your team, not anyone else in engineering, nobody. I'll explain why in a minute, and I'll tell you when that changes, but for the moment it's just you and me. Is that okay with you?
+Olga Petrova: Of course, yes. That sounds serious, though. Is everything okay?
+Helen Ford: Everything's fine. Nothing bad, I promise. It's actually something I'm quite excited about, but it's sensitive, and the timing matters a lot.
+Olga Petrova: Okay. You've got my full attention.
+Helen Ford: In January we plan to reorganise engineering: the platform and integrations teams will merge into one group. One group, one set of priorities, instead of two teams that keep having to coordinate across a line that doesn't really need to be there anymore.
+Olga Petrova: Wow. Okay.
+Helen Ford: I know it's a lot to take in first thing in the morning. Take a moment, there's no rush.
+Olga Petrova: No, it's fine, I'm just processing. Honestly, it makes a kind of sense. The two teams already overlap in a lot of what they touch, and a fair amount of my week goes into making sure they're not pulling in different directions. So I can see the logic. I just didn't expect to hear it this morning, that's all.
+Helen Ford: That's more or less the thinking on my side too. Fewer handoffs, one plan instead of two, and fewer moments where something falls between the cracks because each team assumes the other one has it.
+Olga Petrova: Mm. And when in January?
+Helen Ford: January. I don't have anything more precise than that yet, and I'd rather not guess and then have to take it back.
+Olga Petrova: Fair enough. Can I ask the obvious question?
+Helen Ford: Go ahead.
+Olga Petrova: Who's going to lead it?
+Helen Ford: You.
+Olga Petrova: Me?
+Helen Ford: You. I want you to lead the merged group. I think you're the right person for it, and I wanted you to hear it from me first, before anything gets written down or announced. We're planning to announce the change in the middle of December. Until then, please don't say anything to the team. I know that's not a small thing to ask, especially when you see them every day.
+Olga Petrova: Okay. Wow. I genuinely didn't see that coming.
+Helen Ford: I hope that's a good wow.
+Olga Petrova: It's a good wow. It's also a slightly terrified wow, if I'm honest. Leading one team is one thing. Bringing two teams together, with their own habits and their own ways of doing things, is a very different job, and I want to do it properly rather than just draw a new box on a chart and call it done. But yes, thank you. I'm really glad you asked me.
+Helen Ford: That's exactly why I asked you.
+Olga Petrova: Middle of December, you said. And until then, nothing to anyone? Not even the leads?
+Helen Ford: Not even the leads. I know that's the hard part. If it gets out before we're ready, people hear it as a rumour, they fill in the gaps themselves, and we spend weeks undoing that. I'd much rather everyone hears it at the same time, properly, with the reasoning behind it.
+Olga Petrova: That makes sense. It'll be strange, though. They're both pretty good at reading me, and they'll notice if I'm being cagey about something.
+Helen Ford: I don't doubt it. If anyone asks you something directly, you don't need to lie, just don't get into it. Say there's nothing you can share right now and leave it there.
+Olga Petrova: Okay. I can do that. And who else knows, just so I don't accidentally mention it to the wrong person?
+Helen Ford: Hardly anyone, and I'd like to keep it that way. HR knows, because they have to. Beyond that, assume nobody does.
+Olga Petrova: Got it.
+Helen Ford: Sorry, Olga, you froze for a moment there. Are you still with me?
+Olga Petrova: I'm here. My connection's being a bit dramatic this morning. Did you catch what I said?
+Helen Ford: Just "got it". Which, to be fair, is all I needed to hear.
+Olga Petrova: Good. Can I ask what this means for me, practically? For my role, I mean. I'm not fishing, I promise. I just want to understand what changes on my side, so I'm not guessing about it for the next few weeks.
+Helen Ford: Of course, and it's a fair question. We're running a salary review for your role, and HR will send you the new terms before the announcement. I didn't want that to land in your inbox out of the blue, so I'm telling you now. When it comes, read it properly, take your time, and if anything in it is unclear, come straight to me.
+Olga Petrova: Okay. Thank you. I honestly wasn't going to bring that up, it didn't even cross my mind until you said it.
+Helen Ford: I know you weren't. That's partly why I did.
+Olga Petrova: That's... yeah. Thank you, Helen.
+Helen Ford: Of course.
+Olga Petrova: There's one more thing I'd like to talk about, and I don't think we have time to do it justice this morning. The two team leads. Whatever the structure ends up looking like, this changes things for both of them, and I want to think carefully about how we handle it. How they hear about it, what it means for them day to day, how we keep them with us through the change. I'd really rather not improvise that.
+Helen Ford: I agree, and I'm glad you brought it up. It deserves its own conversation, not the tail end of this one.
+Olga Petrova: Exactly.
+Helen Ford: Let's meet next week and go through it properly. Just the two of us again.
+Olga Petrova: Next week works for me. That gives me a few days to think it through first.
+Helen Ford: I'll put something in the calendar and make sure it isn't squeezed in between two other things.
+Olga Petrova: Great. Is there anything else you need from me before then?
+Helen Ford: Just keep this to yourself for now, and come to that conversation with whatever's on your mind about the two of them. Don't polish it, I'd rather hear your honest first thoughts than a finished plan.
+Olga Petrova: I can do that. Honest first thoughts are about all I'll have by then anyway.
+Helen Ford: Perfect, that's exactly what I want. And Olga, thank you. I know this is a lot to drop on you on a Tuesday morning.
+Olga Petrova: It's a good kind of a lot. I'll probably be thinking about it all day.
+Helen Ford: That's allowed. Just not out loud.
+Olga Petrova: Not out loud. Understood.
+Helen Ford: Talk next week, then. And go and get that third coffee.
+Olga Petrova: Talk next week. Bye, Helen.
+Meeting ended after 00:26:31

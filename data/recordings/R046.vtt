@@ -1,0 +1,373 @@
+WEBVTT
+
+c92b7fb5-444b-4589-85f4-f3592263475c/15-0
+00:00:18.000 --> 00:01:05.802
+<v Paul Meyer>Good morning, Felipe. Welcome. I've got Ben Carter with me from our side, he's our sales engineer, and you'll hear from him in a bit. Can you hear us both?</v>
+
+7336e44a-4538-44cc-9896-04960c6f3abb/9-0
+00:01:06.285 --> 00:01:50.901
+<v Felipe Ortega>Good morning, Paul, good morning, Ben. Yes, I hear you well. Give me a second, I'm moving to a quieter room, the connection in the hall is terrible.</v>
+
+c92b7fb5-444b-4589-85f4-f3592263475c/16-0
+00:01:51.779 --> 00:01:56.559
+<v Paul Meyer>Take your time.</v>
+
+7336e44a-4538-44cc-9896-04960c6f3abb/10-0
+00:01:57.664 --> 00:02:02.444
+<v Felipe Ortega>Thanks. One moment.</v>
+
+94c86127-b3a2-46fe-9ed3-a08d780dfa88/25-0
+00:02:02.768 --> 00:02:25.076
+<v Ben Carter>Hi Felipe. Nice to talk again. Good to have you back on the screen.</v>
+
+7336e44a-4538-44cc-9896-04960c6f3abb/11-0
+00:02:26.236 --> 00:02:56.510
+<v Felipe Ortega>Hi Ben. Okay, I'm in. Better now? Sorry about that, I should have chosen the room before the call.</v>
+
+c92b7fb5-444b-4589-85f4-f3592263475c/17-0
+00:02:57.409 --> 00:03:16.529
+<v Paul Meyer>Much better. Thanks. How was your week, by the way? Any travel?</v>
+
+7336e44a-4538-44cc-9896-04960c6f3abb/12-0
+00:03:17.931 --> 00:03:59.240
+<v Felipe Ortega>A lot of travel, actually. I was out at one of our sites for most of the week, so I'm only half back in the office.</v>
+
+7336e44a-4538-44cc-9896-04960c6f3abb/12-1
+00:03:59.360 --> 00:04:15.294
+<v Felipe Ortega>But I'm glad to focus on this for a while.</v>
+
+c92b7fb5-444b-4589-85f4-f3592263475c/18-0
+00:04:16.140 --> 00:04:28.767
+<v Paul Meyer>Understood. Then let me not waste your time.</v>
+
+c92b7fb5-444b-4589-85f4-f3592263475c/18-1
+00:04:28.887 --> 00:05:13.382
+<v Paul Meyer>The idea for today is to walk through the plan for bringing Lumen into Brightwave, step by step, and check whether it matches how you think about it.</v>
+
+c92b7fb5-444b-4589-85f4-f3592263475c/18-2
+00:05:13.502 --> 00:05:32.623
+<v Paul Meyer>Where it doesn't match, you tell us, and we adjust the plan.</v>
+
+7336e44a-4538-44cc-9896-04960c6f3abb/13-0
+00:05:33.400 --> 00:06:02.081
+<v Felipe Ortega>Sounds fair. I've read the short version you sent, but I'd like to hear it with your explanations.</v>
+
+c92b7fb5-444b-4589-85f4-f3592263475c/19-0
+00:06:03.059 --> 00:06:20.586
+<v Paul Meyer>Good. Let me share my screen. Can you see the plan?</v>
+
+7336e44a-4538-44cc-9896-04960c6f3abb/14-0
+00:06:21.023 --> 00:06:38.550
+<v Felipe Ortega>Yes, I see it. It looks like a table with phases.</v>
+
+c92b7fb5-444b-4589-85f4-f3592263475c/20-0
+00:06:39.111 --> 00:07:28.386
+<v Paul Meyer>Right. So the structure is simple. We start from what you already did in the pilot, because that's a good foundation, you know the product and your people have used it.</v>
+
+c92b7fb5-444b-4589-85f4-f3592263475c/20-1
+00:07:28.506 --> 00:07:54.001
+<v Paul Meyer>The plan is to move from the pilot group to the broader use, region by region.</v>
+
+7336e44a-4538-44cc-9896-04960c6f3abb/15-0
+00:07:54.670 --> 00:07:56.263
+<v Felipe Ortega>Okay.</v>
+
+c92b7fb5-444b-4589-85f4-f3592263475c/21-0
+00:07:56.939 --> 00:07:58.532
+<v Paul Meyer>Yes.</v>
+
+7336e44a-4538-44cc-9896-04960c6f3abb/16-0
+00:07:58.981 --> 00:08:10.134
+<v Felipe Ortega>And the first phase is what exactly?</v>
+
+c92b7fb5-444b-4589-85f4-f3592263475c/22-0
+00:08:10.911 --> 00:08:57.000
+<v Paul Meyer>The first phase is preparation. We make sure the settings, the groups, and the access rules are the way you want them, and we move the data you need.</v>
+
+c92b7fb5-444b-4589-85f4-f3592263475c/22-1
+00:08:57.120 --> 00:09:48.109
+<v Paul Meyer>Remember, until now your equipment records were kept in spreadsheets, so there's a step where we bring those records over in a clean way, so people don't have to enter everything twice.</v>
+
+7336e44a-4538-44cc-9896-04960c6f3abb/17-0
+00:09:48.986 --> 00:10:19.261
+<v Felipe Ortega>That part worries me a bit. Our spreadsheets are, let's say, not perfectly consistent. Every site did it differently.</v>
+
+c92b7fb5-444b-4589-85f4-f3592263475c/23-0
+00:10:20.598 --> 00:10:44.379
+<v Paul Meyer>I'm not surprised, and that's normal. Ben can say more about the technical side later.</v>
+
+c92b7fb5-444b-4589-85f4-f3592263475c/23-1
+00:10:44.499 --> 00:11:24.334
+<v Paul Meyer>For now I'd just say that we plan time for cleaning and checking, and we do it together with your people, so nothing is lost.</v>
+
+7336e44a-4538-44cc-9896-04960c6f3abb/18-0
+00:11:24.905 --> 00:11:37.652
+<v Felipe Ortega>Good. I appreciate that you say it openly.</v>
+
+c92b7fb5-444b-4589-85f4-f3592263475c/24-0
+00:11:37.993 --> 00:12:27.269
+<v Paul Meyer>Of course. The second phase is the real rollout. We switch on the groups of users for each region, we watch how it goes, and we have regular check-ins with you.</v>
+
+c92b7fb5-444b-4589-85f4-f3592263475c/24-1
+00:12:27.389 --> 00:12:59.257
+<v Paul Meyer>And then the third phase is the follow-up, where we look at how it's used and fix what doesn't work.</v>
+
+7336e44a-4538-44cc-9896-04960c6f3abb/19-0
+00:12:59.785 --> 00:13:14.125
+<v Felipe Ortega>And the check-ins, who would come from your side?</v>
+
+c92b7fb5-444b-4589-85f4-f3592263475c/25-0
+00:13:15.199 --> 00:13:56.628
+<v Paul Meyer>Me, and Ben when there's something technical. You tell us who you want from yours, and we keep the group small so the meetings stay useful.</v>
+
+7336e44a-4538-44cc-9896-04960c6f3abb/20-0
+00:13:57.642 --> 00:14:07.203
+<v Felipe Ortega>Good, I don't like crowded calls.</v>
+
+c92b7fb5-444b-4589-85f4-f3592263475c/26-0
+00:14:07.963 --> 00:14:12.743
+<v Paul Meyer>Neither do I.</v>
+
+7336e44a-4538-44cc-9896-04960c6f3abb/21-0
+00:14:13.151 --> 00:15:04.140
+<v Felipe Ortega>Okay. I understand the structure. Now I have to be honest about something, Paul, because I'd rather say it now than have you build the whole plan around something that isn't possible.</v>
+
+c92b7fb5-444b-4589-85f4-f3592263475c/27-0
+00:15:05.418 --> 00:15:16.572
+<v Paul Meyer>Please, that's exactly what this is for.</v>
+
+7336e44a-4538-44cc-9896-04960c6f3abb/22-0
+00:15:17.340 --> 00:15:30.088
+<v Felipe Ortega>The rollout budget covers two regions this year.</v>
+
+c92b7fb5-444b-4589-85f4-f3592263475c/28-0
+00:15:30.469 --> 00:15:47.996
+<v Paul Meyer>Okay. Two regions this year. Thank you for saying it clearly.</v>
+
+7336e44a-4538-44cc-9896-04960c6f3abb/23-0
+00:15:49.083 --> 00:16:01.830
+<v Felipe Ortega>Sorry to bring it up in the middle.</v>
+
+c92b7fb5-444b-4589-85f4-f3592263475c/29-0
+00:16:02.736 --> 00:16:13.890
+<v Paul Meyer>No, it's the right moment. Better now.</v>
+
+7336e44a-4538-44cc-9896-04960c6f3abb/24-0
+00:16:14.398 --> 00:17:03.794
+<v Felipe Ortega>Yes. I know your plan might assume a wider rollout, but the budget approval was only for part of the organization. The rest would have to wait for a later decision.</v>
+
+c92b7fb5-444b-4589-85f4-f3592263475c/30-0
+00:17:04.561 --> 00:17:44.276
+<v Paul Meyer>Mm-hm. Understood, and honestly that's a very common situation. Let me explain how I would handle it. We don't need to throw away the plan.</v>
+
+c92b7fb5-444b-4589-85f4-f3592263475c/30-1
+00:17:44.396 --> 00:18:08.177
+<v Paul Meyer>We keep the phases as they are, and we apply them to two regions first.</v>
+
+c92b7fb5-444b-4589-85f4-f3592263475c/30-2
+00:18:08.297 --> 00:18:49.726
+<v Paul Meyer>The remaining parts stay on the plan as a later step, so you can show your management that there's a path, without asking for more now.</v>
+
+7336e44a-4538-44cc-9896-04960c6f3abb/25-0
+00:18:50.257 --> 00:19:31.685
+<v Felipe Ortega>That's actually how I hoped you'd react. My management likes it when there's a clear next step and nobody is forced to decide everything at once.</v>
+
+c92b7fb5-444b-4589-85f4-f3592263475c/31-0
+00:19:32.227 --> 00:20:08.875
+<v Paul Meyer>Then it's settled for the plan. Ben, maybe it's a good moment to talk about the technical side, since Felipe mentioned the data.</v>
+
+94c86127-b3a2-46fe-9ed3-a08d780dfa88/26-0
+00:20:10.124 --> 00:20:48.365
+<v Ben Carter>Sure. Felipe, as I understand it, you have a system where your equipment and maintenance information lives today, besides the spreadsheets. Is that right?</v>
+
+7336e44a-4538-44cc-9896-04960c6f3abb/26-0
+00:20:49.387 --> 00:21:11.574
+<v Felipe Ortega>Yes, we have our own internal system, which is the main record for equipment.</v>
+
+7336e44a-4538-44cc-9896-04960c6f3abb/26-1
+00:21:11.694 --> 00:21:41.969
+<v Felipe Ortega>The spreadsheets were for the things that don't fit there, or for the sites that never connected to it.</v>
+
+94c86127-b3a2-46fe-9ed3-a08d780dfa88/27-0
+00:21:42.353 --> 00:22:09.441
+<v Ben Carter>Okay, that's helpful. So Lumen should talk to that system and not replace it, am I right?</v>
+
+7336e44a-4538-44cc-9896-04960c6f3abb/27-0
+00:22:10.031 --> 00:22:27.558
+<v Felipe Ortega>Right, exactly. Not replace. We don't want anybody to touch it.</v>
+
+94c86127-b3a2-46fe-9ed3-a08d780dfa88/28-0
+00:22:28.097 --> 00:23:12.592
+<v Ben Carter>Understood. Good. Then let me describe how the integration would work. Lumen has an API, and your system can send data to us and receive data from us.</v>
+
+94c86127-b3a2-46fe-9ed3-a08d780dfa88/28-1
+00:23:12.712 --> 00:23:46.054
+<v Ben Carter>The idea is that your equipment list is the source, and Lumen reads it regularly, so users always see current information.</v>
+
+94c86127-b3a2-46fe-9ed3-a08d780dfa88/28-2
+00:23:46.174 --> 00:24:18.042
+<v Ben Carter>Anything people change in Lumen that matters for your system goes back through the same connection, in a controlled way.</v>
+
+7336e44a-4538-44cc-9896-04960c6f3abb/28-0
+00:24:19.321 --> 00:24:33.661
+<v Felipe Ortega>And who builds this connection? My team or yours?</v>
+
+94c86127-b3a2-46fe-9ed3-a08d780dfa88/29-0
+00:24:34.670 --> 00:25:14.385
+<v Ben Carter>We do most of it, and your team helps on your side, mainly to give us access and to explain how the data is structured.</v>
+
+94c86127-b3a2-46fe-9ed3-a08d780dfa88/29-1
+00:25:14.505 --> 00:26:02.308
+<v Ben Carter>I wouldn't give you an estimate right now, because I need to look at your system first. I'd like to have a short technical conversation with your people for that.</v>
+
+7336e44a-4538-44cc-9896-04960c6f3abb/29-0
+00:26:03.533 --> 00:26:29.028
+<v Felipe Ortega>That's fine. I can arrange it. Our admin for that system is a very patient person.</v>
+
+94c86127-b3a2-46fe-9ed3-a08d780dfa88/30-0
+00:26:29.401 --> 00:26:35.775
+<v Ben Carter>Good, I'll need that.</v>
+
+7336e44a-4538-44cc-9896-04960c6f3abb/30-0
+00:26:36.752 --> 00:26:46.312
+<v Felipe Ortega>I'll warn him that you'll write.</v>
+
+94c86127-b3a2-46fe-9ed3-a08d780dfa88/31-0
+00:26:47.619 --> 00:27:00.366
+<v Ben Carter>Perfect, that's the kind of person I like.</v>
+
+7336e44a-4538-44cc-9896-04960c6f3abb/31-0
+00:27:01.514 --> 00:27:30.196
+<v Felipe Ortega>Ha. Good. And what about security? Our system is not open to the internet, as you can imagine.</v>
+
+94c86127-b3a2-46fe-9ed3-a08d780dfa88/32-0
+00:27:31.412 --> 00:27:56.787
+<v Ben Carter>Understood. That's an important detail, and it's exactly what we would clarify in the technical conversation.</v>
+
+94c86127-b3a2-46fe-9ed3-a08d780dfa88/32-1
+00:27:56.907 --> 00:28:49.489
+<v Ben Carter>There are usual ways to do this where your system stays closed, and the connection is opened only from the inside. But I'd want to see your setup before I say what fits.</v>
+
+7336e44a-4538-44cc-9896-04960c6f3abb/32-0
+00:28:49.867 --> 00:28:57.834
+<v Felipe Ortega>Okay. That's a reasonable answer.</v>
+
+94c86127-b3a2-46fe-9ed3-a08d780dfa88/33-0
+00:28:58.821 --> 00:29:08.382
+<v Ben Carter>I'll make a note of it.</v>
+
+c92b7fb5-444b-4589-85f4-f3592263475c/32-0
+00:29:09.340 --> 00:29:18.901
+<v Paul Meyer>Felipe, anything else on the integration?</v>
+
+7336e44a-4538-44cc-9896-04960c6f3abb/33-0
+00:29:20.165 --> 00:29:50.439
+<v Felipe Ortega>No, I think I understand the idea. Let me move to something else, which is important for us. Training.</v>
+
+c92b7fb5-444b-4589-85f4-f3592263475c/33-0
+00:29:51.789 --> 00:29:53.382
+<v Paul Meyer>Please.</v>
+
+7336e44a-4538-44cc-9896-04960c6f3abb/34-0
+00:29:54.492 --> 00:30:43.887
+<v Felipe Ortega>My people are not used to this kind of tool. Some of them are in remote places, and they don't like learning from videos or documents. I'd like training on site.</v>
+
+c92b7fb5-444b-4589-85f4-f3592263475c/34-0
+00:30:44.255 --> 00:31:01.782
+<v Paul Meyer>On site, so someone from us goes to the location. Understood.</v>
+
+7336e44a-4538-44cc-9896-04960c6f3abb/35-0
+00:31:02.868 --> 00:31:49.077
+<v Felipe Ortega>Yes. At least for the first groups, so they see a person, they can ask questions, and they feel it's not just another system that is imposed on them.</v>
+
+c92b7fb5-444b-4589-85f4-f3592263475c/35-0
+00:31:49.467 --> 00:32:00.621
+<v Paul Meyer>That's a good way to put it.</v>
+
+94c86127-b3a2-46fe-9ed3-a08d780dfa88/34-0
+00:32:01.845 --> 00:32:27.340
+<v Ben Carter>That makes sense. People remember it better when they try it with someone next to them.</v>
+
+7336e44a-4538-44cc-9896-04960c6f3abb/36-0
+00:32:28.458 --> 00:32:30.051
+<v Felipe Ortega>Exactly.</v>
+
+c92b7fb5-444b-4589-85f4-f3592263475c/36-0
+00:32:30.592 --> 00:32:55.967
+<v Paul Meyer>I agree. And it's good for adoption too. Let me think about how to organize it.</v>
+
+c92b7fb5-444b-4589-85f4-f3592263475c/36-1
+00:32:56.087 --> 00:33:51.856
+<v Paul Meyer>Let's say we do the training for each region as part of the rollout, so it follows the same order as the plan. I need to check with our training colleagues how we staff it.</v>
+
+7336e44a-4538-44cc-9896-04960c6f3abb/37-0
+00:33:53.162 --> 00:34:37.778
+<v Felipe Ortega>Of course. I don't need an answer today, and I know these things depend on people's calendars. I only wanted to be clear that it's important for us.</v>
+
+c92b7fb5-444b-4589-85f4-f3592263475c/37-0
+00:34:38.764 --> 00:35:32.819
+<v Paul Meyer>Noted, and it's a fair request. So, what I will do is this. I'll put together the schedule with the phases for the two regions and the training, and I'll send it to you.</v>
+
+c92b7fb5-444b-4589-85f4-f3592263475c/37-1
+00:35:32.939 --> 00:36:06.401
+<v Paul Meyer>I won't write dates in it before I've talked to the training people, so you won't get something you can't trust.</v>
+
+7336e44a-4538-44cc-9896-04960c6f3abb/38-0
+00:36:07.407 --> 00:36:15.374
+<v Felipe Ortega>That's very reasonable. Thank you.</v>
+
+c92b7fb5-444b-4589-85f4-f3592263475c/38-0
+00:36:15.787 --> 00:36:33.314
+<v Paul Meyer>And Ben will set up the technical conversation with your admin.</v>
+
+94c86127-b3a2-46fe-9ed3-a08d780dfa88/35-0
+00:36:34.583 --> 00:37:00.078
+<v Ben Carter>Yes. Felipe, I'll write to you today with a few suggestions, and you pick what works.</v>
+
+7336e44a-4538-44cc-9896-04960c6f3abb/39-0
+00:37:01.040 --> 00:37:02.633
+<v Felipe Ortega>Great.</v>
+
+c92b7fb5-444b-4589-85f4-f3592263475c/39-0
+00:37:03.722 --> 00:37:49.810
+<v Paul Meyer>Let me quickly summarize. We keep the plan as it is, and apply it to two regions first. Ben talks to your admin about the connection with your system.</v>
+
+c92b7fb5-444b-4589-85f4-f3592263475c/39-1
+00:37:49.930 --> 00:38:07.458
+<v Paul Meyer>You'd like training on site, and I'll send you the schedule.</v>
+
+7336e44a-4538-44cc-9896-04960c6f3abb/40-0
+00:38:08.872 --> 00:38:40.740
+<v Felipe Ortega>Yes. Yes, that's all correct. One small thing, the schedule please in a form I can forward to my manager.</v>
+
+c92b7fb5-444b-4589-85f4-f3592263475c/40-0
+00:38:41.134 --> 00:38:50.695
+<v Paul Meyer>Of course. Something simple, one page.</v>
+
+7336e44a-4538-44cc-9896-04960c6f3abb/41-0
+00:38:51.741 --> 00:38:53.335
+<v Felipe Ortega>Perfect.</v>
+
+c92b7fb5-444b-4589-85f4-f3592263475c/41-0
+00:38:54.747 --> 00:39:02.714
+<v Paul Meyer>Anything else from your side?</v>
+
+7336e44a-4538-44cc-9896-04960c6f3abb/42-0
+00:39:03.166 --> 00:39:33.441
+<v Felipe Ortega>No, I think we covered what I needed. Thanks, both of you. This was more productive than I feared.</v>
+
+c92b7fb5-444b-4589-85f4-f3592263475c/42-0
+00:39:34.344 --> 00:39:43.905
+<v Paul Meyer>Thank you, Felipe. We'll speak soon.</v>
+
+94c86127-b3a2-46fe-9ed3-a08d780dfa88/36-0
+00:39:44.815 --> 00:39:51.188
+<v Ben Carter>Thanks, Felipe. Talk soon.</v>
+
+7336e44a-4538-44cc-9896-04960c6f3abb/43-0
+00:39:52.436 --> 00:39:54.029
+<v Felipe Ortega>Goodbye.</v>
+
+c92b7fb5-444b-4589-85f4-f3592263475c/43-0
+00:39:54.458 --> 00:39:56.052
+<v Paul Meyer>Bye.</v>

@@ -1,0 +1,92 @@
+{
+  "id": "MSoOCB0M3k3NEijZn9LUxRRJSxtFQtiWFy6ehgviTjqx4x0WthZwSRCNBEbJEZi0d1TjEhxzG98LxWQ",
+  "subject": "Harbor sprint review",
+  "organizer": {
+    "upn": "hannah.klein@lumen.example",
+    "identity": {
+      "user": {
+        "displayName": "Hannah Klein"
+      }
+    }
+  },
+  "startDateTime": "2025-01-28T14:00:00Z",
+  "endDateTime": "2025-01-28T14:45:08Z",
+  "spokenLanguage": "en-US",
+  "attendanceRecords": [
+    {
+      "identity": {
+        "displayName": "Hannah Klein"
+      },
+      "emailAddress": "hannah.klein@lumen.example",
+      "role": "Organizer",
+      "totalAttendanceInSeconds": 2688,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2025-01-28T14:00:04Z",
+          "leaveDateTime": "2025-01-28T14:44:52Z",
+          "durationInSeconds": 2688
+        }
+      ]
+    },
+    {
+      "identity": {
+        "displayName": "Olga Petrova"
+      },
+      "emailAddress": "olga.petrova@lumen.example",
+      "role": "Presenter",
+      "totalAttendanceInSeconds": 2668,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2025-01-28T14:00:37Z",
+          "leaveDateTime": "2025-01-28T14:45:05Z",
+          "durationInSeconds": 2668
+        }
+      ]
+    },
+    {
+      "identity": {
+        "displayName": "Ivan Sokolov"
+      },
+      "emailAddress": "ivan.sokolov@lumen.example",
+      "role": "Presenter",
+      "totalAttendanceInSeconds": 2692,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2025-01-28T14:00:03Z",
+          "leaveDateTime": "2025-01-28T14:44:55Z",
+          "durationInSeconds": 2692
+        }
+      ]
+    },
+    {
+      "identity": {
+        "displayName": "Nora Schmidt"
+      },
+      "emailAddress": "nora.schmidt@lumen.example",
+      "role": "Presenter",
+      "totalAttendanceInSeconds": 2668,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2025-01-28T14:00:21Z",
+          "leaveDateTime": "2025-01-28T14:44:49Z",
+          "durationInSeconds": 2668
+        }
+      ]
+    },
+    {
+      "identity": {
+        "displayName": "Priya Raman"
+      },
+      "emailAddress": "priya.raman@lumen.example",
+      "role": "Presenter",
+      "totalAttendanceInSeconds": 2692,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2025-01-28T14:00:12Z",
+          "leaveDateTime": "2025-01-28T14:45:03Z",
+          "durationInSeconds": 2692
+        }
+      ]
+    }
+  ]
+}

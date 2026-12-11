@@ -1,0 +1,44 @@
+{
+  "uuid": "ow5zlwmBlgZBSMyNtmHJKQ==",
+  "id": 88743849660,
+  "host_email": "maria.lopez@lumen.example",
+  "topic": "Interview: Senior Backend Engineer — technical",
+  "start_time": "2026-07-08T12:00:08Z",
+  "duration": 60,
+  "timezone": "Europe/Berlin",
+  "transcript_language": "English",
+  "participants": [
+    {
+      "Name (Original Name)": "Maria Lopez",
+      "User Email": "maria.lopez@lumen.example",
+      "Join Time": "07/08/2026 02:00:09 PM",
+      "Leave Time": "07/08/2026 03:00:27 PM",
+      "Duration (Minutes)": "61",
+      "Guest": "No"
+    },
+    {
+      "Name (Original Name)": "David Kim",
+      "User Email": "david.kim@lumen.example",
+      "Join Time": "07/08/2026 02:00:25 PM",
+      "Leave Time": "07/08/2026 03:00:21 PM",
+      "Duration (Minutes)": "60",
+      "Guest": "No"
+    },
+    {
+      "Name (Original Name)": "Lukas Braun",
+      "User Email": "lukas.braun@lumen.example",
+      "Join Time": "07/08/2026 02:00:37 PM",
+      "Leave Time": "07/08/2026 03:00:28 PM",
+      "Duration (Minutes)": "60",
+      "Guest": "No"
+    },
+    {
+      "Name (Original Name)": "Marta Kowalski",
+      "User Email": "marta.kowalski@globex.example",
+      "Join Time": "07/08/2026 02:00:40 PM",
+      "Leave Time": "07/08/2026 03:00:27 PM",
+      "Duration (Minutes)": "60",
+      "Guest": "Yes"
+    }
+  ]
+}

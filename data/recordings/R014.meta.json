@@ -1,0 +1,71 @@
+{
+  "driveFileId": "1NCPWFLmdZA6BjguBZyElLJu3RECj27Ns",
+  "documentTitle": "Project Harbor kickoff - 2024/09/03 10:00 CEST - Transcript",
+  "meetingCode": "dyc-xvmi-bge",
+  "organizer": {
+    "displayName": "Olga Petrova",
+    "email": "olga.petrova@lumen.example"
+  },
+  "title": "Project Harbor kickoff",
+  "startTime": "2024-09-03T08:00:00Z",
+  "endTime": "2024-09-03T09:30:10Z",
+  "languageCode": "en-US",
+  "attendees": [
+    {
+      "First name": "Olga",
+      "Last name": "Petrova",
+      "Email": "olga.petrova@lumen.example",
+      "Duration": "90 min",
+      "Time joined": "10:00 AM",
+      "Time exited": "11:29 AM"
+    },
+    {
+      "First name": "Ivan",
+      "Last name": "Sokolov",
+      "Email": "ivan.sokolov@lumen.example",
+      "Duration": "89 min",
+      "Time joined": "10:01 AM",
+      "Time exited": "11:29 AM"
+    },
+    {
+      "First name": "Sergei",
+      "Last name": "Volkov",
+      "Email": "sergei.volkov@lumen.example",
+      "Duration": "89 min",
+      "Time joined": "10:00 AM",
+      "Time exited": "11:29 AM"
+    },
+    {
+      "First name": "Elena",
+      "Last name": "Popova",
+      "Email": "elena.popova@lumen.example",
+      "Duration": "90 min",
+      "Time joined": "10:00 AM",
+      "Time exited": "11:29 AM"
+    },
+    {
+      "First name": "Hannah",
+      "Last name": "Klein",
+      "Email": "hannah.klein@lumen.example",
+      "Duration": "89 min",
+      "Time joined": "10:00 AM",
+      "Time exited": "11:30 AM"
+    },
+    {
+      "First name": "Nora",
+      "Last name": "Schmidt",
+      "Email": "nora.schmidt@lumen.example",
+      "Duration": "90 min",
+      "Time joined": "10:00 AM",
+      "Time exited": "11:30 AM"
+    },
+    {
+      "First name": "Felix",
+      "Last name": "Wagner",
+      "Email": "felix.wagner@lumen.example",
+      "Duration": "90 min",
+      "Time joined": "10:00 AM",
+      "Time exited": "11:30 AM"
+    }
+  ]
+}

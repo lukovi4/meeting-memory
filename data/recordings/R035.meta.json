@@ -1,0 +1,92 @@
+{
+  "id": "MSoT4HO8ZREYdVdjZ45zvziA/mxa6QiGe3KO6tDl4ugFdmjicZ9rgiJgVPAD+jKBjchGhcPxhFQ2xWl",
+  "subject": "Harbor architecture review",
+  "organizer": {
+    "upn": "olga.petrova@lumen.example",
+    "identity": {
+      "user": {
+        "displayName": "Olga Petrova"
+      }
+    }
+  },
+  "startDateTime": "2025-02-19T13:00:04Z",
+  "endDateTime": "2025-02-19T14:00:03Z",
+  "spokenLanguage": "en-US",
+  "attendanceRecords": [
+    {
+      "identity": {
+        "displayName": "Olga Petrova"
+      },
+      "emailAddress": "olga.petrova@lumen.example",
+      "role": "Organizer",
+      "totalAttendanceInSeconds": 3577,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2025-02-19T13:00:06Z",
+          "leaveDateTime": "2025-02-19T13:59:43Z",
+          "durationInSeconds": 3577
+        }
+      ]
+    },
+    {
+      "identity": {
+        "displayName": "Ivan Sokolov"
+      },
+      "emailAddress": "ivan.sokolov@lumen.example",
+      "role": "Presenter",
+      "totalAttendanceInSeconds": 3554,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2025-02-19T13:00:29Z",
+          "leaveDateTime": "2025-02-19T13:59:44Z",
+          "durationInSeconds": 3554
+        }
+      ]
+    },
+    {
+      "identity": {
+        "displayName": "Lukas Braun"
+      },
+      "emailAddress": "lukas.braun@lumen.example",
+      "role": "Presenter",
+      "totalAttendanceInSeconds": 3573,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2025-02-19T13:00:19Z",
+          "leaveDateTime": "2025-02-19T13:59:52Z",
+          "durationInSeconds": 3573
+        }
+      ]
+    },
+    {
+      "identity": {
+        "displayName": "Sergei Volkov"
+      },
+      "emailAddress": "sergei.volkov@lumen.example",
+      "role": "Presenter",
+      "totalAttendanceInSeconds": 3536,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2025-02-19T13:00:49Z",
+          "leaveDateTime": "2025-02-19T13:59:45Z",
+          "durationInSeconds": 3536
+        }
+      ]
+    },
+    {
+      "identity": {
+        "displayName": "Hannah Klein"
+      },
+      "emailAddress": "hannah.klein@lumen.example",
+      "role": "Presenter",
+      "totalAttendanceInSeconds": 3561,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2025-02-19T13:00:30Z",
+          "leaveDateTime": "2025-02-19T13:59:51Z",
+          "durationInSeconds": 3561
+        }
+      ]
+    }
+  ]
+}

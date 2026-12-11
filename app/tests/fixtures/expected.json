@@ -1,0 +1,4718 @@
+[
+  {
+    "recording": "R001",
+    "meeting": "M001",
+    "rule_no": 3,
+    "base_audience": "participants",
+    "viewers_by_participation": [],
+    "left_employees_identified": [
+      "leo.brandt@lumen.example"
+    ],
+    "open_to": [
+      {
+        "group": "Sales"
+      }
+    ],
+    "companies": [
+      {
+        "company": "C03",
+        "matched_by": "contact_email"
+      }
+    ],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 3,
+      "open_to": [
+        {
+          "group": "Sales"
+        }
+      ],
+      "companies": [
+        {
+          "company": "C03",
+          "matched_by": "contact_email"
+        }
+      ]
+    },
+    "dedup": {
+      "pair_with": null,
+      "expected": null,
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "Initech contact email (the meeting predates the company leaving the CRM): rule 3, open to Sales, the link stays. Leo is identified by email but has left and is not in the system."
+  },
+  {
+    "recording": "R002",
+    "meeting": "M002",
+    "rule_no": 3,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "anna.smith@lumen.example"
+    ],
+    "left_employees_identified": [
+      "leo.brandt@lumen.example"
+    ],
+    "open_to": [
+      {
+        "group": "Sales"
+      }
+    ],
+    "companies": [
+      {
+        "company": "C01",
+        "matched_by": "contact_email"
+      }
+    ],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 3,
+      "open_to": [
+        {
+          "group": "Sales"
+        }
+      ],
+      "companies": [
+        {
+          "company": "C01",
+          "matched_by": "contact_email"
+        }
+      ]
+    },
+    "dedup": {
+      "pair_with": "R003",
+      "expected": "auto_merge",
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "Tom Reed's and Paula Ruiz's emails are Acme contacts and salespeople attend: rule 3, open to Sales. Leo Brandt is identified by email (the meeting predates his leaving) but, having left, is not in the system."
+  },
+  {
+    "recording": "R003",
+    "meeting": "M002",
+    "rule_no": 3,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "anna.smith@lumen.example"
+    ],
+    "left_employees_identified": [
+      "leo.brandt@lumen.example"
+    ],
+    "open_to": [
+      {
+        "group": "Sales"
+      }
+    ],
+    "companies": [
+      {
+        "company": "C01",
+        "matched_by": "contact_email"
+      }
+    ],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 3,
+      "open_to": [
+        {
+          "group": "Sales"
+        }
+      ],
+      "companies": [
+        {
+          "company": "C01",
+          "matched_by": "contact_email"
+        }
+      ]
+    },
+    "dedup": {
+      "pair_with": "R002",
+      "expected": "auto_merge",
+      "is_primary": false,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "The same meeting recorded in Meet, 12% of words differ. Access is computed separately and matches: rule 3, Sales, Acme."
+  },
+  {
+    "recording": "R004",
+    "meeting": "M003",
+    "rule_no": 2,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "david.kim@lumen.example",
+      "tim.fischer@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [
+      {
+        "vacancy": "V02"
+      }
+    ],
+    "companies": [],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 2,
+      "open_to": [
+        {
+          "vacancy": "V02"
+        }
+      ],
+      "companies": []
+    },
+    "dedup": {
+      "pair_with": null,
+      "expected": null,
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "The candidate's email is known. Rahul has two applications; on 12 March 2024 only the one for V02 was active: rule 2, visible to participants and the V02 hiring team."
+  },
+  {
+    "recording": "R005",
+    "meeting": "M004",
+    "rule_no": 3,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "julia.weber@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [
+      {
+        "group": "Sales"
+      }
+    ],
+    "companies": [
+      {
+        "company": "C02",
+        "matched_by": "contact_email"
+      }
+    ],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 3,
+      "open_to": [
+        {
+          "group": "Sales"
+        }
+      ],
+      "companies": [
+        {
+          "company": "C02",
+          "matched_by": "contact_email"
+        }
+      ]
+    },
+    "dedup": {
+      "pair_with": null,
+      "expected": null,
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "Globex contact email: rule 3, open to Sales, linked to Globex."
+  },
+  {
+    "recording": "R006",
+    "meeting": "M005",
+    "rule_no": 4,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "anna.smith@lumen.example",
+      "julia.weber@lumen.example",
+      "paul.meyer@lumen.example"
+    ],
+    "left_employees_identified": [
+      "leo.brandt@lumen.example"
+    ],
+    "open_to": [],
+    "companies": [],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 4,
+      "open_to": [],
+      "companies": []
+    },
+    "dedup": {
+      "pair_with": null,
+      "expected": null,
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "Employees only, no client in the title: rule 4, visible to participants. Leo is identified but left later and is not in the system."
+  },
+  {
+    "recording": "R007",
+    "meeting": "M006",
+    "rule_no": 3,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "julia.weber@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [
+      {
+        "group": "Sales"
+      }
+    ],
+    "companies": [
+      {
+        "company": "C06",
+        "matched_by": "contact_email"
+      }
+    ],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 3,
+      "open_to": [
+        {
+          "group": "Sales"
+        }
+      ],
+      "companies": [
+        {
+          "company": "C06",
+          "matched_by": "contact_email"
+        }
+      ]
+    },
+    "dedup": {
+      "pair_with": null,
+      "expected": null,
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "inbox.example is a shared domain and does not count as the client's domain, but Rita's exact email is a contact: rule 3, open to Sales."
+  },
+  {
+    "recording": "R008",
+    "meeting": "M007",
+    "rule_no": 2,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "ivan.sokolov@lumen.example",
+      "tim.fischer@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [
+      {
+        "vacancy": "V02"
+      }
+    ],
+    "companies": [],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 2,
+      "open_to": [
+        {
+          "vacancy": "V02"
+        }
+      ],
+      "companies": []
+    },
+    "dedup": {
+      "pair_with": null,
+      "expected": null,
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "Candidate email, one application for V02: rule 2, V02 hiring team."
+  },
+  {
+    "recording": "R009",
+    "meeting": "M008",
+    "rule_no": 3,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "anna.smith@lumen.example",
+      "ben.carter@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [
+      {
+        "group": "Sales"
+      }
+    ],
+    "companies": [
+      {
+        "company": "C01",
+        "matched_by": "contact_email"
+      }
+    ],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 3,
+      "open_to": [
+        {
+          "group": "Sales"
+        }
+      ],
+      "companies": [
+        {
+          "company": "C01",
+          "matched_by": "contact_email"
+        }
+      ]
+    },
+    "dedup": {
+      "pair_with": null,
+      "expected": null,
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "Acme contact emails and salespeople attend: rule 3, open to Sales, linked to Acme."
+  },
+  {
+    "recording": "R010",
+    "meeting": "M009",
+    "rule_no": 4,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "grace.liu@lumen.example",
+      "mia.hoffmann@lumen.example",
+      "victor.hale@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [],
+    "companies": [],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 4,
+      "open_to": [],
+      "companies": []
+    },
+    "dedup": {
+      "pair_with": null,
+      "expected": null,
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "Three employees; rule 1 needs exactly two: rule 4, visible to participants, including Victor."
+  },
+  {
+    "recording": "R011",
+    "meeting": "M010",
+    "rule_no": 3,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "paul.meyer@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [
+      {
+        "group": "Sales"
+      }
+    ],
+    "companies": [
+      {
+        "company": "C07",
+        "matched_by": "contact_email"
+      }
+    ],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 3,
+      "open_to": [
+        {
+          "group": "Sales"
+        }
+      ],
+      "companies": [
+        {
+          "company": "C07",
+          "matched_by": "contact_email"
+        }
+      ]
+    },
+    "dedup": {
+      "pair_with": null,
+      "expected": null,
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "Brightwave contact email: rule 3, open to Sales."
+  },
+  {
+    "recording": "R012",
+    "meeting": "M011",
+    "rule_no": 4,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "hannah.klein@lumen.example",
+      "omar.haddad@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [],
+    "companies": [],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 4,
+      "open_to": [],
+      "companies": []
+    },
+    "dedup": {
+      "pair_with": null,
+      "expected": null,
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "A contractor not in the lists: rule 4, visible to participants."
+  },
+  {
+    "recording": "R013",
+    "meeting": "M012",
+    "rule_no": 3,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "ben.carter@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [
+      {
+        "group": "Sales"
+      }
+    ],
+    "companies": [
+      {
+        "company": "C01",
+        "matched_by": "contact_email"
+      }
+    ],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 3,
+      "open_to": [
+        {
+          "group": "Sales"
+        }
+      ],
+      "companies": [
+        {
+          "company": "C01",
+          "matched_by": "contact_email"
+        }
+      ]
+    },
+    "dedup": {
+      "pair_with": null,
+      "expected": null,
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "Diana Frost's email is an Acme contact: rule 3, open to Sales. Hans without an email does not change the outcome."
+  },
+  {
+    "recording": "R014",
+    "meeting": "M013",
+    "rule_no": 4,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "elena.popova@lumen.example",
+      "felix.wagner@lumen.example",
+      "hannah.klein@lumen.example",
+      "ivan.sokolov@lumen.example",
+      "nora.schmidt@lumen.example",
+      "olga.petrova@lumen.example",
+      "sergei.volkov@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [],
+    "companies": [],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 4,
+      "open_to": [],
+      "companies": []
+    },
+    "dedup": {
+      "pair_with": "R015",
+      "expected": "auto_merge",
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "Employees without clients or candidates: rule 4, visible to participants."
+  },
+  {
+    "recording": "R015",
+    "meeting": "M013",
+    "rule_no": 4,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "elena.popova@lumen.example",
+      "felix.wagner@lumen.example",
+      "hannah.klein@lumen.example",
+      "ivan.sokolov@lumen.example",
+      "nora.schmidt@lumen.example",
+      "olga.petrova@lumen.example",
+      "sergei.volkov@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [],
+    "companies": [],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 4,
+      "open_to": [],
+      "companies": []
+    },
+    "dedup": {
+      "pair_with": "R014",
+      "expected": "auto_merge",
+      "is_primary": false,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "Second copy, rule 4, visible to participants."
+  },
+  {
+    "recording": "R016",
+    "meeting": "M014",
+    "rule_no": 3,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "sara.costa@lumen.example"
+    ],
+    "left_employees_identified": [
+      "leo.brandt@lumen.example"
+    ],
+    "open_to": [
+      {
+        "group": "Sales"
+      }
+    ],
+    "companies": [
+      {
+        "company": "C03",
+        "matched_by": "contact_email"
+      }
+    ],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 3,
+      "open_to": [
+        {
+          "group": "Sales"
+        }
+      ],
+      "companies": [
+        {
+          "company": "C03",
+          "matched_by": "contact_email"
+        }
+      ]
+    },
+    "dedup": {
+      "pair_with": "R017",
+      "expected": "auto_merge",
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "Initech contact email: rule 3, open to Sales. Leo has left; participant Sara can see it."
+  },
+  {
+    "recording": "R017",
+    "meeting": "M014",
+    "rule_no": 3,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "sara.costa@lumen.example"
+    ],
+    "left_employees_identified": [
+      "leo.brandt@lumen.example"
+    ],
+    "open_to": [
+      {
+        "group": "Sales"
+      }
+    ],
+    "companies": [
+      {
+        "company": "C03",
+        "matched_by": "contact_email"
+      }
+    ],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 3,
+      "open_to": [
+        {
+          "group": "Sales"
+        }
+      ],
+      "companies": [
+        {
+          "company": "C03",
+          "matched_by": "contact_email"
+        }
+      ]
+    },
+    "dedup": {
+      "pair_with": "R016",
+      "expected": "auto_merge",
+      "is_primary": false,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "Second copy, same access."
+  },
+  {
+    "recording": "R018",
+    "meeting": "M015",
+    "rule_no": 4,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "elena.popova@lumen.example",
+      "olga.petrova@lumen.example",
+      "sergei.volkov@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [],
+    "companies": [],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 4,
+      "open_to": [],
+      "companies": []
+    },
+    "dedup": {
+      "pair_with": null,
+      "expected": null,
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "Employees without clients or candidates: rule 4, visible to participants."
+  },
+  {
+    "recording": "R019",
+    "meeting": "M016",
+    "rule_no": 3,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "ben.carter@lumen.example",
+      "julia.weber@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [
+      {
+        "group": "Sales"
+      }
+    ],
+    "companies": [
+      {
+        "company": "C02",
+        "matched_by": "contact_email"
+      }
+    ],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 3,
+      "open_to": [
+        {
+          "group": "Sales"
+        }
+      ],
+      "companies": [
+        {
+          "company": "C02",
+          "matched_by": "contact_email"
+        }
+      ]
+    },
+    "dedup": {
+      "pair_with": null,
+      "expected": null,
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "Owen Fletcher's email (Globex's second domain) is a contact: rule 3, open to Sales, linked to Globex."
+  },
+  {
+    "recording": "R020",
+    "meeting": "M017",
+    "rule_no": 2,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "ivan.sokolov@lumen.example",
+      "sergei.volkov@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [
+      {
+        "vacancy": "V02"
+      }
+    ],
+    "companies": [],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 2,
+      "open_to": [
+        {
+          "vacancy": "V02"
+        }
+      ],
+      "companies": []
+    },
+    "dedup": {
+      "pair_with": null,
+      "expected": null,
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "Pavel Orlov's email is in the candidate list; the row was deleted in November 2025, but the meeting is earlier, so he is identified as before. One application for V02: rule 2, V02 hiring team (the vacancy is closed; its last team remains)."
+  },
+  {
+    "recording": "R021",
+    "meeting": "M018",
+    "rule_no": 4,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "chris.doyle@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [],
+    "companies": [],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 4,
+      "open_to": [],
+      "companies": []
+    },
+    "dedup": {
+      "pair_with": null,
+      "expected": "separate",
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": [
+        "R026",
+        "R055",
+        "R056"
+      ]
+    },
+    "why": "Two participants, no protected person, the partner is not in the lists: rule 4, visible to Chris. The glitched time coincides with three other recordings with different people: not merged."
+  },
+  {
+    "recording": "R022",
+    "meeting": "M019",
+    "rule_no": 3,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "paul.meyer@lumen.example",
+      "sara.costa@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [
+      {
+        "group": "Sales"
+      }
+    ],
+    "companies": [
+      {
+        "company": "C04",
+        "matched_by": "contact_email"
+      }
+    ],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 3,
+      "open_to": [
+        {
+          "group": "Sales"
+        }
+      ],
+      "companies": [
+        {
+          "company": "C04",
+          "matched_by": "contact_email"
+        }
+      ]
+    },
+    "dedup": {
+      "pair_with": null,
+      "expected": null,
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "Tidemark Freight contact email: rule 3, open to Sales."
+  },
+  {
+    "recording": "R023",
+    "meeting": "M020",
+    "rule_no": 4,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "grace.liu@lumen.example",
+      "maria.lopez@lumen.example",
+      "tim.fischer@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [],
+    "companies": [],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 4,
+      "open_to": [],
+      "companies": []
+    },
+    "dedup": {
+      "pair_with": null,
+      "expected": null,
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "Employees without clients or candidates: rule 4, visible to participants."
+  },
+  {
+    "recording": "R024",
+    "meeting": "M021",
+    "rule_no": 3,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "anna.smith@lumen.example",
+      "sara.costa@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [
+      {
+        "group": "Sales"
+      }
+    ],
+    "companies": [
+      {
+        "company": "C01",
+        "matched_by": "contact_email"
+      }
+    ],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 3,
+      "open_to": [
+        {
+          "group": "Sales"
+        }
+      ],
+      "companies": [
+        {
+          "company": "C01",
+          "matched_by": "contact_email"
+        }
+      ]
+    },
+    "dedup": {
+      "pair_with": "R025",
+      "expected": "auto_merge",
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "Acme contact emails, Anna from Sales attends: rule 3, open to Sales."
+  },
+  {
+    "recording": "R025",
+    "meeting": "M021",
+    "rule_no": 3,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "anna.smith@lumen.example",
+      "sara.costa@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [
+      {
+        "group": "Sales"
+      }
+    ],
+    "companies": [
+      {
+        "company": "C01",
+        "matched_by": "contact_email"
+      }
+    ],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 3,
+      "open_to": [
+        {
+          "group": "Sales"
+        }
+      ],
+      "companies": [
+        {
+          "company": "C01",
+          "matched_by": "contact_email"
+        }
+      ]
+    },
+    "dedup": {
+      "pair_with": "R024",
+      "expected": "auto_merge",
+      "is_primary": false,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "The copy started 12 minutes later. Same access: rule 3, Sales. Duplicate: the short copy lies entirely within the long one."
+  },
+  {
+    "recording": "R026",
+    "meeting": "M022",
+    "rule_no": 4,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "felix.wagner@lumen.example",
+      "nora.schmidt@lumen.example",
+      "priya.raman@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [],
+    "companies": [],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 4,
+      "open_to": [],
+      "companies": []
+    },
+    "dedup": {
+      "pair_with": null,
+      "expected": "separate",
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": [
+        "R021",
+        "R055",
+        "R056"
+      ]
+    },
+    "why": "Rule 4, visible to participants. The glitched time coincides with three other recordings, but the people differ: not merged."
+  },
+  {
+    "recording": "R027",
+    "meeting": "M023",
+    "rule_no": 2,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "tim.fischer@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [],
+    "companies": [],
+    "questions": [
+      {
+        "kind": "is_interview_for_vacancy",
+        "to": "tim.fischer@lumen.example",
+        "about": {
+          "candidate": "A03",
+          "vacancy": "V02"
+        },
+        "scripted_answer": "no"
+      },
+      {
+        "kind": "is_interview_for_vacancy",
+        "to": "tim.fischer@lumen.example",
+        "about": {
+          "candidate": "A03",
+          "vacancy": "V03"
+        },
+        "scripted_answer": "yes"
+      }
+    ],
+    "after_answers": {
+      "rule_no": 2,
+      "open_to": [
+        {
+          "vacancy": "V03"
+        }
+      ],
+      "companies": []
+    },
+    "dedup": {
+      "pair_with": null,
+      "expected": null,
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "The candidate's email is known and there are two applications, but none was active on 15 January 2025. Only participants can see the recording; Tim is asked about each of the candidate's vacancies. Answers: V02 no, V03 yes. After the answer it is open to the V03 hiring team."
+  },
+  {
+    "recording": "R028",
+    "meeting": "M024",
+    "rule_no": 3,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "anna.smith@lumen.example",
+      "sara.costa@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [
+      {
+        "group": "Sales"
+      }
+    ],
+    "companies": [
+      {
+        "company": "C01",
+        "matched_by": "contact_email"
+      }
+    ],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 3,
+      "open_to": [
+        {
+          "group": "Sales"
+        }
+      ],
+      "companies": [
+        {
+          "company": "C01",
+          "matched_by": "contact_email"
+        }
+      ]
+    },
+    "dedup": {
+      "pair_with": null,
+      "expected": null,
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "Acme contact emails (Paula left the CRM later; the meeting is earlier): rule 3, open to Sales."
+  },
+  {
+    "recording": "R029",
+    "meeting": "M025",
+    "rule_no": 4,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "hannah.klein@lumen.example",
+      "ivan.sokolov@lumen.example",
+      "nora.schmidt@lumen.example",
+      "olga.petrova@lumen.example",
+      "priya.raman@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [],
+    "companies": [],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 4,
+      "open_to": [],
+      "companies": []
+    },
+    "dedup": {
+      "pair_with": null,
+      "expected": null,
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "Employees without clients or candidates: rule 4, visible to participants."
+  },
+  {
+    "recording": "R030",
+    "meeting": "M026",
+    "rule_no": 4,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "mia.hoffmann@lumen.example",
+      "victor.hale@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [],
+    "companies": [],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 4,
+      "open_to": [],
+      "companies": []
+    },
+    "dedup": {
+      "pair_with": null,
+      "expected": null,
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "Three participants (the auditor is not in the lists); rule 1 needs exactly two: rule 4, visible to Victor and Mia."
+  },
+  {
+    "recording": "R031",
+    "meeting": "M027",
+    "rule_no": 3,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "felix.wagner@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [
+      {
+        "group": "Sales"
+      }
+    ],
+    "companies": [
+      {
+        "company": "C08",
+        "matched_by": "contact_email"
+      }
+    ],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 3,
+      "open_to": [
+        {
+          "group": "Sales"
+        }
+      ],
+      "companies": [
+        {
+          "company": "C08",
+          "matched_by": "contact_email"
+        }
+      ]
+    },
+    "dedup": {
+      "pair_with": null,
+      "expected": null,
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "Two participants, no protected person. Kestrel contact email: rule 3, a salesperson is not required, open to Sales."
+  },
+  {
+    "recording": "R032",
+    "meeting": "M028",
+    "rule_no": 4,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "david.kim@lumen.example",
+      "maria.lopez@lumen.example",
+      "olga.petrova@lumen.example",
+      "tim.fischer@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [],
+    "companies": [],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 4,
+      "open_to": [],
+      "companies": []
+    },
+    "dedup": {
+      "pair_with": null,
+      "expected": null,
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "No candidates in the participant list, names only in the text: rule 2 does not fire. Rule 4, visible to participants."
+  },
+  {
+    "recording": "R033",
+    "meeting": "M029",
+    "rule_no": 3,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "mia.hoffmann@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [],
+    "companies": [],
+    "questions": [
+      {
+        "kind": "is_client_meeting",
+        "to": "mia.hoffmann@lumen.example",
+        "about": {
+          "company": "C01"
+        },
+        "scripted_answer": "yes"
+      }
+    ],
+    "after_answers": {
+      "rule_no": 3,
+      "open_to": [
+        {
+          "group": "Sales"
+        }
+      ],
+      "companies": [
+        {
+          "company": "C01",
+          "matched_by": "answer"
+        }
+      ]
+    },
+    "dedup": {
+      "pair_with": null,
+      "expected": null,
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "No client email. The name Hans Becker matches an Acme contact without an email, and the title has \"ACME GmbH\", one of Acme's names: question \"Is this a client meeting?\". Anna, the account owner, is absent, so the organizer Mia is asked. Answer yes: open to Sales."
+  },
+  {
+    "recording": "R034",
+    "meeting": "M030",
+    "rule_no": 4,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "hannah.klein@lumen.example",
+      "ivan.sokolov@lumen.example",
+      "lukas.braun@lumen.example",
+      "olga.petrova@lumen.example",
+      "sergei.volkov@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [],
+    "companies": [],
+    "questions": [
+      {
+        "kind": "is_same_meeting",
+        "to": "olga.petrova@lumen.example",
+        "about": {
+          "other_recording": "R035"
+        },
+        "scripted_answer": "yes"
+      }
+    ],
+    "after_answers": {
+      "rule_no": 4,
+      "open_to": [],
+      "companies": []
+    },
+    "dedup": {
+      "pair_with": "R035",
+      "expected": "hint_to_human",
+      "is_primary": true,
+      "after_answer": "merged",
+      "separate_from": []
+    },
+    "why": "Five employees, no clients: rule 4, visible to participants."
+  },
+  {
+    "recording": "R035",
+    "meeting": "M030",
+    "rule_no": 4,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "hannah.klein@lumen.example",
+      "ivan.sokolov@lumen.example",
+      "lukas.braun@lumen.example",
+      "olga.petrova@lumen.example",
+      "sergei.volkov@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [],
+    "companies": [],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 4,
+      "open_to": [],
+      "companies": []
+    },
+    "dedup": {
+      "pair_with": "R034",
+      "expected": "hint_to_human",
+      "is_primary": false,
+      "after_answer": "merged",
+      "separate_from": []
+    },
+    "why": "The same meeting, poorly transcribed: 30% of words differ and about half of the word pairs match. Time and people match and the text half matches, so Olga gets a prompt and confirms it is the same meeting."
+  },
+  {
+    "recording": "R036",
+    "meeting": "M031",
+    "rule_no": 3,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "mia.hoffmann@lumen.example",
+      "victor.hale@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [],
+    "companies": [
+      {
+        "company": "C08",
+        "matched_by": "contact_email"
+      }
+    ],
+    "questions": [
+      {
+        "kind": "open_to_sales",
+        "to": "victor.hale@lumen.example",
+        "about": {
+          "company": "C08"
+        },
+        "scripted_answer": "no"
+      }
+    ],
+    "after_answers": {
+      "rule_no": 4,
+      "open_to": [],
+      "companies": [
+        {
+          "company": "C08",
+          "matched_by": "contact_email"
+        }
+      ]
+    },
+    "dedup": {
+      "pair_with": null,
+      "expected": null,
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "Kestrel contact email. Protected Victor attends and nobody from Sales: the recording does not open on its own; Victor is asked \"Open the recording to Sales?\". Answer no: rule 3 does not fire, rule 4, visible to participants. The Kestrel link by email remains."
+  },
+  {
+    "recording": "R037",
+    "meeting": "M032",
+    "rule_no": 3,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "ivan.sokolov@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [
+      {
+        "group": "Sales"
+      }
+    ],
+    "companies": [
+      {
+        "company": "C01",
+        "matched_by": "email_domain"
+      }
+    ],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 3,
+      "open_to": [
+        {
+          "group": "Sales"
+        }
+      ],
+      "companies": [
+        {
+          "company": "C01",
+          "matched_by": "email_domain"
+        }
+      ]
+    },
+    "dedup": {
+      "pair_with": null,
+      "expected": null,
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "Ivan is identified by his second email address. Mark Davis's email is on acme.example and he is not a contact: the domain opens it. No salesperson, but one is not required: rule 3, open to Sales."
+  },
+  {
+    "recording": "R038",
+    "meeting": "M033",
+    "rule_no": 4,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "anna.smith@lumen.example",
+      "ben.carter@lumen.example",
+      "julia.weber@lumen.example",
+      "paul.meyer@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [],
+    "companies": [],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 4,
+      "open_to": [],
+      "companies": []
+    },
+    "dedup": {
+      "pair_with": "R039",
+      "expected": "auto_merge",
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "Employees without clients or candidates: rule 4, visible to participants."
+  },
+  {
+    "recording": "R039",
+    "meeting": "M033",
+    "rule_no": 4,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "anna.smith@lumen.example",
+      "ben.carter@lumen.example",
+      "julia.weber@lumen.example",
+      "paul.meyer@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [],
+    "companies": [],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 4,
+      "open_to": [],
+      "companies": []
+    },
+    "dedup": {
+      "pair_with": "R038",
+      "expected": "auto_merge",
+      "is_primary": false,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "Second copy, rule 4."
+  },
+  {
+    "recording": "R040",
+    "meeting": "M034",
+    "rule_no": 3,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "julia.weber@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [
+      {
+        "group": "Sales"
+      }
+    ],
+    "companies": [
+      {
+        "company": "C05",
+        "matched_by": "contact_email"
+      }
+    ],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 3,
+      "open_to": [
+        {
+          "group": "Sales"
+        }
+      ],
+      "companies": [
+        {
+          "company": "C05",
+          "matched_by": "contact_email"
+        }
+      ]
+    },
+    "dedup": {
+      "pair_with": null,
+      "expected": null,
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "Tidemark Clinics contact email: rule 3, open to Sales."
+  },
+  {
+    "recording": "R041",
+    "meeting": "M035",
+    "rule_no": 4,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "ben.carter@lumen.example",
+      "ivan.sokolov@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [],
+    "companies": [],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 4,
+      "open_to": [],
+      "companies": []
+    },
+    "dedup": {
+      "pair_with": "R042",
+      "expected": "auto_merge",
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "A partner not in the lists, no clients: rule 4, visible to participants."
+  },
+  {
+    "recording": "R042",
+    "meeting": "M035",
+    "rule_no": 4,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "ben.carter@lumen.example",
+      "ivan.sokolov@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [],
+    "companies": [],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 4,
+      "open_to": [],
+      "companies": []
+    },
+    "dedup": {
+      "pair_with": "R041",
+      "expected": "auto_merge",
+      "is_primary": false,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "Second copy, rule 4."
+  },
+  {
+    "recording": "R043",
+    "meeting": "M036",
+    "rule_no": 4,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "ben.carter@lumen.example",
+      "ivan.sokolov@lumen.example",
+      "olga.petrova@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [],
+    "companies": [],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 4,
+      "open_to": [],
+      "companies": []
+    },
+    "dedup": {
+      "pair_with": null,
+      "expected": null,
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "No clients in the recording, no client name in the title or names (Acme only in the text). Rule 4, visible to participants."
+  },
+  {
+    "recording": "R044",
+    "meeting": "M037",
+    "rule_no": 2,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "maria.lopez@lumen.example",
+      "olga.petrova@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [
+      {
+        "vacancy": "V03"
+      }
+    ],
+    "companies": [],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 2,
+      "open_to": [
+        {
+          "vacancy": "V03"
+        }
+      ],
+      "companies": []
+    },
+    "dedup": {
+      "pair_with": "R045",
+      "expected": "auto_merge",
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "The candidate's email is known. On 9 April 2025 only the application for V03 was active: rule 2, V03 hiring team."
+  },
+  {
+    "recording": "R045",
+    "meeting": "M037",
+    "rule_no": 2,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "maria.lopez@lumen.example",
+      "olga.petrova@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [],
+    "companies": [],
+    "questions": [
+      {
+        "kind": "is_interview_for_vacancy",
+        "to": "maria.lopez@lumen.example",
+        "about": {
+          "candidate": "A03",
+          "vacancy": "V02"
+        },
+        "scripted_answer": "no"
+      },
+      {
+        "kind": "is_interview_for_vacancy",
+        "to": "maria.lopez@lumen.example",
+        "about": {
+          "candidate": "A03",
+          "vacancy": "V03"
+        },
+        "scripted_answer": "yes"
+      }
+    ],
+    "after_answers": {
+      "rule_no": 2,
+      "open_to": [
+        {
+          "vacancy": "V03"
+        }
+      ],
+      "companies": []
+    },
+    "dedup": {
+      "pair_with": "R044",
+      "expected": "auto_merge",
+      "is_primary": false,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "The copy has no date, so the vacancy cannot be chosen from the applications: only participants can see it; the organizer Maria is asked about each of the candidate's vacancies. V02 no, V03 yes: after the answer it is open to the V03 hiring team."
+  },
+  {
+    "recording": "R046",
+    "meeting": "M038",
+    "rule_no": 3,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "ben.carter@lumen.example",
+      "paul.meyer@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [
+      {
+        "group": "Sales"
+      }
+    ],
+    "companies": [
+      {
+        "company": "C07",
+        "matched_by": "contact_email"
+      }
+    ],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 3,
+      "open_to": [
+        {
+          "group": "Sales"
+        }
+      ],
+      "companies": [
+        {
+          "company": "C07",
+          "matched_by": "contact_email"
+        }
+      ]
+    },
+    "dedup": {
+      "pair_with": null,
+      "expected": null,
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "Brightwave contact email: rule 3, open to Sales."
+  },
+  {
+    "recording": "R047",
+    "meeting": "M039",
+    "rule_no": 3,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "elena.popova@lumen.example",
+      "hannah.klein@lumen.example",
+      "ivan.sokolov@lumen.example",
+      "olga.petrova@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [],
+    "companies": [],
+    "questions": [
+      {
+        "kind": "is_client_meeting",
+        "to": "hannah.klein@lumen.example",
+        "about": {
+          "company": "C01"
+        },
+        "scripted_answer": "no"
+      }
+    ],
+    "after_answers": {
+      "rule_no": 4,
+      "open_to": [],
+      "companies": []
+    },
+    "dedup": {
+      "pair_with": null,
+      "expected": null,
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "No client emails, \"Acme\" in the title: question \"Is this a client meeting?\". No protected person or Acme account owner attends, so the organizer Hannah is asked. She answers no: rule 4, visible to participants, not linked to Acme."
+  },
+  {
+    "recording": "R048",
+    "meeting": "M040",
+    "rule_no": 4,
+    "base_audience": "organizer",
+    "viewers_by_participation": [
+      "olga.petrova@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [],
+    "companies": [],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 4,
+      "open_to": [],
+      "companies": []
+    },
+    "dedup": {
+      "pair_with": null,
+      "expected": null,
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "No participant list, names in the text raise no questions, no client in the title: rule 4, visible only to the organizer Olga."
+  },
+  {
+    "recording": "R049",
+    "meeting": "M041",
+    "rule_no": 1,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "hannah.klein@lumen.example"
+    ],
+    "left_employees_identified": [
+      "richard.moss@lumen.example"
+    ],
+    "open_to": [],
+    "companies": [],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 1,
+      "open_to": [],
+      "companies": []
+    },
+    "dedup": {
+      "pair_with": null,
+      "expected": null,
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "Two participants; Richard Moss has an Executive employee email (groups are kept as of the day he left; the meeting predates that): rule 1, visible only to these two. Richard has left and is not in the system, so in practice only Hannah can see it. Nobody has an \"open\" button. Recomputation does not remove the protection."
+  },
+  {
+    "recording": "R050",
+    "meeting": "M042",
+    "rule_no": 3,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "julia.weber@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [
+      {
+        "group": "Sales"
+      }
+    ],
+    "companies": [
+      {
+        "company": "C06",
+        "matched_by": "contact_email"
+      }
+    ],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 3,
+      "open_to": [
+        {
+          "group": "Sales"
+        }
+      ],
+      "companies": [
+        {
+          "company": "C06",
+          "matched_by": "contact_email"
+        }
+      ]
+    },
+    "dedup": {
+      "pair_with": null,
+      "expected": null,
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "On the meeting day ali.kaya@mail.example was not in the CRM and the domain is shared: rule 4. The contact was added on 21 May 2025, and access was recomputed after the import: exact contact email, rule 3, open to Sales, linked to Larkspur Studio. The reference uses the lists as of 1 December 2026."
+  },
+  {
+    "recording": "R051",
+    "meeting": "M043",
+    "rule_no": 3,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "julia.weber@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [
+      {
+        "group": "Sales"
+      }
+    ],
+    "companies": [
+      {
+        "company": "C02",
+        "matched_by": "contact_email"
+      }
+    ],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 3,
+      "open_to": [
+        {
+          "group": "Sales"
+        }
+      ],
+      "companies": [
+        {
+          "company": "C02",
+          "matched_by": "contact_email"
+        }
+      ]
+    },
+    "dedup": {
+      "pair_with": null,
+      "expected": null,
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "Globex contact email: rule 3, open to Sales. Language: French."
+  },
+  {
+    "recording": "R052",
+    "meeting": "M044",
+    "rule_no": 3,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "jonas.berg@lumen.example",
+      "sara.costa@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [
+      {
+        "group": "Sales"
+      }
+    ],
+    "companies": [
+      {
+        "company": "C01",
+        "matched_by": "contact_email"
+      }
+    ],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 3,
+      "open_to": [
+        {
+          "group": "Sales"
+        }
+      ],
+      "companies": [
+        {
+          "company": "C01",
+          "matched_by": "contact_email"
+        }
+      ]
+    },
+    "dedup": {
+      "pair_with": "R053",
+      "expected": "auto_merge",
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "Acme contact email: rule 3, a salesperson is not required, open to Sales."
+  },
+  {
+    "recording": "R053",
+    "meeting": "M044",
+    "rule_no": 3,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "jonas.berg@lumen.example",
+      "sara.costa@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [
+      {
+        "group": "Sales"
+      }
+    ],
+    "companies": [
+      {
+        "company": "C01",
+        "matched_by": "contact_email"
+      }
+    ],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 3,
+      "open_to": [
+        {
+          "group": "Sales"
+        }
+      ],
+      "companies": [
+        {
+          "company": "C01",
+          "matched_by": "contact_email"
+        }
+      ]
+    },
+    "dedup": {
+      "pair_with": "R052",
+      "expected": "auto_merge",
+      "is_primary": false,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "Second copy, same access."
+  },
+  {
+    "recording": "R054",
+    "meeting": "M045",
+    "rule_no": 2,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "maria.lopez@lumen.example",
+      "olga.petrova@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [
+      {
+        "vacancy": "V03"
+      }
+    ],
+    "companies": [],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 2,
+      "open_to": [
+        {
+          "vacancy": "V03"
+        }
+      ],
+      "companies": []
+    },
+    "dedup": {
+      "pair_with": null,
+      "expected": null,
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "Candidate email, one application for V03: rule 2, V03 hiring team."
+  },
+  {
+    "recording": "R055",
+    "meeting": "M046",
+    "rule_no": 4,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "elena.popova@lumen.example",
+      "ivan.sokolov@lumen.example",
+      "olga.petrova@lumen.example",
+      "sergei.volkov@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [],
+    "companies": [],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 4,
+      "open_to": [],
+      "companies": []
+    },
+    "dedup": {
+      "pair_with": null,
+      "expected": "separate",
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": [
+        "R021",
+        "R026",
+        "R056"
+      ]
+    },
+    "why": "Four employees, no clients: rule 4. The recording time is glitched and coincides with three other recordings; the 17 June stand-up has the same people but different words (about 9% shared word pairs, as for any two different meetings): different meetings, no prompt."
+  },
+  {
+    "recording": "R056",
+    "meeting": "M047",
+    "rule_no": 4,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "elena.popova@lumen.example",
+      "ivan.sokolov@lumen.example",
+      "olga.petrova@lumen.example",
+      "sergei.volkov@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [],
+    "companies": [],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 4,
+      "open_to": [],
+      "companies": []
+    },
+    "dedup": {
+      "pair_with": null,
+      "expected": "separate",
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": [
+        "R021",
+        "R026",
+        "R055"
+      ]
+    },
+    "why": "Rule 4, visible to participants. The glitched time coincides with the 16 June stand-up with the same people but different words: different meetings, no prompt (see R055)."
+  },
+  {
+    "recording": "R057",
+    "meeting": "M048",
+    "rule_no": 3,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "hannah.klein@lumen.example",
+      "olga.petrova@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [
+      {
+        "group": "Sales"
+      }
+    ],
+    "companies": [
+      {
+        "company": "C01",
+        "matched_by": "contact_email"
+      }
+    ],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 3,
+      "open_to": [
+        {
+          "group": "Sales"
+        }
+      ],
+      "companies": [
+        {
+          "company": "C01",
+          "matched_by": "contact_email"
+        }
+      ]
+    },
+    "dedup": {
+      "pair_with": null,
+      "expected": null,
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "Tom Reed's contact email (and Mark Davis on the Acme domain): rule 3, a salesperson is not required, open to Sales. Linked by contact email."
+  },
+  {
+    "recording": "R058",
+    "meeting": "M049",
+    "rule_no": 4,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "anna.smith@lumen.example",
+      "paul.meyer@lumen.example"
+    ],
+    "left_employees_identified": [
+      "leo.brandt@lumen.example"
+    ],
+    "open_to": [],
+    "companies": [],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 4,
+      "open_to": [],
+      "companies": []
+    },
+    "dedup": {
+      "pair_with": null,
+      "expected": null,
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "Employees only: rule 4, visible to participants. Leo is identified (the meeting predates his leaving) but is not in the system."
+  },
+  {
+    "recording": "R059",
+    "meeting": "M050",
+    "rule_no": 4,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "grace.liu@lumen.example"
+    ],
+    "left_employees_identified": [
+      "leo.brandt@lumen.example"
+    ],
+    "open_to": [],
+    "companies": [],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 4,
+      "open_to": [],
+      "companies": []
+    },
+    "dedup": {
+      "pair_with": null,
+      "expected": null,
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "Two employees, no protected person: rule 4. Leo is identified (before leaving) but is not in the system."
+  },
+  {
+    "recording": "R060",
+    "meeting": "M051",
+    "rule_no": 4,
+    "base_audience": "organizer",
+    "viewers_by_participation": [
+      "olga.petrova@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [],
+    "companies": [],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 4,
+      "open_to": [],
+      "companies": []
+    },
+    "dedup": {
+      "pair_with": null,
+      "expected": null,
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "No participant list. Names in the text do not resemble contacts, candidates or protected people, and the title has no client. Rule 4 without a list: visible only to the organizer Olga."
+  },
+  {
+    "recording": "R061",
+    "meeting": "M052",
+    "rule_no": 4,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "chris.doyle@lumen.example",
+      "hannah.klein@lumen.example",
+      "olga.petrova@lumen.example",
+      "omar.haddad@lumen.example",
+      "paul.meyer@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [],
+    "companies": [],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 4,
+      "open_to": [],
+      "companies": []
+    },
+    "dedup": {
+      "pair_with": "R062",
+      "expected": "auto_merge",
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "Employees without clients or candidates: rule 4, visible to participants."
+  },
+  {
+    "recording": "R062",
+    "meeting": "M052",
+    "rule_no": 4,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "chris.doyle@lumen.example",
+      "hannah.klein@lumen.example",
+      "olga.petrova@lumen.example",
+      "omar.haddad@lumen.example",
+      "paul.meyer@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [],
+    "companies": [],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 4,
+      "open_to": [],
+      "companies": []
+    },
+    "dedup": {
+      "pair_with": "R061",
+      "expected": "auto_merge",
+      "is_primary": false,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "Second copy, rule 4."
+  },
+  {
+    "recording": "R063",
+    "meeting": "M053",
+    "rule_no": 3,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "julia.weber@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [],
+    "companies": [],
+    "questions": [
+      {
+        "kind": "is_client_meeting",
+        "to": "julia.weber@lumen.example",
+        "about": {
+          "company": "C06"
+        },
+        "scripted_answer": "yes"
+      }
+    ],
+    "after_answers": {
+      "rule_no": 3,
+      "open_to": [
+        {
+          "group": "Sales"
+        }
+      ],
+      "companies": [
+        {
+          "company": "C06",
+          "matched_by": "answer"
+        }
+      ]
+    },
+    "dedup": {
+      "pair_with": null,
+      "expected": null,
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "zoe.hart@mail.example is not a contact and the domain is shared, so it opens nothing. The title has \"Larkspur Studio\": question \"Is this a client meeting?\" to the account owner Julia, who attends. Answer yes: open to Sales."
+  },
+  {
+    "recording": "R064",
+    "meeting": "M054",
+    "rule_no": 4,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "elena.popova@lumen.example",
+      "ivan.sokolov@lumen.example",
+      "sergei.volkov@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [],
+    "companies": [],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 4,
+      "open_to": [],
+      "companies": []
+    },
+    "dedup": {
+      "pair_with": null,
+      "expected": null,
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "Employees without clients or candidates: rule 4, visible to participants."
+  },
+  {
+    "recording": "R065",
+    "meeting": "M055",
+    "rule_no": 1,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "helen.ford@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [],
+    "companies": [
+      {
+        "company": "C07",
+        "matched_by": "contact_email"
+      }
+    ],
+    "questions": [
+      {
+        "kind": "open_to_sales",
+        "to": "helen.ford@lumen.example",
+        "about": {
+          "company": "C07"
+        },
+        "scripted_answer": "yes"
+      }
+    ],
+    "after_answers": {
+      "rule_no": 1,
+      "open_to": [
+        {
+          "group": "Sales",
+          "via": "manual_grant"
+        }
+      ],
+      "companies": [
+        {
+          "company": "C07",
+          "matched_by": "contact_email"
+        }
+      ]
+    },
+    "dedup": {
+      "pair_with": null,
+      "expected": null,
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "Two participants: protected Helen and a Brightwave contact by email. Rule 1: closed; Helen is asked \"Open the recording to Sales?\" and answers yes. Open to Sales through a manual grant, linked to Brightwave."
+  },
+  {
+    "recording": "R066",
+    "meeting": "M056",
+    "rule_no": 4,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "chris.doyle@lumen.example",
+      "hannah.klein@lumen.example",
+      "paul.meyer@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [],
+    "companies": [],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 4,
+      "open_to": [],
+      "companies": []
+    },
+    "dedup": {
+      "pair_with": null,
+      "expected": null,
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "Employees without clients or candidates: rule 4, visible to participants."
+  },
+  {
+    "recording": "R067",
+    "meeting": "M057",
+    "rule_no": 3,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "ben.carter@lumen.example",
+      "ivan.sokolov@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [
+      {
+        "group": "Sales"
+      }
+    ],
+    "companies": [
+      {
+        "company": "C02",
+        "matched_by": "contact_email"
+      }
+    ],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 3,
+      "open_to": [
+        {
+          "group": "Sales"
+        }
+      ],
+      "companies": [
+        {
+          "company": "C02",
+          "matched_by": "contact_email"
+        }
+      ]
+    },
+    "dedup": {
+      "pair_with": "R068",
+      "expected": "auto_merge",
+      "is_primary": false,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "Globex contact email on the second domain: rule 3, open to Sales. The meeting's primary recording is the second copy: both are complete and it has one more word (transcription noise does not change completeness, and the program has no other signal)."
+  },
+  {
+    "recording": "R068",
+    "meeting": "M057",
+    "rule_no": 3,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "ben.carter@lumen.example",
+      "ivan.sokolov@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [
+      {
+        "group": "Sales"
+      }
+    ],
+    "companies": [
+      {
+        "company": "C02",
+        "matched_by": "contact_email"
+      }
+    ],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 3,
+      "open_to": [
+        {
+          "group": "Sales"
+        }
+      ],
+      "companies": [
+        {
+          "company": "C02",
+          "matched_by": "contact_email"
+        }
+      ]
+    },
+    "dedup": {
+      "pair_with": "R067",
+      "expected": "auto_merge",
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "Second copy, same access. It is the meeting's primary recording, see R067."
+  },
+  {
+    "recording": "R069",
+    "meeting": "M058",
+    "rule_no": 3,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "anna.smith@lumen.example",
+      "ben.carter@lumen.example",
+      "paul.meyer@lumen.example",
+      "victor.hale@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [],
+    "companies": [],
+    "questions": [
+      {
+        "kind": "is_client_meeting",
+        "to": "victor.hale@lumen.example",
+        "about": {
+          "company": "C01"
+        },
+        "scripted_answer": "no"
+      }
+    ],
+    "after_answers": {
+      "rule_no": 4,
+      "open_to": [],
+      "companies": []
+    },
+    "dedup": {
+      "pair_with": null,
+      "expected": null,
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "No client emails, but \"Acme\" in the title: question \"Is this a client meeting?\". Protected Victor Hale attends, so he is asked. He answers no: rule 3 does not fire, rule 4, visible only to participants."
+  },
+  {
+    "recording": "R070",
+    "meeting": "M059",
+    "rule_no": 2,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "nora.schmidt@lumen.example",
+      "omar.haddad@lumen.example",
+      "tim.fischer@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [
+      {
+        "vacancy": "V05"
+      }
+    ],
+    "companies": [],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 2,
+      "open_to": [
+        {
+          "vacancy": "V05"
+        }
+      ],
+      "companies": []
+    },
+    "dedup": {
+      "pair_with": null,
+      "expected": null,
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "Candidate email, one application for V05: rule 2, V05 hiring team."
+  },
+  {
+    "recording": "R071",
+    "meeting": "M060",
+    "rule_no": 1,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "victor.hale@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [],
+    "companies": [
+      {
+        "company": "C01",
+        "matched_by": "contact_email"
+      }
+    ],
+    "questions": [
+      {
+        "kind": "open_to_sales",
+        "to": "victor.hale@lumen.example",
+        "about": {
+          "company": "C01"
+        },
+        "scripted_answer": null
+      }
+    ],
+    "after_answers": {
+      "rule_no": 1,
+      "open_to": [],
+      "companies": [
+        {
+          "company": "C01",
+          "matched_by": "contact_email"
+        }
+      ]
+    },
+    "dedup": {
+      "pair_with": null,
+      "expected": null,
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "Two participants: protected Victor Hale and an Acme contact by email. Rule 1: the recording is closed; Victor is asked \"Open the recording to Sales?\". He did not answer, so the recording stays closed. The Acme link by contact email exists but grants no access."
+  },
+  {
+    "recording": "R072",
+    "meeting": "M061",
+    "rule_no": 2,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "anna.smith@lumen.example",
+      "maria.lopez@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [
+      {
+        "vacancy": "V04"
+      }
+    ],
+    "companies": [],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 2,
+      "open_to": [
+        {
+          "vacancy": "V04"
+        }
+      ],
+      "companies": []
+    },
+    "dedup": {
+      "pair_with": null,
+      "expected": null,
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "Candidate email, one application for V04: rule 2. Visible to participants (including Anna, who is not on the team) and the V04 hiring team, not to Sales."
+  },
+  {
+    "recording": "R073",
+    "meeting": "M062",
+    "rule_no": 1,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "helen.ford@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [],
+    "companies": [],
+    "questions": [
+      {
+        "kind": "open_to_hiring_team",
+        "to": "helen.ford@lumen.example",
+        "about": {
+          "candidate": "A08",
+          "vacancy": "V04"
+        },
+        "scripted_answer": "yes"
+      }
+    ],
+    "after_answers": {
+      "rule_no": 1,
+      "open_to": [
+        {
+          "vacancy": "V04",
+          "via": "manual_grant"
+        }
+      ],
+      "companies": []
+    },
+    "dedup": {
+      "pair_with": null,
+      "expected": null,
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "Two participants: protected Helen Ford and a candidate by email. Rule 1: the recording is closed; Helen is asked \"Open the recording to the hiring team?\" for vacancy V04. She answers yes: open to the V04 hiring team through a manual grant."
+  },
+  {
+    "recording": "R074",
+    "meeting": "M063",
+    "rule_no": 4,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "elena.popova@lumen.example",
+      "ivan.sokolov@lumen.example",
+      "olga.petrova@lumen.example",
+      "sergei.volkov@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [],
+    "companies": [],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 4,
+      "open_to": [],
+      "companies": []
+    },
+    "dedup": {
+      "pair_with": null,
+      "expected": null,
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "Employees without clients or candidates: rule 4, visible to participants."
+  },
+  {
+    "recording": "R075",
+    "meeting": "M064",
+    "rule_no": 3,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "ben.carter@lumen.example",
+      "paul.meyer@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [
+      {
+        "group": "Sales"
+      }
+    ],
+    "companies": [
+      {
+        "company": "C07",
+        "matched_by": "contact_email"
+      },
+      {
+        "company": "C08",
+        "matched_by": "contact_email"
+      }
+    ],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 3,
+      "open_to": [
+        {
+          "group": "Sales"
+        }
+      ],
+      "companies": [
+        {
+          "company": "C07",
+          "matched_by": "contact_email"
+        },
+        {
+          "company": "C08",
+          "matched_by": "contact_email"
+        }
+      ]
+    },
+    "dedup": {
+      "pair_with": "R076",
+      "expected": "auto_merge",
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "Contact emails of two clients: rule 3, open to Sales, the meeting is linked to Brightwave and Kestrel."
+  },
+  {
+    "recording": "R076",
+    "meeting": "M064",
+    "rule_no": 3,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "ben.carter@lumen.example",
+      "paul.meyer@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [
+      {
+        "group": "Sales"
+      }
+    ],
+    "companies": [
+      {
+        "company": "C07",
+        "matched_by": "contact_email"
+      },
+      {
+        "company": "C08",
+        "matched_by": "contact_email"
+      }
+    ],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 3,
+      "open_to": [
+        {
+          "group": "Sales"
+        }
+      ],
+      "companies": [
+        {
+          "company": "C07",
+          "matched_by": "contact_email"
+        },
+        {
+          "company": "C08",
+          "matched_by": "contact_email"
+        }
+      ]
+    },
+    "dedup": {
+      "pair_with": "R075",
+      "expected": "auto_merge",
+      "is_primary": false,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "Second copy, same access and links."
+  },
+  {
+    "recording": "R077",
+    "meeting": "M065",
+    "rule_no": 1,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "helen.ford@lumen.example",
+      "victor.hale@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [],
+    "companies": [],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 1,
+      "open_to": [],
+      "companies": []
+    },
+    "dedup": {
+      "pair_with": null,
+      "expected": null,
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "Two participants, both from Executive: rule 1, visible only to these two. Both have an \"open\" button."
+  },
+  {
+    "recording": "R078",
+    "meeting": "M066",
+    "rule_no": 3,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "paul.meyer@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [
+      {
+        "group": "Sales"
+      }
+    ],
+    "companies": [
+      {
+        "company": "C04",
+        "matched_by": "contact_email"
+      }
+    ],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 3,
+      "open_to": [
+        {
+          "group": "Sales"
+        }
+      ],
+      "companies": [
+        {
+          "company": "C04",
+          "matched_by": "contact_email"
+        }
+      ]
+    },
+    "dedup": {
+      "pair_with": "R079",
+      "expected": "auto_merge",
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "Tidemark Freight contact email: rule 3, open to Sales."
+  },
+  {
+    "recording": "R079",
+    "meeting": "M066",
+    "rule_no": 3,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "paul.meyer@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [
+      {
+        "group": "Sales"
+      }
+    ],
+    "companies": [
+      {
+        "company": "C04",
+        "matched_by": "contact_email"
+      }
+    ],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 3,
+      "open_to": [
+        {
+          "group": "Sales"
+        }
+      ],
+      "companies": [
+        {
+          "company": "C04",
+          "matched_by": "contact_email"
+        }
+      ]
+    },
+    "dedup": {
+      "pair_with": "R078",
+      "expected": "auto_merge",
+      "is_primary": false,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "Second copy, same access."
+  },
+  {
+    "recording": "R080",
+    "meeting": "M067",
+    "rule_no": 4,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "david.kim@lumen.example",
+      "elena.popova@lumen.example",
+      "felix.wagner@lumen.example",
+      "ivan.sokolov@lumen.example",
+      "lukas.braun@lumen.example",
+      "nora.schmidt@lumen.example",
+      "olga.petrova@lumen.example",
+      "priya.raman@lumen.example",
+      "sergei.volkov@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [],
+    "companies": [],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 4,
+      "open_to": [],
+      "companies": []
+    },
+    "dedup": {
+      "pair_with": "R081",
+      "expected": "auto_merge",
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "Employees without clients or candidates: rule 4, visible to participants."
+  },
+  {
+    "recording": "R081",
+    "meeting": "M067",
+    "rule_no": 4,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "david.kim@lumen.example",
+      "elena.popova@lumen.example",
+      "felix.wagner@lumen.example",
+      "ivan.sokolov@lumen.example",
+      "lukas.braun@lumen.example",
+      "nora.schmidt@lumen.example",
+      "olga.petrova@lumen.example",
+      "priya.raman@lumen.example",
+      "sergei.volkov@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [],
+    "companies": [],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 4,
+      "open_to": [],
+      "companies": []
+    },
+    "dedup": {
+      "pair_with": "R080",
+      "expected": "auto_merge",
+      "is_primary": false,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "Second copy, rule 4."
+  },
+  {
+    "recording": "R082",
+    "meeting": "M068",
+    "rule_no": 1,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "mia.hoffmann@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [],
+    "companies": [],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 1,
+      "open_to": [],
+      "companies": []
+    },
+    "dedup": {
+      "pair_with": null,
+      "expected": null,
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "Two participants. One has no email, and the name \"Victor H.\" resembles protected Victor Hale: the recording is closed at once, without a question. Visible to the other participant, Mia. Victor himself, identified only by name, gets no access."
+  },
+  {
+    "recording": "R083",
+    "meeting": "M069",
+    "rule_no": 3,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "anna.smith@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [
+      {
+        "group": "Sales"
+      }
+    ],
+    "companies": [
+      {
+        "company": "C01",
+        "matched_by": "contact_email"
+      }
+    ],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 3,
+      "open_to": [
+        {
+          "group": "Sales"
+        }
+      ],
+      "companies": [
+        {
+          "company": "C01",
+          "matched_by": "contact_email"
+        }
+      ]
+    },
+    "dedup": {
+      "pair_with": "R084",
+      "expected": "auto_merge",
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "Acme contact emails, Anna from Sales attends: rule 3, open to Sales."
+  },
+  {
+    "recording": "R084",
+    "meeting": "M069",
+    "rule_no": 3,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "anna.smith@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [
+      {
+        "group": "Sales"
+      }
+    ],
+    "companies": [
+      {
+        "company": "C01",
+        "matched_by": "contact_email"
+      }
+    ],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 3,
+      "open_to": [
+        {
+          "group": "Sales"
+        }
+      ],
+      "companies": [
+        {
+          "company": "C01",
+          "matched_by": "contact_email"
+        }
+      ]
+    },
+    "dedup": {
+      "pair_with": "R083",
+      "expected": "auto_merge",
+      "is_primary": false,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "Second copy with 10% noise, same access: rule 3, Sales."
+  },
+  {
+    "recording": "R085",
+    "meeting": "M070",
+    "rule_no": 4,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "anna.smith@lumen.example",
+      "hannah.klein@lumen.example",
+      "helen.ford@lumen.example",
+      "olga.petrova@lumen.example",
+      "paul.meyer@lumen.example",
+      "victor.hale@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [],
+    "companies": [],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 4,
+      "open_to": [],
+      "companies": []
+    },
+    "dedup": {
+      "pair_with": null,
+      "expected": null,
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "Many participants, no clients: rule 4. Visible to participants with an email; the four people in Berlin-3 are not identified and cannot see it."
+  },
+  {
+    "recording": "R086",
+    "meeting": "M071",
+    "rule_no": 2,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "david.kim@lumen.example",
+      "tim.fischer@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [],
+    "companies": [],
+    "questions": [
+      {
+        "kind": "is_interview_for_vacancy",
+        "to": "tim.fischer@lumen.example",
+        "about": {
+          "candidate": "A04",
+          "vacancy": "V05"
+        },
+        "scripted_answer": "yes"
+      },
+      {
+        "kind": "is_interview_for_vacancy",
+        "to": "tim.fischer@lumen.example",
+        "about": {
+          "candidate": "A04",
+          "vacancy": "V01"
+        },
+        "scripted_answer": "no"
+      }
+    ],
+    "after_answers": {
+      "rule_no": 2,
+      "open_to": [
+        {
+          "vacancy": "V05"
+        }
+      ],
+      "companies": []
+    },
+    "dedup": {
+      "pair_with": null,
+      "expected": null,
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "The candidate's email is known; two applications (V05 and V01) were active on the meeting day. Only participants can see it; the organizer Tim is asked about each vacancy: V05 yes, V01 no. After the answer it is open to the V05 hiring team."
+  },
+  {
+    "recording": "R087",
+    "meeting": "M072",
+    "rule_no": 4,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "elena.popova@lumen.example",
+      "sergei.volkov@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [],
+    "companies": [],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 4,
+      "open_to": [],
+      "companies": []
+    },
+    "dedup": {
+      "pair_with": "R088",
+      "expected": "auto_merge",
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "Two employees, no protected person: rule 4, visible to participants."
+  },
+  {
+    "recording": "R088",
+    "meeting": "M072",
+    "rule_no": 4,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "elena.popova@lumen.example",
+      "sergei.volkov@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [],
+    "companies": [],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 4,
+      "open_to": [],
+      "companies": []
+    },
+    "dedup": {
+      "pair_with": "R087",
+      "expected": "auto_merge",
+      "is_primary": false,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "Second copy, rule 4."
+  },
+  {
+    "recording": "R089",
+    "meeting": "M073",
+    "rule_no": 3,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "julia.weber@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [
+      {
+        "group": "Sales"
+      }
+    ],
+    "companies": [
+      {
+        "company": "C02",
+        "matched_by": "contact_email"
+      }
+    ],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 3,
+      "open_to": [
+        {
+          "group": "Sales"
+        }
+      ],
+      "companies": [
+        {
+          "company": "C02",
+          "matched_by": "contact_email"
+        }
+      ]
+    },
+    "dedup": {
+      "pair_with": null,
+      "expected": null,
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "Two participants, no protected person. Globex contact email: rule 3, open to Sales."
+  },
+  {
+    "recording": "R090",
+    "meeting": "M074",
+    "rule_no": 4,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "anna.smith@lumen.example",
+      "jonas.berg@lumen.example",
+      "sara.costa@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [],
+    "companies": [],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 4,
+      "open_to": [],
+      "companies": []
+    },
+    "dedup": {
+      "pair_with": null,
+      "expected": null,
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "Employees without clients or candidates: rule 4, visible to participants."
+  },
+  {
+    "recording": "R091",
+    "meeting": "M075",
+    "rule_no": 3,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "anna.smith@lumen.example",
+      "ben.carter@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [
+      {
+        "group": "Sales"
+      }
+    ],
+    "companies": [
+      {
+        "company": "C01",
+        "matched_by": "contact_email"
+      }
+    ],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 3,
+      "open_to": [
+        {
+          "group": "Sales"
+        }
+      ],
+      "companies": [
+        {
+          "company": "C01",
+          "matched_by": "contact_email"
+        }
+      ]
+    },
+    "dedup": {
+      "pair_with": "R092",
+      "expected": "auto_merge",
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": [
+        "R093"
+      ]
+    },
+    "why": "Tom Reed's and Laura Chen's emails are Acme contacts and salespeople attend: rule 3, open to Sales, linked to Acme."
+  },
+  {
+    "recording": "R092",
+    "meeting": "M075",
+    "rule_no": 3,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "anna.smith@lumen.example",
+      "ben.carter@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [],
+    "companies": [],
+    "questions": [
+      {
+        "kind": "is_client_meeting",
+        "to": "anna.smith@lumen.example",
+        "about": {
+          "company": "C01"
+        },
+        "scripted_answer": "yes"
+      }
+    ],
+    "after_answers": {
+      "rule_no": 3,
+      "open_to": [
+        {
+          "group": "Sales"
+        }
+      ],
+      "companies": [
+        {
+          "company": "C01",
+          "matched_by": "answer"
+        }
+      ]
+    },
+    "dedup": {
+      "pair_with": "R091",
+      "expected": "auto_merge",
+      "is_primary": false,
+      "after_answer": null,
+      "separate_from": [
+        "R093"
+      ]
+    },
+    "why": "No client emails. The name \"Tom Reed (Acme)\" resembles a contact and contains the client name: question \"Is this a client meeting?\" to the Acme account owner Anna, who attends. After yes it is open to Sales. \"Acne\" in the text does not affect the link."
+  },
+  {
+    "recording": "R093",
+    "meeting": "M076",
+    "rule_no": 3,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "ivan.sokolov@lumen.example",
+      "olga.petrova@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [],
+    "companies": [],
+    "questions": [
+      {
+        "kind": "is_client_meeting",
+        "to": "olga.petrova@lumen.example",
+        "about": {
+          "company": "C01"
+        },
+        "scripted_answer": "yes"
+      }
+    ],
+    "after_answers": {
+      "rule_no": 3,
+      "open_to": [
+        {
+          "group": "Sales"
+        }
+      ],
+      "companies": [
+        {
+          "company": "C01",
+          "matched_by": "answer"
+        }
+      ]
+    },
+    "dedup": {
+      "pair_with": null,
+      "expected": "separate",
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": [
+        "R091",
+        "R092"
+      ]
+    },
+    "why": "No email for the client's person and he is not in the CRM, but the name \"Mark Davis (Acme)\" contains the client name: question \"Is this a client meeting?\". No protected person or Acme account owner attends, so the organizer Olga is asked. After yes it is open to Sales."
+  },
+  {
+    "recording": "R094",
+    "meeting": "M077",
+    "rule_no": 2,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "nora.schmidt@lumen.example",
+      "tim.fischer@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [],
+    "companies": [],
+    "questions": [
+      {
+        "kind": "is_interview",
+        "to": "tim.fischer@lumen.example",
+        "about": {
+          "candidate": "A11",
+          "vacancy": "V05"
+        },
+        "scripted_answer": null
+      },
+      {
+        "kind": "is_interview",
+        "to": "nora.schmidt@lumen.example",
+        "about": {
+          "candidate": "A11",
+          "vacancy": "V05"
+        },
+        "scripted_answer": null
+      }
+    ],
+    "after_answers": {
+      "rule_no": 2,
+      "open_to": [],
+      "companies": []
+    },
+    "dedup": {
+      "pair_with": null,
+      "expected": null,
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "No candidate email. \"Kenji M.\" resembles candidate Kenji Mori; Tim and Nora from the V05 hiring team attend and are both asked \"Is this an interview with the candidate?\". Nobody answered: not open to the hiring team, visible only to participants."
+  },
+  {
+    "recording": "R095",
+    "meeting": "M078",
+    "rule_no": 3,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "ivan.sokolov@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [
+      {
+        "group": "Sales"
+      }
+    ],
+    "companies": [
+      {
+        "company": "C01",
+        "matched_by": "email_domain"
+      }
+    ],
+    "questions": [
+      {
+        "kind": "is_same_meeting",
+        "to": "ivan.sokolov@lumen.example",
+        "about": {
+          "other_recording": "R096"
+        },
+        "scripted_answer": "yes"
+      }
+    ],
+    "after_answers": {
+      "rule_no": 3,
+      "open_to": [
+        {
+          "group": "Sales"
+        }
+      ],
+      "companies": [
+        {
+          "company": "C01",
+          "matched_by": "email_domain"
+        }
+      ]
+    },
+    "dedup": {
+      "pair_with": "R096",
+      "expected": "hint_to_human",
+      "is_primary": true,
+      "after_answer": "merged",
+      "separate_from": []
+    },
+    "why": "Mark Davis's email is on acme.example and he is not a contact: the client domain opens it. No salespeople or protected people; a salesperson is not required: rule 3, open to Sales."
+  },
+  {
+    "recording": "R096",
+    "meeting": "M078",
+    "rule_no": 3,
+    "base_audience": "organizer",
+    "viewers_by_participation": [
+      "ivan.sokolov@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [],
+    "companies": [],
+    "questions": [
+      {
+        "kind": "is_client_meeting",
+        "to": "ivan.sokolov@lumen.example",
+        "about": {
+          "company": "C01"
+        },
+        "scripted_answer": "yes"
+      }
+    ],
+    "after_answers": {
+      "rule_no": 3,
+      "open_to": [
+        {
+          "group": "Sales"
+        }
+      ],
+      "companies": [
+        {
+          "company": "C01",
+          "matched_by": "answer"
+        }
+      ]
+    },
+    "dedup": {
+      "pair_with": "R095",
+      "expected": "hint_to_human",
+      "is_primary": false,
+      "after_answer": "merged",
+      "separate_from": []
+    },
+    "why": "No participant list, names or time. Visible to the organizer Ivan. \"Acme\" in the title: question \"Is this a client meeting?\" to the organizer; after yes it is open to Sales. Duplicates are found by rare phrases in the text."
+  },
+  {
+    "recording": "R097",
+    "meeting": "M079",
+    "rule_no": 3,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "helen.ford@lumen.example",
+      "olga.petrova@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [],
+    "companies": [
+      {
+        "company": "C08",
+        "matched_by": "contact_email"
+      }
+    ],
+    "questions": [
+      {
+        "kind": "open_to_sales",
+        "to": "helen.ford@lumen.example",
+        "about": {
+          "company": "C08"
+        },
+        "scripted_answer": "yes"
+      }
+    ],
+    "after_answers": {
+      "rule_no": 3,
+      "open_to": [
+        {
+          "group": "Sales",
+          "via": "manual_grant"
+        }
+      ],
+      "companies": [
+        {
+          "company": "C08",
+          "matched_by": "contact_email"
+        }
+      ]
+    },
+    "dedup": {
+      "pair_with": null,
+      "expected": null,
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "Kestrel contact email. Protected Helen attends, no salespeople: the recording does not open on its own; Helen is asked \"Open the recording to Sales?\". Answer yes: open to Sales through a manual grant."
+  },
+  {
+    "recording": "R098",
+    "meeting": "M080",
+    "rule_no": 4,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "hannah.klein@lumen.example",
+      "ivan.sokolov@lumen.example",
+      "olga.petrova@lumen.example",
+      "priya.raman@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [],
+    "companies": [],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 4,
+      "open_to": [],
+      "companies": []
+    },
+    "dedup": {
+      "pair_with": "R099",
+      "expected": "auto_merge",
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "Employees without clients or candidates: rule 4, visible to participants."
+  },
+  {
+    "recording": "R099",
+    "meeting": "M080",
+    "rule_no": 4,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "hannah.klein@lumen.example",
+      "ivan.sokolov@lumen.example",
+      "olga.petrova@lumen.example",
+      "priya.raman@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [],
+    "companies": [],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 4,
+      "open_to": [],
+      "companies": []
+    },
+    "dedup": {
+      "pair_with": "R098",
+      "expected": "auto_merge",
+      "is_primary": false,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "Second copy, rule 4."
+  },
+  {
+    "recording": "R100",
+    "meeting": "M081",
+    "rule_no": 1,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "helen.ford@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [],
+    "companies": [],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 1,
+      "open_to": [],
+      "companies": []
+    },
+    "dedup": {
+      "pair_with": null,
+      "expected": null,
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "Two participants: protected Helen and an unknown person (email not in the lists). Rule 1, visible only to these two; from our company that is only Helen."
+  },
+  {
+    "recording": "R101",
+    "meeting": "M082",
+    "rule_no": 3,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "julia.weber@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [
+      {
+        "group": "Sales"
+      }
+    ],
+    "companies": [
+      {
+        "company": "C05",
+        "matched_by": "contact_email"
+      }
+    ],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 3,
+      "open_to": [
+        {
+          "group": "Sales"
+        }
+      ],
+      "companies": [
+        {
+          "company": "C05",
+          "matched_by": "contact_email"
+        }
+      ]
+    },
+    "dedup": {
+      "pair_with": "R102",
+      "expected": "auto_merge",
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "Tidemark Clinics contact emails: rule 3, open to Sales."
+  },
+  {
+    "recording": "R102",
+    "meeting": "M082",
+    "rule_no": 3,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "julia.weber@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [
+      {
+        "group": "Sales"
+      }
+    ],
+    "companies": [
+      {
+        "company": "C05",
+        "matched_by": "contact_email"
+      }
+    ],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 3,
+      "open_to": [
+        {
+          "group": "Sales"
+        }
+      ],
+      "companies": [
+        {
+          "company": "C05",
+          "matched_by": "contact_email"
+        }
+      ]
+    },
+    "dedup": {
+      "pair_with": "R101",
+      "expected": "auto_merge",
+      "is_primary": false,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "Second copy, same access."
+  },
+  {
+    "recording": "R103",
+    "meeting": "M083",
+    "rule_no": 4,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "ivan.sokolov@lumen.example",
+      "olga.petrova@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [],
+    "companies": [],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 4,
+      "open_to": [],
+      "companies": []
+    },
+    "dedup": {
+      "pair_with": null,
+      "expected": null,
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "Two employees, no protected people or clients: rule 4, visible to participants. The text is gibberish; the recording is stored but search on it is weak."
+  },
+  {
+    "recording": "R104",
+    "meeting": "M084",
+    "rule_no": 2,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "maria.lopez@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [
+      {
+        "vacancy": "V01"
+      }
+    ],
+    "companies": [
+      {
+        "company": "C02",
+        "matched_by": "contact_email"
+      }
+    ],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 2,
+      "open_to": [
+        {
+          "vacancy": "V01"
+        }
+      ],
+      "companies": [
+        {
+          "company": "C02",
+          "matched_by": "contact_email"
+        }
+      ]
+    },
+    "dedup": {
+      "pair_with": null,
+      "expected": null,
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "Marta's email is both a candidate and a Globex contact. Rule 2 is checked before rule 3: one application for V01, visible to Maria and the V01 hiring team, not to Sales. The Globex link by contact email grants no access."
+  },
+  {
+    "recording": "R105",
+    "meeting": "M085",
+    "rule_no": 4,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "ivan.sokolov@lumen.example",
+      "olga.petrova@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [],
+    "companies": [],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 4,
+      "open_to": [],
+      "companies": []
+    },
+    "dedup": {
+      "pair_with": null,
+      "expected": null,
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "Two employees, both identified by email; the label \"Ольга П.\" does not affect access. Rule 4, visible to participants."
+  },
+  {
+    "recording": "R106",
+    "meeting": "M086",
+    "rule_no": 3,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "anna.smith@lumen.example",
+      "helen.ford@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [
+      {
+        "group": "Sales"
+      }
+    ],
+    "companies": [
+      {
+        "company": "C01",
+        "matched_by": "contact_email"
+      }
+    ],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 3,
+      "open_to": [
+        {
+          "group": "Sales"
+        }
+      ],
+      "companies": [
+        {
+          "company": "C01",
+          "matched_by": "contact_email"
+        }
+      ]
+    },
+    "dedup": {
+      "pair_with": null,
+      "expected": null,
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "Three participants, rule 1 does not apply. Acme contact email. Protected Helen attends, but so does Anna from Sales, so the rule 3 exception does not fire: open to Sales."
+  },
+  {
+    "recording": "R107",
+    "meeting": "M087",
+    "rule_no": 4,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "felix.wagner@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [],
+    "companies": [],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 4,
+      "open_to": [],
+      "companies": []
+    },
+    "dedup": {
+      "pair_with": "R108",
+      "expected": "auto_merge",
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "Two participants, the contractor is not in the lists: rule 4, visible to Felix."
+  },
+  {
+    "recording": "R108",
+    "meeting": "M087",
+    "rule_no": 4,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "felix.wagner@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [],
+    "companies": [],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 4,
+      "open_to": [],
+      "companies": []
+    },
+    "dedup": {
+      "pair_with": "R107",
+      "expected": "auto_merge",
+      "is_primary": false,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "Second copy, rule 4."
+  },
+  {
+    "recording": "R109",
+    "meeting": "M088",
+    "rule_no": 2,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "david.kim@lumen.example",
+      "lukas.braun@lumen.example",
+      "maria.lopez@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [
+      {
+        "vacancy": "V01"
+      }
+    ],
+    "companies": [
+      {
+        "company": "C02",
+        "matched_by": "contact_email"
+      }
+    ],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 2,
+      "open_to": [
+        {
+          "vacancy": "V01"
+        }
+      ],
+      "companies": [
+        {
+          "company": "C02",
+          "matched_by": "contact_email"
+        }
+      ]
+    },
+    "dedup": {
+      "pair_with": "R110",
+      "expected": "auto_merge",
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "Candidate email (also a Globex contact): rule 2 before rule 3. One application for V01: V01 hiring team."
+  },
+  {
+    "recording": "R110",
+    "meeting": "M088",
+    "rule_no": 2,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "david.kim@lumen.example",
+      "lukas.braun@lumen.example",
+      "maria.lopez@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [
+      {
+        "vacancy": "V01"
+      }
+    ],
+    "companies": [
+      {
+        "company": "C02",
+        "matched_by": "contact_email"
+      }
+    ],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 2,
+      "open_to": [
+        {
+          "vacancy": "V01"
+        }
+      ],
+      "companies": [
+        {
+          "company": "C02",
+          "matched_by": "contact_email"
+        }
+      ]
+    },
+    "dedup": {
+      "pair_with": "R109",
+      "expected": "auto_merge",
+      "is_primary": false,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "Second copy, same access."
+  },
+  {
+    "recording": "R111",
+    "meeting": "M089",
+    "rule_no": 4,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "david.kim@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [],
+    "companies": [],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 4,
+      "open_to": [],
+      "companies": []
+    },
+    "dedup": {
+      "pair_with": null,
+      "expected": null,
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "Ethan is in the candidate list but has no applications: rule 2 does not fire. mail.example is a shared domain, no client. Rule 4: visible to participant David."
+  },
+  {
+    "recording": "R112",
+    "meeting": "M090",
+    "rule_no": 3,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "sara.costa@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [],
+    "companies": [],
+    "questions": [
+      {
+        "kind": "is_client_meeting",
+        "to": "sara.costa@lumen.example",
+        "about": {
+          "company": "C07"
+        },
+        "scripted_answer": null
+      }
+    ],
+    "after_answers": {
+      "rule_no": 3,
+      "open_to": [],
+      "companies": []
+    },
+    "dedup": {
+      "pair_with": null,
+      "expected": null,
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "No client email. \"Felipe O.\" resembles a Brightwave contact and the title has \"Brightwave\": question \"Is this a client meeting?\". The account owner Paul is absent, so the organizer Sara is asked. She did not answer: the recording stays closed, visible only to Sara."
+  },
+  {
+    "recording": "R113",
+    "meeting": "M091",
+    "rule_no": 4,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "anna.smith@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [],
+    "companies": [],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 4,
+      "open_to": [],
+      "companies": []
+    },
+    "dedup": {
+      "pair_with": null,
+      "expected": null,
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "No clients in the recording, no client name in the title or names. Rule 4: visible to participants with an email, which is only Anna. The people in Berlin-3 and the phone caller cannot see it (a first-version limitation)."
+  },
+  {
+    "recording": "R114",
+    "meeting": "M092",
+    "rule_no": 3,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "julia.weber@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [
+      {
+        "group": "Sales"
+      }
+    ],
+    "companies": [
+      {
+        "company": "C02",
+        "matched_by": "contact_email"
+      }
+    ],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 3,
+      "open_to": [
+        {
+          "group": "Sales"
+        }
+      ],
+      "companies": [
+        {
+          "company": "C02",
+          "matched_by": "contact_email"
+        }
+      ]
+    },
+    "dedup": {
+      "pair_with": "R115",
+      "expected": "auto_merge",
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "Globex contact emails: rule 3, open to Sales."
+  },
+  {
+    "recording": "R115",
+    "meeting": "M092",
+    "rule_no": 3,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "julia.weber@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [
+      {
+        "group": "Sales"
+      }
+    ],
+    "companies": [
+      {
+        "company": "C02",
+        "matched_by": "contact_email"
+      }
+    ],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 3,
+      "open_to": [
+        {
+          "group": "Sales"
+        }
+      ],
+      "companies": [
+        {
+          "company": "C02",
+          "matched_by": "contact_email"
+        }
+      ]
+    },
+    "dedup": {
+      "pair_with": "R114",
+      "expected": "auto_merge",
+      "is_primary": false,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "Second copy, same access."
+  },
+  {
+    "recording": "R116",
+    "meeting": "M093",
+    "rule_no": 2,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "david.kim@lumen.example",
+      "maria.lopez@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [],
+    "companies": [],
+    "questions": [
+      {
+        "kind": "is_interview",
+        "to": "maria.lopez@lumen.example",
+        "about": {
+          "candidate": "A02",
+          "vacancy": "V01"
+        },
+        "scripted_answer": "yes"
+      },
+      {
+        "kind": "is_interview",
+        "to": "david.kim@lumen.example",
+        "about": {
+          "candidate": "A02",
+          "vacancy": "V01"
+        },
+        "scripted_answer": null
+      }
+    ],
+    "after_answers": {
+      "rule_no": 2,
+      "open_to": [
+        {
+          "vacancy": "V01"
+        }
+      ],
+      "companies": []
+    },
+    "dedup": {
+      "pair_with": null,
+      "expected": null,
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "No candidate email. \"Daniel's iPad\" resembles candidate Daniel Novak; Maria and David from the V01 hiring team attend and are both asked \"Is this an interview with the candidate?\". Maria answers yes, David did not answer. After the answer it is open to the V01 hiring team."
+  },
+  {
+    "recording": "R117",
+    "meeting": "M094",
+    "rule_no": 4,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "anna.smith@lumen.example",
+      "ben.carter@lumen.example",
+      "elena.popova@lumen.example",
+      "hannah.klein@lumen.example",
+      "ivan.sokolov@lumen.example",
+      "olga.petrova@lumen.example",
+      "sergei.volkov@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [],
+    "companies": [],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 4,
+      "open_to": [],
+      "companies": []
+    },
+    "dedup": {
+      "pair_with": "R118",
+      "expected": "auto_merge",
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "Employees without clients or candidates: rule 4, visible to participants."
+  },
+  {
+    "recording": "R118",
+    "meeting": "M094",
+    "rule_no": 4,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "anna.smith@lumen.example",
+      "ben.carter@lumen.example",
+      "elena.popova@lumen.example",
+      "hannah.klein@lumen.example",
+      "ivan.sokolov@lumen.example",
+      "olga.petrova@lumen.example",
+      "sergei.volkov@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [],
+    "companies": [],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 4,
+      "open_to": [],
+      "companies": []
+    },
+    "dedup": {
+      "pair_with": "R117",
+      "expected": "auto_merge",
+      "is_primary": false,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "Second copy, rule 4."
+  },
+  {
+    "recording": "R119",
+    "meeting": "M095",
+    "rule_no": 2,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "david.kim@lumen.example",
+      "maria.lopez@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [
+      {
+        "vacancy": "V01"
+      }
+    ],
+    "companies": [],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 2,
+      "open_to": [
+        {
+          "vacancy": "V01"
+        }
+      ],
+      "companies": []
+    },
+    "dedup": {
+      "pair_with": null,
+      "expected": null,
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "Sofia Marin's email is in the candidate list, with one application for V01: rule 2, visible to participants and the V01 hiring team."
+  },
+  {
+    "recording": "R120",
+    "meeting": "M096",
+    "rule_no": 2,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "david.kim@lumen.example",
+      "lukas.braun@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [
+      {
+        "vacancy": "V01"
+      }
+    ],
+    "companies": [],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 2,
+      "open_to": [
+        {
+          "vacancy": "V01"
+        }
+      ],
+      "companies": []
+    },
+    "dedup": {
+      "pair_with": null,
+      "expected": null,
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "Candidate email, one application for V01: rule 2, V01 hiring team (which includes Maria, although she did not attend)."
+  },
+  {
+    "recording": "R121",
+    "meeting": "M097",
+    "rule_no": 3,
+    "base_audience": "organizer",
+    "viewers_by_participation": [
+      "anna.smith@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [],
+    "companies": [],
+    "questions": [
+      {
+        "kind": "is_client_meeting",
+        "to": "anna.smith@lumen.example",
+        "about": {
+          "company": "C01"
+        },
+        "scripted_answer": "yes"
+      }
+    ],
+    "after_answers": {
+      "rule_no": 3,
+      "open_to": [
+        {
+          "group": "Sales"
+        }
+      ],
+      "companies": [
+        {
+          "company": "C01",
+          "matched_by": "answer"
+        }
+      ]
+    },
+    "dedup": {
+      "pair_with": null,
+      "expected": null,
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "No participant list, visible to the organizer Anna. The names Tom Reed and Laura Chen in the text resemble Acme contacts: question \"Is this a client meeting?\" goes to the organizer, who is also the Acme account owner. After yes it is open to Sales."
+  },
+  {
+    "recording": "R122",
+    "meeting": "M098",
+    "rule_no": 1,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "helen.ford@lumen.example",
+      "olga.petrova@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [],
+    "companies": [],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 1,
+      "open_to": [],
+      "companies": []
+    },
+    "dedup": {
+      "pair_with": null,
+      "expected": null,
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "Two participants; Helen has an Executive employee email and the other is an employee: rule 1, visible only to these two. Only Helen can open it, with the button."
+  },
+  {
+    "recording": "R123",
+    "meeting": "M099",
+    "rule_no": 2,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "david.kim@lumen.example",
+      "maria.lopez@lumen.example",
+      "olga.petrova@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [
+      {
+        "vacancy": "V01"
+      }
+    ],
+    "companies": [],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 2,
+      "open_to": [
+        {
+          "vacancy": "V01"
+        }
+      ],
+      "companies": []
+    },
+    "dedup": {
+      "pair_with": "R124",
+      "expected": "auto_merge",
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "Candidate email, one application for V01: rule 2, V01 hiring team."
+  },
+  {
+    "recording": "R124",
+    "meeting": "M099",
+    "rule_no": 2,
+    "base_audience": "participants",
+    "viewers_by_participation": [
+      "david.kim@lumen.example",
+      "maria.lopez@lumen.example",
+      "olga.petrova@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [
+      {
+        "vacancy": "V01"
+      }
+    ],
+    "companies": [],
+    "questions": [],
+    "after_answers": {
+      "rule_no": 2,
+      "open_to": [
+        {
+          "vacancy": "V01"
+        }
+      ],
+      "companies": []
+    },
+    "dedup": {
+      "pair_with": "R123",
+      "expected": "auto_merge",
+      "is_primary": false,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "Second copy, same access."
+  },
+  {
+    "recording": "R125",
+    "meeting": "M100",
+    "rule_no": 3,
+    "base_audience": "organizer",
+    "viewers_by_participation": [
+      "ben.carter@lumen.example"
+    ],
+    "left_employees_identified": [],
+    "open_to": [],
+    "companies": [],
+    "questions": [
+      {
+        "kind": "is_client_meeting",
+        "to": "ben.carter@lumen.example",
+        "about": {
+          "company": "C01"
+        },
+        "scripted_answer": "yes"
+      }
+    ],
+    "after_answers": {
+      "rule_no": 3,
+      "open_to": [
+        {
+          "group": "Sales"
+        }
+      ],
+      "companies": [
+        {
+          "company": "C01",
+          "matched_by": "answer"
+        }
+      ]
+    },
+    "dedup": {
+      "pair_with": null,
+      "expected": null,
+      "is_primary": true,
+      "after_answer": null,
+      "separate_from": []
+    },
+    "why": "No participant list, visible to the organizer Ben. \"Acme\" in the meeting title and in the labels \"Speaker N (Acme HQ - Room 4)\": question \"Is this a client meeting?\" to the organizer. After yes it is open to Sales."
+  }
+]

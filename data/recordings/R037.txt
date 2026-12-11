@@ -1,0 +1,76 @@
+Acme API limits review - 2025/03/05 10:00 CET - Transcript
+Attendees
+Ivan Sokolov, Mark Davis
+Transcript
+This editable transcript was computer generated and might contain errors.
+Ivan Sokolov: Hi Mark, good morning. Can you hear me okay?
+Mark Davis: Morning, Ivan. Yep, loud and clear.
+Ivan Sokolov: Good, good. And sorry, before we start, I'm joining from a different account, so you probably see some weird name and no picture. My normal login decided to sign me out this morning, and I didn't want to be late because of fixing it, so this is the backup one.
+Mark Davis: Ha, no worries. I did wonder for a moment who that was.
+Ivan Sokolov: Yes, it's me. In disguise.
+Mark Davis: Happens to all of us. I joined a call from my phone in the parking lot last week because my laptop picked that exact moment to install updates.
+Ivan Sokolov: The famous update at the worst moment. Okay, so, thanks for finding the time. I wanted to go through the API limits with you, specifically for the nightly sync, because I think it's much easier to talk about it with the real picture of what you run. Could you start by describing how the sync works on your side today?
+Mark Davis: Sure. So the way it works today, every night after business hours we kick off a job on our side that collects all the changes from the day. New people, people who left, people who moved between teams. And it pushes all of that into Lumen through the API, so users, group memberships, that kind of stuff. Then at the very end it pulls the reports back, so our ops folks have them first thing in the morning.
+Ivan Sokolov: Okay. And is it one job, or several jobs one after another?
+Mark Davis: It's one scheduled job, but inside it there are stages that run in sequence. Users first, then groups, and the report pull at the end.
+Ivan Sokolov: Got it. And what about the volume, how heavy is it usually?
+Mark Davis: Honestly, it depends a lot on the night. On a normal weeknight it's not much, mostly small stuff, a handful of new accounts, some group changes here and there. But when there's a reorg, or at the end of a quarter when HR does their big cleanup, the batch gets a lot bigger. Like, noticeably bigger. And those are the nights I'm a little nervous about.
+Ivan Sokolov: Mm-hm. So the volume is not stable, it has peaks.
+Mark Davis: Yeah, it's spiky.
+Ivan Sokolov: And on these big nights, does the job push everything as fast as it can, or do you have some throttling on your side?
+Mark Davis: Right now it pretty much goes as fast as it can. There's no real throttling, which, yeah, I know.
+Ivan Sokolov: Okay. That's important, I will come back to it in a minute.
+Mark Davis: Sure. Oh, and just so you have the context for why I'm asking. Procurement is fine with the price as long as the six hundred requests per minute limit holds. So that's the number everybody on our side has in their head. Anyway, what I really want to understand is how the limit behaves on those heavy nights.
+Ivan Sokolov: Okay. So let me explain how the limit works, because there is one detail people often miss. The limit is counted per token. Not per company, not per account, per token. Every API token has its own counter of requests per minute, and when we check the limit, we look only at the counter of that token.
+Mark Davis: Per token. Huh. Okay.
+Ivan Sokolov: Yes. So for you the first question is how many tokens your sync is using.
+Mark Davis: As far as I know, the whole job runs on a single token. The integration one we set up at the start.
+Ivan Sokolov: Then all the stages share the same counter. Users, groups, the reports at the end, everything goes against the same limit.
+Mark Davis: Right. So on a heavy night it all piles up on that one token.
+Ivan Sokolov: Exactly.
+Mark Davis: And what happens when we go over? Does it queue things up, or does it just drop them?
+Ivan Sokolov: It doesn't queue. When the token goes over the limit inside the minute, the API answers with error 429, too many requests. The request is not processed at all, it's rejected, so your job has to wait and send it again. And here is why I asked about throttling. If the job ignores the 429, or retries immediately in a tight loop, it only makes things worse, because the retries also go against the same counter.
+Mark Davis: Oof. Yeah, with no throttling that could get ugly fast.
+Ivan Sokolov: It can, yes.
+Mark Davis: So the 429 isn't really a failure. It's more like the API telling us to slow down.
+Ivan Sokolov: Right, it's a signal. Nothing is broken, the data is fine, nothing is written halfway. The request was just not accepted, and it needs to be repeated a bit later.
+Mark Davis: And how long should we wait before retrying? Is there a rule of thumb?
+Ivan Sokolov: The simple rule is, don't retry immediately. Wait a little, and if you get 429 again, wait longer, make the pause bigger every time. The counter is per minute, so the job will get through, it's just slower. What you should not do is hammer the API, because then every retry is rejected too and you are just burning the budget.
+Mark Davis: Okay. That part's on our side, I get it.
+Ivan Sokolov: Yes. But I understand it doesn't solve everything for you.
+Mark Davis: No, because that's my real worry. Even if we retry nicely, on the heavy nights the job just takes longer. And it has to be done before people start work in the morning, otherwise the reports are stale and the new hires can't log in on their first day. That's the part I actually get yelled at about.
+Ivan Sokolov: Yes, I understand. And that's the second thing I wanted to tell you today. We can raise the limit for the nightly sync window if you send us the schedule.
+Mark Davis: Oh, nice. Okay.
+Ivan Sokolov: The idea is that the higher limit applies only during that window, when your job is running. During the day nothing changes. So we need to know exactly when the window is, otherwise we can't set it up correctly.
+Mark Davis: Makes sense. What do you need in the schedule exactly? Just the start time?
+Ivan Sokolov: The start and the end of the window, please, and the time zone. The time zone is really important, because if we get it wrong, the window moves by some hours and then the raise doesn't help at all. And if you know which nights are usually the heavy ones, like the end of quarter you mentioned, please write that also.
+Mark Davis: Time zone, yeah. Good call. I've seen that one go wrong before.
+Ivan Sokolov: Everybody has, I think.
+Mark Davis: And should it be the window when the job is supposed to run, or with some buffer? Because sometimes it starts a bit late, if something upstream is slow.
+Ivan Sokolov: Good question. Better give us the real window, from the earliest start to the latest end you actually see, not the ideal one. If it sometimes starts later, include that. It's better to have the window a little wider than to have the job running outside of it.
+Mark Davis: Okay. So the realistic window, not the pretty version.
+Ivan Sokolov: Yes, exactly, the realistic one.
+Mark Davis: Let me just repeat it back so I don't mess it up. The limit is per token, our whole job is on one token, so all the stages share one counter. If we go over, we get 429s, nothing gets processed, and we need to retry with a pause instead of hammering. And separately, if I send you the schedule with the start, the end, the time zone and the heavy nights, you can raise the limit for that window. Did I get that right?
+Ivan Sokolov: Yes, that's all correct.
+Mark Davis: Great. Sorry, you cut out for a moment there. Did you say something after "correct"?
+Ivan Sokolov: No, no, just "correct". Can you hear me now?
+Mark Davis: Yeah, you're back.
+Ivan Sokolov: Okay, good. My internet is fine, I think it's this account, honestly.
+Mark Davis: The cursed account.
+Ivan Sokolov: Yes. Okay, so, the schedule. When do you think you can send it?
+Mark Davis: I want to double check the exact times in the scheduler first, because I don't fully trust what's written in our wiki, but that's quick. I'll send it to you by Friday.
+Ivan Sokolov: Friday is perfect. Just send it to me directly, and I'll take it from there.
+Mark Davis: Will do.
+Ivan Sokolov: And then I would suggest we meet again in two weeks and check how it's going. By then there will be more nights to look at, and we can see together if everything looks healthy or if something still needs adjusting.
+Mark Davis: Two weeks works for me.
+Ivan Sokolov: Good.
+Mark Davis: Anything else you need from me before then?
+Ivan Sokolov: No, I think the schedule is the main thing. Everything else we covered.
+Mark Davis: Cool. Honestly, this was really helpful. I came in thinking the limit was one big bucket for the whole company, and that changes how I think about the job.
+Ivan Sokolov: Yes, this is a very common misunderstanding, so good that we cleared it up.
+Mark Davis: Definitely. Okay, I'll let you go fight with your account.
+Ivan Sokolov: Thank you. Hopefully next time I join as myself.
+Mark Davis: Ha. Take care, Ivan.
+Ivan Sokolov: You too, Mark. Have a good day, bye.
+Mark Davis: Bye.
+Meeting ended after 00:35:04

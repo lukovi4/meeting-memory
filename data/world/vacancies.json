@@ -1,0 +1,35 @@
+[
+  {
+    "id": "V01",
+    "external_id": "ATS-JOB-101",
+    "title": "Senior Backend Engineer",
+    "closed_on": null,
+    "note": "С доски (L3, L4)."
+  },
+  {
+    "id": "V02",
+    "external_id": "ATS-JOB-102",
+    "title": "Backend Engineer",
+    "closed_on": "2024-12-20",
+    "note": "Закрыта. У закрытой вакансии остаётся последний состав команды найма."
+  },
+  {
+    "id": "V03",
+    "external_id": "ATS-JOB-103",
+    "title": "Engineering Team Lead",
+    "closed_on": "2025-07-31"
+  },
+  {
+    "id": "V04",
+    "external_id": "ATS-JOB-104",
+    "title": "Sales Director",
+    "closed_on": null,
+    "note": "С доски (L4): Helen Ford в команде найма."
+  },
+  {
+    "id": "V05",
+    "external_id": "ATS-JOB-105",
+    "title": "Frontend Engineer",
+    "closed_on": null
+  }
+]

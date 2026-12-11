@@ -1,0 +1,665 @@
+WEBVTT
+
+1
+00:00:12.000 --> 00:00:23.849
+Tim Fischer: Hi Kenji, good afternoon, welcome! Can you hear me?
+
+2
+00:00:25.110 --> 00:00:29.059
+Kenji M.: Hi Tim. Hello?
+
+3
+00:00:30.215 --> 00:00:48.647
+Tim Fischer: Yes, now I can. I think you were on mute for a second there.
+
+4
+00:00:49.516 --> 00:01:06.631
+Kenji M.: Sorry, yes. I had it muted from my last call. Okay, I'm here.
+
+5
+00:01:07.482 --> 00:01:24.598
+Tim Fischer: No worries, it happens to me every single day. How are you doing?
+
+6
+00:01:25.957 --> 00:01:50.972
+Kenji M.: Good, thanks. A little nervous, but good. And happy that it's finally getting lighter in the evenings, that helps.
+
+7
+00:01:51.540 --> 00:01:55.370
+Tim Fischer: Oh, I know.
+
+8
+00:01:55.490 --> 00:02:20.385
+Tim Fischer: I actually saw the sun on my way in today, for the first time in what feels like weeks.
+
+9
+00:02:20.505 --> 00:02:40.254
+Tim Fischer: Nora should be with us in a moment, she's just coming out of another meeting.
+
+10
+00:02:40.626 --> 00:02:44.576
+Kenji M.: Sure, no problem.
+
+11
+00:02:44.972 --> 00:02:59.335
+Tim Fischer: While we wait, a quick word on how today will go.
+
+12
+00:02:59.455 --> 00:03:15.134
+Tim Fischer: We'll start with a bit about you and what you're working on.
+
+13
+00:03:15.254 --> 00:03:29.617
+Tim Fischer: Then Nora has a practical problem to talk through with you,
+
+14
+00:03:29.737 --> 00:03:48.049
+Tim Fischer: and it's a conversation, not a coding test, so no need to write anything.
+
+15
+00:03:48.169 --> 00:04:00.018
+Tim Fischer: And at the end I'll explain the next steps.
+
+16
+00:04:00.980 --> 00:04:11.513
+Kenji M.: That sounds good. So no shared editor today?
+
+17
+00:04:12.697 --> 00:04:28.496
+Tim Fischer: No shared editor. Just talking. Ah, and here she is. Hi Nora!
+
+18
+00:04:29.845 --> 00:04:48.157
+Nora Schmidt: Hi, hi, sorry I'm late. The meeting before ran over, as they always do.
+
+19
+00:04:48.277 --> 00:04:56.177
+Nora Schmidt: Hi Kenji, nice to meet you.
+
+20
+00:04:56.810 --> 00:05:03.393
+Kenji M.: Nice to meet you too.
+
+21
+00:05:04.340 --> 00:05:10.803
+Tim Fischer: Let me introduce you properly.
+
+22
+00:05:10.923 --> 00:05:41.085
+Tim Fischer: Kenji, this is Nora Schmidt, one of our frontend engineers here at Lumen, and she'll be asking most of the technical questions today.
+
+23
+00:05:41.205 --> 00:06:02.150
+Tim Fischer: Nora, Kenji is here for the Frontend Engineer role, and it's his first conversation with us,
+
+24
+00:06:02.270 --> 00:06:12.803
+Tim Fischer: so I've already given him the quick overview.
+
+25
+00:06:13.494 --> 00:06:17.324
+Nora Schmidt: Perfect, thanks, Tim.
+
+26
+00:06:17.444 --> 00:06:42.459
+Nora Schmidt: And Kenji, really, relax, I'm much more interested in how you think than in whether you remember every detail.
+
+27
+00:06:42.863 --> 00:06:50.763
+Kenji M.: That's good to hear, thank you.
+
+28
+00:06:52.165 --> 00:07:10.477
+Nora Schmidt: So, maybe to start, can you tell me what you're working on right now?
+
+29
+00:07:10.597 --> 00:07:22.446
+Nora Schmidt: What does a normal week look like for you?
+
+30
+00:07:23.888 --> 00:07:42.200
+Kenji M.: Sure. Most of my work is accessibility fixes in a large React design system.
+
+31
+00:07:42.320 --> 00:08:00.632
+Kenji M.: So it's the shared component library that a lot of product teams build on,
+
+32
+00:08:00.752 --> 00:08:12.482
+Kenji M.: buttons, menus, dialogs, form fields, tables, all of that.
+
+33
+00:08:12.602 --> 00:08:32.231
+Kenji M.: When something in those components doesn't work with a keyboard or with a screen reader,
+
+34
+00:08:32.351 --> 00:08:40.250
+Kenji M.: it usually ends up with me.
+
+35
+00:08:41.133 --> 00:08:52.982
+Nora Schmidt: Oh, nice. That's a very specific corner of frontend.
+
+36
+00:08:54.003 --> 00:09:11.119
+Kenji M.: It is. I didn't plan it, to be honest, it kind of happened.
+
+37
+00:09:12.515 --> 00:09:15.148
+Nora Schmidt: How so?
+
+38
+00:09:15.796 --> 00:09:32.792
+Kenji M.: I fixed one focus bug in a dialog because it annoyed me personally,
+
+39
+00:09:32.912 --> 00:09:48.591
+Kenji M.: and after that people started sending me every accessibility ticket they had.
+
+40
+00:09:48.711 --> 00:09:59.123
+Kenji M.: At some point it just became my area.
+
+41
+00:09:59.243 --> 00:10:20.189
+Kenji M.: And I found out I really enjoy it, because the problems look small from the outside,
+
+42
+00:10:20.309 --> 00:10:28.209
+Kenji M.: but there's usually something interesting underneath.
+
+43
+00:10:29.118 --> 00:10:51.501
+Nora Schmidt: What does a typical fix look like? Give me an example of something you worked on recently.
+
+44
+00:10:52.655 --> 00:11:03.068
+Kenji M.: A good example is focus management in dialogs.
+
+45
+00:11:03.188 --> 00:11:24.133
+Kenji M.: When a dialog opens, the focus has to move inside it, stay inside while it's open,
+
+46
+00:11:24.253 --> 00:11:39.933
+Kenji M.: and when it closes, go back exactly where the user was before.
+
+47
+00:11:40.053 --> 00:11:59.682
+Kenji M.: It sounds simple, but in a design system you have dialogs that open other dialogs,
+
+48
+00:11:59.802 --> 00:12:24.817
+Kenji M.: or dialogs that open from a menu that has already disappeared, and each of those used to break differently.
+
+49
+00:12:25.611 --> 00:12:33.510
+Nora Schmidt: Oh, the menu one is nasty.
+
+50
+00:12:34.917 --> 00:12:41.500
+Kenji M.: It's the worst one, yes.
+
+51
+00:12:42.339 --> 00:12:50.238
+Tim Fischer: I'll take your word for it.
+
+52
+00:12:51.064 --> 00:13:02.794
+Nora Schmidt: And how do you test that kind of thing?
+
+53
+00:13:02.914 --> 00:13:23.979
+Nora Schmidt: Do you rely on automated checks, or do you actually sit down with a screen reader?
+
+54
+00:13:24.636 --> 00:13:53.482
+Kenji M.: Both, but I trust the manual testing more. The automated checks catch the obvious things, like a missing label or bad contrast.
+
+55
+00:13:53.602 --> 00:14:13.230
+Kenji M.: But whether something actually makes sense with only a keyboard, or with a screen reader,
+
+56
+00:14:13.350 --> 00:14:23.763
+Kenji M.: you only find out by doing it yourself.
+
+57
+00:14:23.883 --> 00:14:44.949
+Kenji M.: So every fix like that, I go through keyboard only first, then with a screen reader.
+
+58
+00:14:45.497 --> 00:15:11.829
+Nora Schmidt: Do you work with the designers on that, or does it mostly land on you after the design is done?
+
+59
+00:15:12.905 --> 00:15:37.801
+Kenji M.: More and more with the designers, which I'm happy about. In the beginning it was mostly fixing things afterwards.
+
+60
+00:15:37.921 --> 00:15:56.233
+Kenji M.: Now I try to join earlier, while a new component is still being designed,
+
+61
+00:15:56.353 --> 00:16:20.052
+Kenji M.: because changing a design is much cheaper than changing a component that a lot of teams already use.
+
+62
+00:16:21.039 --> 00:16:30.255
+Nora Schmidt: Yeah, that makes a lot of sense.
+
+63
+00:16:30.575 --> 00:16:46.255
+Tim Fischer: Sorry to interrupt, Kenji, your audio dropped for a moment just now.
+
+64
+00:16:46.375 --> 00:17:00.857
+Tim Fischer: You said a component that a lot of teams already use?
+
+65
+00:17:01.575 --> 00:17:12.107
+Kenji M.: Yes, exactly. That was the end of it.
+
+66
+00:17:12.749 --> 00:17:20.649
+Tim Fischer: Great, thanks. Sorry, Nora, go on.
+
+67
+00:17:22.013 --> 00:17:32.426
+Nora Schmidt: No, that's actually a perfect moment to switch.
+
+68
+00:17:32.546 --> 00:17:57.561
+Nora Schmidt: I'd like to give you a small practical problem, and it touches on some of what you just said.
+
+69
+00:17:58.553 --> 00:18:03.820
+Kenji M.: Okay. Let's do it.
+
+70
+00:18:05.099 --> 00:18:19.462
+Nora Schmidt: So, imagine a page in the product with a data table.
+
+71
+00:18:19.582 --> 00:18:43.160
+Nora Schmidt: The users need to see a very large number of rows, far more than fits on the screen.
+
+72
+00:18:43.280 --> 00:19:04.226
+Nora Schmidt: They want to sort by any column, the header row should stay visible while they scroll,
+
+73
+00:19:04.346 --> 00:19:26.608
+Nora Schmidt: scrolling should feel smooth, and of course it should work with a keyboard and a screen reader.
+
+74
+00:19:26.728 --> 00:19:43.844
+Nora Schmidt: How would you build that? No code, just talk me through your approach.
+
+75
+00:19:45.334 --> 00:19:57.183
+Kenji M.: Okay. Can I ask a couple of questions first?
+
+76
+00:19:57.785 --> 00:20:01.735
+Nora Schmidt: Please, go ahead.
+
+77
+00:20:03.064 --> 00:20:29.396
+Kenji M.: Is all the data already in the browser, or do we load it from the server as the user scrolls?
+
+78
+00:20:30.762 --> 00:20:43.808
+Nora Schmidt: Let's say it's all already loaded, to keep it simpler.
+
+79
+00:20:43.928 --> 00:20:58.411
+Nora Schmidt: We can talk about the other case later if there's time.
+
+80
+00:20:59.502 --> 00:21:28.467
+Kenji M.: And are the rows all the same height, or can a row grow, for example when a cell has a long text?
+
+81
+00:21:29.573 --> 00:21:49.322
+Nora Schmidt: Start with the same height. Then I'll probably ask you what changes if they're not.
+
+82
+00:21:50.525 --> 00:21:55.792
+Kenji M.: Of course you will.
+
+83
+00:21:56.401 --> 00:21:59.034
+Nora Schmidt: Of course.
+
+84
+00:21:59.679 --> 00:22:20.624
+Kenji M.: Okay. So, the naive version is to render a normal table with every row in it.
+
+85
+00:22:20.744 --> 00:22:36.423
+Kenji M.: And with a lot of rows, that's exactly what makes it slow,
+
+86
+00:22:36.543 --> 00:22:53.539
+Kenji M.: because the browser has to create and lay out all of those elements,
+
+87
+00:22:53.659 --> 00:23:12.091
+Kenji M.: even though the user only sees a small part of them at any time.
+
+88
+00:23:13.268 --> 00:23:14.584
+Nora Schmidt: Mm-hm.
+
+89
+00:23:16.037 --> 00:23:22.500
+Kenji M.: So I'd go with virtualization.
+
+90
+00:23:22.620 --> 00:23:39.616
+Kenji M.: The idea is that we only render the rows that are actually visible,
+
+91
+00:23:39.736 --> 00:24:02.118
+Kenji M.: plus a small buffer above and below, and everything else simply isn't in the page at all.
+
+92
+00:24:03.050 --> 00:24:24.116
+Nora Schmidt: Okay. How does the scrolling still feel normal, then? If most of the rows aren't there.
+
+93
+00:24:24.914 --> 00:24:28.744
+Kenji M.: That's the trick.
+
+94
+00:24:28.864 --> 00:24:51.126
+Kenji M.: You keep a scroll container, and inside it an element with the full height of all the
+
+95
+00:24:51.246 --> 00:25:10.875
+Kenji M.: rows together, as if they were all there. So the scrollbar looks and behaves right.
+
+96
+00:25:10.995 --> 00:25:33.257
+Kenji M.: When the user scrolls, you take the scroll position, and because all rows have the same height,
+
+97
+00:25:33.377 --> 00:25:45.106
+Kenji M.: you can calculate which row is at the top.
+
+98
+00:25:45.226 --> 00:26:06.292
+Kenji M.: Then you render that slice and move it to the right position inside the tall element.
+
+99
+00:26:06.689 --> 00:26:13.272
+Nora Schmidt: And when they scroll quickly?
+
+100
+00:26:13.662 --> 00:26:35.924
+Kenji M.: That's what the buffer is for, so they don't see empty space while new rows are rendered.
+
+101
+00:26:36.044 --> 00:26:54.356
+Kenji M.: And I'd keep the scroll handling cheap, update at most once per animation frame.
+
+102
+00:26:54.476 --> 00:27:19.372
+Kenji M.: In React that also means stable keys and memoized rows, so the rows that stay on screen don't re-render
+
+103
+00:27:19.492 --> 00:27:27.391
+Kenji M.: every time you scroll a little.
+
+104
+00:27:27.844 --> 00:27:38.377
+Nora Schmidt: What about the header that stays on top?
+
+105
+00:27:38.957 --> 00:28:01.219
+Kenji M.: For the header I'd use sticky positioning, so it stays at the top of the scroll container.
+
+106
+00:28:01.339 --> 00:28:10.435
+Kenji M.: The thing to watch is column widths.
+
+107
+00:28:10.555 --> 00:28:36.767
+Kenji M.: In a normal table the browser sizes columns by their content, but if the rows keep changing as you scroll,
+
+108
+00:28:36.887 --> 00:28:43.350
+Kenji M.: the columns would jump around.
+
+109
+00:28:43.470 --> 00:29:09.802
+Kenji M.: So I'd fix the widths, set them explicitly or calculate them once, so the header and rows always line up.
+
+110
+00:29:10.785 --> 00:29:29.217
+Nora Schmidt: Okay. And now, as promised, the rows are not all the same height anymore.
+
+111
+00:29:30.297 --> 00:29:45.976
+Kenji M.: Right. Then you can't just calculate the position from the scroll offset.
+
+112
+00:29:46.096 --> 00:30:12.428
+Kenji M.: I'd start with an estimated height for every row, render the visible ones, measure their real height and store it.
+
+113
+00:30:13.795 --> 00:30:16.428
+Nora Schmidt: Makes sense.
+
+114
+00:30:16.960 --> 00:30:36.589
+Kenji M.: Over time you replace the estimates with real measurements and use those for the positions.
+
+115
+00:30:36.709 --> 00:30:55.022
+Kenji M.: The tricky part is that when a measurement turns out different from the estimate,
+
+116
+00:30:55.142 --> 00:31:21.473
+Kenji M.: everything below it shifts, so you have to correct the scroll position carefully, otherwise the content jumps under the user.
+
+117
+00:31:22.700 --> 00:31:33.232
+Nora Schmidt: Have you seen that jumping in real life?
+
+118
+00:31:34.255 --> 00:31:50.054
+Kenji M.: Oh, yes. It's very easy to notice and quite annoying to fix.
+
+119
+00:31:51.106 --> 00:32:02.836
+Nora Schmidt: Okay. Now the part I suspect you'll enjoy. Accessibility.
+
+120
+00:32:02.956 --> 00:32:18.755
+Nora Schmidt: What breaks when most of the rows are not in the page?
+
+121
+00:32:19.190 --> 00:32:32.236
+Kenji M.: Quite a lot, and it's the part people often forget.
+
+122
+00:32:32.356 --> 00:33:02.518
+Kenji M.: A screen reader only knows about the rows that are actually there, so it might think the table has only the handful of
+
+123
+00:33:02.638 --> 00:33:32.800
+Kenji M.: rows rendered right now. To fix that, you tell assistive technology the total number of rows and the position of each rendered row,
+
+124
+00:33:32.920 --> 00:34:01.885
+Kenji M.: with the ARIA row count and row index attributes. Then the user hears the real position, not the position inside the slice.
+
+125
+00:34:03.281 --> 00:34:05.914
+Nora Schmidt: And keyboard?
+
+126
+00:34:06.965 --> 00:34:13.428
+Kenji M.: Keyboard is the harder one.
+
+127
+00:34:13.548 --> 00:34:35.810
+Kenji M.: If a user moves down with the arrow keys and the focused row scrolls out of view,
+
+128
+00:34:35.930 --> 00:34:51.730
+Kenji M.: that row disappears from the page, and the focus is just gone.
+
+129
+00:34:52.782 --> 00:34:58.049
+Nora Schmidt: And then they're lost.
+
+130
+00:34:58.903 --> 00:35:17.215
+Kenji M.: Exactly. So I'd keep track of the active row and cell in the state,
+
+131
+00:35:17.335 --> 00:35:38.281
+Kenji M.: not only in the page. When the user moves to a row that isn't rendered yet,
+
+132
+00:35:38.401 --> 00:36:00.663
+Kenji M.: you scroll it into view first, wait for it to render, and only then move the focus.
+
+133
+00:36:00.783 --> 00:36:23.045
+Kenji M.: And I'd test that very carefully with a screen reader, because it's exactly the kind of thing
+
+134
+00:36:23.165 --> 00:36:31.064
+Kenji M.: that looks fine with a mouse.
+
+135
+00:36:31.657 --> 00:36:39.557
+Nora Schmidt: What about sorting? Anything special there?
+
+136
+00:36:40.540 --> 00:37:01.486
+Kenji M.: Sorting itself is easy, you sort the data and the view just renders the new order.
+
+137
+00:37:01.606 --> 00:37:10.702
+Kenji M.: The question is what the user expects.
+
+138
+00:37:10.822 --> 00:37:38.350
+Kenji M.: I'd bring them back to the top and announce the new sort order, so a screen reader user knows something changed.
+
+139
+00:37:38.470 --> 00:37:51.636
+Kenji M.: Otherwise they have no idea the whole table just reshuffled.
+
+140
+00:37:52.377 --> 00:38:18.709
+Nora Schmidt: Interesting, I hadn't thought about announcing it. Would you build all of this yourself, or use something that already exists?
+
+141
+00:38:19.050 --> 00:38:37.362
+Kenji M.: Probably something that exists and is well tested, at least for the virtualization part.
+
+142
+00:38:37.482 --> 00:38:59.744
+Kenji M.: Writing it from scratch is a good exercise, but it's easy to get the edge cases wrong.
+
+143
+00:38:59.864 --> 00:39:24.879
+Kenji M.: What I'd still own myself is the accessibility layer on top, because that's usually where existing solutions are weakest.
+
+144
+00:39:25.247 --> 00:39:42.362
+Nora Schmidt: Fair. Last question on this. When would you not use virtualization at all?
+
+145
+00:39:43.015 --> 00:40:01.327
+Kenji M.: When the data isn't that big, honestly. Virtualization adds complexity and has side effects.
+
+146
+00:40:01.447 --> 00:40:23.710
+Kenji M.: The browser's find in page won't find rows that aren't rendered, for example, and printing gets weird.
+
+147
+00:40:23.830 --> 00:40:52.795
+Kenji M.: So if pagination or filtering solves the problem for the users, I'd rather start there and only virtualize when it's really needed.
+
+148
+00:40:53.471 --> 00:41:10.586
+Nora Schmidt: Okay, that's everything from my side. Thank you, Kenji, I enjoyed this conversation.
+
+149
+00:41:11.894 --> 00:41:22.427
+Kenji M.: Thank you, me too. It's a fun problem.
+
+150
+00:41:23.420 --> 00:41:39.219
+Tim Fischer: Thanks, both. Kenji, let me quickly tell you about the next steps.
+
+151
+00:41:40.545 --> 00:41:41.862
+Kenji M.: Please.
+
+152
+00:41:42.797 --> 00:42:05.059
+Tim Fischer: So after today, Nora will write down her notes, and I'll put everything together on our side.
+
+153
+00:42:05.179 --> 00:42:30.074
+Tim Fischer: Then I'll get back to you by email, either way, so you won't be left waiting without hearing anything.
+
+154
+00:42:30.194 --> 00:42:56.526
+Tim Fischer: If we move forward, that email will also explain what the next stage looks like and who you'd be meeting.
+
+155
+00:42:57.580 --> 00:43:10.746
+Kenji M.: Okay. Is there anything I should prepare in the meantime?
+
+156
+00:43:11.134 --> 00:43:16.281
+Tim Fischer: No, nothing for now.
+
+157
+00:43:16.401 --> 00:43:36.150
+Tim Fischer: If there's something to prepare for a next stage, I'll put it in that email.
+
+158
+00:43:37.492 --> 00:43:41.442
+Kenji M.: Great, thank you.
+
+159
+00:43:41.784 --> 00:43:58.780
+Tim Fischer: And if you have questions before then, about the process or anything else,
+
+160
+00:43:58.900 --> 00:44:10.750
+Tim Fischer: just reply to my email, I'm happy to help.
+
+161
+00:44:11.210 --> 00:44:16.477
+Kenji M.: I will, thanks, Tim.
+
+162
+00:44:17.410 --> 00:44:27.942
+Nora Schmidt: Good luck, Kenji. And enjoy the lighter evenings.
+
+163
+00:44:28.935 --> 00:44:34.202
+Kenji M.: Thank you, you too.
+
+164
+00:44:35.158 --> 00:44:54.907
+Tim Fischer: Thanks a lot for your time today, Kenji. Have a good rest of your Wednesday.
+
+165
+00:44:55.530 --> 00:45:00.796
+Kenji M.: Thanks, you too. Bye!
+
+166
+00:45:01.245 --> 00:45:02.561
+Tim Fischer: Bye!

@@ -1,0 +1,27 @@
+name: meeting-memory
+
+services:
+  db:
+    # PostgreSQL 18 with pgvector: embeddings of transcript fragments and
+    # statements are stored and compared in the database.
+    image: pgvector/pgvector:pg18-trixie
+    container_name: meeting-memory-db
+    environment:
+      POSTGRES_USER: meetmem
+      POSTGRES_PASSWORD: meetmem
+      POSTGRES_DB: meetmem
+    ports:
+      - "127.0.0.1:5433:5432"
+    volumes:
+      # PostgreSQL 18 images keep data under /var/lib/postgresql/18/docker,
+      # so the volume goes to /var/lib/postgresql (not .../data).
+      - pgdata:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U meetmem -d meetmem"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+    restart: unless-stopped
+
+volumes:
+  pgdata:

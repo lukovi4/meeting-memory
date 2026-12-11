@@ -1,0 +1,1117 @@
+{
+  "125": [
+    {
+      "point": "Import order agreed: accounts first, then user roles, then data from the old system.",
+      "statements": [
+        3204
+      ]
+    },
+    {
+      "point": "Acme picked two admins: the IT lead Hans and one person from procurement.",
+      "statements": [
+        3210,
+        3208
+      ]
+    },
+    {
+      "point": "The old system exports CSV only; that is enough, no conversion needed.",
+      "statements": [
+        3213
+      ]
+    },
+    {
+      "point": "A 10–20 row sample first to check columns, then the full import on Tuesday.",
+      "statements": [
+        3214,
+        3218,
+        3220
+      ]
+    }
+  ],
+  "121": [
+    {
+      "point": "List price goes up 8% from January; Acme’s budget for next year assumes current prices.",
+      "statements": [
+        3132,
+        3135
+      ]
+    },
+    {
+      "point": "Anna offered 4% instead of 8% for a two-year renewal; Acme agreed in principle.",
+      "statements": [
+        3138,
+        3139,
+        3142
+      ]
+    },
+    {
+      "point": "New seats added during the term come in at the renewal price.",
+      "statements": [
+        3144
+      ]
+    },
+    {
+      "point": "Acme wants the price cap in the contract itself; draft this week, signing by end of November.",
+      "statements": [
+        3145,
+        3146,
+        3148
+      ]
+    }
+  ],
+  "115": [
+    {
+      "point": "Globex is hiring and wants 40 new seats, mostly for operations and the lab.",
+      "statements": [
+        2893,
+        2894
+      ]
+    },
+    {
+      "point": "Nina asked for the current 12% discount on the 40 new seats; Julia will check before answering.",
+      "statements": [
+        2894,
+        2896
+      ]
+    },
+    {
+      "point": "The discount is tied to annual payment; the new seats must follow the same terms.",
+      "statements": [
+        2901
+      ]
+    },
+    {
+      "point": "Julia sends an addendum to Nina, with Owen copied; seats can be added once it is signed.",
+      "statements": [
+        2906,
+        2908,
+        2898
+      ]
+    }
+  ],
+  "107": [
+    {
+      "point": "Acme plans a new office in Munich; the timing is not fixed yet.",
+      "statements": [
+        2742,
+        2746
+      ]
+    },
+    {
+      "point": "Gerald asked for a multi-year price lock before the expansion.",
+      "statements": [
+        2744
+      ]
+    },
+    {
+      "point": "Anna will send him a simple proposal with the price lock up front.",
+      "statements": [
+        2748,
+        2749,
+        2750
+      ]
+    }
+  ],
+  "103": [
+    {
+      "point": "A smooth year: more clinics use the platform, with fewer phone calls and double bookings.",
+      "statements": [
+        2692,
+        2693,
+        2694
+      ]
+    },
+    {
+      "point": "Lars needs a two-year contract with a fixed base price for the renewal.",
+      "statements": [
+        2700,
+        2701
+      ]
+    },
+    {
+      "point": "Julia made no firm commitment; final conditions must be confirmed internally.",
+      "statements": [
+        2704
+      ]
+    },
+    {
+      "point": "Lars sends the procurement requirements today; Julia’s team reviews them and flags problems early.",
+      "statements": [
+        2707,
+        2712,
+        2710
+      ]
+    }
+  ],
+  "99": [
+    {
+      "point": "Kestrel’s contract is up for renewal; it needs a penetration test report before signing.",
+      "statements": [
+        2594,
+        2600
+      ]
+    },
+    {
+      "point": "Helen commits to a penetration test by an outside specialist in May, report before signing.",
+      "statements": [
+        2603,
+        2604,
+        2606
+      ]
+    },
+    {
+      "point": "Olga sends a written description of data storage, separation, backups, deletion and staff access.",
+      "statements": [
+        2608,
+        2612,
+        2613
+      ]
+    },
+    {
+      "point": "The description goes only to Hanna; Helen tells her when the test is finished.",
+      "statements": [
+        2616,
+        2615
+      ]
+    }
+  ],
+  "97": [
+    {
+      "point": "Single sign-on blocks testing: Acme’s side does not recognise Lumen’s return address.",
+      "statements": [
+        2555,
+        2556
+      ]
+    },
+    {
+      "point": "Acme’s IT must add the address to its allowed list; Ivan sends it in writing.",
+      "statements": [
+        2558,
+        2560
+      ]
+    },
+    {
+      "point": "Then three working days of testing; go-live expected at the end of next week.",
+      "statements": [
+        2564,
+        2566
+      ]
+    },
+    {
+      "point": "Follow-up status call on Thursday.",
+      "statements": [
+        2570
+      ]
+    }
+  ],
+  "1": [
+    {
+      "point": "Acme likes the platform, but the price for 40 seats is above its flat budget.",
+      "statements": [
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "point": "Acme asked for about 15% off; another vendor offers a volume discount from 25 seats.",
+      "statements": [
+        5,
+        8
+      ]
+    },
+    {
+      "point": "Anna offered 12% off with annual billing paid up front.",
+      "statements": [
+        10
+      ]
+    },
+    {
+      "point": "Written proposal by Friday, with the annual total as one figure and Ben’s implementation plan.",
+      "statements": [
+        17
+      ]
+    }
+  ],
+  "95": [
+    {
+      "point": "Acme’s identity provider is ready; Ivan uploads the single sign-on metadata file today.",
+      "statements": [
+        2519,
+        2520
+      ]
+    },
+    {
+      "point": "The API limit is 600 requests per minute per token, enough for Acme’s nightly sync.",
+      "statements": [
+        2523,
+        2525,
+        2526
+      ]
+    },
+    {
+      "point": "Import takes CSV or JSON; Lumen’s team runs the first load.",
+      "statements": [
+        2527
+      ]
+    },
+    {
+      "point": "Mark sends a 1,000-record test export by Wednesday; Ivan checks it the same day.",
+      "statements": [
+        2531,
+        2532
+      ]
+    }
+  ],
+  "93": [
+    {
+      "point": "Lumen’s list price rose 8% from January, so Globex’s per-seat price goes up 8% at renewal.",
+      "statements": [
+        2472,
+        2474
+      ]
+    },
+    {
+      "point": "Nina says 8% is not acceptable and the current per-seat price is already too high.",
+      "statements": [
+        2476,
+        2479,
+        2480
+      ]
+    },
+    {
+      "point": "Julia offered a two-year contract option; no numbers until Globex says it would consider it.",
+      "statements": [
+        2481,
+        2482,
+        2483
+      ]
+    },
+    {
+      "point": "Nina takes the increase and the two-year option to the board; no date given for an answer.",
+      "statements": [
+        2489,
+        2490
+      ]
+    }
+  ],
+  "87": [
+    {
+      "point": "Acme’s 2026 budget is flat: any increase has to come with more seats.",
+      "statements": [
+        2282
+      ]
+    },
+    {
+      "point": "Operations, sales support, finance and customer service want access.",
+      "statements": [
+        2286,
+        2287
+      ]
+    },
+    {
+      "point": "Anna will send a price calculation for 60 seats.",
+      "statements": [
+        2291,
+        2296
+      ]
+    },
+    {
+      "point": "The price conversation moves to spring.",
+      "statements": [
+        2294,
+        2296
+      ]
+    }
+  ],
+  "82": [
+    {
+      "point": "Tidemark Freight is happy: dispatchers use the platform daily, drivers use the mobile app.",
+      "statements": [
+        2058,
+        2059
+      ]
+    },
+    {
+      "point": "Ingrid renews only if the price stays the same and route analytics is added.",
+      "statements": [
+        2060,
+        2062
+      ]
+    },
+    {
+      "point": "Paul checks with the product team when route analytics could come; no timing promised.",
+      "statements": [
+        2064,
+        2066,
+        2067
+      ]
+    },
+    {
+      "point": "Paul sends the contract, with its length to be discussed in the draft; analytics news by a short call.",
+      "statements": [
+        2073,
+        2071,
+        2076
+      ]
+    }
+  ],
+  "79": [
+    {
+      "point": "Paul proposed one joint pilot for Brightwave and Kestrel to share the effort and cost.",
+      "statements": [
+        1974,
+        1976
+      ]
+    },
+    {
+      "point": "Kestrel shares the cost only if data stays in the EU; Brightwave offered its Frankfurt data centre.",
+      "statements": [
+        1977,
+        1980
+      ]
+    },
+    {
+      "point": "Each company gets its own separate space; neither has access to the other’s users or data.",
+      "statements": [
+        1984,
+        1985
+      ]
+    },
+    {
+      "point": "Ben writes the pilot outline and access description; Yuki checks Frankfurt; Paul sets up the next call.",
+      "statements": [
+        1998,
+        1987,
+        2000,
+        2001
+      ]
+    }
+  ],
+  "72": [
+    {
+      "point": "Ben and Ivan explained the single API, encryption in transit and at rest, and key rotation.",
+      "statements": [
+        1845,
+        1850,
+        1852
+      ]
+    },
+    {
+      "point": "Owen requires a webhook for every change instead of a nightly batch, so access removal is immediate.",
+      "statements": [
+        1859,
+        1860,
+        1861
+      ]
+    },
+    {
+      "point": "Ben takes webhooks to the product team as a requirement, without a promise; Owen calls it a deciding point.",
+      "statements": [
+        1867,
+        1869
+      ]
+    },
+    {
+      "point": "Ben sends documentation on the API, events, encryption and keys, and offers a session with Owen’s security team.",
+      "statements": [
+        1870,
+        1856
+      ]
+    }
+  ],
+  "69": [
+    {
+      "point": "Yuki says the pilot succeeded; users were more positive than expected.",
+      "statements": [
+        1784,
+        1783
+      ]
+    },
+    {
+      "point": "Brightwave’s board approved the rollout budget for all four regions next year.",
+      "statements": [
+        1786
+      ]
+    },
+    {
+      "point": "Rollout goes region by region, starting with the north in January; the order after that is open.",
+      "statements": [
+        1789,
+        1790
+      ]
+    },
+    {
+      "point": "Paul writes the rollout plan and sends it to Brightwave; nothing is needed from them now.",
+      "statements": [
+        1792,
+        1794
+      ]
+    }
+  ],
+  "67": [
+    {
+      "point": "Zoe likes the new templates: cleaner layouts and time saved at the start of each project.",
+      "statements": [
+        1750,
+        1755
+      ]
+    },
+    {
+      "point": "PDF export breaks fonts and spacing, mostly in text-heavy templates, and clients see the PDF.",
+      "statements": [
+        1751,
+        1752,
+        1756,
+        1753
+      ]
+    },
+    {
+      "point": "Zoe checks every export by hand, which adds time across a project.",
+      "statements": [
+        1757
+      ]
+    },
+    {
+      "point": "Zoe sends the layout and PDF files; Julia passes the issue to developers, no fix date yet.",
+      "statements": [
+        1761,
+        1758,
+        1764
+      ]
+    }
+  ],
+  "61": [
+    {
+      "point": "Reporting is Acme’s priority this year, ahead of new integrations.",
+      "statements": [
+        1446,
+        1448
+      ]
+    },
+    {
+      "point": "Olga introduced Harbor, a new service for reports and exports.",
+      "statements": [
+        1453
+      ]
+    },
+    {
+      "point": "Acme agreed to a beta of the new reports; Tom will line up the people.",
+      "statements": [
+        1461,
+        1468,
+        1471
+      ]
+    },
+    {
+      "point": "Mark wants the nightly sync left undisturbed; Hannah follows up in writing.",
+      "statements": [
+        1469,
+        1467,
+        1472
+      ]
+    }
+  ],
+  "56": [
+    {
+      "point": "Three Acme admins were locked out after a password policy change.",
+      "statements": [
+        1366
+      ]
+    },
+    {
+      "point": "Accounts and data are fine; the admins need new credentials set on Lumen’s side.",
+      "statements": [
+        1371
+      ]
+    },
+    {
+      "point": "Jonas restores access today and writes to Diana when it is done.",
+      "statements": [
+        1377,
+        1378
+      ]
+    },
+    {
+      "point": "Sara sets up a call between Jonas and Acme’s IT to avoid a repeat.",
+      "statements": [
+        1375,
+        1376
+      ]
+    }
+  ],
+  "55": [
+    {
+      "point": "Pierre makes the final decision and wants the proposal presented to him directly.",
+      "statements": [
+        1348,
+        1360
+      ]
+    },
+    {
+      "point": "Pierre says the per-user price is too high to defend internally; the product is not in question.",
+      "statements": [
+        1351
+      ]
+    },
+    {
+      "point": "Julia offered an annual discount for annual billing paid up front; no figure by phone.",
+      "statements": [
+        1354,
+        1356
+      ]
+    },
+    {
+      "point": "Julia emails Pierre a written quote with the per-user price and the discounted price shown separately.",
+      "statements": [
+        1361,
+        1362,
+        1363
+      ]
+    }
+  ],
+  "54": [
+    {
+      "point": "Ali runs projects himself; the whole website project budget is €12,000.",
+      "statements": [
+        1329,
+        1332
+      ]
+    },
+    {
+      "point": "Ali wants little budget spent on tool setup, so Julia suggested starting from ready-made templates.",
+      "statements": [
+        1333,
+        1334
+      ]
+    },
+    {
+      "point": "Ali is the administrator and needs a column showing who is responsible for what.",
+      "statements": [
+        1330,
+        1337,
+        1338
+      ]
+    },
+    {
+      "point": "Ali picks a template with his creative lead and sends Julia meeting options; Julia sends the invite.",
+      "statements": [
+        1345,
+        1346
+      ]
+    }
+  ],
+  "50": [
+    {
+      "point": "Rollout in three phases: data preparation, switching on regions one by one, then follow-up on usage.",
+      "statements": [
+        1255,
+        1258
+      ]
+    },
+    {
+      "point": "The budget covers only two regions this year; Paul proposed the same phases for those two first.",
+      "statements": [
+        1260,
+        1262
+      ]
+    },
+    {
+      "point": "Lumen must connect by API to Brightwave’s internal equipment system, which stays closed to the internet.",
+      "statements": [
+        1265,
+        1266,
+        1269,
+        1270
+      ]
+    },
+    {
+      "point": "Paul sends a phase and training schedule, no dates yet; Felipe wants it on one page and training on site.",
+      "statements": [
+        1274,
+        1276,
+        1271,
+        1272
+      ]
+    }
+  ],
+  "44": [
+    {
+      "point": "Tidemark Clinics needs one booking system for twelve clinics that each book differently today.",
+      "statements": [
+        1109,
+        1110
+      ]
+    },
+    {
+      "point": "Needs: simple patient booking, reception can move and cancel, cancelled slots freed for others.",
+      "statements": [
+        1111,
+        1112,
+        1113
+      ]
+    },
+    {
+      "point": "Patient data protection is management’s first concern; Lumen answers where data is kept in writing.",
+      "statements": [
+        1119,
+        1121
+      ]
+    },
+    {
+      "point": "Julia prepares a demo for doctors and reception; Amara sends the attendees and a time.",
+      "statements": [
+        1124,
+        1127
+      ]
+    }
+  ],
+  "41": [
+    {
+      "point": "Acme’s nightly sync runs on one token with no throttling; volume spikes at reorgs and quarter end.",
+      "statements": [
+        1052,
+        1049,
+        1048
+      ]
+    },
+    {
+      "point": "The limit is per token; going over returns error 429, retry with growing pauses.",
+      "statements": [
+        1051,
+        1054,
+        1056
+      ]
+    },
+    {
+      "point": "Lumen can raise the limit for the nightly window if Acme sends the schedule.",
+      "statements": [
+        1058
+      ]
+    },
+    {
+      "point": "Mark sends the schedule by Friday; review again in two weeks.",
+      "statements": [
+        1062,
+        1063
+      ]
+    }
+  ],
+  "37": [
+    {
+      "point": "Acme asked to send invoices to its Munich address from now on.",
+      "statements": [
+        973
+      ]
+    },
+    {
+      "point": "Invoices sent to the old office arrived a week late and were flagged as overdue.",
+      "statements": [
+        974,
+        975
+      ]
+    },
+    {
+      "point": "Mia confirms the change in writing; the next invoice goes out with the new address.",
+      "statements": [
+        978,
+        981
+      ]
+    }
+  ],
+  "35": [
+    {
+      "point": "From March, Kestrel needs invoices in euros and in German; one without the other does not help.",
+      "statements": [
+        925,
+        926,
+        927
+      ]
+    },
+    {
+      "point": "Felix rebuilds the export: euros, German labels, fields named and ordered as Kestrel’s system reads them.",
+      "statements": [
+        930
+      ]
+    },
+    {
+      "point": "Invoice and export will come from the same data source, so they cannot differ.",
+      "statements": [
+        931
+      ]
+    },
+    {
+      "point": "The rebuild takes several weeks, then a joint test run before switching; Felix sends a summary to Bruno.",
+      "statements": [
+        935,
+        936,
+        940,
+        941
+      ]
+    }
+  ],
+  "32": [
+    {
+      "point": "Usage is up 40% since the pilot, mostly in the warehouse teams.",
+      "statements": [
+        855
+      ]
+    },
+    {
+      "point": "Tom collects report requests; Paula asked for a simpler view for shift leaders.",
+      "statements": [
+        862,
+        863
+      ]
+    },
+    {
+      "point": "Sara plans hands-on training, starting with the warehouse.",
+      "statements": [
+        864,
+        866
+      ]
+    },
+    {
+      "point": "Next review next quarter, not on a Monday morning.",
+      "statements": [
+        871,
+        872
+      ]
+    }
+  ],
+  "28": [
+    {
+      "point": "Almost all seats are used every week; support tickets went down.",
+      "statements": [
+        772,
+        776
+      ]
+    },
+    {
+      "point": "Acme adds 20 seats at the current price, by an addendum to the contract.",
+      "statements": [
+        778,
+        780,
+        791
+      ]
+    },
+    {
+      "point": "Annual invoicing would reopen the 10% discount; it stays a separate question.",
+      "statements": [
+        784,
+        787,
+        793
+      ]
+    },
+    {
+      "point": "Training for the new users once they are known.",
+      "statements": [
+        788,
+        794
+      ]
+    }
+  ],
+  "26": [
+    {
+      "point": "Sara is Tidemark Freight’s main contact for questions, setup and training.",
+      "statements": [
+        722
+      ]
+    },
+    {
+      "point": "Ingrid needs mobile access for drivers from day one; drivers see only their group’s routes.",
+      "statements": [
+        731,
+        734
+      ]
+    },
+    {
+      "point": "Sara confirms in writing how the app behaves when drivers are out of coverage.",
+      "statements": [
+        736,
+        737
+      ]
+    },
+    {
+      "point": "Sara sends a training proposal; Ingrid names the administrators, likely dispatchers and her operations manager.",
+      "statements": [
+        744,
+        747
+      ]
+    }
+  ],
+  "23": [
+    {
+      "point": "Owen asked for 12% off the per-seat price in exchange for annual billing.",
+      "statements": [
+        678,
+        679
+      ]
+    },
+    {
+      "point": "Julia said 12% is possible only from fifty seats, together with annual billing.",
+      "statements": [
+        680
+      ]
+    },
+    {
+      "point": "Ben answered security questions: cloud only, data separated per customer, encrypted at rest and in transit.",
+      "statements": [
+        682,
+        683,
+        684
+      ]
+    },
+    {
+      "point": "Owen reviews seats team by team; Julia sends him an updated proposal with 12% from fifty seats.",
+      "statements": [
+        690,
+        692,
+        693
+      ]
+    }
+  ],
+  "20": [
+    {
+      "point": "Initech renews for one year on the same basis but reviews all vendors in 2025.",
+      "statements": [
+        606,
+        609
+      ]
+    },
+    {
+      "point": "The review weighs usage most; leadership asks who uses what.",
+      "statements": [
+        611
+      ]
+    },
+    {
+      "point": "Sara proposes a training plan and sends a usage report by user group, including reports and exports.",
+      "statements": [
+        612,
+        619,
+        620,
+        621
+      ]
+    },
+    {
+      "point": "Leo sends the renewal documents; Steve routes them internally but cannot promise how fast legal moves.",
+      "statements": [
+        623,
+        625
+      ]
+    }
+  ],
+  "17": [
+    {
+      "point": "Ben walked Acme’s admins through users, roles, groups and the activity log.",
+      "statements": [
+        339,
+        342,
+        343,
+        345
+      ]
+    },
+    {
+      "point": "Acme creates its user groups itself; Diana joins Hans on the design.",
+      "statements": [
+        346,
+        348
+      ]
+    },
+    {
+      "point": "Users are imported from a file with a preview; Acme tries a small test file first.",
+      "statements": [
+        352,
+        358
+      ]
+    },
+    {
+      "point": "Ben sets up a follow-up session for questions.",
+      "statements": [
+        359,
+        360
+      ]
+    }
+  ],
+  "15": [
+    {
+      "point": "Brightwave tracks field equipment in site spreadsheets that never match; audits take days of checking.",
+      "statements": [
+        294,
+        295,
+        297
+      ]
+    },
+    {
+      "point": "Felipe wants single sign-on and asked what happens when crews work offline.",
+      "statements": [
+        305,
+        307
+      ]
+    },
+    {
+      "point": "Paul checks offline use with the product people and comes back with an answer.",
+      "statements": [
+        308
+      ]
+    },
+    {
+      "point": "Paul proposed a small pilot; Felipe talks to his manager and crew leads first.",
+      "statements": [
+        310,
+        311,
+        314
+      ]
+    }
+  ],
+  "13": [
+    {
+      "point": "Acme signs at 10% off the first year, but only with monthly billing.",
+      "statements": [
+        254,
+        256
+      ]
+    },
+    {
+      "point": "The seat count stays as in the draft contract.",
+      "statements": [
+        258
+      ]
+    },
+    {
+      "point": "Six-week implementation from signing, rolled out team by team.",
+      "statements": [
+        261,
+        265,
+        272
+      ]
+    },
+    {
+      "point": "Signing aimed for end of June; Anna sends the final contract to Laura and Tom.",
+      "statements": [
+        273,
+        274,
+        278
+      ]
+    }
+  ],
+  "11": [
+    {
+      "point": "Rita wants simple pricing; the studio has eight people and needs only the smallest plan.",
+      "statements": [
+        211,
+        214
+      ]
+    },
+    {
+      "point": "Lumen offers a one-month trial; Julia confirms how it is set up, including whether a card is needed.",
+      "statements": [
+        219,
+        220
+      ]
+    },
+    {
+      "point": "The studio wants shared templates for proposals, moodboards and project summaries.",
+      "statements": [
+        221
+      ]
+    },
+    {
+      "point": "Julia sends time options for a templates-focused demo; a designer from the studio should attend.",
+      "statements": [
+        229,
+        226,
+        227
+      ]
+    }
+  ],
+  "9": [
+    {
+      "point": "Globex onboards and offboards people through email chains with IT, and something always gets forgotten.",
+      "statements": [
+        178
+      ]
+    },
+    {
+      "point": "Nina says the platform fits, but the per-seat price would need to be 15% lower.",
+      "statements": [
+        180,
+        181
+      ]
+    },
+    {
+      "point": "About thirty users; Nina and one admin from IT would be the administrators.",
+      "statements": [
+        183,
+        184
+      ]
+    },
+    {
+      "point": "Julia sends a short written proposal; Nina brings her IT colleague to the next call.",
+      "statements": [
+        186,
+        187,
+        190
+      ]
+    }
+  ],
+  "6": [
+    {
+      "point": "Acme’s current tool no longer fits how the warehouse works.",
+      "statements": [
+        110,
+        113
+      ]
+    },
+    {
+      "point": "The list price of €45 per seat is above what Acme pays today.",
+      "statements": [
+        115
+      ]
+    },
+    {
+      "point": "Anna offered 15% off for a three-month pilot of up to 20 seats.",
+      "statements": [
+        120
+      ]
+    },
+    {
+      "point": "Tom takes the offer to finance; Anna emails the pilot terms.",
+      "statements": [
+        121,
+        122
+      ]
+    }
+  ],
+  "5": [
+    {
+      "point": "Steve liked the admin view and groups; removing someone from a group removes access immediately.",
+      "statements": [
+        103,
+        83
+      ]
+    },
+    {
+      "point": "Single sign-on is required before rollout to the whole IT team; without it only a small pilot.",
+      "statements": [
+        89
+      ]
+    },
+    {
+      "point": "Steve wants report export limited to certain people; export is a per-group permission.",
+      "statements": [
+        98,
+        99
+      ]
+    },
+    {
+      "point": "Leo sends a written proposal with the per-seat price, single sign-on and the supported login methods.",
+      "statements": [
+        101,
+        102,
+        104
+      ]
+    }
+  ]
+}

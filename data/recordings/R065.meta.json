@@ -1,0 +1,47 @@
+{
+  "id": "MSoWpQY1Wg7ut9q2OOdXXVv0a/eioYzeVZtjTOi2iio3PcPVI0aN7qRKST1x/8XHQWEKNB77pbGYIiJ",
+  "subject": "Brightwave: CEO call",
+  "organizer": {
+    "upn": "helen.ford@lumen.example",
+    "identity": {
+      "user": {
+        "displayName": "Helen Ford"
+      }
+    }
+  },
+  "startDateTime": "2025-08-27T15:00:00Z",
+  "endDateTime": "2025-08-27T15:30:04Z",
+  "spokenLanguage": "en-US",
+  "attendanceRecords": [
+    {
+      "identity": {
+        "displayName": "Helen Ford"
+      },
+      "emailAddress": "helen.ford@lumen.example",
+      "role": "Organizer",
+      "totalAttendanceInSeconds": 1790,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2025-08-27T15:00:00Z",
+          "leaveDateTime": "2025-08-27T15:29:51Z",
+          "durationInSeconds": 1790
+        }
+      ]
+    },
+    {
+      "identity": {
+        "displayName": "Yuki Tanaka"
+      },
+      "emailAddress": "yuki.tanaka@brightwave.example",
+      "role": "Attendee",
+      "totalAttendanceInSeconds": 1788,
+      "attendanceIntervals": [
+        {
+          "joinDateTime": "2025-08-27T15:00:05Z",
+          "leaveDateTime": "2025-08-27T15:29:53Z",
+          "durationInSeconds": 1788
+        }
+      ]
+    }
+  ]
+}

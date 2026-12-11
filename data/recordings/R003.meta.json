@@ -1,0 +1,47 @@
+{
+  "driveFileId": "1x8DgPrHkqvRDNHLIyIW6GmzWfqwTEliZ",
+  "documentTitle": "Acme intro: pricing and pilot - 2024/02/14 15:00 CET - Transcript",
+  "meetingCode": "xzg-fnot-phi",
+  "organizer": {
+    "displayName": "Anna Smith",
+    "email": "anna.smith@lumen.example"
+  },
+  "title": "Acme intro: pricing and pilot",
+  "startTime": "2024-02-14T14:00:05Z",
+  "endTime": "2024-02-14T14:45:13Z",
+  "languageCode": "en-US",
+  "attendees": [
+    {
+      "First name": "Anna",
+      "Last name": "Smith",
+      "Email": "anna.smith@lumen.example",
+      "Duration": "45 min",
+      "Time joined": "3:00 PM",
+      "Time exited": "3:45 PM"
+    },
+    {
+      "First name": "Leo",
+      "Last name": "Brandt",
+      "Email": "leo.brandt@lumen.example",
+      "Duration": "45 min",
+      "Time joined": "3:00 PM",
+      "Time exited": "3:45 PM"
+    },
+    {
+      "First name": "Tom",
+      "Last name": "Reed",
+      "Email": "tom.reed@acme.example",
+      "Duration": "44 min",
+      "Time joined": "3:00 PM",
+      "Time exited": "3:45 PM"
+    },
+    {
+      "First name": "Paula",
+      "Last name": "Ruiz",
+      "Email": "paula.ruiz@acme.example",
+      "Duration": "45 min",
+      "Time joined": "3:00 PM",
+      "Time exited": "3:45 PM"
+    }
+  ]
+}

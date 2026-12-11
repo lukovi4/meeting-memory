@@ -1,0 +1,28 @@
+{
+  "uuid": "XlCGErLY5O/yk3Ab6ZqZag==",
+  "id": 82479144537,
+  "host_email": "victor.hale@lumen.example",
+  "topic": "Budget call",
+  "start_time": "2025-10-07T15:00:00Z",
+  "duration": 30,
+  "timezone": "Europe/Berlin",
+  "transcript_language": "English",
+  "participants": [
+    {
+      "Name (Original Name)": "Victor Hale",
+      "User Email": "victor.hale@lumen.example",
+      "Join Time": "10/07/2025 05:00:04 PM",
+      "Leave Time": "10/07/2025 05:30:17 PM",
+      "Duration (Minutes)": "31",
+      "Guest": "No"
+    },
+    {
+      "Name (Original Name)": "Gerald Brooks",
+      "User Email": "gerald.brooks@acme.example",
+      "Join Time": "10/07/2025 05:00:28 PM",
+      "Leave Time": "10/07/2025 05:30:15 PM",
+      "Duration (Minutes)": "30",
+      "Guest": "Yes"
+    }
+  ]
+}

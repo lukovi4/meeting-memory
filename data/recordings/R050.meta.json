@@ -1,0 +1,31 @@
+{
+  "driveFileId": "1YsvtSZjJLwOFjeuabeDZBo7wTrFEQBO0",
+  "documentTitle": "Website project kickoff - 2025/05/20 11:00 CEST - Transcript",
+  "meetingCode": "svl-wbvq-pqu",
+  "organizer": {
+    "displayName": "Julia Weber",
+    "email": "julia.weber@lumen.example"
+  },
+  "title": "Website project kickoff",
+  "startTime": "2025-05-20T09:00:00Z",
+  "endTime": "2025-05-20T09:40:15Z",
+  "languageCode": "en-US",
+  "attendees": [
+    {
+      "First name": "Julia",
+      "Last name": "Weber",
+      "Email": "julia.weber@lumen.example",
+      "Duration": "40 min",
+      "Time joined": "11:00 AM",
+      "Time exited": "11:39 AM"
+    },
+    {
+      "First name": "Ali",
+      "Last name": "Kaya",
+      "Email": "ali.kaya@mail.example",
+      "Duration": "40 min",
+      "Time joined": "11:00 AM",
+      "Time exited": "11:40 AM"
+    }
+  ]
+}

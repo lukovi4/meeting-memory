@@ -1,0 +1,47 @@
+{
+  "driveFileId": "15juyVVk0RipBzvlmKbt4ALRmfDQATEou",
+  "documentTitle": "Harbor: Acme export requirements - 2025/04/24 10:00 CEST - Transcript",
+  "meetingCode": "elw-pfma-xlz",
+  "organizer": {
+    "displayName": "Hannah Klein",
+    "email": "hannah.klein@lumen.example"
+  },
+  "title": "Harbor: Acme export requirements",
+  "startTime": "2025-04-24T08:00:00Z",
+  "endTime": "2025-04-24T08:45:41Z",
+  "languageCode": "en-US",
+  "attendees": [
+    {
+      "First name": "Hannah",
+      "Last name": "Klein",
+      "Email": "hannah.klein@lumen.example",
+      "Duration": "46 min",
+      "Time joined": "10:00 AM",
+      "Time exited": "10:45 AM"
+    },
+    {
+      "First name": "Olga",
+      "Last name": "Petrova",
+      "Email": "olga.petrova@lumen.example",
+      "Duration": "45 min",
+      "Time joined": "10:00 AM",
+      "Time exited": "10:45 AM"
+    },
+    {
+      "First name": "Ivan",
+      "Last name": "Sokolov",
+      "Email": "ivan.sokolov@lumen.example",
+      "Duration": "45 min",
+      "Time joined": "10:00 AM",
+      "Time exited": "10:45 AM"
+    },
+    {
+      "First name": "Elena",
+      "Last name": "Popova",
+      "Email": "elena.popova@lumen.example",
+      "Duration": "45 min",
+      "Time joined": "10:00 AM",
+      "Time exited": "10:45 AM"
+    }
+  ]
+}

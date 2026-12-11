@@ -1,0 +1,39 @@
+{
+  "driveFileId": "1X5ZG8Y7TREj1gQXZY55TPvlTrshRFWeA",
+  "documentTitle": "Kestrel security review - 2026/04/14 14:00 CEST - Transcript",
+  "meetingCode": "lgw-witv-lki",
+  "organizer": {
+    "displayName": "Olga Petrova",
+    "email": "olga.petrova@lumen.example"
+  },
+  "title": "Kestrel security review",
+  "startTime": "2026-04-14T12:00:00Z",
+  "endTime": "2026-04-14T12:45:26Z",
+  "languageCode": "en-US",
+  "attendees": [
+    {
+      "First name": "Olga",
+      "Last name": "Petrova",
+      "Email": "olga.petrova@lumen.example",
+      "Duration": "45 min",
+      "Time joined": "2:00 PM",
+      "Time exited": "2:45 PM"
+    },
+    {
+      "First name": "Helen",
+      "Last name": "Ford",
+      "Email": "helen.ford@lumen.example",
+      "Duration": "44 min",
+      "Time joined": "2:01 PM",
+      "Time exited": "2:45 PM"
+    },
+    {
+      "First name": "Hanna",
+      "Last name": "Lund",
+      "Email": "hanna.lund@kestrel.example",
+      "Duration": "45 min",
+      "Time joined": "2:00 PM",
+      "Time exited": "2:45 PM"
+    }
+  ]
+}

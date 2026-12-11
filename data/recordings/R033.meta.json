@@ -1,0 +1,31 @@
+{
+  "driveFileId": "1BM2UJiD8wXpDpzYzTMmibaQoc0m2tCB7",
+  "documentTitle": "ACME GmbH: invoice questions - 2025/02/11 13:00 CET - Transcript",
+  "meetingCode": "owa-ynuo-hfs",
+  "organizer": {
+    "displayName": "Mia Hoffmann",
+    "email": "mia.hoffmann@lumen.example"
+  },
+  "title": "ACME GmbH: invoice questions",
+  "startTime": "2025-02-11T12:00:00Z",
+  "endTime": "2025-02-11T12:25:26Z",
+  "languageCode": "en-US",
+  "attendees": [
+    {
+      "First name": "Mia",
+      "Last name": "Hoffmann",
+      "Email": "mia.hoffmann@lumen.example",
+      "Duration": "25 min",
+      "Time joined": "1:00 PM",
+      "Time exited": "1:25 PM"
+    },
+    {
+      "First name": "Hans",
+      "Last name": "Becker",
+      "Email": "",
+      "Duration": "25 min",
+      "Time joined": "1:00 PM",
+      "Time exited": "1:25 PM"
+    }
+  ]
+}

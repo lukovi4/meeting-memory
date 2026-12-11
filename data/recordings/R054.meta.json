@@ -1,0 +1,39 @@
+{
+  "driveFileId": "1np5EPuNFr1mn3sIyfdJBGOMK8VgnrURP",
+  "documentTitle": "Entrevista: Engineering Team Lead - 2025/06/11 16:00 CEST - Transcript",
+  "meetingCode": "tmr-cqtp-xip",
+  "organizer": {
+    "displayName": "Maria Lopez",
+    "email": "maria.lopez@lumen.example"
+  },
+  "title": "Entrevista: Engineering Team Lead",
+  "startTime": "2025-06-11T14:00:00Z",
+  "endTime": "2025-06-11T14:45:35Z",
+  "languageCode": "es-ES",
+  "attendees": [
+    {
+      "First name": "Maria",
+      "Last name": "Lopez",
+      "Email": "maria.lopez@lumen.example",
+      "Duration": "45 min",
+      "Time joined": "4:00 PM",
+      "Time exited": "4:45 PM"
+    },
+    {
+      "First name": "Olga",
+      "Last name": "Petrova",
+      "Email": "olga.petrova@lumen.example",
+      "Duration": "44 min",
+      "Time joined": "4:01 PM",
+      "Time exited": "4:45 PM"
+    },
+    {
+      "First name": "Inés",
+      "Last name": "Duarte",
+      "Email": "ines.duarte@mail.example",
+      "Duration": "45 min",
+      "Time joined": "4:00 PM",
+      "Time exited": "4:45 PM"
+    }
+  ]
+}

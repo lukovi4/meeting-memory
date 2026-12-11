@@ -1,0 +1,44 @@
+{
+  "uuid": "mM9BGrnaUIq8TKPy87/dJg==",
+  "id": 83036227861,
+  "host_email": "anna.smith@lumen.example",
+  "topic": "Acme quarterly business review",
+  "start_time": "2024-11-20T13:12:07Z",
+  "duration": 38,
+  "timezone": "Europe/Berlin",
+  "transcript_language": "English",
+  "participants": [
+    {
+      "Name (Original Name)": "Anna Smith",
+      "User Email": "anna.smith@lumen.example",
+      "Join Time": "11/20/2024 02:12:11 PM",
+      "Leave Time": "11/20/2024 02:50:09 PM",
+      "Duration (Minutes)": "38",
+      "Guest": "No"
+    },
+    {
+      "Name (Original Name)": "Sara Costa",
+      "User Email": "sara.costa@lumen.example",
+      "Join Time": "11/20/2024 02:12:52 PM",
+      "Leave Time": "11/20/2024 02:50:08 PM",
+      "Duration (Minutes)": "38",
+      "Guest": "No"
+    },
+    {
+      "Name (Original Name)": "Tom Reed",
+      "User Email": "tom.reed@acme.example",
+      "Join Time": "11/20/2024 02:13:09 PM",
+      "Leave Time": "11/20/2024 02:50:16 PM",
+      "Duration (Minutes)": "38",
+      "Guest": "Yes"
+    },
+    {
+      "Name (Original Name)": "Diana Frost",
+      "User Email": "diana.frost@acme.example",
+      "Join Time": "11/20/2024 02:12:18 PM",
+      "Leave Time": "11/20/2024 02:50:04 PM",
+      "Duration (Minutes)": "38",
+      "Guest": "Yes"
+    }
+  ]
+}

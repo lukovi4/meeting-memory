@@ -1,0 +1,80 @@
+Board prep - 2025/11/26 08:00 CET - Transcript
+Attendees
+Helen Ford, Victor Hale
+Transcript
+This editable transcript was computer generated and might contain errors.
+Helen Ford: Morning, Victor. Can you hear me? I'm still on my first coffee, so forgive me if I'm slow.
+Victor Hale: Morning, Helen. Loud and clear. You look more awake than I feel, honestly. It's very early for a call like this.
+Helen Ford: I know, I know. But the board materials are due soon, and this was the only slot where we both had a clear head. Did you get here okay? I heard the roads were bad.
+Victor Hale: It was fine, a bit of fog, nothing dramatic. I'm in the office already, so no traffic problems on my side.
+Helen Ford: Good. Okay, let's use the time well. My plan is simple. I'll go through the agenda for the board meeting, then you show me the revenue forecast, then we talk about the Acme renewal position, and I want to spend a few minutes on what could go wrong. At the end we agree on the slides.
+Victor Hale: Sounds right to me.
+Helen Ford: Let me share my screen so you can see the agenda document. Is it showing?
+Victor Hale: Not yet. I just see your desktop with a lot of folders.
+Helen Ford: Oh no. Hold on. Wrong window again. There. Better?
+Victor Hale: Yes, now I see it.
+Helen Ford: Great. So, the way I've structured it, and I'm still tweaking the order a little, we open with a short overview of how the year went, where the company stands, and what the board should take away. Then the commercial update, then the product and engineering update, and after that finance, which is your part.
+Victor Hale: Mm-hm. Where do you put the people topics?
+Helen Ford: After finance, just before the closing items. I'd like to keep them short this time, because the board has seen most of it in the written update, and I'd rather give the time to decisions.
+Victor Hale: Makes sense. They always ask more about the big commercial questions anyway.
+Helen Ford: Exactly. And there's one decision item on the agenda that I want to treat carefully, which is how we position the renewal with our larger customers going into the new year. That's where your forecast comes in.
+Victor Hale: Right, I prepared it with that in mind.
+Helen Ford: Then go ahead and show it. I'll stop sharing.
+Victor Hale: Okay, give me a moment, I have to find the right file. Sorry. There it is. Can you see my screen now?
+Helen Ford: Yes, I see it.
+Victor Hale: So, this is the revenue forecast. I want to keep it in words today, because the numbers will go on the slides and I don't want us to argue about decimals at eight in the morning. The overall picture is that recurring revenue keeps growing steadily, and the main driver is the price change that takes effect in January.
+Helen Ford: And that's the same price change we announced to customers?
+Victor Hale: Yes, the one that applies across the platform from January. So, the forecast already assumes most customers accept it, and the growth comes both from that and from new seats being added by existing customers.
+Helen Ford: And what about new customers?
+Victor Hale: They contribute, but less than in the previous year. The pipeline is healthy, but the cycles are longer, so a good part of that revenue lands in the following year rather than this one.
+Helen Ford: Okay.
+Victor Hale: On the cost side, we're fairly stable. Hiring is under control, and the main variable items are cloud and tools, which grow roughly with usage. So the margin picture looks fine, as long as the renewals come in as planned.
+Helen Ford: And that's the key sentence, isn't it? As long as the renewals come in.
+Victor Hale: Yes, and that's why I want to talk about Acme specifically. They are the biggest renewal in January, so how we handle them effectively sets the tone for the whole forecast.
+Helen Ford: Right. I assume they're not thrilled about the increase.
+Victor Hale: They haven't said no, but they have signalled that they would like to avoid it. We know their procurement people always push. So I think we need an agreed position before the negotiation starts, so that nobody on our side improvises.
+Helen Ford: Agreed. What do you propose?
+Victor Hale: If Acme refuses the eight percent, we accept four on a two-year term.
+Helen Ford: Four, and only with the two-year commitment?
+Victor Hale: Yes. The logic is that a smaller increase is acceptable if we get longer certainty, because it protects the forecast for two years instead of one. A one-year deal at the lower number wouldn't give us that.
+Helen Ford: I see. And that is the floor? We wouldn't go lower than that?
+Victor Hale: That's the position finance is comfortable with, yes. Below it we would want to come back to the board before agreeing to anything.
+Helen Ford: Good. That's clear. I like that it's simple enough for the sales team to remember.
+Victor Hale: That was the idea.
+Helen Ford: Yes.
+Victor Hale: And it also keeps the conversation short, which sales will like.
+Helen Ford: Let me think out loud for a second. If I were Acme, what would I say? I'd say that growth in their usage doesn't justify a price change, and that they're a loyal customer, so they deserve a special case. We should be ready for that argument.
+Victor Hale: Yes, and our answer is that the platform has grown and so has the value they get, and that the longer term is exactly how they can be rewarded for loyalty.
+Helen Ford: Nice, I can use that. Okay, now let's talk about risks, because the board will ask. What worries you most?
+Victor Hale: The biggest risk for me is concentration. If one large renewal goes badly, it moves the forecast more than it should. Second is timing, because if the negotiation drags on, revenue recognition shifts and the quarter looks weaker than it really is.
+Helen Ford: And the third?
+Victor Hale: Customer reaction to the price change more broadly. I don't expect a wave of complaints, but a few customers will test us, and if we're inconsistent with one, the others will hear about it.
+Helen Ford: That's a good point. Consistency matters. So whatever we agree on Acme can't look like a special deal that others can demand too.
+Victor Hale: Exactly, which is why the two-year term matters. It makes the lower number a trade, not a discount, and that's a very different message to the market, because other customers can see that something was given in return for commitment, and nobody can claim it was simply a favour.
+Helen Ford: Okay, I like that framing. Are there risks on the cost side?
+Victor Hale: Nothing major.
+Helen Ford: Okay.
+Victor Hale: Maybe unexpected hiring needs, if the product team asks for more, but that's manageable.
+Helen Ford: And what about the macro side? The board always likes a sentence on that.
+Victor Hale: I'd say it in general terms. Customers are careful with budgets, decisions take longer, but our product is something people keep rather than cut. That's honest, and it's not alarmist.
+Helen Ford: Perfect. Let me write that down.
+Victor Hale: Take your time.
+Helen Ford: Okay, slides. What do you think we need?
+Victor Hale: From my side, a forecast slide with the chart and a few words, a slide on the renewal position, and a short slide on risks. I'd keep the renewal slide for the board only, not in the shared pack, since it's sensitive.
+Helen Ford: Yes, good call. I'll hold that one back and present it from my own file.
+Victor Hale: Fine, that's safer. Last time a sensitive slide travelled further than it should have, and I'd rather avoid a repeat of that.
+Helen Ford: And I'd like the overview slide at the start to be very light. One message, one picture. I'll draft it and send it to you tonight.
+Victor Hale: Okay. I'll send you the forecast slide and the risk slide by the end of today, so you can see them in context, and if anything looks off to you, just tell me and I'll rework it before you assemble the whole deck, no problem at all.
+Helen Ford: Wonderful. Then I'll put it all together tomorrow and we can look at the full deck one more time before it goes out.
+Victor Hale: Do you want to meet again for that, or just review by message?
+Helen Ford: Let's do a short call, only if something is unclear. Otherwise comments on the file are fine.
+Victor Hale: Works for me.
+Helen Ford: Anything we forgot?
+Victor Hale: I don't think so. Maybe just remind me who's presenting the finance part, I assume it's me.
+Helen Ford: Yes, it's you. And I'll introduce the renewal item before you speak, so the board knows why it matters.
+Victor Hale: Good.
+Helen Ford: Alright. Thank you, Victor. Sorry again for the early start. Go get some proper breakfast.
+Victor Hale: Ha, I will. Thanks, Helen. Talk to you later today.
+Helen Ford: Bye.
+Victor Hale: Bye.
+Meeting ended after 00:40:42

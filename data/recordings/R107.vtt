@@ -1,0 +1,625 @@
+WEBVTT
+
+1
+00:00:17.000 --> 00:00:31.396
+Felix Wagner: Hi Nils, good morning. Welcome. Can you hear me?
+
+2
+00:00:31.516 --> 00:00:52.485
+Felix Wagner: I see you are connected, but I do not see the video yet.
+
+3
+00:00:53.580 --> 00:01:04.750
+Nils Graf: Good morning, Felix. Yes, I hear you.
+
+4
+00:01:04.870 --> 00:01:27.451
+Nils Graf: Let me switch the camera on, one second. There, can you see me now?
+
+5
+00:01:27.983 --> 00:01:31.089
+Felix Wagner: Yes, perfect.
+
+6
+00:01:31.209 --> 00:01:58.509
+Felix Wagner: Thanks for joining, and welcome to Lumen, even if it is only a video call for now.
+
+7
+00:01:58.629 --> 00:02:11.532
+Felix Wagner: How is your first day going so far?
+
+8
+00:02:12.753 --> 00:02:22.431
+Nils Graf: Quiet, but good. Thanks for asking.
+
+9
+00:02:23.259 --> 00:02:28.098
+Felix Wagner: Good to hear.
+
+10
+00:02:28.626 --> 00:02:51.087
+Nils Graf: Yes. I got my laptop set up and read through what I was sent,
+
+11
+00:02:51.207 --> 00:03:20.240
+Nils Graf: so I think I am ready to listen. Mostly I was waiting for this call, to be honest.
+
+12
+00:03:21.083 --> 00:03:32.253
+Felix Wagner: Good. That is the plan for today.
+
+13
+00:03:32.373 --> 00:03:58.060
+Felix Wagner: I will go through how access works, then you ask what you want about the environments,
+
+14
+00:03:58.180 --> 00:04:27.093
+Felix Wagner: then I give you the tasks, and at the end we agree on how we stay in touch.
+
+15
+00:04:27.213 --> 00:04:32.052
+Felix Wagner: Does that work?
+
+16
+00:04:32.982 --> 00:04:36.208
+Nils Graf: Sounds perfect.
+
+17
+00:04:37.611 --> 00:04:45.556
+Felix Wagner: Okay. So, access rules first.
+
+18
+00:04:45.676 --> 00:05:11.363
+Felix Wagner: The main thing is that you get only what you need for your tasks, not more.
+
+19
+00:05:11.483 --> 00:05:30.718
+Felix Wagner: Everything goes through your own personal account, never through a shared one,
+
+20
+00:05:30.838 --> 00:05:43.741
+Felix Wagner: so that we always know who did what.
+
+21
+00:05:44.187 --> 00:06:00.197
+Nils Graf: That is how I work with all my clients anyway.
+
+22
+00:06:00.317 --> 00:06:19.672
+Nils Graf: I do not like shared accounts, they always end up causing confusion.
+
+23
+00:06:20.064 --> 00:06:32.847
+Felix Wagner: Good, then we are on the same page.
+
+24
+00:06:32.967 --> 00:06:48.976
+Felix Wagner: Next, anything that is a secret, so passwords and keys,
+
+25
+00:06:49.096 --> 00:07:01.880
+Felix Wagner: stays in the place we use for that,
+
+26
+00:07:02.000 --> 00:07:21.235
+Felix Wagner: and it is never written in chat, in email or in tickets.
+
+27
+00:07:21.355 --> 00:07:43.936
+Felix Wagner: If you need one, you ask me and I give it the right way.
+
+28
+00:07:44.572 --> 00:08:11.991
+Nils Graf: Understood. So if I need something I just ask you, I do not look for it myself.
+
+29
+00:08:12.975 --> 00:08:14.468
+Felix Wagner: Exactly.
+
+30
+00:08:14.588 --> 00:08:45.113
+Felix Wagner: And if something looks wrong, if you see something you should not be able to see, tell me immediately.
+
+31
+00:08:45.233 --> 00:09:04.589
+Felix Wagner: It is not a problem to report it, we would rather know.
+
+32
+00:09:04.941 --> 00:09:09.780
+Nils Graf: Okay, I will.
+
+33
+00:09:11.243 --> 00:09:12.856
+Felix Wagner: Good.
+
+34
+00:09:13.782 --> 00:09:36.243
+Felix Wagner: Also, any change that touches the live environment goes through review. Even small ones.
+
+35
+00:09:36.363 --> 00:09:53.986
+Felix Wagner: Somebody from our side looks at it before it goes out,
+
+36
+00:09:54.106 --> 00:10:11.728
+Felix Wagner: and you do the same for ours if we ask you.
+
+37
+00:10:11.848 --> 00:10:27.977
+Felix Wagner: It is slower, but it saves us from nasty surprises.
+
+38
+00:10:28.851 --> 00:10:40.022
+Nils Graf: Makes sense. I am used to that.
+
+39
+00:10:40.142 --> 00:10:59.377
+Nils Graf: Is there a particular channel I should use for the review requests,
+
+40
+00:10:59.497 --> 00:11:10.788
+Nils Graf: or do you just message me directly?
+
+41
+00:11:11.850 --> 00:11:34.311
+Felix Wagner: We use the team channel for it, so that others can see and help.
+
+42
+00:11:34.431 --> 00:12:00.238
+Felix Wagner: I will add you to it right after this call, if it is not done yet.
+
+43
+00:12:01.418 --> 00:12:06.257
+Nils Graf: Great, thank you.
+
+44
+00:12:06.824 --> 00:12:08.437
+Felix Wagner: Sure.
+
+45
+00:12:08.829 --> 00:12:20.000
+Felix Wagner: One more rule, about your contract status.
+
+46
+00:12:20.120 --> 00:12:42.581
+Felix Wagner: You work as an external engineer, so your access ends when the contract ends,
+
+47
+00:12:42.701 --> 00:12:50.645
+Felix Wagner: and we check it regularly.
+
+48
+00:12:50.765 --> 00:13:13.346
+Felix Wagner: Nothing personal, it is just the process for everybody who is not an employee.
+
+49
+00:13:13.684 --> 00:13:16.790
+Nils Graf: Of course.
+
+50
+00:13:16.910 --> 00:13:36.145
+Nils Graf: That is normal for me, and I would be surprised if you
+
+51
+00:13:36.265 --> 00:13:42.717
+Nils Graf: did not do it.
+
+52
+00:13:43.259 --> 00:13:59.389
+Felix Wagner: Good. Any questions on the rules before we move on?
+
+53
+00:14:00.801 --> 00:14:16.930
+Nils Graf: No, that is clear. I wrote the main points down.
+
+54
+00:14:17.934 --> 00:14:19.546
+Felix Wagner: Perfect.
+
+55
+00:14:20.156 --> 00:14:33.060
+Felix Wagner: Then let us move to the next part.
+
+56
+00:14:33.682 --> 00:14:46.465
+Nils Graf: Felix, can I ask about the test environments?
+
+57
+00:14:46.585 --> 00:15:10.659
+Nils Graf: I saw there are some, and I would like to understand how they are organised
+
+58
+00:15:10.779 --> 00:15:23.683
+Nils Graf: and what I am allowed to do there.
+
+59
+00:15:24.718 --> 00:15:29.437
+Felix Wagner: Yes, of course.
+
+60
+00:15:29.557 --> 00:15:50.405
+Felix Wagner: We have environments where we try changes before they go to the live
+
+61
+00:15:50.525 --> 00:16:09.760
+Felix Wagner: one, and we call them stands, as I am used to saying.
+
+62
+00:16:09.880 --> 00:16:29.235
+Felix Wagner: You will get access to the ones you need for your work.
+
+63
+00:16:30.103 --> 00:16:49.338
+Nils Graf: Are they separate from each other, so that if I break something
+
+64
+00:16:49.458 --> 00:17:02.362
+Nils Graf: on one, it does not touch the others?
+
+65
+00:17:03.710 --> 00:17:10.041
+Felix Wagner: Yes, they are separated.
+
+66
+00:17:10.161 --> 00:17:29.397
+Felix Wagner: You can experiment there much more freely than in the live environment,
+
+67
+00:17:29.517 --> 00:17:42.300
+Felix Wagner: and that is the point of having them.
+
+68
+00:17:42.420 --> 00:18:01.775
+Felix Wagner: If something breaks, we rebuild it, it is not a big drama.
+
+69
+00:18:02.913 --> 00:18:10.977
+Nils Graf: Good, that is a relief.
+
+70
+00:18:11.941 --> 00:18:21.618
+Felix Wagner: Yes, it takes the pressure off.
+
+71
+00:18:22.225 --> 00:18:30.169
+Nils Graf: And who looks after them?
+
+72
+00:18:30.289 --> 00:18:52.870
+Nils Graf: Do I just use them, or can I also change how they are built?
+
+73
+00:18:54.189 --> 00:19:18.263
+Felix Wagner: You will be able to change how they are built, with review as I said,
+
+74
+00:19:18.383 --> 00:19:31.167
+Felix Wagner: because part of your work is exactly that.
+
+75
+00:19:31.287 --> 00:19:48.909
+Felix Wagner: But please do not remove something just because it looks unused,
+
+76
+00:19:49.029 --> 00:20:11.610
+Felix Wagner: ask me first, because sometimes another team needs it and it is not obvious.
+
+77
+00:20:12.084 --> 00:20:29.826
+Nils Graf: That is fair. I will ask before removing anything, I promise.
+
+78
+00:20:30.507 --> 00:20:36.959
+Felix Wagner: Thanks, I appreciate it.
+
+79
+00:20:37.518 --> 00:20:42.236
+Nils Graf: One more thing.
+
+80
+00:20:42.356 --> 00:21:03.325
+Nils Graf: Are the stands always on, or do they sleep when nobody uses them?
+
+81
+00:21:03.903 --> 00:21:19.912
+Felix Wagner: Some are always on and some are started when needed.
+
+82
+00:21:20.032 --> 00:21:37.655
+Felix Wagner: I will show you which is which when you get access,
+
+83
+00:21:37.775 --> 00:21:53.904
+Felix Wagner: it is easier to see than to explain in words.
+
+84
+00:21:54.642 --> 00:22:02.587
+Nils Graf: Okay, that works for me.
+
+85
+00:22:02.707 --> 00:22:26.781
+Nils Graf: I like to see things directly anyway, so I will look through them as soon
+
+86
+00:22:26.901 --> 00:22:47.869
+Nils Graf: as the access is ready and then I will know what to ask.
+
+87
+00:22:49.095 --> 00:22:57.159
+Felix Wagner: Anything else about the environments?
+
+88
+00:22:58.289 --> 00:23:03.008
+Nils Graf: Not for now.
+
+89
+00:23:03.128 --> 00:23:24.096
+Nils Graf: I think I will have more questions once I touch them for real.
+
+90
+00:23:25.278 --> 00:23:49.472
+Felix Wagner: That is normal, just write to me, no need to wait for the next call.
+
+91
+00:23:50.482 --> 00:23:53.708
+Nils Graf: Thank you.
+
+92
+00:23:54.647 --> 00:23:59.366
+Felix Wagner: Now the tasks.
+
+93
+00:23:59.486 --> 00:24:20.334
+Felix Wagner: I have a short list for you, and I would like to explain
+
+94
+00:24:20.454 --> 00:24:36.463
+Felix Wagner: the thinking behind it, not only give you a list.
+
+95
+00:24:36.583 --> 00:24:54.206
+Felix Wagner: We need somebody to look at how we watch our systems,
+
+96
+00:24:54.326 --> 00:25:07.109
+Felix Wagner: because right now it is a bit scattered.
+
+97
+00:25:07.229 --> 00:25:20.013
+Felix Wagner: We also have some automation that needs cleaning,
+
+98
+00:25:20.133 --> 00:25:31.423
+Felix Wagner: and a few documents that are outdated.
+
+99
+00:25:31.728 --> 00:25:33.341
+Nils Graf: Right.
+
+100
+00:25:34.204 --> 00:25:55.052
+Felix Wagner: So the work is roughly in a few areas, monitoring, automation, and documentation.
+
+101
+00:25:55.172 --> 00:26:14.407
+Felix Wagner: I will put them in the tracker today, with a short description,
+
+102
+00:26:14.527 --> 00:26:32.150
+Felix Wagner: and you can pick the order that makes the most sense.
+
+103
+00:26:32.270 --> 00:26:43.560
+Felix Wagner: I do not want to micromanage you.
+
+104
+00:26:44.435 --> 00:27:00.444
+Nils Graf: I appreciate that. Where would you like me to start?
+
+105
+00:27:00.564 --> 00:27:21.532
+Nils Graf: I can do all of these, but maybe there is something more urgent.
+
+106
+00:27:22.462 --> 00:27:43.310
+Felix Wagner: Monitoring is the most useful at the moment, because it affects everything else.
+
+107
+00:27:43.430 --> 00:27:57.947
+Felix Wagner: But it is your decision, you have the experience.
+
+108
+00:27:58.284 --> 00:28:12.801
+Nils Graf: I agree. I will start with the monitoring setup.
+
+109
+00:28:13.129 --> 00:28:22.807
+Felix Wagner: Great, that is what I hoped.
+
+110
+00:28:23.419 --> 00:28:37.936
+Nils Graf: I think it is the right place to start.
+
+111
+00:28:38.850 --> 00:28:51.754
+Felix Wagner: Do you need anything from me to begin?
+
+112
+00:28:52.935 --> 00:29:08.944
+Nils Graf: Maybe just a short overview of how it looks today,
+
+113
+00:29:09.064 --> 00:29:21.848
+Nils Graf: what exists and what the people complain about.
+
+114
+00:29:21.968 --> 00:29:41.323
+Nils Graf: Then I can see where the gaps are and make a proposal.
+
+115
+00:29:42.188 --> 00:30:07.875
+Felix Wagner: Yes, I will write a short overview and put it in the tracker with the tasks.
+
+116
+00:30:07.995 --> 00:30:17.672
+Felix Wagner: If something is missing, tell me.
+
+117
+00:30:18.167 --> 00:30:40.748
+Nils Graf: Perfect. And what about the other areas, should I wait until monitoring is finished?
+
+118
+00:30:41.402 --> 00:31:08.702
+Felix Wagner: No need to wait completely. If you are blocked by something, for example waiting for a review,
+
+119
+00:31:08.822 --> 00:31:33.016
+Felix Wagner: you can switch to the others. But please do not start many things at once.
+
+120
+00:31:34.465 --> 00:31:50.594
+Nils Graf: Understood, one thing at a time as much as possible.
+
+121
+00:31:51.846 --> 00:31:53.459
+Felix Wagner: Exactly.
+
+122
+00:31:54.539 --> 00:31:56.152
+Nils Graf: Good.
+
+123
+00:31:56.778 --> 00:32:11.174
+Nils Graf: And how would you like me to report progress?
+
+124
+00:32:11.294 --> 00:32:24.198
+Nils Graf: Short notes in the tracker, or something else?
+
+125
+00:32:25.516 --> 00:32:44.751
+Felix Wagner: Short notes in the tracker are enough, and if there is a
+
+126
+00:32:44.871 --> 00:32:52.816
+Felix Wagner: problem, write in the channel.
+
+127
+00:32:52.936 --> 00:33:17.130
+Felix Wagner: I do not need a long report, I just want to see that things move.
+
+128
+00:33:17.496 --> 00:33:33.625
+Nils Graf: Good, that is how I like to work as well.
+
+129
+00:33:34.687 --> 00:33:36.300
+Felix Wagner: Okay.
+
+130
+00:33:36.828 --> 00:33:38.441
+Nils Graf: Yes.
+
+131
+00:33:39.877 --> 00:33:51.047
+Felix Wagner: Now, how do we stay in touch?
+
+132
+00:33:51.167 --> 00:34:20.080
+Felix Wagner: I think it makes sense to have a short call after you have had time to look around.
+
+133
+00:34:20.200 --> 00:34:47.620
+Felix Wagner: Let us talk in a week, and you tell me how it went and what you found.
+
+134
+00:34:48.515 --> 00:35:02.911
+Nils Graf: In a week, yes, that works. Same time, maybe?
+
+135
+00:35:03.031 --> 00:35:14.322
+Nils Graf: I will be free in the morning.
+
+136
+00:35:14.632 --> 00:35:37.213
+Felix Wagner: The same time works for me. I will send the invitation after this call.
+
+137
+00:35:37.882 --> 00:35:47.559
+Nils Graf: Great, I will watch for it.
+
+138
+00:35:48.816 --> 00:36:06.438
+Felix Wagner: And in between, of course, write to me whenever you want.
+
+139
+00:36:06.558 --> 00:36:24.180
+Felix Wagner: I am usually online, and if I do not answer immediately,
+
+140
+00:36:24.300 --> 00:36:33.978
+Felix Wagner: I am probably in a meeting.
+
+141
+00:36:35.435 --> 00:36:45.112
+Nils Graf: Thanks, Felix, I will not hesitate.
+
+142
+00:36:45.419 --> 00:36:58.202
+Felix Wagner: By the way, are you working from home,
+
+143
+00:36:58.322 --> 00:37:08.000
+Felix Wagner: or do you have an office?
+
+144
+00:37:08.691 --> 00:37:31.152
+Nils Graf: From home, mostly. I have a small room that I turned into an office.
+
+145
+00:37:31.272 --> 00:37:55.466
+Nils Graf: The only problem is the neighbours' dog, who barks every time I start a call.
+
+146
+00:37:55.802 --> 00:38:18.383
+Felix Wagner: Ha, I know that problem. Mine is a cat that walks over the keyboard.
+
+147
+00:38:18.909 --> 00:38:35.038
+Nils Graf: Then I am lucky, a dog is easier to ignore.
+
+148
+00:38:36.200 --> 00:38:44.145
+Felix Wagner: Okay, let me quickly summarise.
+
+149
+00:38:44.265 --> 00:39:06.726
+Felix Wagner: You know the access rules, you know about the stands, you have your tasks,
+
+150
+00:39:06.846 --> 00:39:31.040
+Felix Wagner: you start with monitoring, and we talk again in a week. Did I forget anything?
+
+151
+00:39:31.521 --> 00:39:41.078
+Nils Graf: No, I think that is everything.
+
+152
+00:39:41.198 --> 00:40:02.167
+Nils Graf: Thank you for the clear introduction, it makes the first day much easier.
+
+153
+00:40:03.034 --> 00:40:15.938
+Felix Wagner: You are welcome. Welcome to the team, Nils.
+
+154
+00:40:16.570 --> 00:40:26.247
+Nils Graf: Thanks. Talk to you next week.
+
+155
+00:40:27.240 --> 00:40:33.692
+Felix Wagner: See you, take care.
+
+156
+00:40:34.735 --> 00:40:37.961
+Nils Graf: Bye, Felix.

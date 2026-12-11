@@ -1,0 +1,55 @@
+ACME GmbH: invoice questions - 2025/02/11 13:00 CET - Transcript
+Attendees
+Mia Hoffmann, Hans Becker
+Transcript
+This editable transcript was computer generated and might contain errors.
+Mia Hoffmann: Hello, Hans. Can you hear me? Sorry, I'm still sorting out my headphones, it takes me a second every time.
+Hans Becker: Hello, Mia. Yes, I hear you well. No hurry, I'm just finishing a message here anyway.
+Mia Hoffmann: Thanks. Okay, I'm here. How is it going on your side? Is it as cold in Munich as it is here?
+Hans Becker: Colder, I think. We had snow in the morning, and the trains were a mess, so half the office came in late.
+Mia Hoffmann: Oh no. Well, I'm glad you made it. Thank you for taking time for this call, I know you're not the person who usually deals with invoices.
+Hans Becker: No, that's true, normally it's our finance people. But they asked me to sort out a few questions with you, since I'm the one who manages the Lumen side in our IT operations and I know the setup best.
+Mia Hoffmann: That makes sense. So, from your email I understood you have some questions about the details on the invoice. Which ones exactly? I have the last invoice open in front of me.
+Hans Becker: Yes, good. It's about the billing details at the top, the company details. Our colleagues in finance looked at it and weren't sure that everything is the way it should be, so I'd like to understand how it works on your side.
+Mia Hoffmann: Okay. Let me look. You mean the company name and the legal details, not the lines with the services?
+Hans Becker: Exactly, only the header part. The lines themselves are fine, nobody had questions about those.
+Mia Hoffmann: Okay. Good, that makes it easier. Let me explain how it works, so we're on the same page. I take the details for the header from the contract record that we have in our system. When a client's details change, someone has to tell us, otherwise the invoice keeps using the old record.
+Hans Becker: I see. That's what I suspected.
+Mia Hoffmann: So the question is whether the details are wrong or just not the ones you prefer now.
+Hans Becker: More the second one, I think. Nothing is wrong in the sense of a mistake. But we have some changes on our side.
+Mia Hoffmann: Okay. Go on, I'm listening.
+Hans Becker: Please send the invoices to our Munich address from now on.
+Mia Hoffmann: Okay, got it. The Munich address, from now on. Let me write that down.
+Hans Becker: Yes. Sorry, one second. Until now they went to a different office, and then our people had to forward them internally, which takes time and sometimes they get lost.
+Mia Hoffmann: Right. Oh, I see. That's a classic. A forwarded invoice always arrives a week too late, and then somebody asks us why it's overdue.
+Hans Becker: Exactly. So we'd like to have it directly in Munich, where the people who approve them are sitting.
+Mia Hoffmann: Understood. That's a reasonable request. Just to be careful, I don't want to change it blindly. Let me check the contract first and see what it says about where invoices are sent, and how a change is made.
+Hans Becker: Of course. Take your time. Honestly, I was expecting this to be more complicated, so I'm glad you can look at it right now instead of coming back to me later.
+Mia Hoffmann: Give me a moment, I'm opening it now.
+Hans Becker: Sure.
+Mia Hoffmann: Sorry, the system is slow today. It's loading.
+Hans Becker: No problem.
+Mia Hoffmann: Hm, okay. Here it is. The contract has a section about invoicing, and it says that the client can name the address for invoices, and that we should confirm it in writing. So it's not a problem, it just needs a note from us.
+Hans Becker: Oh, good. Do you need something from me for that? A letter, or a form?
+Mia Hoffmann: Your email is enough, I think. I'll reply to it and confirm the change, so you have it in writing, and I'll attach the confirmation to the contract record on our side.
+Hans Becker: Perfect. Then I'll send you the details by email right after the call, so you have them exactly written, and I'll copy my colleague from finance.
+Mia Hoffmann: Yes, please do that. It's better than me typing an address from what I hear on a call. I don't want a typo in there.
+Hans Becker: Fair. I always make typos in street names.
+Mia Hoffmann: Everybody does.
+Hans Becker: Funny, my own colleagues spell our street wrong half of the time.
+Mia Hoffmann: Then we should definitely do it by email.
+Hans Becker: Yes.
+Mia Hoffmann: Good.
+Hans Becker: And what about the invoice we already got? Do we have to do something with it?
+Mia Hoffmann: Good question. The invoice that is already issued stays as it is, I can't change a document that has been sent. But I'll make sure the next invoice is correct, with the new address in the header. I'll fix it before it goes out, and I'll write to you when it's done.
+Hans Becker: Great. That's exactly what I wanted to know. So the next one will already go to Munich?
+Mia Hoffmann: Yes, that's my plan. I'll take care of it myself, so it doesn't depend on someone else remembering.
+Hans Becker: Good. Thank you, Mia. That helps a lot, really, and it was much quicker than I thought it would be. My colleagues will be happy that the forwarding stops.
+Mia Hoffmann: Good. Before we finish, is there anything else on the invoices that you wanted to ask while we're talking? I'm free for a few more minutes, so we can go through anything that is still open, even a small thing.
+Hans Becker: No, I think that's it for today. If something comes up, I'll write to you.
+Mia Hoffmann: Please do. And if your finance people have questions themselves, they can write to me directly, I don't mind.
+Hans Becker: I'll tell them. Thanks again.
+Mia Hoffmann: You're welcome, Hans. Stay warm, and good luck with the trains.
+Hans Becker: Ha, thanks. Goodbye, Mia.
+Mia Hoffmann: Goodbye.
+Meeting ended after 00:25:26

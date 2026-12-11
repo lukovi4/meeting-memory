@@ -1,0 +1,36 @@
+{
+  "uuid": "RQh5kQodPYsKIeObAzhyPg==",
+  "id": 83288294138,
+  "host_email": "maria.lopez@lumen.example",
+  "topic": "Interview: Engineering Team Lead — Rahul Mehta",
+  "start_time": "2025-04-09T12:00:00Z",
+  "duration": 60,
+  "timezone": "Europe/Berlin",
+  "transcript_language": "English",
+  "participants": [
+    {
+      "Name (Original Name)": "Maria Lopez",
+      "User Email": "maria.lopez@lumen.example",
+      "Join Time": "04/09/2025 02:00:02 PM",
+      "Leave Time": "04/09/2025 03:00:25 PM",
+      "Duration (Minutes)": "61",
+      "Guest": "No"
+    },
+    {
+      "Name (Original Name)": "Olga Petrova",
+      "User Email": "olga.petrova@lumen.example",
+      "Join Time": "04/09/2025 02:00:53 PM",
+      "Leave Time": "04/09/2025 03:00:14 PM",
+      "Duration (Minutes)": "60",
+      "Guest": "No"
+    },
+    {
+      "Name (Original Name)": "Rahul Mehta",
+      "User Email": "rahul.mehta@inbox.example",
+      "Join Time": "04/09/2025 02:00:07 PM",
+      "Leave Time": "04/09/2025 03:00:22 PM",
+      "Duration (Minutes)": "61",
+      "Guest": "Yes"
+    }
+  ]
+}

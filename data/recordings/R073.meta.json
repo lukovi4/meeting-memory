@@ -1,0 +1,28 @@
+{
+  "uuid": "juhTVlJxep3Y84sH76QpRg==",
+  "id": 85687142111,
+  "host_email": "helen.ford@lumen.example",
+  "topic": "Sales Director — final conversation",
+  "start_time": "2025-11-05T17:00:00Z",
+  "duration": 41,
+  "timezone": "Europe/Berlin",
+  "transcript_language": "English",
+  "participants": [
+    {
+      "Name (Original Name)": "Helen Ford",
+      "User Email": "helen.ford@lumen.example",
+      "Join Time": "11/05/2025 06:00:03 PM",
+      "Leave Time": "11/05/2025 06:40:35 PM",
+      "Duration (Minutes)": "41",
+      "Guest": "No"
+    },
+    {
+      "Name (Original Name)": "Lina Torres",
+      "User Email": "lina.torres@inbox.example",
+      "Join Time": "11/05/2025 06:00:16 PM",
+      "Leave Time": "11/05/2025 06:40:24 PM",
+      "Duration (Minutes)": "41",
+      "Guest": "Yes"
+    }
+  ]
+}

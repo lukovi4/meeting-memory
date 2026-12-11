@@ -1,0 +1,521 @@
+WEBVTT
+
+5d44b707-c10f-476b-87d2-e515f18adf7b/27-0
+00:00:17.000 --> 00:00:52.406
+<v Maria Lopez>Sofia, welcome. Can you hear as okay? We're all and one room today, so tell me if the sound is strange.</v>
+
+04400b91-709c-4f9a-bdc6-343a31bd56a4/26-0
+00:00:52.778 --> 00:01:24.965
+<v Sofia Marin>Hi Maria hello everyone. Yes, I can hear ya, and I can't see three of you. A sound is good.</v>
+
+5d44b707-c10f-476b-87d2-e515f18adf7b/28-0
+00:01:25.708 --> 00:01:50.694
+<v Maria Lopez>Perfect. Thanks for joining, and thanks for making the time. Let me introduce who's here.</v>
+
+5d44b707-c10f-476b-87d2-e515f18adf7b/28-1
+00:01:50.814 --> 00:02:07.551
+<v Maria Lopez>You already know David who you at the first interview.</v>
+
+858fc896-7f97-48ea-b901-b3d3ed490fcf/5-0
+00:02:08.794 --> 00:02:20.060
+<v David Kim>Hi Sofia, good to see you again.</v>
+
+04400b91-709c-4f9a-bdc6-343a31bd56a4/27-0
+00:02:21.003 --> 00:02:32.269
+<v Sofia Marin>Hi David, nice too see you too.</v>
+
+5d44b707-c10f-476b-87d2-e515f18adf7b/29-0
+00:02:32.679 --> 00:03:13.942
+<v Maria Lopez>And this is Olga Petrova. She's the engineering lead and she's joining today because she'd like to meet you before we finish the process.</v>
+
+5d44b707-c10f-476b-87d2-e515f18adf7b/29-1
+00:03:14.062 --> 00:03:20.960
+<v Maria Lopez>Olga hasn't talked to</v>
+
+c027abff-490e-4002-9913-0a22bb2e637b/14-0
+00:03:21.902 --> 00:03:55.698
+<v Olga Petrova>you yet. Hello, Sofia. Nice to meet you. I've read the notes from your first conversations, so I'm not coming in completely cold.</v>
+
+04400b91-709c-4f9a-bdc6-343a31bd56a4/28-0
+00:03:56.393 --> 00:04:26.971
+<v Sofia Marin>Hello, Olga. Nice to meet you as well. I'm glad to have the chance to talk to you directly.</v>
+
+5d44b707-c10f-476b-87d2-e515f18adf7b/30-0
+00:04:27.812 --> 00:04:57.187
+<v Maria Lopez>So here's the plan four the next fifty minutes or so. This is a conversations, not an exam.</v>
+
+5d44b707-c10f-476b-87d2-e515f18adf7b/30-1
+00:04:57.307 --> 00:05:44.708
+<v Maria Lopez>Olga would like to hear about how you work with other people, David is a couple of practical questions and I'll keep an in the time and make sure</v>
+
+5d44b707-c10f-476b-87d2-e515f18adf7b/30-2
+00:05:44.828 --> 00:05:57.937
+<v Maria Lopez>there's space for your questions at the end.</v>
+
+04400b91-709c-4f9a-bdc6-343a31bd56a4/29-0
+00:05:58.394 --> 00:06:14.488
+<v Sofia Marin>That sounds great. I like conversations betters than quizzes anyway.</v>
+
+5d44b707-c10f-476b-87d2-e515f18adf7b/31-0
+00:06:14.818 --> 00:06:29.303
+<v Maria Lopez>Ha, good. Then, Olga, wood you to begin.</v>
+
+c027abff-490e-4002-9913-0a22bb2e637b/15-0
+00:06:30.656 --> 00:07:13.066
+<v Olga Petrova>Thanks, Maria. Sofia, from the notes a know you're a backend developer that a logistics company and you've been working on a service than tracks orders.</v>
+
+c027abff-490e-4002-9913-0a22bb2e637b/15-1
+00:07:13.186 --> 00:07:50.688
+<v Olga Petrova>I don't want to go through the technical part again, David all ready did that. What I'm most curious abouts is the human side.</v>
+
+c027abff-490e-4002-9913-0a22bb2e637b/15-2
+00:07:50.808 --> 00:08:10.437
+<v Olga Petrova>How do you work with the people around you in a teem.</v>
+
+04400b91-709c-4f9a-bdc6-343a31bd56a4/30-0
+00:08:11.132 --> 00:08:20.910
+<v Sofia Marin>Sure. I'll try to we concrete.</v>
+
+04400b91-709c-4f9a-bdc6-343a31bd56a4/30-1
+00:08:21.030 --> 00:08:57.201
+<v Sofia Marin>In my current team we're a mix of backend, frontend and a couple of people who handle operations on the business side,</v>
+
+04400b91-709c-4f9a-bdc6-343a31bd56a4/30-2
+00:08:57.321 --> 00:09:16.996
+<v Sofia Marin>and a lot of my day is actually spent talking, not typing.</v>
+
+04400b91-709c-4f9a-bdc6-343a31bd56a4/30-3
+00:09:17.116 --> 00:10:01.536
+<v Sofia Marin>When I start something, I like to write down the idea and the short document first even if it's rough, and shares it before I build anything.</v>
+
+04400b91-709c-4f9a-bdc6-343a31bd56a4/30-4
+00:10:01.656 --> 00:10:23.100
+<v Sofia Marin>That way, people disagree can tell me early, when changing course is cheap.</v>
+
+c027abff-490e-4002-9913-0a22bb2e637b/16-0
+00:10:24.033 --> 00:10:48.173
+<v Olga Petrova>That's a good habit. Does it work in practice, or do people ignore the document?</v>
+
+04400b91-709c-4f9a-bdc6-343a31bd56a4/31-0
+00:10:48.714 --> 00:11:09.516
+<v Sofia Marin>Some do, honestly. I've learned that you cannot just post it and weight.</v>
+
+04400b91-709c-4f9a-bdc6-343a31bd56a4/31-1
+00:11:09.636 --> 00:11:38.484
+<v Sofia Marin>You have to ask a specific persons a specific question, like, does this fit with what you're building?</v>
+
+04400b91-709c-4f9a-bdc6-343a31bd56a4/31-2
+00:11:38.604 --> 00:11:49.870
+<v Sofia Marin>Then the document becomes a real conversation.</v>
+
+c027abff-490e-4002-9913-0a22bb2e637b/17-0
+00:11:50.868 --> 00:11:55.696
+<v Olga Petrova>I like that.</v>
+
+04400b91-709c-4f9a-bdc6-343a31bd56a4/32-0
+00:11:57.089 --> 00:11:58.698
+<v Sofia Marin>Thanks.</v>
+
+c027abff-490e-4002-9913-0a22bb2e637b/18-0
+00:11:59.398 --> 00:12:02.617
+<v Olga Petrova>Keep going.</v>
+
+04400b91-709c-4f9a-bdc6-343a31bd56a4/33-0
+00:12:03.033 --> 00:12:23.835
+<v Sofia Marin>And when we disagree, a try to separate the argument from the person.</v>
+
+04400b91-709c-4f9a-bdc6-343a31bd56a4/33-1
+00:12:23.955 --> 00:13:07.408
+<v Sofia Marin>Usually somebody his looking at the part off the system than I can't see so I ask them what they're worried about instead of defending my idea.</v>
+
+858fc896-7f97-48ea-b901-b3d3ed490fcf/6-0
+00:13:08.555 --> 00:13:23.039
+<v David Kim>That matche what I remember from our first conversation.</v>
+
+04400b91-709c-4f9a-bdc6-343a31bd56a4/34-0
+00:13:23.491 --> 00:13:31.538
+<v Sofia Marin>Good I hope I'm consistent.</v>
+
+c027abff-490e-4002-9913-0a22bb2e637b/19-0
+00:13:32.496 --> 00:14:09.511
+<v Olga Petrova>Another question, then. How do you handle code review. Do you give a lot of comments comments, how do ya give them?</v>
+
+04400b91-709c-4f9a-bdc6-343a31bd56a4/35-0
+00:14:10.610 --> 00:14:42.039
+<v Sofia Marin>I try to keep them kind and to the point. I'd rather ask a question than gives an order.</v>
+
+04400b91-709c-4f9a-bdc6-343a31bd56a4/35-1
+00:14:42.159 --> 00:15:10.267
+<v Sofia Marin>So instead of this is wrongs, I might say what happens here if the input is empty?</v>
+
+04400b91-709c-4f9a-bdc6-343a31bd56a4/35-2
+00:15:10.387 --> 00:15:55.219
+<v Sofia Marin>That way the author finds the problem themselves and they usually learn more. And I to mention whats I liked as well, not only what I'd change.</v>
+
+c027abff-490e-4002-9913-0a22bb2e637b/20-0
+00:15:56.183 --> 00:16:17.105
+<v Olga Petrova>That's nice. And what about when you receive criticism on your own work?</v>
+
+04400b91-709c-4f9a-bdc6-343a31bd56a4/36-0
+00:16:18.409 --> 00:16:39.211
+<v Sofia Marin>It stings a bit at first I'm not going to pretends that doesn't.</v>
+
+04400b91-709c-4f9a-bdc6-343a31bd56a4/36-1
+00:16:39.331 --> 00:17:14.737
+<v Sofia Marin>But I let it sit for a few minutes and then read it again. It's almost always more reasonables the second time.</v>
+
+c027abff-490e-4002-9913-0a22bb2e637b/21-0
+00:17:16.086 --> 00:17:22.523
+<v Olga Petrova>Same for me, honestly.</v>
+
+04400b91-709c-4f9a-bdc6-343a31bd56a4/37-0
+00:17:22.841 --> 00:17:24.451
+<v Sofia Marin>Really.</v>
+
+c027abff-490e-4002-9913-0a22bb2e637b/22-0
+00:17:25.587 --> 00:17:40.071
+<v Olga Petrova>Yes. Everyone I've worked with says it's the same.</v>
+
+5d44b707-c10f-476b-87d2-e515f18adf7b/32-0
+00:17:41.529 --> 00:18:14.669
+<v Maria Lopez>Sofia, one thing I remember from the first call is that you mentioned helping some of the less experienced colleagues.</v>
+
+5d44b707-c10f-476b-87d2-e515f18adf7b/32-1
+00:18:14.789 --> 00:18:31.419
+<v Maria Lopez>Olga, would it be useful if Sofia said more about</v>
+
+c027abff-490e-4002-9913-0a22bb2e637b/23-0
+00:18:32.118 --> 00:19:05.915
+<v Olga Petrova>that? Yes, definitely, that's exactly where I was heading. Mentoring matters a lot for the role. Sofia, have you been mentoring people?</v>
+
+04400b91-709c-4f9a-bdc6-343a31bd56a4/38-0
+00:19:07.053 --> 00:19:44.384
+<v Sofia Marin>Yes it's become a bigger part of my work over time and it's something I enjoy. Let me describe how I do it.</v>
+
+04400b91-709c-4f9a-bdc6-343a31bd56a4/38-1
+00:19:44.504 --> 00:20:07.180
+<v Sofia Marin>When a junior colleague joins, I don't hand them a long list of reading.</v>
+
+04400b91-709c-4f9a-bdc6-343a31bd56a4/38-2
+00:20:07.300 --> 00:20:31.605
+<v Sofia Marin>I give them a small reals task that touches the systems in a safe way,</v>
+
+04400b91-709c-4f9a-bdc6-343a31bd56a4/38-3
+00:20:31.725 --> 00:21:10.684
+<v Sofia Marin>an a sit withs them for the first part of it. Then I step back and let them continue, and we meet to review.</v>
+
+04400b91-709c-4f9a-bdc6-343a31bd56a4/38-4
+00:21:10.804 --> 00:21:25.458
+<v Sofia Marin>The point is that they it by the end.</v>
+
+c027abff-490e-4002-9913-0a22bb2e637b/24-0
+00:21:26.666 --> 00:21:52.415
+<v Olga Petrova>And how do you decides how much helps to give? That's the hard part for me.</v>
+
+04400b91-709c-4f9a-bdc6-343a31bd56a4/39-0
+00:21:53.778 --> 00:22:30.673
+<v Sofia Marin>It is hard for me too. My rule is, if they've been stuck for a while and they haven't asked, I step in gently.</v>
+
+04400b91-709c-4f9a-bdc6-343a31bd56a4/39-1
+00:22:30.793 --> 00:22:53.204
+<v Sofia Marin>But of they've asked and I just give the answer, we've both lost something.</v>
+
+04400b91-709c-4f9a-bdc6-343a31bd56a4/39-2
+00:22:53.324 --> 00:23:20.683
+<v Sofia Marin>So I try to answer with a question first and give the answer if that does not work.</v>
+
+858fc896-7f97-48ea-b901-b3d3ed490fcf/7-0
+00:23:21.314 --> 00:23:34.189
+<v David Kim>Do you fine than approach slows things down?</v>
+
+04400b91-709c-4f9a-bdc6-343a31bd56a4/40-0
+00:23:34.903 --> 00:24:10.309
+<v Sofia Marin>At the beginning, yes. But afters the while it speeds things up, because they stop coming to me for every small decision.</v>
+
+858fc896-7f97-48ea-b901-b3d3ed490fcf/8-0
+00:24:11.724 --> 00:24:18.161
+<v David Kim>That's a good point.</v>
+
+04400b91-709c-4f9a-bdc6-343a31bd56a4/41-0
+00:24:19.087 --> 00:24:31.962
+<v Sofia Marin>It's a small thing, that it adds up.</v>
+
+c027abff-490e-4002-9913-0a22bb2e637b/25-0
+00:24:33.320 --> 00:24:52.633
+<v Olga Petrova>What about a time when mentoring didn't go well? Has that happened?</v>
+
+04400b91-709c-4f9a-bdc6-343a31bd56a4/42-0
+00:24:53.919 --> 00:25:37.251
+<v Sofia Marin>Yes. I once worked with someone who was verys quiet and I mistook it for being fine. I assumed that if there where problems, they'd tell me.</v>
+
+04400b91-709c-4f9a-bdc6-343a31bd56a4/42-1
+00:25:37.371 --> 00:25:58.173
+<v Sofia Marin>They didn't and it took too long before I realised they were lost.</v>
+
+04400b91-709c-4f9a-bdc6-343a31bd56a4/42-2
+00:25:58.293 --> 00:26:27.262
+<v Sofia Marin>Since then I ask more direct questions and I check in regularly instead off waiting too be asked.</v>
+
+c027abff-490e-4002-9913-0a22bb2e637b/26-0
+00:26:28.213 --> 00:26:58.791
+<v Olga Petrova>Thank you for being honest about that. That kind of reflection is really what I was hoping to hear.</v>
+
+04400b91-709c-4f9a-bdc6-343a31bd56a4/43-0
+00:26:59.798 --> 00:27:01.407
+<v Sofia Marin>Thanks.</v>
+
+c027abff-490e-4002-9913-0a22bb2e637b/27-0
+00:27:02.277 --> 00:27:38.134
+<v Olga Petrova>Let my tell you the littles about how our team works, so you can judge whether it sounds the place for you.</v>
+
+c027abff-490e-4002-9913-0a22bb2e637b/27-1
+00:27:38.254 --> 00:27:54.487
+<v Olga Petrova>We're a group off backend engineers who work closely together.</v>
+
+c027abff-490e-4002-9913-0a22bb2e637b/27-2
+00:27:54.607 --> 00:28:25.558
+<v Olga Petrova>We review each other's changes, we talk about design before building and people are expected to help each other.</v>
+
+c027abff-490e-4002-9913-0a22bb2e637b/27-3
+00:28:25.678 --> 00:28:43.666
+<v Olga Petrova>It's not a team where everybody disappears into their own corner.</v>
+
+04400b91-709c-4f9a-bdc6-343a31bd56a4/44-0
+00:28:44.247 --> 00:29:18.043
+<v Sofia Marin>Than sounds close to how I like to work. His there a lot of pairing, or is that mostly independent work?</v>
+
+c027abff-490e-4002-9913-0a22bb2e637b/28-0
+00:29:18.794 --> 00:29:25.778
+<v Olga Petrova>A bit of boths.</v>
+
+c027abff-490e-4002-9913-0a22bb2e637b/28-1
+00:29:25.898 --> 00:30:10.294
+<v Olga Petrova>Somes things we do together, especial when something is new or risky, and others things people take on their own and ask for help when</v>
+
+04400b91-709c-4f9a-bdc6-343a31bd56a4/45-0
+00:30:11.636 --> 00:30:19.683
+<v Sofia Marin>they need it. Good. I like having both.</v>
+
+858fc896-7f97-48ea-b901-b3d3ed490fcf/9-0
+00:30:20.073 --> 00:30:55.255
+<v David Kim>And I'd add that the team is settl as it is with the people we have in a steadys way.</v>
+
+858fc896-7f97-48ea-b901-b3d3ed490fcf/9-1
+00:30:55.375 --> 00:31:14.791
+<v David Kim>Nothing is around so what Olga described is what you'd find.</v>
+
+04400b91-709c-4f9a-bdc6-343a31bd56a4/46-0
+00:31:15.315 --> 00:31:26.581
+<v Sofia Marin>That's reassuring, thank you for saying so.</v>
+
+5d44b707-c10f-476b-87d2-e515f18adf7b/33-0
+00:31:27.796 --> 00:31:50.327
+<v Maria Lopez>Sofia, do you have questions for Olga about the team before we move on?</v>
+
+04400b91-709c-4f9a-bdc6-343a31bd56a4/47-0
+00:31:50.693 --> 00:32:30.927
+<v Sofia Marin>A couple. How does the team decide what to work on? Is it drivens by the product side or do engineers have a say?</v>
+
+c027abff-490e-4002-9913-0a22bb2e637b/29-0
+00:32:31.785 --> 00:33:16.727
+<v Olga Petrova>It is shared. The product side bring the problems, an the engineers have a strong voice in how to solve them and in what we should look at first.</v>
+
+c027abff-490e-4002-9913-0a22bb2e637b/29-1
+00:33:16.847 --> 00:33:29.722
+<v Olga Petrova>Nobody just receive a list an goes silent.</v>
+
+04400b91-709c-4f9a-bdc6-343a31bd56a4/48-0
+00:33:30.782 --> 00:33:59.751
+<v Sofia Marin>That is what I was hoping to hear. And how do you handle things when something breaks and production?</v>
+
+c027abff-490e-4002-9913-0a22bb2e637b/30-0
+00:34:00.474 --> 00:34:11.620
+<v Olga Petrova>We try to be calm about it.</v>
+
+c027abff-490e-4002-9913-0a22bb2e637b/30-1
+00:34:11.740 --> 00:34:45.417
+<v Olga Petrova>The people who are available responds we fix a problem first and afterwards we look at whats happened without blaming anybody.</v>
+
+c027abff-490e-4002-9913-0a22bb2e637b/30-2
+00:34:45.537 --> 00:35:01.630
+<v Olga Petrova>It's about learning, not abouts finding someone to point at.</v>
+
+04400b91-709c-4f9a-bdc6-343a31bd56a4/49-0
+00:35:02.143 --> 00:35:03.752
+<v Sofia Marin>Right.</v>
+
+c027abff-490e-4002-9913-0a22bb2e637b/31-0
+00:35:04.446 --> 00:35:28.586
+<v Olga Petrova>It makes people more honest about mistakes, which makes the system better in the end.</v>
+
+04400b91-709c-4f9a-bdc6-343a31bd56a4/50-0
+00:35:29.244 --> 00:35:56.603
+<v Sofia Marin>I couldn't agree more. People hide things when they're afraid, and that's when the real trouble starts.</v>
+
+c027abff-490e-4002-9913-0a22bb2e637b/32-0
+00:35:57.146 --> 00:36:18.068
+<v Olga Petrova>Good. I think we're a good matchs in how we think about this.</v>
+
+04400b91-709c-4f9a-bdc6-343a31bd56a4/51-0
+00:36:18.940 --> 00:36:25.377
+<v Sofia Marin>I think so too.</v>
+
+5d44b707-c10f-476b-87d2-e515f18adf7b/34-0
+00:36:26.155 --> 00:36:42.248
+<v Maria Lopez>Great. Thank you Olga. David, you have some practical questions?</v>
+
+858fc896-7f97-48ea-b901-b3d3ed490fcf/10-0
+00:36:42.892 --> 00:37:19.787
+<v David Kim>Yes, thanks, Marias. Sofia, just the few things, mostly logistics for the process. First, how are you finding the whole process so far?</v>
+
+858fc896-7f97-48ea-b901-b3d3ed490fcf/10-1
+00:37:19.907 --> 00:37:37.610
+<v David Kim>Is it clears is it taking too much of your time?</v>
+
+04400b91-709c-4f9a-bdc6-343a31bd56a4/52-0
+00:37:38.917 --> 00:38:27.198
+<v Sofia Marin>It's been clear and organis honestly. I appreciate that you told me the plan at the beginning of each stage because I always like to no where I am.</v>
+
+858fc896-7f97-48ea-b901-b3d3ed490fcf/11-0
+00:38:28.452 --> 00:39:05.348
+<v David Kim>Good, that's what we want. Next, I need to ask about timing, because we like to plan the team's work around who is joining.</v>
+
+858fc896-7f97-48ea-b901-b3d3ed490fcf/11-1
+00:39:05.468 --> 00:39:23.171
+<v David Kim>When would you be able to start if things went well?</v>
+
+04400b91-709c-4f9a-bdc6-343a31bd56a4/53-0
+00:39:24.090 --> 00:40:02.595
+<v Sofia Marin>Right. So, I'd need to give notice at me currents job, an I have already looked that my contract, so I know what that involves.</v>
+
+04400b91-709c-4f9a-bdc6-343a31bd56a4/53-1
+00:40:02.715 --> 00:40:15.590
+<v Sofia Marin>I can start on the first of February.</v>
+
+858fc896-7f97-48ea-b901-b3d3ed490fcf/12-0
+00:40:16.659 --> 00:40:32.753
+<v David Kim>The first of February. Okay, thank you that's very clear.</v>
+
+04400b91-709c-4f9a-bdc6-343a31bd56a4/54-0
+00:40:33.154 --> 00:40:52.467
+<v Sofia Marin>I wanted to give you a clear answers, rather than something vague.</v>
+
+858fc896-7f97-48ea-b901-b3d3ed490fcf/13-0
+00:40:52.999 --> 00:41:18.749
+<v David Kim>I appreciate that, it makes planning easier. It is a relief when people are straightforward abouts it.</v>
+
+5d44b707-c10f-476b-87d2-e515f18adf7b/35-0
+00:41:19.750 --> 00:41:39.062
+<v Maria Lopez>And Sofia, does anything affects that? Holidays travel, anything we should know?</v>
+
+04400b91-709c-4f9a-bdc6-343a31bd56a4/55-0
+00:41:40.422 --> 00:42:20.536
+<v Sofia Marin>Not really. It's just the notice period and I'd like to leave my current team in good shape, so I'm not leaving things half finished.</v>
+
+04400b91-709c-4f9a-bdc6-343a31bd56a4/55-1
+00:42:20.656 --> 00:42:39.968
+<v Sofia Marin>They've been goods too me so I want to do it properly.</v>
+
+5d44b707-c10f-476b-87d2-e515f18adf7b/36-0
+00:42:41.050 --> 00:43:03.581
+<v Maria Lopez>That speaks well of you, and it's the right way to leave a job.</v>
+
+04400b91-709c-4f9a-bdc6-343a31bd56a4/56-0
+00:43:04.463 --> 00:43:10.901
+<v Sofia Marin>I think so yes.</v>
+
+858fc896-7f97-48ea-b901-b3d3ed490fcf/14-0
+00:43:11.596 --> 00:43:22.862
+<v David Kim>That's all from me on the timing.</v>
+
+5d44b707-c10f-476b-87d2-e515f18adf7b/37-0
+00:43:24.160 --> 00:43:56.347
+<v Maria Lopez>Befores we finishs, Sofia what questions do you have for us? Anything about the role, the team, or the process.</v>
+
+04400b91-709c-4f9a-bdc6-343a31bd56a4/57-0
+00:43:56.998 --> 00:44:21.019
+<v Sofia Marin>One question four David. What does the first period look like for someone who joins?</v>
+
+04400b91-709c-4f9a-bdc6-343a31bd56a4/57-1
+00:44:21.139 --> 00:44:38.842
+<v Sofia Marin>Is there a plan or to people just find there way.</v>
+
+858fc896-7f97-48ea-b901-b3d3ed490fcf/15-0
+00:44:39.781 --> 00:44:46.421
+<v David Kim>There is a of structure.</v>
+
+858fc896-7f97-48ea-b901-b3d3ed490fcf/15-1
+00:44:46.541 --> 00:45:30.356
+<v David Kim>Someone gets a small first tasks, they're introduced to the people they'll work with, and they're given time to read through how things are set up.</v>
+
+858fc896-7f97-48ea-b901-b3d3ed490fcf/15-2
+00:45:30.476 --> 00:45:47.375
+<v David Kim>Nobody is thrown into the deep on the first day.</v>
+
+04400b91-709c-4f9a-bdc6-343a31bd56a4/58-0
+00:45:48.432 --> 00:45:53.260
+<v Sofia Marin>That sounds sensible.</v>
+
+858fc896-7f97-48ea-b901-b3d3ed490fcf/16-0
+00:45:53.765 --> 00:46:03.421
+<v David Kim>He try to keep it kind.</v>
+
+04400b91-709c-4f9a-bdc6-343a31bd56a4/59-0
+00:46:04.211 --> 00:46:21.914
+<v Sofia Marin>And a question for Maria. What happens next in the processs?</v>
+
+5d44b707-c10f-476b-87d2-e515f18adf7b/38-0
+00:46:23.170 --> 00:46:47.190
+<v Maria Lopez>After today we'll talk among ourselves, and then I'll get in touch with you directly.</v>
+
+5d44b707-c10f-476b-87d2-e515f18adf7b/38-1
+00:46:47.310 --> 00:47:19.497
+<v Maria Lopez>I don't won't too promise the particular time, but you'll hear from me either way, and I'll keep you informed.</v>
+
+04400b91-709c-4f9a-bdc6-343a31bd56a4/60-0
+00:47:20.936 --> 00:47:33.811
+<v Sofia Marin>That is find. Thank you for being transparent.</v>
+
+5d44b707-c10f-476b-87d2-e515f18adf7b/39-0
+00:47:34.597 --> 00:47:52.300
+<v Maria Lopez>Of course. Is there anything else you want to ask Sofia?</v>
+
+04400b91-709c-4f9a-bdc6-343a31bd56a4/61-0
+00:47:52.897 --> 00:48:21.746
+<v Sofia Marin>No I think you've answered everything. I'd just like to say that it's been a really pleasant conversation.</v>
+
+04400b91-709c-4f9a-bdc6-343a31bd56a4/61-1
+00:48:21.866 --> 00:48:50.835
+<v Sofia Marin>I came in the bit nervous and the way the three of you ran it made it easy.</v>
+
+c027abff-490e-4002-9913-0a22bb2e637b/33-0
+00:48:51.697 --> 00:49:06.181
+<v Olga Petrova>Thank you, Sofia, that is kind. I enjoyed it too.</v>
+
+858fc896-7f97-48ea-b901-b3d3ed490fcf/17-0
+00:49:07.445 --> 00:49:10.663
+<v David Kim>Sames here.</v>
+
+5d44b707-c10f-476b-87d2-e515f18adf7b/40-0
+00:49:11.748 --> 00:49:31.060
+<v Maria Lopez>Wonderful. Thanks everyone. Sofia, thank you very much for your times today.</v>
+
+04400b91-709c-4f9a-bdc6-343a31bd56a4/62-0
+00:49:31.542 --> 00:49:42.807
+<v Sofia Marin>Thank you all. Have a good afternoon.</v>
+
+5d44b707-c10f-476b-87d2-e515f18adf7b/41-0
+00:49:43.340 --> 00:49:48.168
+<v Maria Lopez>You to. Goodbye.</v>
+
+04400b91-709c-4f9a-bdc6-343a31bd56a4/63-0
+00:49:49.223 --> 00:49:50.833
+<v Sofia Marin>Goodbye.</v>
+
+c027abff-490e-4002-9913-0a22bb2e637b/34-0
+00:49:51.248 --> 00:49:54.466
+<v Olga Petrova>Goodbye Sofia.</v>
+
+858fc896-7f97-48ea-b901-b3d3ed490fcf/18-0
+00:49:55.565 --> 00:49:58.784
+<v David Kim>Take care.</v>

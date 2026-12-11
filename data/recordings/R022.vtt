@@ -1,0 +1,593 @@
+WEBVTT
+
+1
+00:00:19.000 --> 00:00:36.340
+Paul Meyer: Good morning, Ingrid, good morning, Sara. Can everybody see and hear me all right?
+
+2
+00:00:36.460 --> 00:00:48.932
+Paul Meyer: My video was frozen for a second on my side.
+
+3
+00:00:50.270 --> 00:01:15.214
+Ingrid Solberg: Good morning, Paul. Yes, I can hear you, and you're moving again now. Hello, Sara, nice to meet you properly.
+
+4
+00:01:16.362 --> 00:01:28.714
+Sara Costa: Hi, Ingrid, and hi, Paul. I can hear you both.
+
+5
+00:01:28.834 --> 00:01:41.306
+Sara Costa: I'm really glad to finally be on a call together.
+
+6
+00:01:42.681 --> 00:01:47.550
+Paul Meyer: Perfect. So, welcome, Ingrid.
+
+7
+00:01:47.670 --> 00:02:09.999
+Paul Meyer: Today is mostly about getting you started, and I thought the best way was to bring in the
+
+8
+00:02:10.119 --> 00:02:23.718
+Paul Meyer: person who will actually be working with you day to day.
+
+9
+00:02:23.838 --> 00:02:38.804
+Paul Meyer: It happens to everybody on these calls, so no worries at all.
+
+10
+00:02:40.105 --> 00:03:01.186
+Ingrid Solberg: That sounds good. I've heard a lot about the platform, but I haven't touched it myself yet.
+
+11
+00:03:01.306 --> 00:03:17.400
+Ingrid Solberg: My operations team is waiting for me to tell them what to expect.
+
+12
+00:03:17.520 --> 00:03:46.205
+Ingrid Solberg: Mostly I want to understand what it will mean for my people, because they will be the ones living with it, not me.
+
+13
+00:03:46.653 --> 00:04:03.993
+Paul Meyer: Understood. Let me introduce Sara properly then. Sara Costa is our Customer Success Manager.
+
+14
+00:04:04.113 --> 00:04:20.206
+Paul Meyer: She will be your main contact from here on, so for questions, setup,
+
+15
+00:04:20.326 --> 00:04:32.678
+Paul Meyer: training, anything practical, she is the person to go to.
+
+16
+00:04:32.798 --> 00:04:53.880
+Paul Meyer: So she will walk you through the first steps today, and then we continue with her afterwards,
+
+17
+00:04:54.000 --> 00:05:12.708
+Paul Meyer: with me in the background in case anything needs to be decided on our side.
+
+18
+00:05:13.574 --> 00:05:32.162
+Sara Costa: Thank you, Paul. And Ingrid, I should say, it's my favourite part of the job,
+
+19
+00:05:32.282 --> 00:05:54.611
+Sara Costa: the first weeks with a new customer. So please ask me anything, even the questions that feel obvious.
+
+20
+00:05:54.731 --> 00:06:07.083
+Sara Costa: I'm not going to lecture you about features, I promise.
+
+21
+00:06:07.203 --> 00:06:22.049
+Sara Costa: I'd rather show you something you can recognise from your own work,
+
+22
+00:06:22.169 --> 00:06:37.135
+Sara Costa: and let you tell me where it fits and where it doesn't.
+
+23
+00:06:37.918 --> 00:06:47.775
+Ingrid Solberg: Thank you, Sara. I'll hold you to that.
+
+24
+00:06:47.895 --> 00:07:05.356
+Ingrid Solberg: I'm a logistics person, not a software person, so I will ask obvious questions.
+
+25
+00:07:06.593 --> 00:07:12.829
+Sara Costa: Those are the best ones.
+
+26
+00:07:13.202 --> 00:07:35.531
+Paul Meyer: And with that, Sara, I'll hand over to you. I'll stay on the call, but I'll mostly listen.
+
+27
+00:07:35.651 --> 00:07:54.359
+Paul Meyer: Paul is going to be quiet for a while, which my team says is rare.
+
+28
+00:07:54.894 --> 00:07:58.636
+Ingrid Solberg: I'll believe that.
+
+29
+00:08:00.096 --> 00:08:18.684
+Sara Costa: Okay, let me share my screen. Give me a moment. Can you see it, Ingrid?
+
+30
+00:08:18.804 --> 00:08:28.781
+Sara Costa: It should be an empty route setup page.
+
+31
+00:08:29.608 --> 00:08:34.596
+Ingrid Solberg: I see it. Clean.
+
+32
+00:08:35.033 --> 00:09:02.350
+Sara Costa: Good. So, what we'll do first is the route setup, because for a freight company I think that's the heart of it.
+
+33
+00:09:02.470 --> 00:09:32.403
+Sara Costa: A route in the platform is basically a defined path with its own stops and its own group of people who work on it.
+
+34
+00:09:33.127 --> 00:09:50.587
+Ingrid Solberg: Okay. So it's not just a map, it's also who is attached to it?
+
+35
+00:09:51.994 --> 00:10:18.064
+Sara Costa: Exactly. You create the route, you add the stops in order, and then you assign a group of users to it.
+
+36
+00:10:18.184 --> 00:10:35.525
+Sara Costa: Anybody in that group sees what they need for that route and nothing else.
+
+37
+00:10:35.645 --> 00:10:56.727
+Sara Costa: You can even see it as a kind of route card, with the stops listed in order,
+
+38
+00:10:56.847 --> 00:11:25.532
+Sara Costa: and the people attached to it right next to it, which is how a lot of freight teams explain it to their drivers.
+
+39
+00:11:26.902 --> 00:11:48.104
+Ingrid Solberg: That's actually how we think about it internally. Each route has its own people, its own responsibilities.
+
+40
+00:11:48.513 --> 00:12:12.089
+Sara Costa: Then the structure should feel natural to you. Let me create a sample route so you can see it.
+
+41
+00:12:12.209 --> 00:12:22.187
+Sara Costa: I'll just call it test route for now.
+
+42
+00:12:22.800 --> 00:12:24.047
+Ingrid Solberg: Fine.
+
+43
+00:12:25.115 --> 00:12:49.939
+Sara Costa: Okay. First I name it, and then I add the first stop. See, I just type the location and confirm.
+
+44
+00:12:50.059 --> 00:13:09.894
+Sara Costa: Then the next stop, same thing, and they line up in order here on the left.
+
+45
+00:13:10.014 --> 00:13:38.579
+Sara Costa: And as you can see, I never needed to open any other menu, which is the point: the routine tasks should stay in
+
+46
+00:13:38.699 --> 00:13:51.170
+Sara Costa: one place and never become a puzzle for your dispatchers.
+
+47
+00:13:52.361 --> 00:14:11.069
+Ingrid Solberg: Can you reorder them if the order changes? That happens a lot with us, sadly.
+
+48
+00:14:12.004 --> 00:14:30.591
+Sara Costa: Yes, you can just drag a stop up or down, and the route updates immediately.
+
+49
+00:14:30.711 --> 00:14:38.194
+Sara Costa: Nothing else needs to be rebuilt.
+
+50
+00:14:39.513 --> 00:14:44.502
+Ingrid Solberg: Good, that saves calls.
+
+51
+00:14:45.136 --> 00:15:03.723
+Sara Costa: Now the part people usually like. Here I attach a user group to the route.
+
+52
+00:15:03.843 --> 00:15:22.431
+Sara Costa: I pick the group, and every person in it gets access to this route automatically.
+
+53
+00:15:22.551 --> 00:15:35.023
+Sara Costa: If someone leaves the group, they lose access right away.
+
+54
+00:15:36.040 --> 00:15:49.759
+Ingrid Solberg: And who decides who's in the group? Is that one person?
+
+55
+00:15:50.338 --> 00:16:05.184
+Sara Costa: You decide that through administrators. You can have one administrator or several.
+
+56
+00:16:05.304 --> 00:16:27.753
+Sara Costa: Many customers like to have a few, so that someone is always available when a change is needed.
+
+57
+00:16:28.738 --> 00:16:49.820
+Ingrid Solberg: Hm, okay. I'd probably want a couple of my dispatchers to be administrators then, not only me.
+
+58
+00:16:49.940 --> 00:17:02.412
+Ingrid Solberg: I'm not going to be changing routes myself all day.
+
+59
+00:17:03.634 --> 00:17:23.589
+Sara Costa: That's very common, yes. The people closest to the daily work are usually the best administrators.
+
+60
+00:17:24.450 --> 00:17:48.146
+Paul Meyer: And Ingrid, that part is flexible, so we can adjust it later without any trouble. Nothing is locked in.
+
+61
+00:17:49.199 --> 00:17:54.187
+Ingrid Solberg: Good to know, Paul.
+
+62
+00:17:54.568 --> 00:18:09.414
+Sara Costa: Let me show you one more thing here, which is the overview.
+
+63
+00:18:09.534 --> 00:18:25.627
+Sara Costa: Once routes exist, this page gives you one list of all of them,
+
+64
+00:18:25.747 --> 00:18:35.724
+Sara Costa: who is attached, and what has changed recently.
+
+65
+00:18:36.186 --> 00:18:57.388
+Ingrid Solberg: That's useful. My team always asks me, who changed this? Having it in one place would help.
+
+66
+00:18:58.611 --> 00:19:22.307
+Sara Costa: Yes, there's a history, so you can always see who changed what. It makes the conversations a lot calmer.
+
+67
+00:19:23.529 --> 00:19:28.518
+Ingrid Solberg: Ha. I can imagine.
+
+68
+00:19:28.902 --> 00:19:32.643
+Sara Costa: Okay, go ahead.
+
+69
+00:19:33.017 --> 00:19:47.863
+Ingrid Solberg: Sara, can I jump in with something important before we go further?
+
+70
+00:19:47.983 --> 00:20:14.174
+Ingrid Solberg: Because I think it changes how we plan the rest of this call. Our drivers need mobile access from day one.
+
+71
+00:20:15.192 --> 00:20:21.428
+Sara Costa: That's very helpful, thank you.
+
+72
+00:20:22.653 --> 00:20:45.102
+Paul Meyer: Yes, thanks, Ingrid. Please say a bit more about that so we understand how it will be used.
+
+73
+00:20:46.382 --> 00:20:59.981
+Ingrid Solberg: Sure. Our drivers are on the road, not at a desk.
+
+74
+00:21:00.101 --> 00:21:12.453
+Ingrid Solberg: Most of them will never open a laptop for this.
+
+75
+00:21:12.573 --> 00:21:27.419
+Ingrid Solberg: If they cannot see their route and their stops on a phone,
+
+76
+00:21:27.539 --> 00:21:48.621
+Ingrid Solberg: then the system is simply useless to them, and then my dispatchers go back to calling people,
+
+77
+00:21:48.741 --> 00:21:58.718
+Ingrid Solberg: which is exactly what I want to stop.
+
+78
+00:22:00.064 --> 00:22:18.652
+Sara Costa: That makes total sense. And the good news is the platform is built for it,
+
+79
+00:22:18.772 --> 00:22:38.726
+Sara Costa: so the mobile side is something I can explain in detail right now, if you'd like.
+
+80
+00:22:39.810 --> 00:22:56.023
+Ingrid Solberg: Yes, please. I'd rather understand it before I explain it to my team.
+
+81
+00:22:57.123 --> 00:23:13.216
+Sara Costa: Okay. So there's a mobile application that your users install on their phones.
+
+82
+00:23:13.336 --> 00:23:35.665
+Sara Costa: They sign in the same way as on the desktop, through the single sign-on you'll have set up,
+
+83
+00:23:35.785 --> 00:23:45.763
+Sara Costa: so there are no new passwords to remember.
+
+84
+00:23:46.764 --> 00:23:51.753
+Ingrid Solberg: A relief. Drivers forget.
+
+85
+00:23:52.422 --> 00:24:09.762
+Sara Costa: Right. After sign-in, the driver sees only the routes that belong to their group.
+
+86
+00:24:09.882 --> 00:24:31.084
+Sara Costa: They don't see other routes, they don't see administration pages, only what is relevant for their work.
+
+87
+00:24:32.362 --> 00:24:37.351
+Ingrid Solberg: Good. No browsing settings.
+
+88
+00:24:38.818 --> 00:24:49.922
+Sara Costa: They can't. Those pages simply aren't there for them.
+
+89
+00:24:50.042 --> 00:25:08.630
+Sara Costa: They can see the route, the stops in order, and any updates your dispatcher makes,
+
+90
+00:25:08.750 --> 00:25:18.727
+Sara Costa: and the changes show up on the phone.
+
+91
+00:25:19.968 --> 00:25:33.687
+Ingrid Solberg: So if my dispatcher moves a stop, the driver sees it?
+
+92
+00:25:34.653 --> 00:25:52.113
+Sara Costa: Yes. The change shows up on the driver's phone without any action from them.
+
+93
+00:25:52.565 --> 00:26:10.025
+Ingrid Solberg: Excellent. And what about when they're out of coverage? That happens on some roads.
+
+94
+00:26:11.118 --> 00:26:13.492
+Sara Costa: Good question.
+
+95
+00:26:13.612 --> 00:26:42.177
+Sara Costa: I'd rather not over-promise on the details of that case on this call, so I'll write it down and confirm it for you
+
+96
+00:26:42.297 --> 00:27:01.005
+Sara Costa: properly instead of guessing. I don't want you to plan around something I'm unsure about.
+
+97
+00:27:01.792 --> 00:27:06.781
+Ingrid Solberg: Honest answers are better.
+
+98
+00:27:07.328 --> 00:27:28.530
+Paul Meyer: And Sara will come back to you in writing on that, Ingrid. I'll make sure of it.
+
+99
+00:27:29.388 --> 00:27:33.129
+Ingrid Solberg: Thank you both.
+
+100
+00:27:34.076 --> 00:27:53.911
+Sara Costa: Another point, since your drivers are the main users. The mobile screens are simple on purpose.
+
+101
+00:27:54.031 --> 00:28:16.360
+Sara Costa: Big text, few buttons, because we know people use them in a vehicle or at a loading dock,
+
+102
+00:28:16.480 --> 00:28:23.963
+Sara Costa: often with gloves, in a hurry.
+
+103
+00:28:24.558 --> 00:28:39.524
+Ingrid Solberg: That's a good design instinct. Gloves are a real thing for us.
+
+104
+00:28:40.515 --> 00:29:05.459
+Sara Costa: Exactly. And for administrators like your dispatchers, they can also use the phone, but most will work on a desktop.
+
+105
+00:29:06.047 --> 00:29:13.530
+Ingrid Solberg: That's fine, they sit at screens.
+
+106
+00:29:14.279 --> 00:29:39.103
+Paul Meyer: Ingrid, while Sara is on this topic, I'd like to make sure we don't leave your drivers without a plan.
+
+107
+00:29:39.223 --> 00:30:00.425
+Paul Meyer: Starting with a tool is one thing, but getting people comfortable with it is the real work.
+
+108
+00:30:01.563 --> 00:30:26.386
+Ingrid Solberg: Completely agree. If I just send my drivers a link and say good luck, half of them will ignore it,
+
+109
+00:30:26.506 --> 00:30:35.237
+Ingrid Solberg: and the other half will call me.
+
+110
+00:30:35.769 --> 00:30:55.724
+Sara Costa: Ha, I've heard that story before. That's exactly why I'd like to talk about training now.
+
+111
+00:30:56.387 --> 00:30:57.634
+Ingrid Solberg: Please.
+
+112
+00:30:58.089 --> 00:31:09.194
+Sara Costa: What I'd suggest is separate sessions for separate roles.
+
+113
+00:31:09.314 --> 00:31:25.407
+Sara Costa: One for your administrators and dispatchers, where we cover routes, groups, and changes.
+
+114
+00:31:25.527 --> 00:31:49.224
+Sara Costa: And a shorter one for the drivers, only about the mobile app, sign-in, and how to read a route.
+
+115
+00:31:49.862 --> 00:32:17.180
+Ingrid Solberg: That sounds sensible. Can the driver session be done in a way that doesn't take them off the road for too long?
+
+116
+00:32:17.300 --> 00:32:34.760
+Ingrid Solberg: They work in shifts and it's hard to get them in the same room.
+
+117
+00:32:35.788 --> 00:32:54.376
+Sara Costa: We can do it in smaller groups and at different times to match their shifts,
+
+118
+00:32:54.496 --> 00:33:11.956
+Sara Costa: and I can record it too, so anyone who misses it can watch later.
+
+119
+00:33:12.756 --> 00:33:25.227
+Ingrid Solberg: A recording is helpful. Yes. That would solve a lot.
+
+120
+00:33:26.459 --> 00:33:27.586
+Sara Costa: Good.
+
+121
+00:33:27.706 --> 00:33:57.638
+Sara Costa: I'd also give your dispatchers a short guide for drivers, in plain language, so they have something to hold on to after the session.
+
+122
+00:33:58.312 --> 00:34:03.301
+Ingrid Solberg: Perfect. Drivers love sheets.
+
+123
+00:34:04.372 --> 00:34:31.810
+Paul Meyer: Do you want to agree on timing for the training today, or would it be easier if Sara sends a proposal first?
+
+124
+00:34:32.594 --> 00:34:38.709
+Ingrid Solberg: I'd prefer a proposal first.
+
+125
+00:34:38.829 --> 00:34:59.911
+Ingrid Solberg: I need to look at the shift schedules with my operations manager before I commit to anything.
+
+126
+00:35:00.031 --> 00:35:07.514
+Ingrid Solberg: Then I can say what works.
+
+127
+00:35:08.118 --> 00:35:12.986
+Sara Costa: That's fine by me.
+
+128
+00:35:13.106 --> 00:35:39.297
+Sara Costa: I'll send you a short proposal, and then we can agree on the timing together once you've checked with your side.
+
+129
+00:35:39.624 --> 00:35:45.860
+Ingrid Solberg: Great. That works for me.
+
+130
+00:35:46.486 --> 00:35:47.614
+Paul Meyer: Good.
+
+131
+00:35:47.734 --> 00:36:10.183
+Paul Meyer: So we'll leave the dates open for now and settle them once Ingrid's team has had a look.
+
+132
+00:36:11.504 --> 00:36:12.751
+Ingrid Solberg: Yes.
+
+133
+00:36:13.567 --> 00:36:37.143
+Sara Costa: One more thing from me, Ingrid. Before the sessions, could you let me know who your administrators will be?
+
+134
+00:36:37.263 --> 00:36:49.735
+Sara Costa: Then I can prepare their access and tailor their session.
+
+135
+00:36:50.993 --> 00:37:08.333
+Ingrid Solberg: Yes, I'll think about who. Probably a couple of dispatchers and my operations manager.
+
+136
+00:37:08.453 --> 00:37:17.184
+Ingrid Solberg: I'll confirm it with you in writing.
+
+137
+00:37:18.290 --> 00:37:22.031
+Sara Costa: Wonderful. That's all.
+
+138
+00:37:22.357 --> 00:37:38.570
+Paul Meyer: Ingrid, is there anything else on your mind? Anything we haven't touched on?
+
+139
+00:37:40.012 --> 00:38:03.589
+Ingrid Solberg: I think we've covered what I needed today. I feel much better than when I joined, to be honest.
+
+140
+00:38:03.709 --> 00:38:12.439
+Ingrid Solberg: The mobile part was my biggest worry.
+
+141
+00:38:13.373 --> 00:38:23.350
+Paul Meyer: I'm glad. Sara, would you like to recap?
+
+142
+00:38:24.672 --> 00:38:43.259
+Sara Costa: Sure. So, I'll send you the training proposal, I'll confirm the out-of-coverage behaviour in writing,
+
+143
+00:38:43.379 --> 00:39:04.581
+Sara Costa: and you'll let me know who your administrators will be. Then we move on to the sessions.
+
+144
+00:39:06.073 --> 00:39:09.815
+Ingrid Solberg: Yes, same here.
+
+145
+00:39:10.796 --> 00:39:35.739
+Paul Meyer: Perfect. Thanks, both of you, this was a good start. Ingrid, welcome again, and enjoy the rest of your day.
+
+146
+00:39:36.384 --> 00:39:41.373
+Ingrid Solberg: Thanks, both. Talk soon.
+
+147
+00:39:41.904 --> 00:39:46.892
+Sara Costa: Bye, Ingrid. Bye, Paul.
+
+148
+00:39:47.653 --> 00:39:50.147
+Paul Meyer: Bye, everyone.

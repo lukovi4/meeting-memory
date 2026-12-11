@@ -1,0 +1,36 @@
+{
+  "uuid": "+lu71x7+FVA992POIoKXhQ==",
+  "id": 88713210495,
+  "host_email": "olga.petrova@lumen.example",
+  "topic": "Архитектура Harbor",
+  "start_time": "2024-10-08T09:00:00Z",
+  "duration": 40,
+  "timezone": "Europe/Berlin",
+  "transcript_language": "Russian",
+  "participants": [
+    {
+      "Name (Original Name)": "Olga Petrova",
+      "User Email": "olga.petrova@lumen.example",
+      "Join Time": "10/08/2024 11:00:02 AM",
+      "Leave Time": "10/08/2024 11:40:15 AM",
+      "Duration (Minutes)": "41",
+      "Guest": "No"
+    },
+    {
+      "Name (Original Name)": "Sergei Volkov",
+      "User Email": "sergei.volkov@lumen.example",
+      "Join Time": "10/08/2024 11:00:27 AM",
+      "Leave Time": "10/08/2024 11:40:10 AM",
+      "Duration (Minutes)": "40",
+      "Guest": "No"
+    },
+    {
+      "Name (Original Name)": "Elena Popova",
+      "User Email": "elena.popova@lumen.example",
+      "Join Time": "10/08/2024 11:00:26 AM",
+      "Leave Time": "10/08/2024 11:40:15 AM",
+      "Duration (Minutes)": "40",
+      "Guest": "No"
+    }
+  ]
+}

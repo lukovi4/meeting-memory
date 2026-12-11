@@ -1,0 +1,729 @@
+WEBVTT
+
+1
+00:00:10.000 --> 00:00:27.610
+David Kim: Good morning, Daniel. Can you hear me and see me okay?
+
+2
+00:00:27.730 --> 00:00:42.235
+David Kim: I just want to be sure before we start.
+
+3
+00:00:42.851 --> 00:01:21.533
+Daniel Novak: Good morning, David. Yes, I hear you fine, and I see you. My camera is a bit dark, I hope that's not a problem.
+
+4
+00:01:22.108 --> 00:01:44.552
+David Kim: No, it's fine, I can see you perfectly. Thanks for making the time again.
+
+5
+00:01:44.672 --> 00:02:04.014
+David Kim: How was your trip in, or are you working from home today?
+
+6
+00:02:05.382 --> 00:02:31.170
+Daniel Novak: From home today, so no trip at all. Which honestly is the best kind of commute.
+
+7
+00:02:31.746 --> 00:02:50.968
+David Kim: Ha, I agree. Okay, so this is the second round for you.
+
+8
+00:02:51.088 --> 00:03:21.591
+David Kim: Last time you talked with Maria and me, mostly about your background and how you work with your team.
+
+9
+00:03:21.711 --> 00:03:50.723
+David Kim: Today is more technical, a system design conversation, and I've brought a colleague to help me with that.
+
+10
+00:03:51.535 --> 00:04:09.265
+Daniel Novak: Great, I like system design, so I'm looking forward to it.
+
+11
+00:04:10.153 --> 00:04:11.645
+David Kim: Good.
+
+12
+00:04:11.765 --> 00:04:48.715
+David Kim: This is Lukas Braun, he's a backend engineer on our team, and he works on the kind of problems we'll talk about today.
+
+13
+00:04:48.835 --> 00:04:53.671
+David Kim: Lukas, say hello.
+
+14
+00:04:54.452 --> 00:05:23.344
+Lukas Braun: Hi Daniel, nice to meet you. I'm Lukas, I've been on the backend team for a while now,
+
+15
+00:05:23.464 --> 00:05:39.461
+Lukas Braun: mostly on the parts that handle data and background jobs.
+
+16
+00:05:39.581 --> 00:06:03.758
+Lukas Braun: David told me a bit about you, but I'd rather hear things from you directly.
+
+17
+00:06:04.435 --> 00:06:14.106
+Daniel Novak: Nice to meet you too, Lukas.
+
+18
+00:06:15.522 --> 00:06:44.414
+David Kim: And Lukas is seeing you for the first time, so feel free to explain things from the start,
+
+19
+00:06:44.534 --> 00:06:54.204
+David Kim: even if you told me before.
+
+20
+00:06:55.348 --> 00:07:01.795
+Daniel Novak: Of course, no problem.
+
+21
+00:07:02.379 --> 00:07:36.106
+David Kim: So how this will go. I'll give you a problem, you think out loud, and we ask questions as you go.
+
+22
+00:07:36.226 --> 00:08:09.953
+David Kim: There's no single right answer, I'm more interested in how you reason, what you worry about, and which trade-offs you see.
+
+23
+00:08:10.073 --> 00:08:19.744
+David Kim: If something is unclear, just ask.
+
+24
+00:08:20.897 --> 00:08:38.627
+Daniel Novak: Okay, that sounds good. I usually start by asking questions anyway.
+
+25
+00:08:39.864 --> 00:09:13.592
+David Kim: That's exactly what we want. Alright. Imagine we need to design a way to keep track of payments in a service,
+
+26
+00:09:13.712 --> 00:09:42.604
+David Kim: so that we always know the state of each account, and we can explain how we got there.
+
+27
+00:09:42.724 --> 00:10:19.674
+David Kim: It needs to be reliable, it needs to be auditable, and people should be able to ask what the balance was at some
+
+28
+00:10:19.794 --> 00:10:26.242
+David Kim: point in the past.
+
+29
+00:10:26.959 --> 00:10:39.854
+Daniel Novak: Okay. Can I ask a few things first?
+
+30
+00:10:41.140 --> 00:10:42.752
+David Kim: Please.
+
+31
+00:10:43.579 --> 00:10:46.683
+Daniel Novak: Okay, thanks.
+
+32
+00:10:46.803 --> 00:11:15.695
+Daniel Novak: First, are we talking about one system of record, or are there several services that need to agree?
+
+33
+00:11:15.815 --> 00:11:41.483
+Daniel Novak: Second, how important is it that the history can never be changed, for example for audits?
+
+34
+00:11:41.603 --> 00:12:05.780
+Daniel Novak: And third, do we care more about fast reads or about being strict on writes?
+
+35
+00:12:06.802 --> 00:12:34.082
+David Kim: Good questions. Let's say it's the main system of record for these payments, history must be trustworthy,
+
+36
+00:12:34.202 --> 00:12:55.155
+David Kim: and we want both, but if you have to choose, correctness comes first.
+
+37
+00:12:56.106 --> 00:13:28.341
+Daniel Novak: Okay, that helps a lot. So correctness over speed, and a trustworthy history. Then let me think for a moment.
+
+38
+00:13:29.312 --> 00:13:34.147
+David Kim: Take your time.
+
+39
+00:13:34.939 --> 00:13:39.774
+Daniel Novak: Thanks. Just thinking.
+
+40
+00:13:41.127 --> 00:13:42.739
+David Kim: Sure.
+
+41
+00:13:43.296 --> 00:14:17.024
+Daniel Novak: So, my first instinct is that the biggest risk in a design like this is to store just the current balance,
+
+42
+00:14:17.144 --> 00:14:49.259
+Daniel Novak: and update it in place. It's simple, it's fast, but the moment somebody asks how we got to that number,
+
+43
+00:14:49.379 --> 00:15:16.659
+Daniel Novak: you have nothing, and if there's a bug, you can't repair it, because the past is gone.
+
+44
+00:15:16.779 --> 00:15:36.121
+Daniel Novak: So I'd want to store what happened, and not only the result.
+
+45
+00:15:36.466 --> 00:15:47.749
+Lukas Braun: Right, so you'd keep the individual operations.
+
+46
+00:15:48.324 --> 00:15:49.935
+Daniel Novak: Yes.
+
+47
+00:15:51.138 --> 00:15:52.630
+Daniel Novak: Yes.
+
+48
+00:15:52.750 --> 00:16:23.254
+Daniel Novak: Every payment, every correction, every reversal is a fact that happened, and I'd treat each as a record that
+
+49
+00:16:23.374 --> 00:16:29.701
+Daniel Novak: I never change afterwards.
+
+50
+00:16:29.821 --> 00:16:58.833
+Daniel Novak: If something was wrong, I add a new record that corrects it, instead of editing the old one.
+
+51
+00:16:59.726 --> 00:17:04.562
+David Kim: Interesting. Keep going.
+
+52
+00:17:05.402 --> 00:17:21.520
+Daniel Novak: So the shape I have in mind is two layers.
+
+53
+00:17:22.348 --> 00:17:27.183
+David Kim: Okay, go on.
+
+54
+00:17:27.598 --> 00:17:50.163
+Daniel Novak: So I would split the ledger into an append-only event table and daily snapshots.
+
+55
+00:17:50.778 --> 00:18:03.552
+Lukas Braun: Okay, can you say more about each part?
+
+56
+00:18:03.672 --> 00:18:27.848
+Lukas Braun: Let's start with the event table, since that's the one I'd be most careful about.
+
+57
+00:18:28.393 --> 00:19:00.508
+Daniel Novak: Sure. The event table is where everything is written, in order, and only added to, never updated and never deleted.
+
+58
+00:19:00.628 --> 00:19:37.579
+Daniel Novak: Each event says what happened, to which account, and when, and it carries an identifier so that if the same request arrives twice,
+
+59
+00:19:37.699 --> 00:19:58.532
+Daniel Novak: because of a retry, we can recognize it and not apply it again.
+
+60
+00:19:58.652 --> 00:20:16.382
+Daniel Novak: That one is very important in payments, because retries are normal.
+
+61
+00:20:17.557 --> 00:20:32.063
+Lukas Braun: And ordering? How do you decide what came first?
+
+62
+00:20:33.457 --> 00:21:03.961
+Daniel Novak: Within one account I'd want a strict order, so events for the same account are numbered one after another,
+
+63
+00:21:04.081 --> 00:21:20.079
+Daniel Novak: and a write that doesn't fit the order is rejected.
+
+64
+00:21:20.199 --> 00:21:58.881
+Daniel Novak: Between different accounts I don't think you need a global order, and trying to have one would slow everything down for no real benefit.
+
+65
+00:21:59.906 --> 00:22:16.023
+Lukas Braun: That makes sense. So where do the snapshots come in?
+
+66
+00:22:16.867 --> 00:22:48.982
+Daniel Novak: Right. If you only have events, to get a balance you'd have to read the whole history of the account,
+
+67
+00:22:49.102 --> 00:23:03.488
+Daniel Novak: and that gets slower as the account gets older.
+
+68
+00:23:03.608 --> 00:23:35.724
+Daniel Novak: So once a day, a job goes through the events and records the state of each account at that point,
+
+69
+00:23:35.844 --> 00:24:11.183
+Daniel Novak: which is the snapshot. To answer a question about now, you take the last snapshot and apply only the events after it.
+
+70
+00:24:11.303 --> 00:24:38.703
+Daniel Novak: To answer a question about the past, you take the snapshot before that moment and replay forward.
+
+71
+00:24:39.162 --> 00:24:55.280
+David Kim: And the snapshots are derived, not the source of truth?
+
+72
+00:24:56.735 --> 00:25:06.286
+Daniel Novak: Exactly. The events are the truth.
+
+73
+00:25:06.406 --> 00:25:41.745
+Daniel Novak: A snapshot is a convenience, and if there's ever a doubt, you can throw it away and rebuild it from the events.
+
+74
+00:25:41.865 --> 00:26:07.654
+Daniel Novak: That's also what makes it safe to fix bugs in the calculation, because you can recompute.
+
+75
+00:26:08.663 --> 00:26:11.887
+Lukas Braun: Okay. Mm-hm.
+
+76
+00:26:12.793 --> 00:26:25.687
+David Kim: What happens if a snapshot job fails halfway?
+
+77
+00:26:26.886 --> 00:26:29.989
+Daniel Novak: Good point.
+
+78
+00:26:30.109 --> 00:27:08.672
+Daniel Novak: I'd write the snapshot as a complete unit, and only mark it as valid at the end, so a half-finished one is never used.
+
+79
+00:27:08.792 --> 00:27:41.027
+Daniel Novak: The readers always take the latest valid one. And since the job can be repeated, running it again is safe.
+
+80
+00:27:42.260 --> 00:27:43.872
+David Kim: Okay.
+
+81
+00:27:44.443 --> 00:28:06.887
+Lukas Braun: What about when two operations for the same account arrive at the same time?
+
+82
+00:28:07.007 --> 00:28:16.678
+Lukas Braun: Say a payment and a refund.
+
+83
+00:28:17.387 --> 00:28:26.938
+Daniel Novak: That's where the per-account order helps.
+
+84
+00:28:27.058 --> 00:29:02.397
+Daniel Novak: Both try to take the next position, only one wins, and the other one has to retry after reading the new state.
+
+85
+00:29:02.517 --> 00:29:26.573
+Daniel Novak: It's a little bit of waiting, but for the same account that's what you want,
+
+86
+00:29:26.693 --> 00:29:37.976
+Daniel Novak: because correctness comes first, as you said.
+
+87
+00:29:38.902 --> 00:29:51.797
+Lukas Braun: Right, and for different accounts it's all parallel.
+
+88
+00:29:52.452 --> 00:29:57.287
+Daniel Novak: Yes, exactly that.
+
+89
+00:29:58.284 --> 00:29:59.896
+Lukas Braun: Nice.
+
+90
+00:30:00.803 --> 00:30:31.427
+David Kim: Let me ask about the opposite risk. If events only ever grow, what about storage and speed over time?
+
+91
+00:30:31.969 --> 00:30:38.296
+Daniel Novak: That's a fair worry.
+
+92
+00:30:38.416 --> 00:31:16.978
+Daniel Novak: The table gets big, but because it's append-only, it's very friendly to storage, you can split it by time and move old parts to
+
+93
+00:31:17.098 --> 00:31:39.543
+Daniel Novak: cheaper storage, and the snapshots mean that normal queries don't touch old events anyway.
+
+94
+00:31:39.663 --> 00:32:03.840
+Daniel Novak: What you must not do is delete or rewrite them, because that's the whole point.
+
+95
+00:32:05.127 --> 00:32:24.468
+David Kim: What about a mistake in the data, for example a wrong amount?
+
+96
+00:32:24.992 --> 00:32:44.214
+Daniel Novak: Then you add a correcting event that points to the original one,
+
+97
+00:32:44.334 --> 00:32:58.720
+Daniel Novak: so both are visible, and the story stays honest.
+
+98
+00:32:58.840 --> 00:33:29.463
+Daniel Novak: Auditors usually like this more than editing, because they can see what was wrong and when it was fixed.
+
+99
+00:33:29.904 --> 00:33:54.081
+Lukas Braun: I like that. And reports? Say finance wants a report of everything for last month.
+
+100
+00:33:54.671 --> 00:34:18.728
+Daniel Novak: They could read from the events directly, or from a separate copy built for reporting.
+
+101
+00:34:18.848 --> 00:34:39.681
+Daniel Novak: I'd prefer the second one, so heavy reports don't compete with live payments.
+
+102
+00:34:39.801 --> 00:35:02.366
+Daniel Novak: It would be filled from the events, so it's always possible to rebuild it.
+
+103
+00:35:03.432 --> 00:35:11.491
+David Kim: Okay, that's a good answer.
+
+104
+00:35:11.987 --> 00:35:24.881
+David Kim: Lukas, do you want to push on that?
+
+105
+00:35:25.854 --> 00:35:32.301
+Lukas Braun: Just one thing, yes.
+
+106
+00:35:32.631 --> 00:35:58.300
+Lukas Braun: One more thing on this. How would you check that the system is correct in practice?
+
+107
+00:35:58.420 --> 00:36:04.867
+Lukas Braun: Not only in theory.
+
+108
+00:36:05.724 --> 00:36:08.828
+Daniel Novak: I'd compare.
+
+109
+00:36:08.948 --> 00:36:44.287
+Daniel Novak: For example, a regular check that the snapshot plus the later events gives the same result as replaying everything from the beginning.
+
+110
+00:36:44.407 --> 00:37:16.522
+Daniel Novak: If they ever differ, something is wrong, and I want an alert about it, not a surprise during an audit.
+
+111
+00:37:16.642 --> 00:37:40.819
+Daniel Novak: And I'd add tests that replay the same events twice and expect the same result.
+
+112
+00:37:41.446 --> 00:37:43.058
+Lukas Braun: Good.
+
+113
+00:37:44.328 --> 00:37:45.939
+Daniel Novak: Thanks.
+
+114
+00:37:47.136 --> 00:38:06.477
+David Kim: Daniel, anything in this design you're not happy about, any weak point?
+
+115
+00:38:07.353 --> 00:38:10.457
+Daniel Novak: Yes, honestly.
+
+116
+00:38:10.577 --> 00:38:42.692
+Daniel Novak: The part I'd worry about most is the retry handling, because it depends on every caller sending the identifier correctly.
+
+117
+00:38:42.812 --> 00:39:16.659
+Daniel Novak: If someone forgets, you get duplicates. So I'd make the system refuse requests without it, instead of trusting people to remember.
+
+118
+00:39:17.034 --> 00:39:23.481
+David Kim: That's a good observation.
+
+119
+00:39:24.377 --> 00:39:25.989
+Lukas Braun: Okay.
+
+120
+00:39:26.491 --> 00:39:28.103
+David Kim: Agreed.
+
+121
+00:39:28.942 --> 00:40:04.401
+David Kim: Let me pause the design part here, I think we've covered it well. Lukas, you wanted to ask about something else, right?
+
+122
+00:40:05.866 --> 00:40:39.594
+Lukas Braun: Yes. Daniel, in your last role you mentioned to David that you're the one who carries the pager, in a way.
+
+123
+00:40:39.714 --> 00:41:00.547
+Lukas Braun: I'm curious about the on-call side, because with payments the stakes are high.
+
+124
+00:41:00.667 --> 00:41:20.008
+Lukas Braun: What is it like for you, and how do you handle it?
+
+125
+00:41:20.312 --> 00:41:50.815
+Daniel Novak: Sure. Just to be clear, I work at a fintech company, and my team owns the payments service there,
+
+126
+00:41:50.935 --> 00:42:16.604
+Daniel Novak: so yes, we're on call, and I take shifts myself, not only organize them for others.
+
+127
+00:42:16.724 --> 00:42:45.736
+Daniel Novak: I think a team lead who doesn't take shifts quickly loses touch with what the pain really is.
+
+128
+00:42:46.944 --> 00:43:01.450
+Lukas Braun: That's fair. And when something goes wrong at night?
+
+129
+00:43:02.390 --> 00:43:23.224
+Daniel Novak: The first goal is to stop the damage, not to find the cause.
+
+130
+00:43:23.344 --> 00:43:42.565
+Daniel Novak: So mitigate first, communicate early, and then investigate when things are calm.
+
+131
+00:43:42.685 --> 00:44:03.518
+Daniel Novak: I'd rather tell people too early that there's an issue than too late.
+
+132
+00:44:03.638 --> 00:44:24.471
+Daniel Novak: And I try to keep the shift reasonable, so people don't burn out,
+
+133
+00:44:24.591 --> 00:44:48.768
+Daniel Novak: which means sharing the load and not leaving one person as the hero for everything.
+
+134
+00:44:50.026 --> 00:45:09.367
+Lukas Braun: Mm-hm. Okay. And afterwards, what do you do? Is there some process?
+
+135
+00:45:10.092 --> 00:45:26.090
+Daniel Novak: Yes, and this is something I care about a lot.
+
+136
+00:45:26.210 --> 00:45:45.551
+Daniel Novak: After every incident on my on-call shift we write a blameless review.
+
+137
+00:45:46.953 --> 00:45:58.236
+Lukas Braun: Blameless, so no names in the findings?
+
+138
+00:45:58.666 --> 00:46:29.170
+Daniel Novak: Right. The review asks what happened, what we knew at the time, what made the wrong decision look reasonable,
+
+139
+00:46:29.290 --> 00:46:53.346
+Daniel Novak: and what we change so it's harder to repeat. It doesn't ask who was guilty.
+
+140
+00:46:53.466 --> 00:47:22.478
+Daniel Novak: When people are afraid of being blamed, they hide details, and then you never learn the real reason.
+
+141
+00:47:23.708 --> 00:47:47.884
+David Kim: And do the actions from those reviews actually get done? That's often the weak point.
+
+142
+00:47:48.938 --> 00:48:21.054
+Daniel Novak: It's a real risk, yes. What helped us was that the actions go into the normal backlog with an owner,
+
+143
+00:48:21.174 --> 00:48:43.618
+Daniel Novak: and we look at them regularly, so they don't just sit in a document.
+
+144
+00:48:43.738 --> 00:49:06.303
+Daniel Novak: It's not perfect, but it's much better than writing the review and forgetting it.
+
+145
+00:49:07.242 --> 00:49:29.807
+Lukas Braun: That matches how I feel about it. I like that you take it seriously.
+
+146
+00:49:30.846 --> 00:49:56.635
+Daniel Novak: Thank you. It took us some time to get that culture, and it still needs attention.
+
+147
+00:49:57.372 --> 00:50:02.208
+David Kim: Lukas, anything else?
+
+148
+00:50:02.724 --> 00:50:12.395
+Lukas Braun: Hm, let me check my notes.
+
+149
+00:50:13.222 --> 00:50:14.834
+David Kim: Sure.
+
+150
+00:50:15.577 --> 00:50:34.918
+Lukas Braun: No, I think that's all from me, that was clear. Thanks, Daniel.
+
+151
+00:50:35.545 --> 00:50:45.216
+Daniel Novak: Thank you. I enjoyed the questions.
+
+152
+00:50:46.689 --> 00:51:09.134
+David Kim: Okay, Daniel, do you have questions for us before I explain the next steps?
+
+153
+00:51:09.254 --> 00:51:25.372
+David Kim: Either about the team, how we work, or the role.
+
+154
+00:51:26.828 --> 00:52:02.287
+Daniel Novak: Yes, a couple. How does the backend team work with the on-call, is it shared across the team or a separate group?
+
+155
+00:52:03.026 --> 00:52:27.083
+David Kim: It's shared across the team, we take turns, and we do reviews after incidents too,
+
+156
+00:52:27.203 --> 00:52:46.544
+David Kim: in a similar spirit, so what you described isn't foreign to us.
+
+157
+00:52:47.517 --> 00:52:53.964
+Daniel Novak: Good to hear. Okay.
+
+158
+00:52:55.388 --> 00:52:56.999
+David Kim: Mm-hm.
+
+159
+00:52:58.385 --> 00:53:22.561
+Daniel Novak: And one more, what are the biggest technical challenges you're working on at the moment?
+
+160
+00:53:23.057 --> 00:54:00.008
+Lukas Braun: If I can answer that one, Daniel. A lot of it is about making the existing parts more reliable and easier to change,
+
+161
+00:54:00.128 --> 00:54:24.185
+Lukas Braun: and a lot of it is about data, how it moves and how it's stored,
+
+162
+00:54:24.305 --> 00:54:45.258
+Lukas Braun: so your design discussion today was actually close to what we think about.
+
+163
+00:54:46.416 --> 00:54:54.475
+Daniel Novak: That's what I hoped. Thanks.
+
+164
+00:54:55.940 --> 00:54:59.164
+Lukas Braun: Of course.
+
+165
+00:54:59.994 --> 00:55:12.768
+David Kim: Okay, let me tell you what happens next.
+
+166
+00:55:12.888 --> 00:55:46.616
+David Kim: First, Lukas and I will talk, and we'll share our impressions with the rest of the people involved in the hiring.
+
+167
+00:55:46.736 --> 00:56:10.792
+David Kim: After that, somebody from our side will contact you and tell you what comes next.
+
+168
+00:56:10.912 --> 00:56:36.701
+David Kim: I can't say more than that today, and I don't want to guess about the timing.
+
+169
+00:56:37.061 --> 00:56:41.896
+Daniel Novak: Understood, no problem.
+
+170
+00:56:42.924 --> 00:56:44.535
+David Kim: Good.
+
+171
+00:56:45.329 --> 00:56:53.388
+Daniel Novak: I appreciate you being clear.
+
+172
+00:56:54.323 --> 00:57:13.664
+David Kim: Do you have anything else you'd like to ask about the process?
+
+173
+00:57:14.795 --> 00:57:38.971
+Daniel Novak: No, I think it's clear. Will I hear from you directly, or through the recruiter?
+
+174
+00:57:39.642 --> 00:58:10.266
+David Kim: You'll hear from us, most likely through the same person who has been in touch with you so far.
+
+175
+00:58:11.667 --> 00:58:13.279
+Daniel Novak: Perfect.
+
+176
+00:58:14.707 --> 00:58:16.319
+David Kim: Right.
+
+177
+00:58:16.642 --> 00:58:47.266
+David Kim: Thank you, Daniel. It was a good conversation, and I think both Lukas and I enjoyed the design discussion.
+
+178
+00:58:47.988 --> 00:59:04.105
+Lukas Braun: Yes, I did. Thanks for explaining your thinking so openly.
+
+179
+00:59:05.539 --> 00:59:24.880
+Daniel Novak: Thank you both. I enjoyed it too, and thanks for the time.
+
+180
+00:59:26.349 --> 00:59:42.467
+David Kim: Take care, and have a good rest of the day.
+
+181
+00:59:43.605 --> 00:59:48.441
+Daniel Novak: You too. Goodbye.
+
+182
+00:59:49.230 --> 00:59:52.454
+Lukas Braun: Bye, Daniel.

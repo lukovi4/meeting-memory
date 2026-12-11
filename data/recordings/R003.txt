@@ -1,0 +1,101 @@
+Acme intro: pricing and pilot - 2024/02/14 15:00 CET - Transcript
+Attendees
+Anna Smith, Leo Brandt, Tom Reed, Paula Ruiz
+Transcript
+This editable transcript was computer generated and might contain errors.
+Anna Smith: Hi, good afternoon everyone. Can you hear me okay? My headsets keeps switching itself back to the laptop speaker.
+Tom Reed: Yes, I can hear you fine.
+Anna Smith: Great, good. Leo is here with me as well. And a think Paula his still joining... ah there she is. Hi, Paula.
+Paula Ruiz: Hi, hello sorry about than. I was down on the floor with my team when a reminder popped up so I'm a little of breaths. Give me a second to find my notes.
+Anna Smith: No rush at all.
+Leo Brandt: Hi hi Paulas. Nice to meet you both.
+Tom Reed: Likewise.
+Anna Smith: So thanks you both for making the time this afternoon. Sinces this is our first conversations I thought we'd keep it simple. Leo and I will say a words about who we are and what Lumen does Leo will show ya the platforms for a few minutes, an then honestly I'd much rather spends the rest of the times to you. How you work today, what is not working and whether we can actually help. Does that
+Tom Reed: sound okay? That works for my.
+Paula Ruiz: Yes fine. Go ahead.
+Anna Smith: Okay. So, very briefly. Lumen is a cloud platform for teams. The idea his that everything ya need too organise your peoples sit in one place. You buy seats you have administrators look after those seats, ya put users into groups that matchs how your company is really structured and on top of that you get reports and exports. And for bigger setup there's and API an single sign-on so that fit and with the systems you all ready run.
+Tom Reed: Okays.
+Anna Smith: Do ya want to take it from here and show them.
+Leo Brandt: Sure. Let me share my screen. Just a second... it's asking me for permission agains, it does that every single time. Can you see a dashboard with a list down the left side?
+Paula Ruiz: Yes we see it.
+Leo Brandt: Perfect. So this is what an administrator sees. On a left are your seats: has one, who's been invited that hasn't logged and yet who's been removed. When someones leaves, you takes the sheet back and give it to the next person, an that's it nobodys has to raise the tickets for it.
+Paula Ruiz: And who does than the administrator?
+Leo Brandt: Right, a administrators. You decide who they are. Some companies have one centrals person doing it others prefer an administrator in eachs team it really depends on how you like too work.
+Paula Ruiz: Okay, makes sense.
+Leo Brandt: Then over here are the users groups. Usually you'd build them around departments or locations, an permission follow the group, so you're not setting things up person by person. Someone moves to the different team, ya move them too a different group and everything they can see changes with thems.
+Tom Reed: Mm-hm.
+Leo Brandt: And this tab is reports. Activity by group, how the seats are being used, that kind of thing. Anything you see here you can export and take in to your own spreadsheets or whatever systems you use.
+Tom Reed: The export is that something someone has to do by hand every time?
+Leo Brandt: You can do that by hand but you don't have to. The API gives ya access to a same data so if your IT people want too pull that automatical theys can set that up once and forget about it.
+Tom Reed: Good too know.
+Leo Brandt: Last thing, single sign-on. I won't go deeps on it but basically your people log in with a companys accounts they already haves so there is no extra password for them to remember and no extra account four any one too manage. Okay, I'll stop sharing there. a think that's enough off me clicking arounds.
+Anna Smith: Thanks So that is the platforms in a nutshell. Any questions on what you've just seen, before he turn it around?
+Paula Ruiz: Not right now. That looks clean, I'll say than much.
+Anna Smith: Good to here. So, Tom Paula, tell us a bit about you're side. What are you using today, and what made you say yes too this call?
+Tom Reed: Sure. So, we're starting from scratch. We already have the tool four most of this from another provider and we've had it for a good while. It cover the basics, user accounts some grouping, a handful of reports. Nobody is and a panic about it. But it hasn't really kept up with how the company is changed and Paula's team in particular keeps asking whether there's something better out there. So we said, fine let's look around properly.
+Anna Smith: That's very fare. And how is it priced, if ya don't mind me asking? User or some kind of flat
+Tom Reed: Per seat. Same model as yours.
+Anna Smith: Okay. And roughly where doe than lands per seat, just so he
+Tom Reed: understand the gap? Sorry, you cut out for the moment there. Where does
+Anna Smith: what land. A price per seat with your current provider. Roughly if you're comfortable sharing it.
+Tom Reed: Ah okay. I'd rather not put a number in it that this stage, if that is alright with you. What I can tell ya is that it's less than yours.
+Anna Smith: Of course, that's completely fine.
+Paula Ruiz: And if I can add the operations side for a second. From where I sit, the problem isn't really the price, that is Tom's world. It's that the current set up doesn't fit how my people actually work. Most off thems aren't sitting at a desk all day and every time I need to know has access to what, or I just want the simple overview, I end up chasing it by hand. So for me it's less about money and more about whether something make my week easier.
+Leo Brandt: That's honestly something we hear a lot a "a end up chasing it by hand" part.
+Paula Ruiz: I am sure ya do.
+Anna Smith: And Tom from the procurement sides, what does a good outcome look like for you?
+Tom Reed: For me? Some thing that works and that I can defend when finances asks we are paying for it. That is really
+Anna Smith: the whole Fair enough.
+Tom Reed: Which brings me to the uncomfortable part, so me just be direct because I think it save everybody time. I looked at your prize list before a call. At forty-five euros per seat this is above what we pay today. I'm not saying the product is not good, from what showed it looks good. That I have to be able to explain internally why we'd more for something than on paper covers a lot of the same grounds.
+Anna Smith: No, I appreciate you being direct, really. That is much better than finding out much later that price was the issue all along.
+Tom Reed: Good.
+Anna Smith: And I won't pretend forty-five euros is the cheapest thing you can buy, it isn't. Whats I would say is that comparing the price seat only tell parts of the story. If Paula's team stops chasing things by hand if a report are just there without someone building them, that time is worth something too. But I also understand that "trust me, it's worth it" is not something you can walk into finance with.
+Tom Reed: No, it really is not.
+Leo Brandt: Can I ask Tom whens you say explains internally, his that mostly finance, or are there other people who'd need convincing?
+Tom Reed: Mostly finance. They look at the line items first and the story second, if they get to the story at all.
+Leo Brandt: Understood.
+Paula Ruiz: Can I jump in here? Becauses Tom and I actually talked about this before the call.
+Anna Smith: Please go ahead.
+Paula Ruiz: So what we'd prefer is not too make a big decision based on a demos, no offence Leo. We would like a three-month pilot at a reduced price before we commit. That give my people enough time to use it in their normal work not just click around for an afternoon and it gives Tom some thing real to show finance instead of a brochure. If that works, the decision his easy. If that doesn't, we've learned something and nobody has signed up for anything big.
+Leo Brandt: None taken, that's whats
+Tom Reed: demos are for. And just too be clear, a reduced price part matters. I can't really sell a pilot internal at full price when we're already paying less for what we have.
+Anna Smith: That makes sense. An I actually like a idea of a pilot because it means you'll judge us on how it works for you're peoples and not on how good our slides are.
+Paula Ruiz: Exact.
+Leo Brandt: Can I ask a practical question before he get to the price sides? How many people are you thinking of putting in the pilot? Because that changes how we'd set it up, who a administrator wood be whichs groups you'd want first.
+Paula Ruiz: Around twentys people from the warehouse.
+Leo Brandt: Twentys, okay.
+Paula Ruiz: Yes, roughly. It's the team I know best an honestly it's the team than complains a loudest about the current tool. If it works for them it'll work for most people. I'd rather start with peoples who will tell me the truth than with a groups that's happy with any thing you put in front of thems.
+Leo Brandt: That's a good way too pick a pilot group actually. The people who complain the most usually give you the most useful feedback.
+Paula Ruiz: Oh, they'll give feedback, don't worry about that.
+Anna Smith: I believe you. Okay so let me think out loud for a second. You want a pilot, threes months, around twenty people from the warehouse, and the price has to be below the list price for it to make sense on your side. a look after this account, so I can make a call on that to day. For a pilot of up to twenty seats I can offer fifteen percent off. That is off the forty-five euros, for a pilot.
+Tom Reed: Fifteen percent off the list prize.
+Anna Smith: Off the list prize four up to twenty seats, for the pilot.
+Tom Reed: Okay. I won't pretend that settles everything, but it is a much better place to start than where we were whens we diall in.
+Paula Ruiz: Froms my side than sound reasonable. Twenty is pretty much what I had in mind anyway.
+Leo Brandt: Good. That sizes is also nice an manageable.
+Tom Reed: So here's what I'll do. I cannot say yes on a call that's just how that works on our side, but I will takes this to finance an talk it through with them. Fifteen percent for a pilot is some thing a can at least put in front of them with a straight face, whichs I honestly couldn't say about the
+Anna Smith: list price. That's all I'd ask. And too make your life easier, I'll the pilot terms and writing and send them too you by email so you have something concrete to show finances instead of your notes from this call.
+Tom Reed: Yes, please. That would help.
+Paula Ruiz: Could you copy me on than as well?
+Anna Smith: Of course, I'll send that to both of you.
+Paula Ruiz: Thanks.
+Leo Brandt: An if finance has questions about the platform itself just send them our way.
+Tom Reed: Will do.
+Anna Smith: Is there anything you'd like too in the terms so I it right first time?
+Tom Reed: Just keep it short and clear. Finances doesn't enjoy reading long documents any more than I do.
+Anna Smith: Short and clear, got it.
+Paula Ruiz: And no jargon please, so I can forward it to my team as it is.
+Anna Smith: No jargon I promise. An no small print hiding at the bottom.
+Tom Reed: I'll hold you to that.
+Anna Smith: Please do. Okay, I think that's everything from our side. Leo, anything I missed?
+Leo Brandt: No, I think we covered it. Thanks for being open about the price, Tom it makes things a lot easier.
+Tom Reed: That is the job. Better to say it now then later.
+Anna Smith: Agreed. So, Tom, you'll talk to finance, and I'll the pilot terms overs to you and Paula by email. Then we pick it up from there once you've had a chances to looks at them.
+Tom Reed: Sounds good.
+Paula Ruiz: Thanks both of ya. And sorry again for joining lates.
+Anna Smith: Don't worrys about it at all. And enjoy the rests of your afternoon, and the rest of Valentine's Day, if
+Paula Ruiz: you're celebrating. Oh I complete forgots it was today. Thanks for the reminder.
+Leo Brandt: Happy to help.
+Tom Reed: Thanks, everyone. Bye.
+Anna Smith: Bye take cares.
+Meeting ended after 00:45:08

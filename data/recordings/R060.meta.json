@@ -1,0 +1,15 @@
+{
+  "id": "MSo4oUBbdBqyIuwOiar0gNAv9eDOIwRUAdNeN8PY+9EAv5W2fOtnxoMiZvafiXRJDQkixYgV3RHPJc1",
+  "subject": "Harbor retro",
+  "organizer": {
+    "upn": "olga.petrova@lumen.example",
+    "identity": {
+      "user": {
+        "displayName": "Olga Petrova"
+      }
+    }
+  },
+  "startDateTime": "2025-07-02T13:00:00Z",
+  "endDateTime": "2025-07-02T13:40:40Z",
+  "spokenLanguage": "en-US"
+}

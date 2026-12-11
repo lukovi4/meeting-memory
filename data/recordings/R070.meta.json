@@ -1,0 +1,47 @@
+{
+  "driveFileId": "1MUorXhHpC9HqnnwH5oXZUdnUaIqPSUy6",
+  "documentTitle": "Interview: Frontend Engineer — Jamal Wright - 2025/09/24 15:00 CEST - Transcript",
+  "meetingCode": "zga-qelt-svz",
+  "organizer": {
+    "displayName": "Tim Fischer",
+    "email": "tim.fischer@lumen.example"
+  },
+  "title": "Interview: Frontend Engineer — Jamal Wright",
+  "startTime": "2025-09-24T13:00:00Z",
+  "endTime": "2025-09-24T13:50:13Z",
+  "languageCode": "en-US",
+  "attendees": [
+    {
+      "First name": "Tim",
+      "Last name": "Fischer",
+      "Email": "tim.fischer@lumen.example",
+      "Duration": "50 min",
+      "Time joined": "3:00 PM",
+      "Time exited": "3:49 PM"
+    },
+    {
+      "First name": "Nora",
+      "Last name": "Schmidt",
+      "Email": "nora.schmidt@lumen.example",
+      "Duration": "50 min",
+      "Time joined": "3:00 PM",
+      "Time exited": "3:50 PM"
+    },
+    {
+      "First name": "Omar",
+      "Last name": "Haddad",
+      "Email": "omar.haddad@lumen.example",
+      "Duration": "49 min",
+      "Time joined": "3:00 PM",
+      "Time exited": "3:50 PM"
+    },
+    {
+      "First name": "Jamal",
+      "Last name": "Wright",
+      "Email": "jamal.wright@mail.example",
+      "Duration": "49 min",
+      "Time joined": "3:00 PM",
+      "Time exited": "3:50 PM"
+    }
+  ]
+}

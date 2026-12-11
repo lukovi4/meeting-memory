@@ -1,0 +1,461 @@
+WEBVTT
+
+1
+00:00:16.000 --> 00:00:29.372
+Grace Liu: Morning, everyone. Can you both hear me okay?
+
+2
+00:00:29.492 --> 00:00:49.729
+Grace Liu: Maria, I think your camera is frozen, or maybe it's just me.
+
+3
+00:00:50.537 --> 00:00:53.790
+Maria Lopez: Morning, Grace.
+
+4
+00:00:53.910 --> 00:01:19.087
+Maria Lopez: No, I can hear you fine, and I think my camera is just waking up.
+
+5
+00:01:19.207 --> 00:01:24.266
+Maria Lopez: There, it's back.
+
+6
+00:01:25.721 --> 00:01:56.078
+Tim Fischer: Hi all. Sorry, I'm in a different room today, so if the sound gets echoey just tell me.
+
+7
+00:01:57.288 --> 00:02:15.719
+Grace Liu: No worries, Tim. Okay, thanks for joining the December planning sync.
+
+8
+00:02:15.839 --> 00:02:35.957
+Grace Liu: We've got half an hour, and I'd like to keep it relaxed.
+
+9
+00:02:36.077 --> 00:02:54.508
+Grace Liu: The plan is simple: Maria goes first with the hiring funnel,
+
+10
+00:02:54.628 --> 00:03:11.373
+Grace Liu: then Tim tells us where the Backend Engineer vacancy stands,
+
+11
+00:03:11.493 --> 00:03:33.417
+Grace Liu: and after that I want to talk about onboarding. We'll finish with December.
+
+12
+00:03:34.785 --> 00:03:38.158
+Tim Fischer: Sounds good.
+
+13
+00:03:38.702 --> 00:03:48.700
+Maria Lopez: Okay, let me share my screen.
+
+14
+00:03:48.820 --> 00:04:03.879
+Maria Lopez: Give me a second, it's asking me which window,
+
+15
+00:04:03.999 --> 00:04:27.609
+Maria Lopez: and I always pick the wrong one. Can you see the funnel view now?
+
+16
+00:04:28.263 --> 00:04:40.068
+Grace Liu: Yes, we see it. Go ahead, Maria.
+
+17
+00:04:40.650 --> 00:04:54.022
+Maria Lopez: So, overall the funnel looks healthy this month.
+
+18
+00:04:54.142 --> 00:05:14.259
+Maria Lopez: We have a good number of people coming in at the top,
+
+19
+00:05:14.379 --> 00:05:26.064
+Maria Lopez: and the screening stage is moving steadily.
+
+20
+00:05:26.184 --> 00:05:46.302
+Maria Lopez: I won't read out numbers today, because they change every day anyway,
+
+21
+00:05:46.422 --> 00:06:11.719
+Maria Lopez: and I'd rather send the full view afterwards so you can look at it properly.
+
+22
+00:06:12.193 --> 00:06:13.879
+Tim Fischer: Right.
+
+23
+00:06:14.464 --> 00:06:41.328
+Maria Lopez: What I do see is that the middle of the funnel is where things slow down.
+
+24
+00:06:41.448 --> 00:07:04.938
+Maria Lopez: Candidates finish the first interview, and then there's a gap before the technical round,
+
+25
+00:07:05.058 --> 00:07:26.862
+Maria Lopez: mostly because of calendars on the engineering side, not because candidates drop out.
+
+26
+00:07:26.982 --> 00:07:52.279
+Maria Lopez: Everybody wants to squeeze interviews in between releases, and that's where the waiting comes from.
+
+27
+00:07:53.304 --> 00:08:10.168
+Grace Liu: Is that new, or has it always been like that?
+
+28
+00:08:10.504 --> 00:08:23.876
+Maria Lopez: It's more noticeable now than in the summer.
+
+29
+00:08:23.996 --> 00:08:39.174
+Maria Lopez: People are busy before the end of the year.
+
+30
+00:08:40.409 --> 00:08:52.214
+Grace Liu: Makes sense. Anything on the offer stage?
+
+31
+00:08:52.711 --> 00:09:02.710
+Maria Lopez: Not much movement there right now.
+
+32
+00:09:02.830 --> 00:09:21.381
+Maria Lopez: A couple of conversations are still open, but nothing I'd flag.
+
+33
+00:09:22.570 --> 00:09:30.882
+Tim Fischer: Can I ask something, Maria?
+
+34
+00:09:31.002 --> 00:09:54.493
+Tim Fischer: On the slowdown in the middle, is it worse for some roles than others,
+
+35
+00:09:54.613 --> 00:10:01.358
+Tim Fischer: or is it everywhere?
+
+36
+00:10:02.044 --> 00:10:10.356
+Maria Lopez: Mostly the technical roles, Tim.
+
+37
+00:10:10.476 --> 00:10:35.773
+Maria Lopez: The non-technical ones go through faster because fewer people need to be in the loop.
+
+38
+00:10:36.520 --> 00:10:46.638
+Tim Fischer: Okay, that matches what I see.
+
+39
+00:10:47.250 --> 00:11:05.681
+Grace Liu: Then Tim, maybe you can pick that up with Backend Engineer,
+
+40
+00:11:05.801 --> 00:11:22.666
+Grace Liu: since that's the one with the most interviews this year.
+
+41
+00:11:23.479 --> 00:11:31.792
+Tim Fischer: Sure. So, a short version.
+
+42
+00:11:31.912 --> 00:12:02.148
+Tim Fischer: We ran several interviews for Backend Engineer over the year, and the team gave us useful feedback every
+
+43
+00:12:02.268 --> 00:12:12.267
+Tim Fischer: time, so the process itself worked.
+
+44
+00:12:12.387 --> 00:12:46.116
+Tim Fischer: It just took longer than any of us wanted, and I think that's partly the calendar thing Maria just described.
+
+45
+00:12:46.939 --> 00:12:55.371
+Grace Liu: And where are we now?
+
+46
+00:12:55.898 --> 00:13:11.076
+Tim Fischer: We are closing the Backend Engineer vacancy before Christmas.
+
+47
+00:13:11.917 --> 00:13:20.350
+Grace Liu: Okay, that's a clear target.
+
+48
+00:13:21.457 --> 00:13:29.890
+Maria Lopez: Before Christmas, really? That's soon.
+
+49
+00:13:30.941 --> 00:13:34.194
+Tim Fischer: I know.
+
+50
+00:13:34.314 --> 00:14:04.551
+Tim Fischer: It's the plan we agreed with the hiring team, and I'd rather say it out loud now so
+
+51
+00:14:04.671 --> 00:14:11.296
+Tim Fischer: nobody is surprised later.
+
+52
+00:14:11.416 --> 00:14:40.086
+Tim Fischer: If I wait until the last week, people will already be on leave and it gets messy.
+
+53
+00:14:41.252 --> 00:14:53.058
+Grace Liu: Does that change anything for you, Maria?
+
+54
+00:14:54.232 --> 00:15:14.349
+Maria Lopez: A little. I'll move some of my sourcing time to other roles,
+
+55
+00:15:14.469 --> 00:15:34.707
+Maria Lopez: so we don't keep reaching out for something that's about to close.
+
+56
+00:15:36.011 --> 00:15:42.757
+Tim Fischer: That would help, yes.
+
+57
+00:15:44.083 --> 00:16:04.320
+Grace Liu: Good. Tim, just keep me posted if anything changes on your side.
+
+58
+00:16:05.087 --> 00:16:08.460
+Tim Fischer: Will do.
+
+59
+00:16:09.030 --> 00:16:20.715
+Grace Liu: Alright, second topic. Onboarding for new joiners.
+
+60
+00:16:20.835 --> 00:16:42.639
+Grace Liu: I've been collecting feedback from people who started in the last few months,
+
+61
+00:16:42.759 --> 00:16:57.817
+Grace Liu: and I'd like your opinion before I change anything.
+
+62
+00:16:57.937 --> 00:17:18.055
+Grace Liu: The general theme is that the first week feels a bit scattered.
+
+63
+00:17:18.175 --> 00:17:43.352
+Grace Liu: People get access to tools at different times, they don't always know who their buddy
+
+64
+00:17:43.472 --> 00:18:01.903
+Grace Liu: is, and the welcome materials are spread over a few places.
+
+65
+00:18:02.023 --> 00:18:15.515
+Grace Liu: Nobody is unhappy, but it could be smoother.
+
+66
+00:18:16.346 --> 00:18:43.329
+Tim Fischer: Yeah, I've heard the same thing when I check in with new people after they start.
+
+67
+00:18:44.203 --> 00:19:00.947
+Maria Lopez: Me too. And I think the buddy idea is great,
+
+68
+00:19:01.067 --> 00:19:22.871
+Maria Lopez: but it only works if the buddy knows what they're supposed to do.
+
+69
+00:19:22.991 --> 00:19:36.483
+Maria Lopez: Otherwise it's just a name on a list.
+
+70
+00:19:37.176 --> 00:19:52.354
+Grace Liu: Exactly. Maybe we need a short checklist for buddies.
+
+71
+00:19:53.687 --> 00:19:55.374
+Maria Lopez: Yes.
+
+72
+00:19:56.215 --> 00:20:04.527
+Tim Fischer: Could recruiters help with that?
+
+73
+00:20:04.647 --> 00:20:21.392
+Tim Fischer: Like, when someone accepts, we already know the start date,
+
+74
+00:20:21.512 --> 00:20:46.689
+Tim Fischer: so we could send the access request earlier instead of waiting for the first morning.
+
+75
+00:20:46.809 --> 00:21:10.299
+Tim Fischer: I'm not sure who owns that today, but it feels like we could at
+
+76
+00:21:10.419 --> 00:21:20.538
+Tim Fischer: least start the conversation with IT.
+
+77
+00:21:21.957 --> 00:21:31.955
+Grace Liu: That's a really good point, Tim.
+
+78
+00:21:32.075 --> 00:21:53.879
+Grace Liu: Right now we only start that after the person is in the building,
+
+79
+00:21:53.999 --> 00:22:04.118
+Grace Liu: or online, and that's too late.
+
+80
+00:22:05.069 --> 00:22:21.813
+Maria Lopez: And I could put the welcome materials in one place,
+
+81
+00:22:21.933 --> 00:22:35.305
+Maria Lopez: one page, so people don't need to search.
+
+82
+00:22:35.425 --> 00:22:48.797
+Maria Lopez: I mean, I can at least draft it.
+
+83
+00:22:48.917 --> 00:23:14.214
+Maria Lopez: I'd keep it very plain, just the things you actually need in the first days.
+
+84
+00:23:14.543 --> 00:23:19.482
+Grace Liu: I'd love that.
+
+85
+00:23:19.602 --> 00:23:41.526
+Grace Liu: Don't worry about making it perfect, a draft is enough for the discussion.
+
+86
+00:23:42.136 --> 00:23:43.822
+Tim Fischer: Okay.
+
+87
+00:23:44.168 --> 00:23:59.226
+Grace Liu: Let me summarise so I'm sure I've got it.
+
+88
+00:23:59.346 --> 00:24:19.463
+Grace Liu: Tim looks at sending access requests earlier, Maria drafts the single welcome
+
+89
+00:24:19.583 --> 00:24:31.389
+Grace Liu: page, and I'll write the buddy checklist.
+
+90
+00:24:31.842 --> 00:24:38.588
+Maria Lopez: That's what I have.
+
+91
+00:24:39.442 --> 00:24:42.815
+Tim Fischer: Same here.
+
+92
+00:24:43.258 --> 00:24:48.198
+Grace Liu: Wonderful. Now December.
+
+93
+00:24:48.318 --> 00:25:11.808
+Grace Liu: It's a short month, with holidays, so I'd like us to plan around that.
+
+94
+00:25:11.928 --> 00:25:25.420
+Grace Liu: Maria, what do you think you'll focus on?
+
+95
+00:25:26.384 --> 00:25:56.621
+Maria Lopez: Honestly, wrapping up open conversations before people go on leave, and then preparing the new year's roles so
+
+96
+00:25:56.741 --> 00:26:06.739
+Maria Lopez: we can start fast in January.
+
+97
+00:26:06.859 --> 00:26:30.470
+Maria Lopez: I don't want to start new searches that we can't finish before the break.
+
+98
+00:26:31.663 --> 00:26:36.722
+Grace Liu: That sounds sensible.
+
+99
+00:26:37.742 --> 00:26:57.860
+Tim Fischer: For me it's mostly closing the Backend Engineer search, like I said,
+
+100
+00:26:57.980 --> 00:27:21.590
+Tim Fischer: and then helping with the onboarding pieces. After that I'll be around but quiet.
+
+101
+00:27:22.688 --> 00:27:24.254
+Grace Liu: Okay.
+
+102
+00:27:24.374 --> 00:27:49.551
+Grace Liu: For my part, I'll finish the buddy checklist and then run a short feedback round
+
+103
+00:27:49.671 --> 00:28:11.476
+Grace Liu: with the new joiners, so we know if the changes actually helped them.
+
+104
+00:28:11.596 --> 00:28:23.281
+Grace Liu: Should we meet again before the holidays?
+
+105
+00:28:23.401 --> 00:28:41.832
+Grace Liu: I think one quick sync in mid December would be enough,
+
+106
+00:28:41.952 --> 00:28:52.071
+Grace Liu: and then another after the break.
+
+107
+00:28:52.678 --> 00:28:57.737
+Maria Lopez: Works for me.
+
+108
+00:28:59.065 --> 00:29:02.438
+Tim Fischer: Me too.
+
+109
+00:29:02.835 --> 00:29:23.072
+Grace Liu: Great, I'll send the invites today. Anything else before we stop? Anyone?
+
+110
+00:29:23.843 --> 00:29:28.903
+Tim Fischer: Nothing from me.
+
+111
+00:29:29.966 --> 00:29:34.906
+Maria Lopez: No, I'm good.
+
+112
+00:29:35.026 --> 00:30:00.323
+Maria Lopez: Grace, your funnel summary should be in your inbox by the end of the day.
+
+113
+00:30:01.058 --> 00:30:14.550
+Grace Liu: Perfect, thanks, Maria. Take care, everyone, talk soon.
+
+114
+00:30:15.072 --> 00:30:18.445
+Tim Fischer: Bye, everyone.
+
+115
+00:30:18.885 --> 00:30:25.631
+Maria Lopez: Bye, Grace, bye, Tim.

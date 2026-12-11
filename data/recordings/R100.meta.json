@@ -1,0 +1,31 @@
+{
+  "driveFileId": "1O8FHjg7QpFHq0qXeci94JrEpwnnQsVaW",
+  "documentTitle": "Search update - 2026/04/22 08:00 CEST - Transcript",
+  "meetingCode": "cqo-ycjr-cbs",
+  "organizer": {
+    "displayName": "Helen Ford",
+    "email": "helen.ford@lumen.example"
+  },
+  "title": "Search update",
+  "startTime": "2026-04-22T06:00:00Z",
+  "endTime": "2026-04-22T06:30:44Z",
+  "languageCode": "en-US",
+  "attendees": [
+    {
+      "First name": "Helen",
+      "Last name": "Ford",
+      "Email": "helen.ford@lumen.example",
+      "Duration": "31 min",
+      "Time joined": "8:00 AM",
+      "Time exited": "8:30 AM"
+    },
+    {
+      "First name": "Ana",
+      "Last name": "Lima",
+      "Email": "ana.lima@quillstone.example",
+      "Duration": "30 min",
+      "Time joined": "8:00 AM",
+      "Time exited": "8:30 AM"
+    }
+  ]
+}

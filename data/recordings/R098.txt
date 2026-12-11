@@ -1,0 +1,92 @@
+Harbor release planning - 2026/04/21 10:00 CEST - Transcript
+Attendees
+Olga Petrova, Ivan Sokolov, Hannah Klein, Priya Raman
+Transcript
+This editable transcript was computer generated and might contain errors.
+Olga Petrova: Morning, everyone. Can you all hear me? I'm on the room microphone today, so tell me if I sound like I'm at the bottom of a well.
+Ivan Sokolov: Morning, Olga. Loud and clear.
+Priya Raman: Hi, Olga. Hi, all. I can hear you fine.
+Hannah Klein: Morning. Yes, all good here. Sorry, I'm eating a very late breakfast, so I'll stay muted when I'm not talking.
+Olga Petrova: Ha, no problem, Hannah. Good that someone's eaten. So, thanks for joining. Today is planning for the spring release of Harbor, the reports and exports service. I'd like us to leave this call with a date everyone believes in, not a date somebody picked to look good on a slide.
+Ivan Sokolov: That would be refreshing.
+Olga Petrova: Right. The way I'd like to go is simple. First I'll walk you through the task list so we're all looking at the same thing. Then Priya will tell us how she sees the testing, Ivan will go through the risks, Hannah will check the date against sales, and in the end I'll write down the date. Okay?
+Priya Raman: Fine with me.
+Hannah Klein: Works for me.
+Ivan Sokolov: Yes.
+Olga Petrova: Good. Let me share my screen. One moment, it's asking me which window. There. Can you see the board?
+Priya Raman: I see it.
+Ivan Sokolov: Yes, I see it, though the text is small. Could you zoom in a bit?
+Olga Petrova: Sure. Is that better?
+Ivan Sokolov: Much better, thanks.
+Olga Petrova: Okay. So this is everything we've collected for the release. On the left there's the work that's already done, in the middle the work in progress, and on the right what hasn't started yet. As you can see, the done column is the longest, which is a good sign.
+Hannah Klein: It does look healthier than last time.
+Olga Petrova: It does. The big pieces are the new report types, the improvements to the exports, and the scheduling, so that a report can run on its own and land where people need it. Those are the heart of the release. Everything else on the board is smaller, polish or clean-up, and I'd treat it as nice to have if we run short of time.
+Priya Raman: So if time gets tight, we'd cut from the small ones, not from the heart.
+Olga Petrova: Exactly. The heart stays, the small things can slip to the next release.
+Priya Raman: Good, that helps me plan the testing.
+Olga Petrova: There's one more group here, at the bottom. Those are the tasks around making the exports reliable when the data is large. Ivan, that one is yours, mostly. I'll come back to it when we talk about risks.
+Ivan Sokolov: Yes. I know that group well.
+Olga Petrova: Before we go on, any questions about the list itself? Anything missing that you expected to see?
+Hannah Klein: From the product side, I don't see anything missing. Though I'd like to double-check that the wording of the scheduling task matches what we've told people. I'll do it after the call.
+Olga Petrova: Okay. Just tell me if it needs to change.
+Hannah Klein: Will do.
+Olga Petrova: Right. Priya, over to you. How do you see the testing for this?
+Priya Raman: Okay. So, I've been through the list, and my first thought is that the testing is not small, and I don't want to pretend it is. The report types need real checking, because it's about whether the numbers in the reports are right, and that's not something you can look at quickly and say fine. And the exports have to be tried with different kinds of data, not just a tidy sample.
+Olga Petrova: Understood. How confident are you about covering all that in the time we have before the release?
+Priya Raman: Reasonably confident, if the work in the middle column lands in good time. My worry isn't the amount of testing as such, it's testing late. If things arrive at the last minute, I have no room to go back and check the fixes, and fixes are where new problems like to sneak in.
+Olga Petrova: That's fair. So what would you need from the team to feel comfortable?
+Priya Raman: Mostly a steady flow. Finished work arriving gradually rather than all at once, so I can test as we go. And a short period at the end that's only for regression checking, with no new changes going in.
+Hannah Klein: Meaning a code freeze, effectively.
+Priya Raman: Yes, something like that. Nothing new goes in during that last stretch, only fixes for things I find.
+Ivan Sokolov: I can live with that. It means we have to finish the exports work in good time, but I'd rather do that than rush at the end.
+Olga Petrova: Agreed. I think a freeze at the end is sensible. Priya, do you also want the test environment to look like what customers actually have?
+Priya Raman: Yes, please. If I can use data that looks like real use, with large and awkward cases, I'll find problems much earlier. Otherwise I only find them after release, which nobody wants.
+Olga Petrova: Okay, I'll take that, and we'll arrange the environment so it's closer to real use.
+Priya Raman: Thank you.
+Olga Petrova: Good. That gives me a clear picture. Ivan, let's talk about risks.
+Ivan Sokolov: Sure. So there are a few, and I'll start with the one I worry about most. It's what I mentioned earlier, the exports with large amounts of data. We've tested with reasonable samples and it works, but when the volume gets really big, the job takes a long time, and I'm not totally sure how it behaves under pressure. I'd rather say that now than find out in production.
+Olga Petrova: That's honest, thank you. What would reduce that risk?
+Ivan Sokolov: More realistic testing, which is what Priya just asked for, and a bit of time to tune the way the job processes data in portions. I'm fairly optimistic, but I wouldn't call it done until we've watched it with heavy data.
+Priya Raman: I can help with that. If you give me a way to trigger heavy exports, I'll run them.
+Ivan Sokolov: Yes, I'll prepare something simple for you.
+Olga Petrova: Great. What else, Ivan?
+Ivan Sokolov: The second risk is the scheduling. It touches how jobs are queued and how they're retried when something fails. It works in the normal case, but the failure cases are where it can get messy. For example, what happens if a scheduled report can't run, and the person never notices.
+Hannah Klein: That would be a bad experience. Silent failures are the worst for users.
+Ivan Sokolov: Exactly, so I want to make sure there's a visible signal when something fails. I think that's doable, it's just not something to leave to the final days.
+Olga Petrova: Noted. Anything else?
+Ivan Sokolov: One more, a smaller one. The new report types depend on data from several parts of the platform, and if any of those parts change shape at the last moment, it could break a report. So I'd ask everyone to avoid late changes in those areas.
+Olga Petrova: Fair. I'll make sure nothing risky lands there late.
+Ivan Sokolov: That's all from me.
+Olga Petrova: Thank you, Ivan. Let me repeat so I'm sure. Large exports under heavy data, scheduling failures that go unnoticed, and late changes in the shared data. Priya's testing and the end freeze address most of it. Does that sound right?
+Ivan Sokolov: That's right.
+Priya Raman: Agreed.
+Hannah Klein: I think that's a good, honest picture. It also helps me, because I can tell sales what we're confident about and where we're careful.
+Olga Petrova: Hannah, that takes us to you. You need to check the date with sales before we commit.
+Hannah Klein: Yes. So, with what I heard from Priya and Ivan, I think a date at the comfortable end of what we had in mind looks realistic, and I'll take it to the sales team. They need to know it so they can tell their customers what to expect, without overpromising.
+Olga Petrova: Good. Can you do it now, or do you need to come back to us?
+Hannah Klein: I can message them right now. They're usually quick, and they know we're meeting. Give me a moment.
+Olga Petrova: Of course. We'll chat about something else meanwhile. Did anyone see the weather this morning? It was grey and rainy when I woke up.
+Ivan Sokolov: It was gorgeous where I was. I went out for a walk before work, and it was bright and calm.
+Priya Raman: Different part of town, different weather. It's drizzling at mine.
+Olga Petrova: Ha, so it's only me. Typical.
+Hannah Klein: Okay, I'm back. I spoke with sales. They're comfortable with a date like that. There's nothing in their calendar that clashes, and they want us to send them a short summary of what's in the release, so they can describe it correctly.
+Olga Petrova: That's good news. Can you take care of that summary?
+Hannah Klein: Yes, I'll write it, and I'll ask Priya and Ivan to check that it's accurate before it goes anywhere.
+Priya Raman: Happy to look at it.
+Ivan Sokolov: Same here.
+Olga Petrova: Perfect. So, with sales on board, the testing plan agreed, and the risks understood, I think we can settle it. Let me be clear for the record, so there's no ambiguity. The spring release goes out on the fifth of May.
+Hannah Klein: Great, thank you, Olga.
+Ivan Sokolov: Okay. That gives me a clear target to work towards.
+Priya Raman: Same. I'll plan the testing backwards from that date.
+Olga Petrova: And I'll put it on the board and in the team calendar so it's visible to everyone.
+Ivan Sokolov: Good.
+Olga Petrova: Quick recap of what each of us does. Ivan, you prepare the way to trigger heavy exports for Priya and watch the scheduling failures. Priya, you plan the testing with the end freeze. Hannah, you write the summary for sales. Did I miss anything?
+Hannah Klein: And I'll check the scheduling wording, like I said at the start.
+Olga Petrova: Right, thank you. I'll add that.
+Priya Raman: That's all from my side.
+Ivan Sokolov: Me too.
+Olga Petrova: Okay. Thanks, everybody, this was a productive session. Let's catch up at the next team meeting. Have a good day.
+Hannah Klein: Thanks, all. Bye.
+Priya Raman: Bye.
+Ivan Sokolov: Bye, Olga.
+Meeting ended after 00:45:33

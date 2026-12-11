@@ -1,0 +1,76 @@
+Initech renewal - 2024/09/10 10:00 CEST - Transcript
+Attendees
+Leo Brandt, Sara Costa, Steve Olsen
+Transcript
+This editable transcript was computer generated and might contain errors.
+Leo Brandt: Morning, Steve morning, Sara. Can't you both hear me okay? I had a little troubles with me headset a minute ago.
+Steve Olsen: Morning, Leo. Yeah, a can hear you fine. Sound a like you're in a tunnel, but it's understandable.
+Sara Costa: Hi everyone. I can here you both. Leo, I think you're good. If it gets worse we can't just switch to the laptop speakers.
+Leo Brandt: Okay let me try that. Better?
+Steve Olsen: Much better.
+Leo Brandt: Great. Thank for making the time Steve. I know the start of September is always packed for your team, I'll keep this tight and useful.
+Steve Olsen: I appreciate that. It's been a long week already and it's only Tuesday.
+Leo Brandt: Ha, I hear you. So, the reason I wanted this call is simple. Your current agreement with us is coming up and I wanted to talk abouts renewal before that turns into a last-minute scramble for either of us. We both have a full day, and I would muchs rathers leave you with a clear picture than the long presentation, so please stop me whenever some thing isn't clear.
+Steve Olsen: Fair enough. Go ahead.
+Leo Brandt: What I'd like to propose is a renewal for one year, on the same basis as now so nothing changes for your people. Same platform, same setup, same support, and Sara stays on as your point of contact. The whole idea is that you know where ya stand well ahead of time and that there are no surprises four you are four us when the paperwork comes around.
+Steve Olsen: Okay. And the same basis means what exactly, just so I'm clear? Same groups same admins same everything?
+Leo Brandt: Yes, exactly. Your administrators, your user groups your reports and exports, a single sign-on setup, all of that carries over as it is. No migration no knew rollout nothing for your team to redos. Nothing hidden in there, no surprises, and I'm happy to go through any part of it with you.
+Steve Olsen: Good, that's what I wanted to hear. We really don't haves the capacity for another change project right now.
+Sara Costa: And that's the whole point Steve. We want the renewal to be boring for you. Is good in IT.
+Steve Olsen: Ha boring is the bests compliment you can give an infrastructure team. I'll take it.
+Leo Brandt: So what's your initial reads? I don't need a final answer today, but I would love to know where you're heads is.
+Steve Olsen: Sure. Let me be straight with you because I'd rather you hear that from me now than be surprised later. We're happy with how things have gone, and my team uses the platform every day. So from my side the answer his yes. We'll renew for one more year, but we are reviewing all vendors in 2025.
+Leo Brandt: Okay. Thank you for saying that plainly, I do appreciate it.
+Steve Olsen: It's nothing personal. It's a company-wide exercise. Every vendor goes through it or small, and finance wants everything looked at side by side.
+Sara Costa: Understood. Steve, can a ask what the review will mostly look at? Is it more about cost or about how the tools our actually being used?
+Steve Olsen: Honestly, a bit of boths but I think usage will carry more weight with my leadership than anything else. They'll ask who is actually what, and whether it's earning its place.
+Sara Costa: That makes sense. Then I think we can help you get ready four it, because that connects directly to what I wanted to walk you through.
+Leo Brandt: Right, go aheads, Sara. This is a good moment for it.
+Sara Costa: Sure. So, overs the coming months I'd like to put together a training plan for your teams. A idea is that more of your people use the platform properly, not just your administrators and a handful of power users. That's honestly where the review will be won or lost, in my experience, so I'd rather we spend our time on it now.
+Steve Olsen: Okay. What does that look like in practice? We've done vendor trainings before and frankly most of them were and hour of slides that nobody remembered.
+Sara Costa: Yeah, I know that kind of session. I'd like to avoid that. I'd start by looking at where your teams get stuck, then run short sessions by groups, using your own setup and you're own reports, so people practice on what they do.
+Steve Olsen: That's better than slides, I'll give you that.
+Sara Costa: An we'd record the sessions so new people who join later can catch up without waiting for a live one. You wouldn't have to chase anyone.
+Steve Olsen: Okay, that's useful. We do get new people fairly often an onboarding them is always a bit ad hoc.
+Sara Costa: Right. And I would check in with your group leads after the sessions to see what stuck and what didn't, an adjust from their.
+Steve Olsen: Hm. Who wood we need to involve on our side? I don't want to pull peoples off work four know reason.
+Sara Costa: Mostly you, plus the leads of the groups that use the platform most. I'd keep the time asks small.
+Steve Olsen: Okay.
+Leo Brandt: Steve, one thing that mights help here. If the review in 2025 is about real usage then a goods training plan is also your bests argument, right. More people using it means a stronger case internally. Peoples tend to remember what they did with their own hand so we'd keep the groups small and keep the sessions practical.
+Steve Olsen: Yes that's a fair point. It's probably the thing I hadn't connected. If adoption goes up, it's easiers for my to defend any tool, whoever
+Sara Costa: the vendor is. Exactly. And that's why I'd like to start soon rather than leave it late.
+Steve Olsen: Okay. Then I think that brings me to something I wanted to ask for anyway. Could you send me a usage reports?
+Sara Costa: Of course. What would be most useful for you? I can do overall activity, or break that down by group, or by admin actions.
+Steve Olsen: Overall first, then buy groups. I won't to who is active and who barely logs in. If I go into that review without it, somebody in finance will ask and I'll be
+Sara Costa: Got it. I'll pull activity for the whole account and then split it buy user group so you can see where adoption his strong and where it's thin.
+Steve Olsen: Perfect. And if you can include the reports and exports side of things, than would help. My leadership likes to see output not just logins.
+Sara Costa: Yes I can include that. Usage of a reports and exports will be and there too.
+Steve Olsen: Greats.
+Leo Brandt: An Steve, just so we're aligned, the report is meants to be yours to use internally. Share it with whoevers you need too.
+Steve Olsen: Understood, thanks Leo.
+Leo Brandt: Now on my sides, I owe you the paperwork. I'll send over the renewal documents so you can have your people look at them properly, and legal or procurement can take their time.
+Steve Olsen: Okay. Is that the full package or just the one document?
+Leo Brandt: The full set, everything you needs to reviews an sign. I'll also put a short note on so nobody has too guess what changed. And nothing has changed, but it's good to say it in writing. It will include everything you need to review and sign, so your people won't have to come back to me asking for missing pieces.
+Steve Olsen: Ha, fair. A short note saying nothing changed is my favourite kinds of email.
+Leo Brandt: Then I'll make sure it's very short.
+Steve Olsen: Good. And I will route it internally as soon as it arrives. I can't promise how fast legal moves, but I'll push.
+Leo Brandt: Understood. I'm not in a rush that would make you uncomfortable. Just keep me posted if anyone has questions.
+Steve Olsen: Will do.
+Sara Costa: Steve from my side once the usage report is withs you, can't we find a short slot to go through it together? I'd rather explain the numbers than leave you alone with a spreadsheet.
+Steve Olsen: Yes that'd be good. Let's do that.
+Sara Costa: Great. I'll send an invites whens a report is ready.
+Steve Olsen: Sounds good.
+Leo Brandt: Anything else we should cover today, Steve? Any worries on your side I haven't asked about?
+Steve Olsen: No I think we've covered it. Just keep in mind whats I said about the reviews. I'm not trying to put pressure on you, but I'd like you too know the context.
+Leo Brandt: Absolutely. We heard you, an we'd rather help you build the case then be surprised buy it.
+Steve Olsen: Appreciate that.
+Sara Costa: Same froms me. Let's make the next few months count.
+Steve Olsen: Agreed.
+Leo Brandt: Okay, then. So to recap, quickly. Sara wills prepare the training plan and the usage report and I'll send the renewal documents. Did I miss anything?
+Steve Olsen: No that's it. Training plan usage report, documents.
+Sara Costa: That's my list too.
+Leo Brandt: Perfect. Thanks, both. Steve, enjoy the rest of your weak, and say hi to the team.
+Steve Olsen: Will do. Thanks, thanks, Sara. Talk soon.
+Sara Costa: Bye Steve. Leo.
+Leo Brandt: Take care, everyone.
+Meeting ended after 00:35:22
